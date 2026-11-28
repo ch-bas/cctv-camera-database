@@ -8,9 +8,18 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 
 ## [2.36.0] — 2026-11-28
 
-Recorders now carry the date they entered the dataset, and 133 recorder records were re-checked against their makers' datasheets and product pages.
+Dataset: **29,948 cameras** (+5 net: 75 new models, 70 duplicate records merged) and **4,544 recorders**. Recorders now carry the date they entered the dataset, and 133 recorder records were re-checked against their makers' datasheets and product pages.
 
 ### Added
+- **TVT Digital: 12 cameras.** The S5 line (TD-9421S5, TD-9442S5, TD-9462S5-PA, TD-9522S5, TD-9525S5, TD-9543S5, TD-9545S5, TD-9547S5, TD-9563S5), TD-9462C4-A, TD-9430S5L-E and the TD-9342E4B-A box camera.
+- **Uniview: 12 cameras.** Sharp IR and dual-light bullets, turrets and domes (IPC2128SR-ADF28KM-H, IPC3618SR-ADF28KM-H, IPC2328SR-ADZK-DL3, IPC3638SR-ADZK-DL3, IPC3538SR-ADZK-DL3), IPC3616SS-ADF28K-I1, IPC3528SR-ADF28KM-WP, EC-B8F28M-V1, the PKC2641-Z28-P LPR camera and the IPC6434LR-X10-VG1, IPC6858ER-X40-VF and IPC7628EL-L-X41-VH1 PTZs.
+- **Honeywell: 10 cameras.** The 30 Series IP domes, bullets, ball turrets and fisheye (HC30W42R3, HC30W45R2, HC30W45R3, HC30WB2R1, HC30WB5R1, HC30WB5R2, HC30WE2R3, HC30WE5R2, HC30WE5R3, HC30WF5R1).
+- **Pelco: 10 cameras.** Sarix Enhanced 4 and 4P surface-mount IR domes with the 10.9–29 mm lens (SRXE4-2V29 to -8V29, EMD and IMD; SRXE4P-4V29 and -8V29).
+- **Axis: 8 cameras.** V5914 and V5915 PTZs, XPQ1785 and the ExCam XPT Q6055, XF Q1645, XF P1377, XF M3016 and XF P1367 explosion-protected cameras, all discontinued.
+- **Hanwha Vision: 7 cameras.** TNP-X6322EPT3-Z and TNP-XC6403EPT3-Z explosion-proof PTZs, the TID-A800 intercom, SNB-6010A, and the SCB-6005, SCO-6025R and SCD-6025R analog cameras.
+- **Kedacom: 6 cameras.** IPC2855-Fi5N, IPC121-Bi5N, the IPC421-i020-N1, IPC425-i020-N and IPC445-i033-N PTZs, and the IPC545-F362-NL5 laser PTZ.
+- **i-PRO: 4 cameras** (M-200-P, M-400-P, WV-S2130RJUX, WV-S1130VRJUX), **Milesight: 3** (PM3322-E, PM3322-E/Single, SC211), **UniFi: 2** (G6 Entry, G6 Pro Entry) and **Bosch: 1** (FLEXIDOME multi+ 7100i NMM-7703-A).
+- **Aliases** on existing records: Bosch -GOV, -H and -CA variants; i-PRO Japan-market models (WV-S2136LUX, WV-S1536LBUX, WV-S1536LTNUX, WV-S2536LTNUX, WV-S1136UX and others); Hanwha SNB-H/J-6010A and -INJ bundles; Amcrest AL4M-L411W and AL4M-W301W.
 - **`added` date on recorders.** `data/nvrs.json` now gives each recorder the date its file first entered the dataset, the same generated field cameras already have. It is not part of the source schema.
 
 ### Changed
@@ -19,6 +28,9 @@ Recorders now carry the date they entered the dataset, and 133 recorder records 
   - LILIN NAV24108C: the 5,000 Mbps is the stated maximum network throughput.
   - Ernitec 0070-10404, ESP H1C864R, Luma LUM-820-NVR-64CH, Reolink RLN36, Reolink RP-N64 and Urmet 1098-334: the maker states no PoE ports.
 - **Re-checked 124 more recorders** (Hanwha, Avigilon, i-PRO, Digital Watchdog, March Networks, Pelco, ANNKE and others) and updated their `last_verified` dates. Where a datasheet states no camera or channel count, as with licence-based recording servers, the channel count stays empty.
+
+### Removed
+- **70 duplicate camera records.** 68 Uniview records with an `-I12`/`-I14`/`-I15`/`-I16`/`-I18` code duplicated the `-I1` model Uniview lists (the extra digit was the megapixel count read onto the code); they are merged into the `-I1` records, and 5 more are corrected to `-I1`. Amcrest AL-P401W and AL-P402W are merged into the AL4M-P401W and AL4M-P402W records, which list them as aliases.
 
 ### Build
 - The git `added` date helper is shared by the camera and recorder builds (`scripts/git-added.js`).
