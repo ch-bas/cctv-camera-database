@@ -82,6 +82,13 @@ npm run lint -- --fix   # auto-fix JSON formatting
 `build.yml` regenerates and commits these on push to `main` — never edit by hand:
 
 - **`data/cameras.json`**, **`data/cameras.csv`** — aggregates (`scripts/build.js`).
+- **`data/nvrs.json`**, **`data/nvrs.csv`** — recorder aggregates (`scripts/build-nvrs.js`,
+  called from `scripts/build.js`).
+- Both JSON aggregates carry a generated **`added`** date (YYYY-MM-DD the record's
+  `cameras/` or `nvrs/` file first entered git, following renames;
+  `scripts/git-added.js`). It is not in the source files or the CSVs, and is
+  omitted when git history is unavailable (e.g. a shallow clone), hence
+  `fetch-depth: 0` in `build.yml`.
 - **`docs/cameras/**.md`** — per-camera docs (`scripts/gen-docs.js`).
 - **`COVERAGE.md`** — field-coverage report (`scripts/coverage-report.js`,
   `npm run coverage`). A table of how completely each important field is filled,
