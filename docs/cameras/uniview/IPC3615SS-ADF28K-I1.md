@@ -1,5 +1,7 @@
 # Uniview IPC3615SS-ADF28K-I1
 
+*Also known as: IPC3615SS-ADF40K-I1*
+
 | Field | Spec |
 |-------|------|
 | Brand | Uniview |

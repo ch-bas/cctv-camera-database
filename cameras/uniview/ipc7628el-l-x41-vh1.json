@@ -1,0 +1,129 @@
+{
+  "id": "uniview-ipc7628el-l-x41-vh1",
+  "brand": "Uniview",
+  "model": "IPC7628EL-L-X41-VH1",
+  "type": "ptz",
+  "connectivity": [
+    "ethernet"
+  ],
+  "power_source": [
+    "dc"
+  ],
+  "resolution": {
+    "megapixels": 8,
+    "label": "8MP",
+    "max_width": 3840,
+    "max_height": 2160
+  },
+  "sensor": "1/1.8\" CMOS",
+  "field_of_view_deg": "57.96 to 2.15 horizontal, 34.61 to 1.21 vertical, 75.3 to 2.6 diagonal",
+  "lens": {
+    "count": 1,
+    "focal_length_mm": "6 to 246",
+    "aperture": "F1.2 to F4.6",
+    "varifocal": true
+  },
+  "night_vision": {
+    "type": "ir",
+    "range_m": 1000,
+    "min_lux_color": 0.0002
+  },
+  "video": {
+    "codecs": [
+      "Ultra265",
+      "H.265",
+      "H.264",
+      "MJPEG"
+    ],
+    "max_fps": 30,
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "3840x2160",
+        "fps": 30
+      },
+      {
+        "name": "sub",
+        "resolution": "1920x1080",
+        "fps": 30
+      },
+      {
+        "name": "third",
+        "resolution": "720x576",
+        "fps": 30
+      }
+    ]
+  },
+  "power": {
+    "method": "DC ±48 V±25%, DC 24 V±15% (DC 20 V to DC 60 V), AC 24 V±25%",
+    "consumption_w": 114,
+    "voltage": "24 VAC / 24 VDC / ±48 VDC"
+  },
+  "storage": {
+    "onboard": true,
+    "max_microsd_gb": 512,
+    "nvr_compatible": true
+  },
+  "protocols": [
+    "onvif",
+    "rtsp"
+  ],
+  "ip_rating": "IP66",
+  "audio": {
+    "two_way": true
+  },
+  "features": [
+    "positioning system (pan-tilt head)",
+    "41X optical zoom, 16X digital zoom",
+    "LightHunter low-light",
+    "850nm VF laser illuminator, up to 1000m",
+    "WDR 120 dB",
+    "optical defog, self-adaptive defog",
+    "rain-sensing auto wiper",
+    "snow removal mode",
+    "3D positioning",
+    "smart intrusion prevention (cross line, intrusion, enter/leave area) with human/vehicle classification",
+    "people counting and crowd density detection",
+    "best-snapshot face capture",
+    "alarm I/O 7/2, audio I/O 1/1, RS485",
+    "1000M RJ45 + SFP fiber port",
+    "ONVIF Profile M"
+  ],
+  "operating_temp_c": "-40 to 70",
+  "dimensions_mm": "366 x 283 x 509",
+  "weight_g": 15420,
+  "environment": [
+    "outdoor"
+  ],
+  "network": {
+    "ethernet_speed_mbps": 1000,
+    "ethernet_ports": 1
+  },
+  "sources": [
+    "https://global.uniview.com/us/Products/PTZ_Cameras/Positioning_System/Positioning_System/IPC7628EL-L-X41-VH1/",
+    "https://ubox-eu.oss-eu-central-1.aliyuncs.com/datacenter/doc/aa7b7264-cf04-466a-9924-13e22dc2cace/55fea828-5d89-4d8b-9f74-4a2dbb10d704.pdf"
+  ],
+  "last_verified": "2026-11-28",
+  "configs": {
+    "frigate": {
+      "rtsp_url_template": "rtsp://{user}:{pass}@{ip}:554/unicast/c1/s0/live",
+      "best_substream": "rtsp://{user}:{pass}@{ip}:554/unicast/c1/s1/live",
+      "onvif_port": 80,
+      "verified": false,
+      "notes": "Main stream: /unicast/c1/s0/live, sub stream: /unicast/c1/s1/live. ONVIF on port 80.",
+      "two_way_audio": true
+    },
+    "home_assistant": {
+      "integration": "onvif",
+      "notes": "Use the ONVIF integration with default ONVIF port 80. RTSP: rtsp://{user}:{pass}@{ip}:554/unicast/c1/s0/live"
+    },
+    "blue_iris": {
+      "profile": "Generic/ONVIF",
+      "notes": "Use Generic/ONVIF profile. RTSP paths: /unicast/c1/s0/live (main), /unicast/c1/s1/live (sub)."
+    }
+  },
+  "cloud_dependency": "local",
+  "markets": [
+    "global"
+  ]
+}

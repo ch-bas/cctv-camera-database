@@ -1,0 +1,114 @@
+{
+  "id": "hanwha-snb-6010a",
+  "brand": "Hanwha",
+  "model": "SNB-6010A",
+  "aliases": [
+    "2M 4.6mm Network Remote Head Camera",
+    "SNB-H-6010A",
+    "SNB-J-6010A"
+  ],
+  "type": "box",
+  "connectivity": [
+    "ethernet"
+  ],
+  "markets": [
+    "US"
+  ],
+  "resolution": {
+    "megapixels": 2,
+    "max_width": 1920,
+    "max_height": 1080,
+    "label": "1080p"
+  },
+  "sensor": "1/2.8\" 2.38M CMOS",
+  "lens": {
+    "count": 1,
+    "focal_length_mm": "4.6 (pinhole, fixed)",
+    "aperture": "F2.5",
+    "varifocal": false
+  },
+  "field_of_view_deg": "71 horizontal / 38 vertical",
+  "night_vision": {
+    "type": "none",
+    "min_lux_color": 0.3
+  },
+  "video": {
+    "codecs": [
+      "H.264",
+      "MJPEG"
+    ],
+    "max_fps": 30,
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "1920x1080",
+        "fps": 30,
+        "codec": "H.264"
+      }
+    ]
+  },
+  "power": {
+    "method": "PoE (IEEE 802.3af) / 12VDC",
+    "consumption_w": 7.5
+  },
+  "power_source": [
+    "poe",
+    "dc"
+  ],
+  "storage": {
+    "onboard": true,
+    "nvr_compatible": true,
+    "notes": "micro SD/SDHC/SDXC slot; NAS recording supported."
+  },
+  "protocols": [
+    "onvif",
+    "rtsp",
+    "http"
+  ],
+  "features": [
+    "Remote head: Ø24 x 42.4mm camera head on 1.5m cable (RJ-12) to main unit",
+    "4.6mm pinhole lens, F2.5",
+    "120 dB WDR, SSDR, SSNR III, DIS, defog",
+    "Analytics: motion detection, face detection, tampering, virtual line, enter/exit, (dis)appear",
+    "Alarm in 1 / out 1",
+    "CVBS composite output for installation",
+    "Multi-crop streaming, up to 10 stream profiles",
+    "ONVIF Profile S, SUNAPI 2.0",
+    "SNB-H-6010A = height-marker housing, SNB-J-6010A = door-jamb housing, both with this camera installed"
+  ],
+  "operating_temp_c": "-10 to 55",
+  "dimensions_mm": "Main unit 131.1 x 28.0 x 86.0; camera head Ø24.0 x 42.4",
+  "environment": [
+    "indoor"
+  ],
+  "network": {
+    "ethernet_speed_mbps": 100,
+    "ethernet_ports": 1
+  },
+  "cloud_dependency": "local",
+  "sources": [
+    "https://www.hanwhavision.com/us/products/product-details/SNB-6010A",
+    "https://hvsgmpprdstorage.blob.core.windows.net/pim/SNB-6010A/Specifications_SNB-6010A_260101_EN.pdf",
+    "https://www.hanwhavision.com/us/products/product-details/SNB-H-6010A",
+    "https://www.hanwhavision.com/us/products/product-details/SNB-J-6010A"
+  ],
+  "last_verified": "2026-11-28",
+  "release_notes": "Specs per official Hanwha Vision specification sheet (Specifications_SNB-6010A_260101_EN.pdf). Revised version of SNB-6010 with a different head and main unit (head Ø24 x 42.4mm vs Ø25 x 44mm; color min. illumination 0.3 lux at 50IRE vs 0.5 lux), so kept as its own record. Weight: camera unit with 1.5m cable 80 g, main unit 255 g. Power: PoE max 7.5 W, 12VDC max 6.5 W. SNB-H-6010A (height marker) and SNB-J-6010A (door jamb) are aluminum housings with this camera installed, listed on the US catalogue; added as aliases.",
+  "configs": {
+    "frigate": {
+      "rtsp_url_template": "rtsp://{user}:{pass}@{ip}:554/profile2/media.smp",
+      "best_substream": "rtsp://{user}:{pass}@{ip}:554/profile3/media.smp",
+      "onvif_port": 80,
+      "verified": false,
+      "notes": "Hanwha profiles: profile1=MJPEG, profile2=main, profile3=sub (default Wisenet profile layout); not yet verified on this model."
+    },
+    "home_assistant": {
+      "integration": "onvif",
+      "notes": "Use the ONVIF integration (default port 80)."
+    },
+    "blue_iris": {
+      "profile": "Samsung/Hanwha",
+      "notes": "Select the Samsung/Hanwha profile."
+    }
+  }
+}

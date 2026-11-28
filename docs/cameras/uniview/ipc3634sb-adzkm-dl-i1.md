@@ -6,7 +6,7 @@
 | Model | IPC3634SB-ADZKM-DL-I1 |
 | Type | turret |
 | Connectivity | ethernet |
-| Resolution | 4MP (4MP) |
+| Resolution | 4MP (4MP, 2688×1520) |
 | Sensor | 1/2.9" CMOS |
 | Lens | 1× 2.7-13.5mm F1.2 |
 | Field of view | 107.4 to 29.2 horizontal, 57.2 to 17.0 vertical, 124.6 to 32.5 diagonal° |

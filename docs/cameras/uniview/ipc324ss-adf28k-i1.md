@@ -1,12 +1,14 @@
 # Uniview IPC324SS-ADF28K-I1
 
+*Also known as: IPC324SS-ADF40K-I1*
+
 | Field | Spec |
 |-------|------|
 | Brand | Uniview |
 | Model | IPC324SS-ADF28K-I1 |
 | Type | dome |
 | Connectivity | ethernet |
-| Resolution | 4MP (4MP) |
+| Resolution | 4MP (4MP, 2688×1520) |
 | Sensor | 1/3.0" CMOS |
 | Lens | 1× 2.8mm F1.6 |
 | Field of view | 97.68 horizontal, 52.67 vertical, 102.52 diagonal° |

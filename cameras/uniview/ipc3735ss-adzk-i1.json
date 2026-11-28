@@ -12,7 +12,9 @@
   ],
   "resolution": {
     "megapixels": 5,
-    "label": "5MP"
+    "label": "5MP",
+    "max_width": 2880,
+    "max_height": 1620
   },
   "sensor": "1/2.7\" CMOS",
   "field_of_view_deg": "106.3 to 32.5 horizontal, 53.5 to 18.0 vertical, 126.0 to 38.5 diagonal",
@@ -34,7 +36,21 @@
       "H.264",
       "MJPEG"
     ],
-    "max_fps": 30
+    "max_fps": 30,
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "2880x1620",
+        "fps": 30,
+        "codec": "H.265"
+      },
+      {
+        "name": "sub",
+        "resolution": "1920x1080",
+        "fps": 30,
+        "codec": "H.265"
+      }
+    ]
   },
   "power": {
     "method": "DC 12 V±25%, PoE (IEEE 802.3af)",
@@ -44,7 +60,8 @@
   "storage": {
     "onboard": true,
     "max_microsd_gb": 512,
-    "nvr_compatible": true
+    "nvr_compatible": true,
+    "cloud": false
   },
   "protocols": [
     "onvif",
@@ -87,7 +104,12 @@
       "onvif_port": 80,
       "verified": false,
       "notes": "Main stream: /unicast/c1/s0/live, sub stream: /unicast/c1/s1/live. ONVIF on port 80.",
-      "two_way_audio": true
+      "two_way_audio": true,
+      "detect": {
+        "width": 1920,
+        "height": 1080,
+        "fps": 5
+      }
     },
     "home_assistant": {
       "integration": "onvif",
@@ -99,5 +121,8 @@
     }
   },
   "ndaa_compliant": true,
-  "cloud_dependency": "local"
+  "cloud_dependency": "local",
+  "markets": [
+    "global"
+  ]
 }

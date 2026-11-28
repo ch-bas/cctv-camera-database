@@ -6,7 +6,7 @@
 | Model | IPC3635SS-ADZK-I1 |
 | Type | turret |
 | Connectivity | ethernet |
-| Resolution | 5MP (5MP) |
+| Resolution | 5MP (5MP, 2880×1620) |
 | Sensor | 1/2.7" CMOS |
 | Lens | 1× 2.7-13.5mm F1.2 |
 | Field of view | 106.3 to 32.5 horizontal, 53.5 to 18.0 vertical, 126.0 to 38.5 diagonal° |
@@ -18,6 +18,14 @@
 | IK rating | IK10 |
 | Two-way audio | Yes |
 | Operating temp | -30 to 60°C |
+
+## Streams
+
+| Stream | Resolution | FPS | Codec |
+|--------|-----------|-----|-------|
+| main | 2880x1620 | 30 | H.265 |
+| sub | 1920x1080 | 30 | H.265 |
+| third | 720x576 | 30 | H.265 |
 
 ## Features
 

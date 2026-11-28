@@ -1,5 +1,7 @@
 # Uniview IPC3634SS-ADF28KMC-I1
 
+*Also known as: IPC3634SS-ADF40KMC-I1*
+
 | Field | Spec |
 |-------|------|
 | Brand | Uniview |

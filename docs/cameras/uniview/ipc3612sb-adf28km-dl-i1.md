@@ -1,12 +1,14 @@
 # Uniview IPC3612SB-ADF28KM-DL-I1
 
+*Also known as: IPC3612SB-ADF40KM-DL-I1*
+
 | Field | Spec |
 |-------|------|
 | Brand | Uniview |
 | Model | IPC3612SB-ADF28KM-DL-I1 |
 | Type | turret |
 | Connectivity | ethernet |
-| Resolution | 2MP (2MP) |
+| Resolution | 2MP (2MP, 1920×1080) |
 | Sensor | 1/2.8" CMOS |
 | Lens | 1× 2.8mm F1.6 |
 | Field of view | 104.1 horizontal, 58.2 vertical, 121.3 diagonal° |
@@ -30,6 +32,7 @@
 
 - https://www.uniview.com/Products/Network_Cameras/Prime_Series/PRIMEI_Series/IPC3612SB-ADF28KM-DL-I1/
 - https://ubox-eu.oss-eu-central-1.aliyuncs.com/datacenter/doc/6e39fcad-802f-4a59-92f2-9811173a10fe/75b07125-174d-41d4-a8d7-64fd03ec1fe0.pdf
+- https://ubox-eu.oss-eu-central-1.aliyuncs.com/datacenter/doc/56764555-6668-4234-8926-dda9fc8d4100/8d345ed0-ff6b-4c02-9478-2b2e2f78a5ca.pdf
 
 ---
 *Auto-generated from uniview-ipc3612sb-adf28km-dl-i1.json — do not edit by hand.*

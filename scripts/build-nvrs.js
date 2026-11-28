@@ -16,6 +16,7 @@ const fs = require("fs");
 const path = require("path");
 const Ajv = require("ajv/dist/2020");
 const addFormats = require("ajv-formats");
+const { injectAdded } = require("./git-added");
 
 const ROOT = path.resolve(__dirname, "..");
 const NVRS_DIR = path.join(ROOT, "nvrs");
@@ -146,6 +147,10 @@ function buildNvrs({ mirrorDir } = {}) {
   const entries = loadRecorders();
   if (!entries.length) return [];
   validate(entries);
+  // Generated-only `added` date (first git add of the nvrs/ file, following
+  // renames — e.g. hubs moved from cameras/), injected after validation like
+  // the cameras' one; omitted when history is unavailable (shallow clone).
+  injectAdded(entries, "nvrs", "rec");
   const recs = entries.map((e) => e.rec);
   const json = JSON.stringify(recs, null, 2) + "\n";
   if (!fs.existsSync(DATA_DIR)) fs.mkdirSync(DATA_DIR, { recursive: true });

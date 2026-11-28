@@ -1,0 +1,125 @@
+{
+  "id": "hanwha-tid-a800",
+  "brand": "Hanwha",
+  "model": "TID-A800",
+  "aliases": [
+    "5MP AI Intercom"
+  ],
+  "type": "doorbell",
+  "connectivity": [
+    "ethernet"
+  ],
+  "markets": [
+    "global"
+  ],
+  "resolution": {
+    "megapixels": 5,
+    "max_width": 2560,
+    "max_height": 1920,
+    "label": "5MP"
+  },
+  "sensor": "1/2.8\" CMOS",
+  "lens": {
+    "count": 1,
+    "focal_length_mm": "1.93 (fixed)",
+    "aperture": "F2.2",
+    "varifocal": false
+  },
+  "field_of_view_deg": "163 horizontal / 116 vertical",
+  "night_vision": {
+    "min_lux": 0.015,
+    "min_lux_color": 0.15
+  },
+  "video": {
+    "codecs": [
+      "H.265",
+      "H.264",
+      "MJPEG"
+    ],
+    "max_fps": 30,
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "2560x1920",
+        "fps": 30,
+        "codec": "H.265"
+      }
+    ]
+  },
+  "power": {
+    "method": "PoE (IEEE 802.3af, Class 3) / 12VDC",
+    "consumption_w": 21.3,
+    "poe_class": 3
+  },
+  "power_source": [
+    "poe",
+    "dc"
+  ],
+  "storage": {
+    "onboard": true,
+    "max_microsd_gb": 1024,
+    "nvr_compatible": true,
+    "notes": "Micro SD/SDHC/SDXC, 1 slot, max 1TB."
+  },
+  "protocols": [
+    "onvif",
+    "rtsp",
+    "http"
+  ],
+  "ip_rating": "IP67",
+  "ik_rating": "IK10",
+  "audio": {
+    "microphone": true,
+    "speaker": true,
+    "two_way": true
+  },
+  "features": [
+    "SIP 2.0 intercom (VoIP, peer-to-peer, SIP/PBX integration), DTMF",
+    "Beamforming dual microphone, echo cancellation, noise reduction, full-duplex audio",
+    "Built-in speaker: peak SPL 98 dB@1m (12VDC) / 92 dB@1m (PoE)",
+    "AI analytics: person, face, vehicle, licence plate with attributes; BestShot, similarity search, face zoom, dynamic privacy masking",
+    "People and vehicle counting",
+    "120 dB WDR, WiseNR II, SSNR V",
+    "Alarm in 2 / out 1, relay out",
+    "IP66/IP67, IK10, NEMA 4X",
+    "ONVIF Profile S/G/T/M, SUNAPI, MQTT",
+    "Secure element (FIPS 140-3 Level 3, CC EAL6+), MACsec, SBOM",
+    "Wisenet 9 SoC with dual NPU"
+  ],
+  "operating_temp_c": "-40 to 55",
+  "dimensions_mm": "49 x 199 x 56.6",
+  "weight_g": 541,
+  "environment": [
+    "outdoor"
+  ],
+  "soc": "Wisenet 9",
+  "network": {
+    "ethernet_speed_mbps": 100,
+    "ethernet_ports": 1
+  },
+  "cloud_dependency": "local",
+  "sources": [
+    "https://www.hanwhavision.com/us/products/product-details/TID-A800",
+    "https://hvsgmpprdstorage.blob.core.windows.net/pim/TID-A800/DataSheet_TID-A800_20261109_US_130821.pdf"
+  ],
+  "last_verified": "2026-11-28",
+  "release_notes": "Specs per official Hanwha Vision datasheet (DataSheet_TID-A800_20261109_US_130821.pdf). Max power 21.3 W on 12VDC includes the 12VDC/550mA relay output (PoE max 12.95 W, typical 6.8 W). Day/night is electrical (no IR cut filter or IR LED listed), so night-vision type is not recorded. MJPEG max 5 fps at 5MP. Start-up above -30C.",
+  "configs": {
+    "frigate": {
+      "rtsp_url_template": "rtsp://{user}:{pass}@{ip}:554/profile2/media.smp",
+      "best_substream": "rtsp://{user}:{pass}@{ip}:554/profile3/media.smp",
+      "onvif_port": 80,
+      "two_way_audio": true,
+      "verified": false,
+      "notes": "Hanwha profiles: profile1=MJPEG, profile2=main, profile3=sub (default Wisenet profile layout); not yet verified on this model."
+    },
+    "home_assistant": {
+      "integration": "onvif",
+      "notes": "Use the ONVIF integration (default port 80)."
+    },
+    "blue_iris": {
+      "profile": "Samsung/Hanwha",
+      "notes": "Select the Samsung/Hanwha profile."
+    }
+  }
+}

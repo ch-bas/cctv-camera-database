@@ -6,7 +6,7 @@
 | Model | IPC3232SB-ADZKM-DL-I1 |
 | Type | dome |
 | Connectivity | ethernet |
-| Resolution | 2MP (2MP) |
+| Resolution | 2MP (2MP, 1920×1080) |
 | Sensor | 1/2.8" CMOS |
 | Lens | 1× 2.7-13.5mm F1.2 |
 | Field of view | 112.0 to 33.0 horizontal, 59.4 to 19.0 vertical, 130.0 to 38.1 diagonal° |

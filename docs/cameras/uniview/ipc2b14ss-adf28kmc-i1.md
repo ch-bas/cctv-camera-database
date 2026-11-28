@@ -1,5 +1,7 @@
 # Uniview IPC2B14SS-ADF28KMC-I1
 
+*Also known as: IPC2B14SS-ADF40KMC-I1*
+
 | Field | Spec |
 |-------|------|
 | Brand | Uniview |

@@ -1,12 +1,14 @@
 # Uniview IPC322SS-ADF28K-I1
 
+*Also known as: IPC322SS-ADF40K-I1*
+
 | Field | Spec |
 |-------|------|
 | Brand | Uniview |
 | Model | IPC322SS-ADF28K-I1 |
 | Type | dome |
 | Connectivity | ethernet |
-| Resolution | 2MP (2MP) |
+| Resolution | 2MP (2MP, 1920×1080) |
 | Sensor | 1/2.8" CMOS |
 | Lens | 1× 2.8mm F1.6 |
 | Field of view | 100.15 horizontal, 54.5 vertical, 104.92 diagonal° |

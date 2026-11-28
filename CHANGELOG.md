@@ -6,6 +6,40 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 
 ---
 
+## [2.36.0] — 2026-11-28
+
+Dataset passes **30,000 cameras: 30,019** (+76 net: 146 new models, 70 duplicate records merged) and **4,544 recorders**. Recorders now carry the date they entered the dataset, and 133 recorder records were re-checked against their makers' datasheets and product pages.
+
+### Added
+- **TVT Digital: 36 cameras.** The full S5 line of bullets, turrets and domes (TD-9421S5 to TD-9567S5, including the -PA active-deterrence models and the motorized and non-IR versions sold under their own order codes), TD-9462C4-A, TD-9462C4-A-PA, TD-9565C4-A and -PA, TD-9430S5L-E, TD-9530S5L-E, TD-9547E4B and the TD-9342E4B-A box camera.
+- **ACTi: 25 cameras.** J31, J32, J33 and their -P1 versions, J51 and J52 turrets, Z66, Z723M and Z726M dual-light domes, Z820 and Z821, the Q750 4G solar pan-tilt, Y36 and Y56 analog cameras, Z412-P1, Z812-P1, Z412-P9, Z323, Z725, the A370 and A370-P1 thermal bullets, and the A426-P9, A432-P8 and A962-P1 ALPR cameras.
+- **Infinova: 12 cameras.** Earlier VT, VS, V6202, V6822, V6812 and V1772N models still documented on infinova.com.
+- **GeoVision: 10 cameras.** UA-R500F2, UA-R580F2 and UA-R800F2 eyeball domes, UA-B40004F, five UA coax analog cameras (UA-CB550F3, UA-CR200F2, UA-CR250F2, UA-CR510F2, UA-CR550F2) and the GV-GTMB5831 thermal bullet.
+- **Uniview: 12 cameras.** Sharp IR and dual-light bullets, turrets and domes (IPC2128SR-ADF28KM-H, IPC3618SR-ADF28KM-H, IPC2328SR-ADZK-DL3, IPC3638SR-ADZK-DL3, IPC3538SR-ADZK-DL3), IPC3616SS-ADF28K-I1, IPC3528SR-ADF28KM-WP, EC-B8F28M-V1, the PKC2641-Z28-P LPR camera and the IPC6434LR-X10-VG1, IPC6858ER-X40-VF and IPC7628EL-L-X41-VH1 PTZs.
+- **Honeywell: 10 cameras.** The 30 Series IP domes, bullets, ball turrets and fisheye (HC30W42R3, HC30W45R2, HC30W45R3, HC30WB2R1, HC30WB5R1, HC30WB5R2, HC30WE2R3, HC30WE5R2, HC30WE5R3, HC30WF5R1).
+- **Pelco: 10 cameras.** Sarix Enhanced 4 and 4P surface-mount IR domes with the 10.9–29 mm lens (SRXE4-2V29 to -8V29, EMD and IMD; SRXE4P-4V29 and -8V29).
+- **Axis: 8 cameras.** V5914 and V5915 PTZs, XPQ1785 and the ExCam XPT Q6055, XF Q1645, XF P1377, XF M3016 and XF P1367 explosion-protected cameras, all discontinued.
+- **Hanwha Vision: 7 cameras.** TNP-X6322EPT3-Z and TNP-XC6403EPT3-Z explosion-proof PTZs, the TID-A800 intercom, SNB-6010A, and the SCB-6005, SCO-6025R and SCD-6025R analog cameras.
+- **Kedacom: 6 cameras.** IPC2855-Fi5N, IPC121-Bi5N, the IPC421-i020-N1, IPC425-i020-N and IPC445-i033-N PTZs, and the IPC545-F362-NL5 laser PTZ.
+- **i-PRO: 4 cameras** (M-200-P, M-400-P, WV-S2130RJUX, WV-S1130VRJUX), **Milesight: 3** (PM3322-E, PM3322-E/Single, SC211), **UniFi: 2** (G6 Entry, G6 Pro Entry) and **Bosch: 1** (FLEXIDOME multi+ 7100i NMM-7703-A).
+- **Aliases** on existing records: Bosch -GOV, -H and -CA variants; i-PRO Japan-market models (WV-S2136LUX, WV-S1536LBUX, WV-S1536LTNUX, WV-S2536LTNUX, WV-S1136UX and others); Hanwha SNB-H/J-6010A and -INJ bundles; Amcrest AL4M-L411W and AL4M-W301W.
+- **`added` date on recorders.** `data/nvrs.json` now gives each recorder the date its file first entered the dataset, the same generated field cameras already have. It is not part of the source schema.
+
+### Changed
+- **Source notes on 9 recorders.**
+  - Milesight VE0601-A and VE0602-A: the 10,000 Mbps incoming and outgoing bandwidth is what the datasheet states, and it equals the four 2.5 GbE ports combined.
+  - LILIN NAV24108C: the 5,000 Mbps is the stated maximum network throughput.
+  - Ernitec 0070-10404, ESP H1C864R, Luma LUM-820-NVR-64CH, Reolink RLN36, Reolink RP-N64 and Urmet 1098-334: the maker states no PoE ports.
+- **Re-checked 124 more recorders** (Hanwha, Avigilon, i-PRO, Digital Watchdog, March Networks, Pelco, ANNKE and others) and updated their `last_verified` dates. Where a datasheet states no camera or channel count, as with licence-based recording servers, the channel count stays empty.
+
+### Removed
+- **70 duplicate camera records.** 68 Uniview records with an `-I12`/`-I14`/`-I15`/`-I16`/`-I18` code duplicated the `-I1` model Uniview lists (the extra digit was the megapixel count read onto the code); they are merged into the `-I1` records, and 5 more are corrected to `-I1`. Amcrest AL-P401W and AL-P402W are merged into the AL4M-P401W and AL4M-P402W records, which list them as aliases.
+
+### Build
+- The git `added` date helper is shared by the camera and recorder builds (`scripts/git-added.js`).
+
+---
+
 ## [2.35.0] — 2026-11-28
 
 Dataset reaches **29,943 cameras / 238 brands** (+271) and **4,544 recorders**. 275 new cameras from official manufacturer sources, hubs and kit recorders matched to the exact cameras their makers list, and verified Frigate configs from community reports.

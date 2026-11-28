@@ -6,7 +6,7 @@
 | Model | IPC3232SA-AHDZK-PI-I1 |
 | Type | dome |
 | Connectivity | ethernet |
-| Resolution | 2MP (2MP) |
+| Resolution | 2MP (2MP, 1920×1080) |
 | Sensor | 1/2.8" CMOS |
 | Lens | 1× 2.7-13.5mm F1.6 |
 | Field of view | 99.2 to 32.3 horizontal, 53.6 to 18 vertical, 117.4 to 37.2 diagonal° |

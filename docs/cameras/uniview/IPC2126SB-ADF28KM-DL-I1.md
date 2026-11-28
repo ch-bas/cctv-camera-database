@@ -1,5 +1,7 @@
 # Uniview IPC2126SB-ADF28KM-DL-I1
 
+*Also known as: IPC2126SB-ADF40KM-DL-I1*
+
 | Field | Spec |
 |-------|------|
 | Brand | Uniview |
@@ -37,6 +39,7 @@
 
 - http://sgcdn.uniview.com/Products/Network_Cameras/Prime_Series/PRIMEI_Series/IPC2126SB-ADF28KM-DL-I1/
 - https://ubox-eu.oss-eu-central-1.aliyuncs.com/datacenter/doc/6fa9c290-f1bf-4567-98f6-328863811819/0f98a8da-71e4-4a36-983a-8e8932b08b7b.pdf
+- https://ubox-eu.oss-eu-central-1.aliyuncs.com/datacenter/doc/5739d96c-dc63-4b7d-82e7-35bc03f60b8c/88cd2652-c93a-435c-80d2-c549c1ff5259.pdf
 
 ---
 *Auto-generated from uniview-ipc2126sb-adf28km-dl-i1.json — do not edit by hand.*

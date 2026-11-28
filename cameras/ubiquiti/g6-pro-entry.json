@@ -1,0 +1,131 @@
+{
+  "id": "ubiquiti-g6-pro-entry",
+  "brand": "Ubiquiti",
+  "model": "UniFi Protect G6 Pro Entry",
+  "aliases": [
+    "UVC-G6-Pro-Entry"
+  ],
+  "type": "doorbell",
+  "connectivity": [
+    "ethernet"
+  ],
+  "resolution": {
+    "megapixels": 12,
+    "max_width": 3024,
+    "max_height": 4096,
+    "label": "12MP (main camera, 3:4; separate 8MP package camera)"
+  },
+  "video": {
+    "max_fps": 20,
+    "streams": [
+      {
+        "name": "main camera (12MP)",
+        "resolution": "3024x4096",
+        "fps": 20
+      },
+      {
+        "name": "main camera (8MP)",
+        "resolution": "2160x3840",
+        "fps": 30
+      },
+      {
+        "name": "package camera",
+        "resolution": "3264x2448",
+        "fps": 3
+      }
+    ]
+  },
+  "sensor": "12MP CMOS (main camera); 8MP CMOS (package camera)",
+  "lens": {
+    "count": 2,
+    "varifocal": false
+  },
+  "field_of_view_deg": "100 horizontal / 136.3 vertical / 176.4 diagonal (main camera, 12MP); 70.9 horizontal / 127.5 vertical / 147.4 diagonal (main camera, 8MP); 66 horizontal / 51.7 vertical / 78 diagonal (package camera)",
+  "night_vision": {
+    "type": "ir",
+    "range_m": 5
+  },
+  "power": {
+    "method": "PoE+ or 42-57V DC (UL 294 power-limited Class 2 / LPS PSU); 18W max",
+    "consumption_w": 18,
+    "voltage": "42-57V DC"
+  },
+  "storage": {
+    "onboard": false,
+    "nvr_compatible": true,
+    "cloud": false
+  },
+  "protocols": [
+    "rtsp"
+  ],
+  "ip_rating": "IP55",
+  "ik_rating": "IK07",
+  "dimensions_mm": "220 x 49.3 x 29.6",
+  "weight_g": 360,
+  "operating_temp_c": "-30 to 50",
+  "audio": {
+    "microphone": true,
+    "speaker": true,
+    "two_way": true
+  },
+  "features": [
+    "door entry reader with native UniFi Protect and UniFi Access integration",
+    "dual-camera design: 12MP main camera (20 FPS at 12MP, 30 FPS at 8MP) + 8MP package camera (3 FPS)",
+    "3-inch 480x854 capacitive touch display (up to 1000 nits)",
+    "face recognition and face unlock",
+    "NFC card/keyfob, PIN, QR code, Apple/Google Wallet and mobile unlock (Access Hub required for NFC/Face ID)",
+    "two-way intercom and doorbell access",
+    "smart detections: people, vehicles, animals",
+    "HDR, 2DNR/3DNR",
+    "built-in IR LEDs, IR range 5 m",
+    "BLE 4.1 and NFC",
+    "aluminium enclosure, tamper switch",
+    "IK07 housing (display rated IK04)",
+    "display operating temperature -25 to 50 C",
+    "UL 294 and CAN/ULC-60839-11-1 Grade I",
+    "quad-core Arm Cortex-A53 processor",
+    "NDAA compliant",
+    "UniFi Protect ecosystem"
+  ],
+  "ndaa_compliant": true,
+  "network": {
+    "ethernet_speed_mbps": 1000,
+    "ethernet_ports": 1
+  },
+  "sources": [
+    "https://techspecs.ui.com/unifi/door-access/uvc-g6-pro-entry",
+    "https://store.ui.com/us/en/category/all-door-access/products/uvc-g6-pro-entry"
+  ],
+  "power_source": [
+    "poe",
+    "dc"
+  ],
+  "configs": {
+    "frigate": {
+      "detect": {
+        "width": 720,
+        "height": 1280,
+        "fps": 5
+      },
+      "rtsp_url_template": "rtsps://{ip}:7441/{camera_id}?enableSrtp",
+      "two_way_audio": true
+    },
+    "home_assistant": {
+      "integration": "unifiprotect",
+      "notes": "Native UniFi Protect integration. Requires UniFi Protect console."
+    },
+    "blue_iris": {
+      "profile": "Generic/ONVIF",
+      "notes": "Use Generic/RTSP profile with RTSPS URL from UniFi Protect. Requires Protect RTSP stream enabled per camera."
+    }
+  },
+  "last_verified": "2026-11-28",
+  "environment": [
+    "indoor",
+    "outdoor"
+  ],
+  "markets": [
+    "global"
+  ],
+  "cloud_dependency": "local"
+}

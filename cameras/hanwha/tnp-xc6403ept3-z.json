@@ -1,0 +1,122 @@
+{
+  "id": "hanwha-tnp-xc6403ept3-z",
+  "brand": "Hanwha",
+  "model": "TNP-XC6403EPT3-Z",
+  "aliases": [
+    "TNP-C6403EPT3-Z",
+    "Explosion-Proof 2MP 40x AI PTZ Dome Camera"
+  ],
+  "type": "ptz",
+  "connectivity": [
+    "ethernet"
+  ],
+  "markets": [
+    "US"
+  ],
+  "resolution": {
+    "megapixels": 2,
+    "max_width": 1920,
+    "max_height": 1080,
+    "label": "1080p"
+  },
+  "sensor": "1/2.8\" CMOS",
+  "lens": {
+    "count": 1,
+    "focal_length_mm": "4.25-170 (40x optical zoom)",
+    "aperture": "F1.6-4.95",
+    "varifocal": true
+  },
+  "field_of_view_deg": "65.66-1.88",
+  "night_vision": {
+    "type": "none",
+    "min_lux": 0.005,
+    "min_lux_color": 0.05
+  },
+  "video": {
+    "codecs": [
+      "H.265",
+      "H.264",
+      "MJPEG"
+    ],
+    "max_fps": 60,
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "1920x1080",
+        "fps": 60,
+        "codec": "H.265"
+      }
+    ]
+  },
+  "ptz": {
+    "autotracking": true
+  },
+  "power": {
+    "method": "PoE+ (IEEE 802.3at, Class 4)",
+    "consumption_w": 25.5,
+    "poe_class": 4
+  },
+  "power_source": [
+    "poe"
+  ],
+  "storage": {
+    "onboard": true,
+    "max_microsd_gb": 512,
+    "nvr_compatible": true,
+    "notes": "Micro SD/SDHC/SDXC, 2 slots, 1TB total (512GB x 2)."
+  },
+  "protocols": [
+    "onvif",
+    "rtsp",
+    "http"
+  ],
+  "ip_rating": "IP66",
+  "ik_rating": "IK10",
+  "features": [
+    "Explosion-proof housing (XNP-C6403 PTZ PLUS camera inside): Class I Div 1 Groups B, C, D; Class II/III Div 1 Groups E, F, G; cFMus Class I Zone 1 AEx/Ex db IIB+H2, Zone 21 AEx/Ex tb IIIC; IECEx, ATEX, UKCA, INMETRO",
+    "Orange anodized aluminum housing with integrated termination box",
+    "40x optical zoom (4.25-170mm), 32x digital zoom, one-shot AF",
+    "Pan 360 endless / tilt 90 to -20, max 700/sec, 300 presets",
+    "AI object auto tracking (person/vehicle), target lock tracking",
+    "AI classification: person, face, vehicle, licence plate; vehicle attributes",
+    "Extreme WDR 150 dB, WiseNR II, SSNR V, DIS with built-in gyro, defog",
+    "Water removal: spin dry, lens heater",
+    "Alarm I/O and audio via optional SPM-4210 I/O box",
+    "ONVIF Profile S/G/T/M, SUNAPI, MQTT",
+    "WiseStream II/III",
+    "TPM (FIPS 140-2 Level 2), secure boot, signed/encrypted firmware"
+  ],
+  "operating_temp_c": "-20 to 55",
+  "weight_g": 12800,
+  "environment": [
+    "outdoor"
+  ],
+  "network": {
+    "ethernet_speed_mbps": 100,
+    "ethernet_ports": 1
+  },
+  "cloud_dependency": "local",
+  "sources": [
+    "https://www.hanwhavision.com/us/products/product-details/TNP-XC6403EPT3-Z",
+    "https://hvsgmpprdstorage.blob.core.windows.net/pim/TNP-XC6403EPT3-Z/DataSheet_TNP-XC6403EPT3-Z_260101_EN.pdf"
+  ],
+  "last_verified": "2026-11-28",
+  "release_notes": "Specs per official Hanwha Vision datasheet (DataSheet_TNP-XC6403EPT3-Z_260101_EN.pdf, DOC D203-A-XNP-C6403-BD R03). Part number on the datasheet is TNP-C6403EPT3-Z (added as alias). Operating temperature from Key Features (-20 to +55C); dimensions are only given as a drawing, so not recorded. No IR illuminator (ICR day/night). Listed on the Hanwha Vision US catalogue.",
+  "configs": {
+    "frigate": {
+      "rtsp_url_template": "rtsp://{user}:{pass}@{ip}:554/profile2/media.smp",
+      "best_substream": "rtsp://{user}:{pass}@{ip}:554/profile3/media.smp",
+      "onvif_port": 80,
+      "verified": false,
+      "notes": "Hanwha profiles: profile1=MJPEG, profile2=main, profile3=sub (default Wisenet profile layout); not yet verified on this model."
+    },
+    "home_assistant": {
+      "integration": "onvif",
+      "notes": "Use the ONVIF integration (default port 80)."
+    },
+    "blue_iris": {
+      "profile": "Samsung/Hanwha",
+      "notes": "Select the Samsung/Hanwha profile."
+    }
+  }
+}

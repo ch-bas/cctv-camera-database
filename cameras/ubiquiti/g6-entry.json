@@ -1,0 +1,123 @@
+{
+  "id": "ubiquiti-g6-entry",
+  "brand": "Ubiquiti",
+  "model": "UniFi Protect G6 Entry",
+  "aliases": [
+    "UVC-G6-Entry"
+  ],
+  "type": "doorbell",
+  "connectivity": [
+    "ethernet"
+  ],
+  "resolution": {
+    "megapixels": 5,
+    "max_width": 1920,
+    "max_height": 2560,
+    "label": "5MP (main camera, 3:4; separate 8MP package camera)"
+  },
+  "video": {
+    "max_fps": 30,
+    "streams": [
+      {
+        "name": "main camera",
+        "resolution": "1920x2560",
+        "fps": 30
+      },
+      {
+        "name": "package camera",
+        "resolution": "3264x2448",
+        "fps": 3
+      }
+    ]
+  },
+  "sensor": "5MP CMOS (main camera); 8MP CMOS (package camera)",
+  "lens": {
+    "count": 2,
+    "varifocal": false
+  },
+  "field_of_view_deg": "100 horizontal / 135 vertical / 180 diagonal (main camera); 66 horizontal / 51.7 vertical / 78 diagonal (package camera)",
+  "night_vision": {
+    "type": "ir",
+    "range_m": 5
+  },
+  "power": {
+    "method": "PoE+ or 42-57V DC (UL 294 power-limited Class 2 / LPS PSU); 16W max",
+    "consumption_w": 16,
+    "voltage": "42-57V DC"
+  },
+  "storage": {
+    "onboard": false,
+    "nvr_compatible": true,
+    "cloud": false
+  },
+  "protocols": [
+    "rtsp"
+  ],
+  "ip_rating": "IP55",
+  "ik_rating": "IK07",
+  "dimensions_mm": "176 x 45 x 29.6",
+  "weight_g": 275,
+  "operating_temp_c": "-30 to 50",
+  "audio": {
+    "microphone": true,
+    "speaker": true,
+    "two_way": true
+  },
+  "features": [
+    "door entry reader with native UniFi Protect and UniFi Access integration",
+    "dual-camera design: 5MP main camera + 8MP package camera (3 FPS)",
+    "face recognition and face unlock",
+    "NFC card/keyfob, Apple/Google Wallet and mobile unlock (Access Hub required for NFC/Face ID)",
+    "two-way intercom and doorbell access",
+    "smart detections: people, vehicles, animals",
+    "HDR, 2DNR/3DNR",
+    "built-in IR LEDs, IR range 5 m",
+    "BLE 4.1 and NFC",
+    "aluminium enclosure, tamper switch",
+    "UL 294 and CAN/ULC-60839-11-1 Grade I",
+    "quad-core Arm Cortex-A53 processor",
+    "NDAA compliant",
+    "UniFi Protect ecosystem"
+  ],
+  "ndaa_compliant": true,
+  "network": {
+    "ethernet_speed_mbps": 1000,
+    "ethernet_ports": 1
+  },
+  "sources": [
+    "https://techspecs.ui.com/unifi/door-access/uvc-g6-entry",
+    "https://store.ui.com/us/en/category/all-door-access/products/uvc-g6-entry"
+  ],
+  "power_source": [
+    "poe",
+    "dc"
+  ],
+  "configs": {
+    "frigate": {
+      "detect": {
+        "width": 720,
+        "height": 1280,
+        "fps": 5
+      },
+      "rtsp_url_template": "rtsps://{ip}:7441/{camera_id}?enableSrtp",
+      "two_way_audio": true
+    },
+    "home_assistant": {
+      "integration": "unifiprotect",
+      "notes": "Native UniFi Protect integration. Requires UniFi Protect console."
+    },
+    "blue_iris": {
+      "profile": "Generic/ONVIF",
+      "notes": "Use Generic/RTSP profile with RTSPS URL from UniFi Protect. Requires Protect RTSP stream enabled per camera."
+    }
+  },
+  "last_verified": "2026-11-28",
+  "environment": [
+    "indoor",
+    "outdoor"
+  ],
+  "markets": [
+    "global"
+  ],
+  "cloud_dependency": "local"
+}

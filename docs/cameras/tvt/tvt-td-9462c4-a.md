@@ -1,0 +1,53 @@
+# TVT Digital TD-9462C4-A
+
+*Also known as: TD-9462C4-A(D/PE/AW3)*
+
+| Field | Spec |
+|-------|------|
+| Brand | TVT Digital |
+| Model | TD-9462C4-A |
+| Type | bullet |
+| Connectivity | ethernet |
+| Resolution | 6MP (3200x1800) (6MP, 3200×1800) |
+| Sensor | 1/1.8" CMOS |
+| Lens | 1× 2.8 / 3.6mm F1.0 |
+| Field of view | 112.5 H / 62 V / 132 D (2.8mm); 91.75 H / 50.25 V / 112 D (3.6mm)° |
+| Night vision | hybrid (50m) |
+| Power | DC12V/PoE (IEEE802.3af) |
+| Storage | microSD ≤ 512GB, NVR |
+| Protocols | onvif, rtsp |
+| IP rating | IP67 |
+| Two-way audio | No |
+| Operating temp | -30 to 60°C |
+
+## Streams
+
+| Stream | Resolution | FPS | Codec |
+|--------|-----------|-----|-------|
+| main | 3200x1800 | 20 | H.265 |
+| sub | 1280x720 | 30 | H.265 |
+
+## Features
+
+- 6MP Dual-illumination Bullet Network Camera
+- F1.0 aperture, 1/1.8" sensor
+- Support AI ISP
+- WDR 120dB
+- Defog
+- Electronic image stabilization (EIS)
+- Image distortion correction
+- IR range 30-50m; white light range 20-30m
+- Smart supplement light
+- Three streams
+- IVD: line crossing, region intrusion/entrance/exiting (human/vehicle classification), abandoned/missing object detection
+- Target counting by line (human/vehicle)
+- Face detection and face capture
+- Exception detection: scene change, video blur, abnormal color, audio exception
+- Dual-system backup
+
+## Sources
+
+- https://en.tvt.net.cn/products/2014.html
+
+---
+*Auto-generated from tvt-td-9462c4-a.json — do not edit by hand.*
