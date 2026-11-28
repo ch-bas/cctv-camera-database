@@ -1,0 +1,143 @@
+{
+  "id": "bosch-nmm-7703-a",
+  "brand": "Bosch",
+  "model": "FLEXIDOME multi+ 7100i (NMM-7703-A)",
+  "aliases": [
+    "NMM-7703-A",
+    "FLEXIDOME multi+ 7100i",
+    "Multi+ dome 4x5MP 3.2-8.1mm IP66"
+  ],
+  "type": "panoramic",
+  "connectivity": [
+    "ethernet"
+  ],
+  "power_source": [
+    "poe",
+    "dc",
+    "ac-mains"
+  ],
+  "resolution": {
+    "megapixels": 20,
+    "max_width": 2592,
+    "max_height": 1944,
+    "label": "20MP total (4x 5MP imagers)"
+  },
+  "video": {
+    "codecs": [
+      "H.265",
+      "H.264",
+      "MJPEG"
+    ],
+    "max_fps": 30,
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "2592x1944",
+        "fps": 30,
+        "codec": "H.265"
+      }
+    ]
+  },
+  "sensor": "4x 1/2.8-inch CMOS",
+  "lens": {
+    "count": 4,
+    "focal_length_mm": "3.2-8.1",
+    "aperture": "F1.9-F3.2",
+    "varifocal": true
+  },
+  "field_of_view_deg": "Per imager 104 to 37 H (73 to 28 V)",
+  "night_vision": {
+    "type": "none",
+    "min_lux": 0.003,
+    "min_lux_color": 0.035
+  },
+  "power": {
+    "method": "PoE++ (IEEE 802.3bt Type 4 Class 8 90W, or Type 3 Class 6 60W), 24/36 VDC or 24 VAC",
+    "voltage": "24 VAC / 24-36 VDC",
+    "poe_class": 8,
+    "consumption_w": 26.1
+  },
+  "storage": {
+    "onboard": true,
+    "max_microsd_gb": 2000,
+    "nvr_compatible": true,
+    "notes": "Dual microSD (SDHC/SDXC) slots, up to 2 TB; mirror, failover or extend modes; AES-XTS local storage encryption."
+  },
+  "protocols": [
+    "onvif",
+    "rtsp",
+    "http"
+  ],
+  "ip_rating": "IP66",
+  "ik_rating": "IK10",
+  "audio": {
+    "microphone": true,
+    "two_way": true
+  },
+  "features": [
+    "Four independent 5MP imagers on one IP address",
+    "Modular design: combine with a PTZ, panoramic or fixed camera in the center",
+    "Motorized 3.2-8.1 mm zoom/focus lenses, manual tilt/roll imager adjustment",
+    "Starlight, HDR X 120 dB",
+    "IVA Pro Buildings, IVA Pro Perimeter, Camera Trainer",
+    "MultiGuard PTZ, IVA Pro Privacy and audio analytics announced for a future firmware",
+    "CPP15 platform, 8 GB RAM",
+    "Secure Element 3.0 (CC EAL6+, FIPS 140-3 Level 3), signed firmware, secure boot",
+    "Built-in MEMS microphone, audio line in/out, 2 alarm inputs, 1 relay output",
+    "USB-C for wireless setup dongle",
+    "Optional SFP fiber with fiber mounts",
+    "IP66 / NEMA 4X, IK10",
+    "ONVIF Profile S/G/T/M",
+    "NDAA compliant"
+  ],
+  "operating_temp_c": "-40 to 55",
+  "dimensions_mm": "430 x 170.5 (dia x H)",
+  "weight_g": 5740,
+  "environment": [
+    "outdoor"
+  ],
+  "network": {
+    "ethernet_speed_mbps": 1000,
+    "ethernet_ports": 1
+  },
+  "generation": "FLEXIDOME multi+ 7100i",
+  "release_year": 2026,
+  "sources": [
+    "https://commerce.iqsight.com/xl/en/Multi-dome-4x5MP-3-2-8-1mm-IP66/p/Z.01X.005.618/",
+    "https://resources.keenfinity.tech/public/documents/NMM_7703_A_DS_Data_sheet_enUS_180543747339.pdf",
+    "https://www.iqsight.com/en/press-releases/multi-sensor-camera-family-expanded"
+  ],
+  "cloud_dependency": "cloud-optional",
+  "release_notes": "Specs per official IQSIGHT (formerly Bosch Video Systems) NMM-7703-A datasheet (V2, June 18, 2026). Non-IR sibling of the NMM-7703-AL. Sensitivity measured per IEC 62676 Part 5. Power consumption maximum 26.1 W at 24 VAC (25.6 W VDC, 25.1 W PoE), standalone with NDA-7050-M adapter kit. Ordering information states NDAA compliant. Launch announced by IQSIGHT on July 27, 2026.",
+  "markets": [
+    "global"
+  ],
+  "last_verified": "2026-11-28",
+  "configs": {
+    "frigate": {
+      "detect": {
+        "width": 640,
+        "height": 480,
+        "fps": 5
+      },
+      "rtsp_url_template": "rtsp://{user}:{pass}@{ip}:554/?inst=1",
+      "best_substream": "rtsp://{user}:{pass}@{ip}:554/?inst=2",
+      "recommended_stream_type": "go2rtc",
+      "verified": false,
+      "notes": "Bosch official RTSP scheme: /?inst=1 main, /?inst=2 sub (per Bosch 'RTSP usage with Bosch Video IP Devices'). Default admin user is 'service' (no factory default password — set one first). ONVIF Profile S/G (T/M on INTEOX). Not individually bench-tested.",
+      "onvif_port": 80
+    },
+    "home_assistant": {
+      "integration": "onvif",
+      "connection_type": "local_push",
+      "onvif_events": true,
+      "notes": "Generic ONVIF integration; Bosch CPP cameras are ONVIF Profile S/G compliant. Use the 'service' account."
+    },
+    "blue_iris": {
+      "profile": "Generic/ONVIF",
+      "notes": "Bosch — use the ONVIF/RTSP (or 'Bosch') profile; default admin user is 'service'."
+    }
+  },
+  "ndaa_compliant": true,
+  "status": "available"
+}

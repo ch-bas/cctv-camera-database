@@ -1,0 +1,122 @@
+{
+  "id": "axis-v5914",
+  "brand": "Axis",
+  "model": "V5914",
+  "aliases": [
+    "AXIS V5914",
+    "AXIS V5914 50 Hz",
+    "AXIS V5914 60 Hz"
+  ],
+  "type": "ptz",
+  "connectivity": [
+    "ethernet"
+  ],
+  "resolution": {
+    "megapixels": 0.9,
+    "max_width": 1280,
+    "max_height": 720,
+    "label": "720p"
+  },
+  "sensor": "Progressive scan RGB CMOS 1/3\"",
+  "lens": {
+    "count": 1,
+    "focal_length_mm": "4.3-129",
+    "varifocal": true,
+    "aperture": "F1.6-4.7"
+  },
+  "field_of_view_deg": "63.7-2.3 horizontal / 34.5-1.2 vertical",
+  "night_vision": {
+    "type": "none",
+    "min_lux_color": 0.6,
+    "min_lux": 0.03
+  },
+  "video": {
+    "codecs": [
+      "H.264",
+      "MJPEG"
+    ],
+    "max_fps": 60,
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "1280x720",
+        "fps": 60,
+        "codec": "H.264"
+      }
+    ]
+  },
+  "power": {
+    "method": "8-28 V DC (12 V power supply included), typical 12 W",
+    "consumption_w": 21,
+    "voltage": "8-28 V DC"
+  },
+  "power_source": [
+    "dc"
+  ],
+  "protocols": [
+    "onvif",
+    "rtsp"
+  ],
+  "storage": {
+    "onboard": true,
+    "nvr_compatible": true,
+    "cloud": false,
+    "notes": "SD/SDHC/SDXC card slot; recording to network-attached storage (NAS)"
+  },
+  "audio": {
+    "microphone": false,
+    "speaker": false,
+    "two_way": true
+  },
+  "environment": [
+    "indoor"
+  ],
+  "operating_temp_c": "0 to 40",
+  "dimensions_mm": "180 x 136 x 136",
+  "weight_g": 1490,
+  "network": {
+    "ethernet_speed_mbps": 100
+  },
+  "features": [
+    "Live-production/webcasting PTZ: 30x optical zoom, 12x digital (360x total), autofocus, P-iris",
+    "Pan +/-170 deg at 0.2-100 deg/s, tilt -20 to 90 deg at 0.2-90 deg/s, 256 presets",
+    "HDMI and SDI (SMPTE 292-1) outputs, 720p 50/60",
+    "Two-way stereo audio: XLR-3 balanced mic/line inputs with 48 V phantom power, 3.5 mm stereo mic/line in and line out; no built-in microphone",
+    "WDR - Dynamic Capture 120 dB",
+    "Electronic image stabilization",
+    "Day/night with automatically removable IR-cut filter",
+    "ONVIF Profile S",
+    "2 configurable alarm inputs/outputs"
+  ],
+  "release_notes": "Discontinued; replaced by AXIS V5925 (end of support 2025). Specs per official Axis datasheet. Indoor PTZ powered by the included 12 V DC supply (no PoE); max 21 W. Min. illumination color 0.6 lux / B/W 0.03 lux at 30 IRE F1.6.",
+  "sources": [
+    "https://www.axis.com/products/axis-v5914",
+    "https://www.axis.com/dam/public/b9/9b/55/datasheet-axis-v5914-ptz-network-camera-en-US-312054.pdf"
+  ],
+  "status": "discontinued",
+  "markets": [
+    "global"
+  ],
+  "cloud_dependency": "local",
+  "last_verified": "2026-11-28",
+  "configs": {
+    "frigate": {
+      "detect": {
+        "width": 640,
+        "height": 480,
+        "fps": 5
+      },
+      "rtsp_url_template": "rtsp://{user}:{pass}@{ip}/axis-media/media.amp",
+      "onvif_port": 80,
+      "verified": false
+    },
+    "home_assistant": {
+      "integration": "axis",
+      "notes": "Native Axis integration with auto-discovery via Zeroconf."
+    },
+    "blue_iris": {
+      "profile": "Axis",
+      "notes": "Select 'Axis' profile. Auto-discovery via ONVIF usually works."
+    }
+  }
+}
