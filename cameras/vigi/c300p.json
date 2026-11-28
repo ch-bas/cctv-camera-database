@@ -1,0 +1,129 @@
+{
+  "id": "vigi-c300p",
+  "brand": "VIGI",
+  "model": "VIGI C300P",
+  "aliases": [
+    "VIGI C300P-4",
+    "VIGI C300P-6"
+  ],
+  "ndaa_compliant": true,
+  "type": "bullet",
+  "connectivity": [
+    "ethernet"
+  ],
+  "power_source": [
+    "poe",
+    "dc"
+  ],
+  "resolution": {
+    "megapixels": 3,
+    "max_width": 2304,
+    "max_height": 1296,
+    "label": "3MP"
+  },
+  "sensor": "1/2.7\" Progressive Scan CMOS",
+  "lens": {
+    "count": 1,
+    "focal_length_mm": "4/6",
+    "aperture": "F2.4 (4mm), F2.0 (6mm)",
+    "varifocal": false
+  },
+  "field_of_view_deg": "4mm: H 92, V 48, D 114; 6mm: H 54, V 31, D 62",
+  "night_vision": {
+    "type": "ir",
+    "range_m": 30,
+    "min_lux_color": 0.1
+  },
+  "power": {
+    "method": "PoE (802.3af/at, class 0) or 12V DC ± 5% (5.5mm coaxial plug)",
+    "consumption_w": 4,
+    "voltage": "12V DC / 802.3af/at",
+    "poe_class": 0
+  },
+  "storage": {
+    "onboard": false,
+    "nvr_compatible": true,
+    "cloud": false
+  },
+  "protocols": [
+    "onvif",
+    "rtsp",
+    "http"
+  ],
+  "ip_rating": "IP67",
+  "audio": {
+    "microphone": false,
+    "speaker": false,
+    "two_way": false
+  },
+  "video": {
+    "codecs": [
+      "H.264+",
+      "H.264"
+    ],
+    "max_fps": 30,
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "2304x1296",
+        "fps": 30,
+        "codec": "H.264+"
+      },
+      {
+        "name": "sub",
+        "resolution": "704x576",
+        "fps": 30,
+        "codec": "H.264"
+      }
+    ]
+  },
+  "environment": [
+    "outdoor"
+  ],
+  "dimensions_mm": "164.9 x 87.4 x 83.4",
+  "weight_g": 283.5,
+  "operating_temp_c": "-30 to 60",
+  "markets": [
+    "global"
+  ],
+  "features": [
+    "fixed focal lens (4mm or 6mm versions), M12 mount",
+    "Smart IR, 850nm, 30m",
+    "motion / area intrusion / line-crossing / camera tampering detection",
+    "DWDR, 3D DNR, BLC",
+    "H.264+ (no H.265)",
+    "1 region of interest",
+    "PoE or 12V DC"
+  ],
+  "network": {
+    "ethernet_speed_mbps": 100,
+    "ethernet_ports": 1
+  },
+  "sources": [
+    "https://www.vigi.com/sg/business-networking/vigi-network-camera/vigi-c300p/",
+    "https://static.tp-link.com/2021/202102/20210205/VIGI%20C300P-4&VIGI%20C300P-6(UN)1.0_Datasheet.pdf"
+  ],
+  "configs": {
+    "frigate": {
+      "rtsp_url_template": "rtsp://{user}:{pass}@{ip}:554/stream1",
+      "best_substream": "rtsp://{user}:{pass}@{ip}:554/stream2",
+      "recommended_stream_type": "go2rtc",
+      "verified": false,
+      "onvif_port": 80,
+      "two_way_audio": false
+    },
+    "home_assistant": {
+      "integration": "onvif",
+      "connection_type": "local_push",
+      "two_way_audio": false,
+      "onvif_events": true
+    },
+    "blue_iris": {
+      "profile": "Generic/ONVIF",
+      "notes": "TP-Link VIGI is ONVIF/RTSP-conformant — use the Generic/ONVIF (or RTSP) profile; main /stream1, sub /stream2."
+    }
+  },
+  "status": "available",
+  "last_verified": "2026-11-23",
+  "cloud_dependency": "local"
+}

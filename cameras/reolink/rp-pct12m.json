@@ -1,0 +1,122 @@
+{
+  "id": "reolink-rp-pct12m",
+  "brand": "Reolink",
+  "ndaa_compliant": true,
+  "model": "RP-PCT12M",
+  "type": "dome",
+  "connectivity": [
+    "ethernet"
+  ],
+  "resolution": {
+    "megapixels": 12,
+    "max_width": 4512,
+    "max_height": 2512,
+    "label": "12MP"
+  },
+  "sensor": "1/2.49\" CMOS",
+  "lens": {
+    "count": 1,
+    "focal_length_mm": "4 (fixed)",
+    "aperture": "F1.6",
+    "varifocal": false
+  },
+  "field_of_view_deg": "100.4 horizontal / 50.6 vertical / 123 diagonal",
+  "night_vision": {
+    "type": "hybrid",
+    "range_m": 30
+  },
+  "video": {
+    "codecs": [
+      "H.265",
+      "H.264"
+    ],
+    "max_fps": 25,
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "4512x2512",
+        "fps": 25,
+        "codec": "H.265"
+      }
+    ]
+  },
+  "power": {
+    "method": "PoE (IEEE 802.3af, 48V active) / DC 12V/1A, <12W",
+    "consumption_w": 12
+  },
+  "power_source": [
+    "poe",
+    "dc"
+  ],
+  "protocols": [
+    "rtsp",
+    "onvif",
+    "rtmp",
+    "http",
+    "p2p"
+  ],
+  "storage": {
+    "onboard": true,
+    "max_microsd_gb": 512,
+    "nvr_compatible": true
+  },
+  "audio": {
+    "microphone": true,
+    "speaker": true,
+    "two_way": true
+  },
+  "ip_rating": "IP67",
+  "last_verified": "2026-11-23",
+  "markets": [
+    "global"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "operating_temp_c": "-30 to 55",
+  "dimensions_mm": "Φ117.4 x 103.8",
+  "weight_g": 526,
+  "network": {
+    "ethernet_speed_mbps": 100,
+    "ethernet_ports": 1
+  },
+  "features": [
+    "12MP dome",
+    "spotlight color night vision (6500K, 600 lumens)",
+    "AI video search",
+    "AI ISP",
+    "line crossing / zone intrusion / zone loitering alerts",
+    "object removal and forgotten object detection (beta)",
+    "person/vehicle/animal detection",
+    "two-way audio",
+    "microSD up to 512GB + Reolink NVR / FTP"
+  ],
+  "configs": {
+    "frigate": {
+      "detect": {
+        "width": 1280,
+        "height": 720,
+        "fps": 5
+      },
+      "rtsp_url_template": "rtsp://{user}:{pass}@{ip}:554/Preview_01_main",
+      "best_substream": "rtsp://{user}:{pass}@{ip}:554/Preview_01_sub",
+      "notes": "Use the official /Preview_01_main path (Reolink RTSP KB); it serves the stream at the codec configured in the camera. The legacy /h264Preview_01_main path forces an H.264 re-encode and delivers noticeably lower quality on current firmware (community report, GitHub #280).",
+      "onvif_port": 8000,
+      "two_way_audio": true
+    },
+    "home_assistant": {
+      "integration": "reolink",
+      "notes": "Native Reolink integration auto-discovers via ONVIF on port 8000."
+    },
+    "blue_iris": {
+      "profile": "Reolink",
+      "notes": "Select 'Reolink' profile. If not listed, use Generic/ONVIF with RTSP path /Preview_01_main."
+    }
+  },
+  "sources": [
+    "https://reolink.com/us/product/rp-pct12m/",
+    "https://reolink-storage.s3.us-east-1.amazonaws.com/website/shop/public/specs/rp-pct12m-1784718713740.pdf",
+    "https://support.reolink.com/articles/900000617826-Which-Reolink-Products-Support-CGI-RTSP-ONVIF/"
+  ],
+  "cloud_dependency": "cloud-optional"
+}

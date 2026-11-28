@@ -1,0 +1,145 @@
+{
+  "id": "hikvision-ds-2df8c842ixg2-lm-ely",
+  "brand": "Hikvision",
+  "model": "DS-2DF8C842IXG2/LM-ELY",
+  "aliases": [
+    "DeepinViewX DF8C Series 8MP 42X DarkFighter IR Network Speed Dome"
+  ],
+  "generation": "DeepinViewX DF8C (G2)",
+  "type": "ptz",
+  "power_source": [
+    "poe",
+    "dc"
+  ],
+  "release_year": 2025,
+  "resolution": {
+    "megapixels": 8,
+    "max_width": 3840,
+    "max_height": 2160,
+    "label": "4K UHD"
+  },
+  "video": {
+    "codecs": [
+      "H.265+",
+      "H.265",
+      "H.264+",
+      "H.264",
+      "MJPEG"
+    ],
+    "max_fps": 60,
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "3840x2160",
+        "fps": 60,
+        "codec": "H.265+"
+      },
+      {
+        "name": "sub",
+        "resolution": "704x480",
+        "fps": 30,
+        "codec": "H.265"
+      },
+      {
+        "name": "third",
+        "resolution": "1920x1080",
+        "fps": 30,
+        "codec": "H.265"
+      }
+    ]
+  },
+  "sensor": "1/1.2\" Progressive Scan CMOS",
+  "lens": {
+    "count": 1,
+    "focal_length_mm": "7.5-315",
+    "aperture": "F1.6",
+    "varifocal": true
+  },
+  "field_of_view_deg": "61.1-2.1 horizontal",
+  "night_vision": {
+    "type": "ir",
+    "range_m": 400,
+    "min_lux_color": 0.0005,
+    "min_lux": 0.0001
+  },
+  "ptz": {
+    "autotracking": true
+  },
+  "power": {
+    "method": "PoE (IEEE 802.3bt, Type 3, Class 6, max. 60 W) / 36 VDC (max. 60 W)",
+    "consumption_w": 60,
+    "voltage": "36 VDC ± 25%",
+    "poe_class": 6
+  },
+  "storage": {
+    "onboard": true,
+    "max_microsd_gb": 1024,
+    "nvr_compatible": true,
+    "cloud": false
+  },
+  "ip_rating": "IP67",
+  "ik_rating": "IK10",
+  "features": [
+    "42x optical zoom, 16x digital zoom",
+    "dedicated large-scale AI model for perimeter protection (maker states about 90% fewer false alarms than conventional AI cameras)",
+    "scenario-aware object detection (large model, 360 scene labelling)",
+    "auto-tracking 3.0; person and vehicle arming with tracking",
+    "license plate recognition and vehicle attribute detection; face comparison",
+    "IR up to 400 m",
+    "DarkFighter 2.0 low light, 140 dB WDR, optical defog, OIS",
+    "Smart Pan-Tilt Correction; pan 360, tilt -20 to 90 with auto flip; 300 presets",
+    "TPM 2.0 (FIPS 140-2 level 2)",
+    "7 alarm inputs / 2 outputs; RS-485; audio line in/out",
+    "heater; NEMA 4X anti-corrosion",
+    "ONVIF Profile S/G/T/M"
+  ],
+  "operating_temp_c": "-40 to 70",
+  "dimensions_mm": "Ø267.4 x 431.1",
+  "weight_g": 9600,
+  "network": {
+    "ethernet_speed_mbps": 100,
+    "ethernet_ports": 1
+  },
+  "sources": [
+    "https://assets.hikvision.com/prd/normal/all/doc/sm000101305/DS-2DF8C842IXG2_LM-ELY_Datasheet_20251205.pdf"
+  ],
+  "release_notes": "Per the official DS-2DF8C842IXG2/LM-ELY datasheet (20251205). G2 successor to the DS-2DF8C842IXG/IXG1 records. The datasheet names /LM-EL and /LM-ELW as versions without anti-corrosion protection; they are not covered here. The 60 fps main stream applies in monitoring mode only.",
+  "connectivity": [
+    "ethernet"
+  ],
+  "protocols": [
+    "onvif",
+    "rtsp",
+    "http"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "markets": [
+    "global"
+  ],
+  "ndaa_compliant": false,
+  "cloud_dependency": "local",
+  "last_verified": "2026-11-23",
+  "configs": {
+    "frigate": {
+      "detect": {
+        "width": 704,
+        "height": 480,
+        "fps": 5
+      },
+      "rtsp_url_template": "rtsp://{user}:{pass}@{ip}:554/Streaming/Channels/101",
+      "best_substream": "rtsp://{user}:{pass}@{ip}:554/Streaming/Channels/102",
+      "onvif_port": 80,
+      "verified": false
+    },
+    "home_assistant": {
+      "integration": "onvif",
+      "notes": "Use ONVIF integration. Default ONVIF port 80."
+    },
+    "blue_iris": {
+      "profile": "Hikvision",
+      "notes": "Select 'Hikvision' profile; main stream for recording, sub stream for live view."
+    }
+  }
+}

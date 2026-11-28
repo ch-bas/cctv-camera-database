@@ -1,0 +1,153 @@
+{
+  "id": "hikvision-ids-2cd5t87g2-v-xhsy",
+  "brand": "Hikvision",
+  "model": "iDS-2CD5T87G2/V-XHSY",
+  "aliases": [
+    "iDS-2CD5T87G2/V-XS",
+    "iDS-2CD5T87G2/V-X(H)S(Y)",
+    "8MP DeepinViewX Fixed Lens Bullet Camera for Perimeter Protection"
+  ],
+  "generation": "DeepinViewX",
+  "type": "bullet",
+  "power_source": [
+    "poe",
+    "dc"
+  ],
+  "release_year": 2025,
+  "resolution": {
+    "megapixels": 8,
+    "max_width": 3840,
+    "max_height": 2160,
+    "label": "4K UHD"
+  },
+  "video": {
+    "codecs": [
+      "H.265+",
+      "H.265",
+      "H.264+",
+      "H.264",
+      "MJPEG"
+    ],
+    "max_fps": 30,
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "3840x2160",
+        "fps": 30,
+        "codec": "H.265+"
+      },
+      {
+        "name": "sub",
+        "resolution": "704x480",
+        "fps": 30,
+        "codec": "H.265"
+      },
+      {
+        "name": "third",
+        "resolution": "1920x1080",
+        "fps": 30,
+        "codec": "H.265"
+      },
+      {
+        "name": "fourth",
+        "resolution": "704x480",
+        "fps": 30,
+        "codec": "H.265"
+      }
+    ]
+  },
+  "sensor": "1/1.8\" Progressive Scan CMOS",
+  "lens": {
+    "count": 1,
+    "focal_length_mm": "2.8 / 4 (fixed)",
+    "aperture": "F1.0",
+    "varifocal": false
+  },
+  "field_of_view_deg": "104 horizontal (2.8mm) / 89 horizontal (4mm)",
+  "night_vision": {
+    "type": "hybrid",
+    "range_m": 80,
+    "min_lux_color": 0.002,
+    "min_lux": 0.0002
+  },
+  "power": {
+    "method": "PoE (IEEE 802.3at, Type 2, Class 4, max. 22.8 W) / 12 VDC (max. 19.2 W)",
+    "consumption_w": 22.8,
+    "voltage": "12 VDC ± 20%",
+    "poe_class": 4
+  },
+  "storage": {
+    "onboard": true,
+    "max_microsd_gb": 1024,
+    "nvr_compatible": true,
+    "cloud": false
+  },
+  "ip_rating": "IP67",
+  "ik_rating": "IK10",
+  "audio": {
+    "microphone": true,
+    "speaker": true,
+    "two_way": true
+  },
+  "features": [
+    "dedicated large-scale AI model for perimeter protection (maker states about 90% fewer false alarms than conventional AI cameras)",
+    "line crossing, intrusion, region entrance/exiting with human/vehicle filtering and combined-event alarms",
+    "AcuSeek search for humans and vehicles (with AcuSeek NVR/servers)",
+    "IR up to 80 m and white light up to 60 m",
+    "DarkFighter 2.0 low light, 120 dB WDR, EIS, blue-glass module",
+    "2 built-in microphones and 1 built-in speaker; audio line in/out",
+    "1 alarm input / 1 output; RS-485",
+    "built-in heater (-H); NEMA 4X anti-corrosion (-Y)",
+    "ONVIF Profile S/G/T/M"
+  ],
+  "operating_temp_c": "-40 to 60",
+  "dimensions_mm": "323.4 x 114.5 x 114.5",
+  "weight_g": 1400,
+  "network": {
+    "ethernet_speed_mbps": 100,
+    "ethernet_ports": 1
+  },
+  "sources": [
+    "https://assets.hikvision.com/prd/normal/all/doc/m000172234/iDS-2CD5T87G2_V-XHSY_Datasheet_20250924.pdf"
+  ],
+  "release_notes": "Per the official iDS-2CD5T87G2/V-X(H)S(Y) DeepinViewX datasheet (20250924): fixed 2.8 or 4 mm lens bullet. Operating temperature -40 to 60 C with heater (-H), -30 to 60 C without.",
+  "connectivity": [
+    "ethernet"
+  ],
+  "protocols": [
+    "onvif",
+    "rtsp",
+    "http"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "markets": [
+    "global"
+  ],
+  "ndaa_compliant": false,
+  "cloud_dependency": "local",
+  "last_verified": "2026-11-23",
+  "configs": {
+    "frigate": {
+      "detect": {
+        "width": 704,
+        "height": 480,
+        "fps": 5
+      },
+      "rtsp_url_template": "rtsp://{user}:{pass}@{ip}:554/Streaming/Channels/101",
+      "best_substream": "rtsp://{user}:{pass}@{ip}:554/Streaming/Channels/102",
+      "onvif_port": 80,
+      "verified": false,
+      "two_way_audio": true
+    },
+    "home_assistant": {
+      "integration": "onvif",
+      "notes": "Use ONVIF integration. Default ONVIF port 80."
+    },
+    "blue_iris": {
+      "profile": "Hikvision",
+      "notes": "Select 'Hikvision' profile; main stream for recording, sub stream for live view."
+    }
+  }
+}

@@ -1,0 +1,142 @@
+{
+  "id": "hikvision-ds-2df8c435mhs-del",
+  "brand": "Hikvision",
+  "model": "DS-2DF8C435MHS-DEL",
+  "aliases": [
+    "DS-2DF8C435MHS-DEL(T5)",
+    "8-inch 4 MP 35X DarkFighterX IR Network Speed Dome"
+  ],
+  "generation": "DarkFighterX PTZ",
+  "type": "ptz",
+  "power_source": [
+    "poe",
+    "dc"
+  ],
+  "resolution": {
+    "megapixels": 4,
+    "max_width": 2560,
+    "max_height": 1440,
+    "label": "4MP"
+  },
+  "video": {
+    "codecs": [
+      "H.265+",
+      "H.265",
+      "H.264+",
+      "H.264",
+      "MJPEG"
+    ],
+    "max_fps": 30,
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "2560x1440",
+        "fps": 30,
+        "codec": "H.265+"
+      },
+      {
+        "name": "sub",
+        "resolution": "704x480",
+        "fps": 30,
+        "codec": "H.265"
+      },
+      {
+        "name": "third",
+        "resolution": "1920x1080",
+        "fps": 30,
+        "codec": "H.265"
+      }
+    ]
+  },
+  "sensor": "two 1/1.8\" Progressive Scan CMOS",
+  "lens": {
+    "count": 1,
+    "focal_length_mm": "5.9-206.5",
+    "aperture": "F1.6",
+    "varifocal": true
+  },
+  "field_of_view_deg": "60.2-2.24 horizontal",
+  "night_vision": {
+    "type": "ir",
+    "range_m": 300,
+    "min_lux_color": 0.0004,
+    "min_lux": 0.0001
+  },
+  "ptz": {
+    "autotracking": true
+  },
+  "power": {
+    "method": "Hi-PoE / 36 VDC (max. 62 W)",
+    "consumption_w": 62,
+    "voltage": "36 VDC ± 25%"
+  },
+  "storage": {
+    "onboard": true,
+    "max_microsd_gb": 256,
+    "nvr_compatible": true,
+    "cloud": false
+  },
+  "ip_rating": "IP67",
+  "ik_rating": "IK10",
+  "features": [
+    "35x optical zoom, 16x digital zoom",
+    "DarkFighterX dual-sensor low light (0.0004 lux colour)",
+    "IR up to 300 m (supplement light type stated as hybrid)",
+    "pan 360 endless, tilt -20 to 90 with auto flip; 300 presets",
+    "auto-tracking and manual tracking",
+    "face capture and comparison; vehicle detection (plate, model and colour recognition)",
+    "140 dB WDR, optical defog, EIS with built-in gyroscope",
+    "7 alarm inputs / 2 outputs; RS-485; audio line in/out; CVBS output",
+    "heater; TVS 6 kV lightning protection",
+    "ONVIF Profile S/G/T"
+  ],
+  "operating_temp_c": "-40 to 70",
+  "dimensions_mm": "Ø267 x 430",
+  "weight_g": 10000,
+  "network": {
+    "ethernet_speed_mbps": 100,
+    "ethernet_ports": 1
+  },
+  "sources": [
+    "https://assets.hikvision.com/prd/normal/all/doc/sm000111719/DS-2DF8C435MHS-DEL_Datasheet_20260325.pdf"
+  ],
+  "release_notes": "Per the official DS-2DF8C435MHS-DEL datasheet (20260325). IP67/IK10 exclude the glass window. release_year left out (the datasheet date is a revision date).",
+  "connectivity": [
+    "ethernet"
+  ],
+  "protocols": [
+    "onvif",
+    "rtsp",
+    "http"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "markets": [
+    "global"
+  ],
+  "ndaa_compliant": false,
+  "cloud_dependency": "local",
+  "last_verified": "2026-11-23",
+  "configs": {
+    "frigate": {
+      "detect": {
+        "width": 704,
+        "height": 480,
+        "fps": 5
+      },
+      "rtsp_url_template": "rtsp://{user}:{pass}@{ip}:554/Streaming/Channels/101",
+      "best_substream": "rtsp://{user}:{pass}@{ip}:554/Streaming/Channels/102",
+      "onvif_port": 80,
+      "verified": false
+    },
+    "home_assistant": {
+      "integration": "onvif",
+      "notes": "Use ONVIF integration. Default ONVIF port 80."
+    },
+    "blue_iris": {
+      "profile": "Hikvision",
+      "notes": "Select 'Hikvision' profile; main stream for recording, sub stream for live view."
+    }
+  }
+}

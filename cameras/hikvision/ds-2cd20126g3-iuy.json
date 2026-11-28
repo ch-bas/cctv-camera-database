@@ -1,0 +1,143 @@
+{
+  "id": "hikvision-ds-2cd20126g3-iuy",
+  "brand": "Hikvision",
+  "model": "DS-2CD20126G3-IUY",
+  "aliases": [
+    "DS-2CD20126G3-IUY/BLACK",
+    "12MP AcuSense Powered by DarkFighter Fixed Mini Bullet"
+  ],
+  "generation": "Pro Series (EasyIP, G3)",
+  "type": "bullet",
+  "power_source": [
+    "poe",
+    "dc"
+  ],
+  "release_year": 2025,
+  "resolution": {
+    "megapixels": 12,
+    "max_width": 4608,
+    "max_height": 2592,
+    "label": "12MP"
+  },
+  "video": {
+    "codecs": [
+      "H.265+",
+      "H.265",
+      "H.264+",
+      "H.264",
+      "MJPEG"
+    ],
+    "max_fps": 20,
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "4608x2592",
+        "fps": 20,
+        "codec": "H.265+"
+      },
+      {
+        "name": "sub",
+        "resolution": "1280x720",
+        "fps": 30,
+        "codec": "H.265"
+      },
+      {
+        "name": "third",
+        "resolution": "1920x1080",
+        "fps": 10,
+        "codec": "H.265"
+      }
+    ]
+  },
+  "sensor": "1/1.8\" Progressive Scan CMOS",
+  "lens": {
+    "count": 1,
+    "focal_length_mm": "2.8 / 4 / 6 (fixed)",
+    "aperture": "F1.6",
+    "varifocal": false
+  },
+  "field_of_view_deg": "94.2 horizontal (2.8mm) / 73.1 (4mm) / 47 (6mm)",
+  "night_vision": {
+    "type": "ir",
+    "range_m": 40,
+    "min_lux_color": 0.0008
+  },
+  "power": {
+    "method": "PoE (IEEE 802.3af, Class 3, max. 11.5 W) / DC 12V (max. 9.6 W)",
+    "consumption_w": 11.5,
+    "voltage": "12 VDC ± 25%",
+    "poe_class": 3
+  },
+  "storage": {
+    "onboard": true,
+    "max_microsd_gb": 512,
+    "nvr_compatible": true,
+    "cloud": false
+  },
+  "ip_rating": "IP67",
+  "audio": {
+    "microphone": true,
+    "speaker": false,
+    "two_way": false
+  },
+  "features": [
+    "12MP (4608x2592) resolution",
+    "AcuSense human/vehicle classification (deep learning)",
+    "Powered by DarkFighter low light (0.0008 lux colour)",
+    "built-in single microphone (-U)",
+    "130 dB true WDR, EIS, distortion correction, defog",
+    "face capture; line crossing, intrusion, region entrance/exiting",
+    "IR up to 40 m",
+    "NEMA 4X anti-corrosion, metal housing",
+    "ONVIF Profile S/G/T"
+  ],
+  "operating_temp_c": "-30 to 60",
+  "dimensions_mm": "Ø74.4 x 176.3",
+  "weight_g": 530,
+  "network": {
+    "ethernet_speed_mbps": 100,
+    "ethernet_ports": 1
+  },
+  "sources": [
+    "https://assets.hikvision.com/prd/normal/all/doc/m000170415/DS-2CD20126G3-IUY_Datasheet_20251029.pdf"
+  ],
+  "release_notes": "Per the official DS-2CD20126G3-I(U)Y datasheet (20251029, read from the Wayback Machine copy of the assets.hikvision.com URL, which no longer resolves). -IUY adds a built-in microphone over the -IY (separate record); the -IUY/SRB strobe/speaker model is also a separate record.",
+  "connectivity": [
+    "ethernet"
+  ],
+  "protocols": [
+    "onvif",
+    "rtsp",
+    "http"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "markets": [
+    "global"
+  ],
+  "ndaa_compliant": false,
+  "cloud_dependency": "local",
+  "last_verified": "2026-11-23",
+  "configs": {
+    "frigate": {
+      "detect": {
+        "width": 1280,
+        "height": 720,
+        "fps": 5
+      },
+      "rtsp_url_template": "rtsp://{user}:{pass}@{ip}:554/Streaming/Channels/101",
+      "best_substream": "rtsp://{user}:{pass}@{ip}:554/Streaming/Channels/102",
+      "onvif_port": 80,
+      "verified": false
+    },
+    "home_assistant": {
+      "integration": "onvif",
+      "notes": "Use ONVIF integration. Default ONVIF port 80."
+    },
+    "blue_iris": {
+      "profile": "Hikvision",
+      "notes": "Select 'Hikvision' profile; main stream for recording, sub stream for live view."
+    }
+  }
+}
