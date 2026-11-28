@@ -1,5 +1,7 @@
 # Reolink Go Ranger PT
 
+*Also known as: G450*
+
 | Field | Spec |
 |-------|------|
 | Brand | Reolink |
@@ -39,6 +41,7 @@
 ## Sources
 
 - https://reolink.com/product/reolink-go-ranger-pt/
+- https://reolink.com/product/go-series-g450/
 
 ---
 *Auto-generated from reolink-go-ranger-pt.json — do not edit by hand.*

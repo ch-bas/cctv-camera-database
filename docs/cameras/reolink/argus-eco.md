@@ -1,5 +1,7 @@
 # Reolink Argus Eco
 
+*Also known as: B320*
+
 | Field | Spec |
 |-------|------|
 | Brand | Reolink |
@@ -36,6 +38,7 @@
 ## Sources
 
 - https://reolink.com/product/argus-eco/
+- https://reolink.com/product/argus-series-b320/
 
 ---
 *Auto-generated from reolink-argus-eco.json — do not edit by hand.*

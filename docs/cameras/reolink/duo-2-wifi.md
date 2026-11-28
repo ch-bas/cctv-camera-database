@@ -1,5 +1,7 @@
 # Reolink Duo 2 WiFi
 
+*Also known as: W730*
+
 | Field | Spec |
 |-------|------|
 | Brand | Reolink |
@@ -37,6 +39,7 @@
 ## Sources
 
 - https://reolink.com/product/reolink-duo-wifi/
+- https://reolink.com/product/duo-series-w730/
 
 ---
 *Auto-generated from reolink-duo-2-wifi.json — do not edit by hand.*

@@ -1,5 +1,7 @@
 # Hikvision DS-2DF7C442IXG2
 
+*Also known as: DS-2DF7C442IXG2/LM-ELY*
+
 | Field | Spec |
 |-------|------|
 | Brand | Hikvision |

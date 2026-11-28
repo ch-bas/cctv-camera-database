@@ -1,5 +1,7 @@
 # Reolink E1 Outdoor PoE
 
+*Also known as: E560P*
+
 | Field | Spec |
 |-------|------|
 | Brand | Reolink |
@@ -36,6 +38,7 @@
 ## Sources
 
 - https://reolink.com/product/e1-outdoor-poe/
+- https://reolink.com/product/e-series-e560p/
 
 ---
 *Auto-generated from reolink-e1-outdoor-poe.json — do not edit by hand.*

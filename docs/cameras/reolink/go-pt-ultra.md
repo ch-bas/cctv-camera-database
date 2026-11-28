@@ -1,5 +1,7 @@
 # Reolink Go PT Ultra
 
+*Also known as: G440*
+
 | Field | Spec |
 |-------|------|
 | Brand | Reolink |
@@ -38,6 +40,7 @@
 
 - https://reolink.com/product/reolink-go-pt-ultra/
 - https://support.reolink.com/articles/900000617826-Which-Reolink-Products-Support-CGI-RTSP-ONVIF/
+- https://reolink.com/product/go-series-g440/
 
 ---
 *Auto-generated from reolink-go-pt-ultra.json — do not edit by hand.*

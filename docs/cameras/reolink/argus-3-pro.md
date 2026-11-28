@@ -1,5 +1,7 @@
 # Reolink Argus 3 Pro
 
+*Also known as: B330*
+
 | Field | Spec |
 |-------|------|
 | Brand | Reolink |
@@ -45,6 +47,7 @@
 - https://reolink.com/product/argus-3-pro/
 - https://reolink.com/blog/introduce-argus-3-pro/
 - https://support.reolink.com/articles/900000617826-Which-Reolink-Products-Support-CGI-RTSP-ONVIF/
+- https://reolink.com/product/argus-series-b330/
 
 ---
 *Auto-generated from reolink-argus-3-pro.json — do not edit by hand.*

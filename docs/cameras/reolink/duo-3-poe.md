@@ -1,5 +1,7 @@
 # Reolink Duo 3 PoE
 
+*Also known as: P750*
+
 | Field | Spec |
 |-------|------|
 | Brand | Reolink |
@@ -37,6 +39,7 @@
 ## Sources
 
 - https://reolink.com/product/reolink-duo-3-poe/
+- https://reolink.com/product/duo-series-p750/
 
 ---
 *Auto-generated from reolink-duo-3-poe.json — do not edit by hand.*

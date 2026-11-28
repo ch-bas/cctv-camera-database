@@ -1,5 +1,7 @@
 # Reolink Argus PT Lite
 
+*Also known as: B420*
+
 | Field | Spec |
 |-------|------|
 | Brand | Reolink |
@@ -34,6 +36,7 @@
 ## Sources
 
 - https://reolink.com/product/argus-pt-lite/
+- https://reolink.com/product/argus-series-b420/
 
 ---
 *Auto-generated from reolink-argus-pt-lite.json — do not edit by hand.*

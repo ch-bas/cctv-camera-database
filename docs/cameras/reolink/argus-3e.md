@@ -1,5 +1,7 @@
 # Reolink Argus 3E
 
+*Also known as: B310*
+
 | Field | Spec |
 |-------|------|
 | Brand | Reolink |
@@ -36,6 +38,7 @@
 ## Sources
 
 - https://reolink.com/product/argus-3e/
+- https://reolink.com/product/argus-series-b310/
 
 ---
 *Auto-generated from reolink-argus-3e.json — do not edit by hand.*

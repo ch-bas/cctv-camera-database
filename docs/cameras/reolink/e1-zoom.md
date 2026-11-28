@@ -1,5 +1,7 @@
 # Reolink E1 Zoom
 
+*Also known as: E340*
+
 | Field | Spec |
 |-------|------|
 | Brand | Reolink |
@@ -39,6 +41,7 @@
 ## Sources
 
 - https://reolink.com/product/e1-zoom/
+- https://reolink.com/product/e-series-e340/
 
 ## Community notes (unverified)
 

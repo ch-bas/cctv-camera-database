@@ -1,5 +1,7 @@
 # Reolink RLC-840WA
 
+*Also known as: W337*
+
 | Field | Spec |
 |-------|------|
 | Brand | Reolink |
@@ -38,6 +40,7 @@
 
 - https://reolink.com/product/rlc-840wa/
 - https://support.reolink.com/articles/900000617826-Which-Reolink-Products-Support-CGI-RTSP-ONVIF/
+- https://reolink.com/product/w337/
 
 ---
 *Auto-generated from reolink-rlc-840wa.json — do not edit by hand.*

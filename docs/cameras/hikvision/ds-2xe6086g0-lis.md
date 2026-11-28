@@ -1,6 +1,6 @@
 # Hikvision DS-2XE6086G0-LIS
 
-*Also known as: DS-2XE6086G0-LIS(ADC), DS-2XE6086G0-LIS(304)*
+*Also known as: DS-2XE6086G0-LIS(ADC)*
 
 | Field | Spec |
 |-------|------|
@@ -44,7 +44,6 @@
 ## Sources
 
 - https://assets.hikvision.com/prd/normal/all/doc/m000150317/DS-2XE6086G0-LISADC_Datasheet_20260602.pdf
-- https://assets.hikvision.com/prd/normal/all/doc/m000194300/DS-2XE6086G0-LIS304_Datasheet_20260805.pdf
 
 ---
 *Auto-generated from hikvision-ds-2xe6086g0-lis.json — do not edit by hand.*

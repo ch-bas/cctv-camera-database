@@ -1,5 +1,7 @@
 # Reolink RLC-833A
 
+*Also known as: P434*
+
 | Field | Spec |
 |-------|------|
 | Brand | Reolink |
@@ -38,6 +40,7 @@
 ## Sources
 
 - https://reolink.com/us/product/rlc-833a/
+- https://reolink.com/product/p434/
 
 ---
 *Auto-generated from reolink-rlc-833a.json — do not edit by hand.*

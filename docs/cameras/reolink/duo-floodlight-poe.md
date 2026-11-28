@@ -1,5 +1,7 @@
 # Reolink Duo Floodlight PoE
 
+*Also known as: F750P*
+
 | Field | Spec |
 |-------|------|
 | Brand | Reolink |
@@ -38,6 +40,7 @@
 
 - https://reolink.com/product/reolink-duo-floodlight-poe/
 - https://support.reolink.com/articles/900000617826-Which-Reolink-Products-Support-CGI-RTSP-ONVIF/
+- https://reolink.com/product/floodlight-series-f750p/
 
 ---
 *Auto-generated from reolink-duo-floodlight-poe.json — do not edit by hand.*

@@ -1,5 +1,7 @@
 # Reolink Video Doorbell PoE
 
+*Also known as: D340P*
+
 | Field | Spec |
 |-------|------|
 | Brand | Reolink |
@@ -42,6 +44,7 @@
 - https://reolink.com/product/reolink-video-doorbell-poe/
 - https://support.reolink.com/articles/16929500357657-Introduction-to-Reolink-Video-Doorbell-Cameras/
 - https://cdn.reolink.com/files/docs/specs/Reolink-Video-Doorbell-PoE-Specifications.pdf
+- https://reolink.com/product/d340p/
 
 ---
 *Auto-generated from reolink-video-doorbell-poe.json — do not edit by hand.*

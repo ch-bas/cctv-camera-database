@@ -1,5 +1,7 @@
 # Reolink RLC-810WA
 
+*Also known as: W330*
+
 | Field | Spec |
 |-------|------|
 | Brand | Reolink |
@@ -40,6 +42,7 @@
 
 - https://reolink.com/product/rlc-810wa/
 - https://support.reolink.com/articles/900000617826-Which-Reolink-Products-Support-CGI-RTSP-ONVIF/
+- https://reolink.com/product/w330/
 
 ---
 *Auto-generated from reolink-rlc-810wa.json — do not edit by hand.*

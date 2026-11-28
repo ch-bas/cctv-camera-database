@@ -1,5 +1,7 @@
 # Reolink E1 Pro
 
+*Also known as: E330*
+
 | Field | Spec |
 |-------|------|
 | Brand | Reolink |
@@ -38,6 +40,7 @@
 
 - https://reolink.com/product/e1-pro/
 - https://home-cdn.reolink.us/files/docs/specs/E1-Pro-IP-Camera-Specification.pdf
+- https://reolink.com/product/e-series-e330/
 
 ---
 *Auto-generated from reolink-e1-pro.json — do not edit by hand.*

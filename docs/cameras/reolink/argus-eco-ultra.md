@@ -1,5 +1,7 @@
 # Reolink Argus Eco Ultra
 
+*Also known as: B360*
+
 | Field | Spec |
 |-------|------|
 | Brand | Reolink |
@@ -38,6 +40,7 @@
 ## Sources
 
 - https://reolink.com/product/argus-eco-ultra/
+- https://reolink.com/product/argus-series-b360/
 
 ---
 *Auto-generated from reolink-argus-eco-ultra.json — do not edit by hand.*

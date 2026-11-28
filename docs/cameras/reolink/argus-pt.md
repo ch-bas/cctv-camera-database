@@ -1,5 +1,7 @@
 # Reolink Argus PT
 
+*Also known as: B430*
+
 | Field | Spec |
 |-------|------|
 | Brand | Reolink |
@@ -37,6 +39,7 @@
 ## Sources
 
 - https://reolink.com/product/argus-pt/
+- https://reolink.com/product/argus-series-b430/
 
 ---
 *Auto-generated from reolink-argus-pt.json — do not edit by hand.*

@@ -1,6 +1,6 @@
 # Reolink Argus Track
 
-*Also known as: 8MP Battery PTZ*
+*Also known as: 8MP Battery PTZ, B730*
 
 | Field | Spec |
 |-------|------|
@@ -41,6 +41,7 @@
 
 - https://reolink.com/product/argus-track/
 - https://reolink.com/blog/reolink-argus-track-review/
+- https://reolink.com/product/argus-series-b730/
 
 ---
 *Auto-generated from reolink-argus-track.json — do not edit by hand.*

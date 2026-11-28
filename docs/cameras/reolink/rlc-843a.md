@@ -1,5 +1,7 @@
 # Reolink RLC-843A
 
+*Also known as: P437*
+
 | Field | Spec |
 |-------|------|
 | Brand | Reolink |
@@ -38,6 +40,7 @@
 ## Sources
 
 - https://reolink.com/product/rlc-843a/
+- https://reolink.com/product/p437/
 
 ---
 *Auto-generated from reolink-rlc-843a.json — do not edit by hand.*

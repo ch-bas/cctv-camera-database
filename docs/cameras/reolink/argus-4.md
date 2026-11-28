@@ -1,5 +1,7 @@
 # Reolink Argus 4
 
+*Also known as: B740*
+
 | Field | Spec |
 |-------|------|
 | Brand | Reolink |
@@ -36,6 +38,7 @@
 ## Sources
 
 - https://reolink.com/product/argus-4/
+- https://reolink.com/product/argus-series-b740/
 
 ---
 *Auto-generated from reolink-argus-4.json — do not edit by hand.*

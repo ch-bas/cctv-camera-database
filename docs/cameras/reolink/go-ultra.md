@@ -1,6 +1,6 @@
 # Reolink Go Ultra
 
-*Also known as: Reolink Go Ultra*
+*Also known as: Reolink Go Ultra, G340*
 
 | Field | Spec |
 |-------|------|
@@ -37,6 +37,7 @@
 ## Sources
 
 - https://reolink.com/product/reolink-go-ultra/
+- https://reolink.com/product/go-series-g340/
 
 ---
 *Auto-generated from reolink-go-ultra.json — do not edit by hand.*

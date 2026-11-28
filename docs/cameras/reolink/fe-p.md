@@ -1,6 +1,6 @@
 # Reolink FE-P
 
-*Also known as: Fisheye PoE Camera*
+*Also known as: Fisheye PoE Camera, P520*
 
 | Field | Spec |
 |-------|------|
@@ -39,6 +39,7 @@
 - https://reolink.com/product/fe-p/
 - https://reolink.com/blog/reolink-first-ever-fisheye-camera/
 - https://support.reolink.com/articles/17723127363993-FAQS-FE-P/
+- https://reolink.com/product/fisheye-series-p520/
 
 ---
 *Auto-generated from reolink-fe-p.json — do not edit by hand.*

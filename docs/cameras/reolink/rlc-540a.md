@@ -1,5 +1,7 @@
 # Reolink RLC-540A
 
+*Also known as: P327*
+
 | Field | Spec |
 |-------|------|
 | Brand | Reolink |
@@ -38,6 +40,7 @@
 
 - https://reolink.com/product/rlc-540a/
 - https://support.reolink.com/articles/900000617826-Which-Reolink-Products-Support-CGI-RTSP-ONVIF/
+- https://reolink.com/product/p327/
 
 ---
 *Auto-generated from reolink-rlc-540a.json — do not edit by hand.*

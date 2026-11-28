@@ -1,6 +1,6 @@
 # Reolink TrackMix
 
-*Also known as: Reolink TrackMix, TrackMix Battery*
+*Also known as: Reolink TrackMix, TrackMix Battery, B770*
 
 | Field | Spec |
 |-------|------|
@@ -37,6 +37,7 @@
 ## Sources
 
 - https://reolink.com/product/reolink-trackmix/
+- https://reolink.com/product/trackmix-series-b770/
 
 ---
 *Auto-generated from reolink-trackmix-battery.json — do not edit by hand.*

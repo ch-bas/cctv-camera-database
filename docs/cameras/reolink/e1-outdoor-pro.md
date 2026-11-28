@@ -1,5 +1,7 @@
 # Reolink E1 Outdoor Pro
 
+*Also known as: E560*
+
 | Field | Spec |
 |-------|------|
 | Brand | Reolink |
@@ -38,6 +40,7 @@
 ## Sources
 
 - https://reolink.com/product/e1-outdoor-pro/
+- https://reolink.com/product/e-series-e560/
 
 ---
 *Auto-generated from reolink-e1-outdoor-pro.json — do not edit by hand.*

@@ -1,6 +1,6 @@
 # Tapo D235
 
-*Also known as: TP-Link Tapo D235 3K Wired Doorbell*
+*Also known as: TP-Link Tapo D235 3K Wired Doorbell, D235L, Tapo D235L, TD25L*
 
 | Field | Spec |
 |-------|------|
@@ -46,6 +46,9 @@
 - https://www.tp-link.com/us/support/faq/3972/
 - https://community.tp-link.com/en/smart-home/forum/topic/712770
 - https://www.tapo.com/us/faq/724/
+- https://www.tp-link.com/en/home-networking/cloud-camera/tapo-d235l/
+- https://www.tp-link.com/en/home-networking/cloud-camera/td25l/
+- https://www.tp-link.com/en/document/137207/
 
 ---
 *Auto-generated from tapo-d235.json — do not edit by hand.*

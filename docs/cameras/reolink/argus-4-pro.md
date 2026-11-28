@@ -1,5 +1,7 @@
 # Reolink Argus 4 Pro
 
+*Also known as: B740X*
+
 | Field | Spec |
 |-------|------|
 | Brand | Reolink |
@@ -37,6 +39,7 @@
 ## Sources
 
 - https://reolink.com/product/argus-4-pro/
+- https://reolink.com/product/argus-series-b740x/
 
 ---
 *Auto-generated from reolink-argus-4-pro.json — do not edit by hand.*

@@ -1,5 +1,7 @@
 # Reolink Duo 2 Battery
 
+*Also known as: B750*
+
 | Field | Spec |
 |-------|------|
 | Brand | Reolink |
@@ -39,6 +41,7 @@
 ## Sources
 
 - https://reolink.com/product/reolink-duo/
+- https://reolink.com/product/duo-series-b750/
 
 ---
 *Auto-generated from reolink-duo-2-battery.json — do not edit by hand.*

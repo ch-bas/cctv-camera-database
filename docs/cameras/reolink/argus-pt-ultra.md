@@ -1,6 +1,6 @@
 # Reolink Argus PT Ultra
 
-*Also known as: Reolink Argus PT Ultra 4K WiFi PTZ Battery*
+*Also known as: Reolink Argus PT Ultra 4K WiFi PTZ Battery, B440*
 
 | Field | Spec |
 |-------|------|
@@ -41,6 +41,7 @@
 
 - https://reolink.com/product/argus-pt-ultra/
 - https://home-cdn.reolink.us/files/docs/specs/Reolink-Argus-PT-Ultra-IP-Camera-Specification.pdf
+- https://reolink.com/product/argus-series-b440/
 
 ---
 *Auto-generated from reolink-argus-pt-ultra.json — do not edit by hand.*

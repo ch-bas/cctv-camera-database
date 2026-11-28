@@ -1,5 +1,7 @@
 # Reolink Argus Eco Pro
 
+*Also known as: B340*
+
 | Field | Spec |
 |-------|------|
 | Brand | Reolink |
@@ -35,6 +37,7 @@
 ## Sources
 
 - https://reolink.com/product/argus-eco-pro/
+- https://reolink.com/product/argus-series-b340/
 
 ---
 *Auto-generated from reolink-argus-eco-pro.json — do not edit by hand.*

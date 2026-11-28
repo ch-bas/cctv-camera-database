@@ -1,5 +1,7 @@
 # Reolink Argus 3 Ultra
 
+*Also known as: B350*
+
 | Field | Spec |
 |-------|------|
 | Brand | Reolink |
@@ -43,6 +45,7 @@
 - https://reolink.com/us/product/argus-3-ultra/
 - https://reolink.com/blog/reolink-argus-3-ultra-review/
 - https://support.reolink.com/articles/900000617826-Which-Reolink-Products-Support-CGI-RTSP-ONVIF/
+- https://reolink.com/product/argus-series-b350/
 
 ---
 *Auto-generated from reolink-argus-3-ultra.json — do not edit by hand.*

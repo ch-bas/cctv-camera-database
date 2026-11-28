@@ -1,5 +1,7 @@
 # Reolink E1 Outdoor
 
+*Also known as: E540*
+
 | Field | Spec |
 |-------|------|
 | Brand | Reolink |
@@ -40,6 +42,7 @@
 ## Sources
 
 - https://reolink.com/product/e1-outdoor/
+- https://reolink.com/product/e-series-e540/
 
 ---
 *Auto-generated from reolink-e1-outdoor-wifi.json — do not edit by hand.*

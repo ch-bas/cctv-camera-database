@@ -1,5 +1,7 @@
 # Hikvision iDS-2CD7587G2-ZHS
 
+*Also known as: iDS-2CD7587G2-ZHS/RC*
+
 | Field | Spec |
 |-------|------|
 | Brand | Hikvision |
@@ -34,6 +36,7 @@
 ## Sources
 
 - https://assets.hikvision.com/prd/normal/all/doc/m000162059/iDS-2CD7587G2-ZHS_RC_Datasheet_20251114.pdf
+- https://assets.hikvision.com/prd/normal/all/doc/m000162059/iDS-2CD7587G2-ZHS_RC_Datasheet_20260422.pdf
 
 ---
 *Auto-generated from hikvision-ids-2cd7587g2-zhs.json — do not edit by hand.*
