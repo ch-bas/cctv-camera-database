@@ -6,6 +6,25 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 
 ---
 
+## [2.36.0] — 2026-11-28
+
+Recorders now carry the date they entered the dataset, and 133 recorder records were re-checked against their makers' datasheets and product pages.
+
+### Added
+- **`added` date on recorders.** `data/nvrs.json` now gives each recorder the date its file first entered the dataset, the same generated field cameras already have. It is not part of the source schema.
+
+### Changed
+- **Source notes on 9 recorders.**
+  - Milesight VE0601-A and VE0602-A: the 10,000 Mbps incoming and outgoing bandwidth is what the datasheet states, and it equals the four 2.5 GbE ports combined.
+  - LILIN NAV24108C: the 5,000 Mbps is the stated maximum network throughput.
+  - Ernitec 0070-10404, ESP H1C864R, Luma LUM-820-NVR-64CH, Reolink RLN36, Reolink RP-N64 and Urmet 1098-334: the maker states no PoE ports.
+- **Re-checked 124 more recorders** (Hanwha, Avigilon, i-PRO, Digital Watchdog, March Networks, Pelco, ANNKE and others) and updated their `last_verified` dates. Where a datasheet states no camera or channel count, as with licence-based recording servers, the channel count stays empty.
+
+### Build
+- The git `added` date helper is shared by the camera and recorder builds (`scripts/git-added.js`).
+
+---
+
 ## [2.35.0] — 2026-11-28
 
 Dataset reaches **29,943 cameras / 238 brands** (+271) and **4,544 recorders**. 275 new cameras from official manufacturer sources, hubs and kit recorders matched to the exact cameras their makers list, and verified Frigate configs from community reports.
