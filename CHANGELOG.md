@@ -6,6 +6,21 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 
 ---
 
+## [2.35.0] — Unreleased
+
+### Added
+- **Reolink: 20 cameras.** P320, P324, P330 and RLC-1010A PoE cameras; E320 and E321 indoor pan-tilt; TrackFlex WiFi; Argus B320-5MP and a new hardware version of the Argus 3 Ultra (3 mm lens, IP66); the B500W and B800W kit cameras; and nine Reolink Professional models (RP-PCB12M, RP-PCB8M, RP-PCB8MX, RP-PCB8MZ, RP-PCT12M, RP-PCT8M, RP-PCT16MD, RP-PCT8MD, RP-PCV8MZ).
+- **Hikvision: 17 cameras.** ColorVu 3.0 and G3 models (including DS-2CD1327G3-LIU, DS-2CD1043G3-LIU/SX, DS-2CD2047G3-LIY, DS-2CD20126G3-IUY, DS-2CD23166G3-IS2UY/SL), DeepinView and DeepinViewX bullets, the DS-2DF8C435MHS-DEL, DS-2DF8C842IXG2/LM-ELY and DS-2DY5432IXG-M PTZs, and stainless-steel explosion-proof and anti-corrosion models.
+- **HiLook: 3 cameras.** IPC-D129HAA-LU, IPC-D149HAA-LU and IPC-B469HAA-LUF/SL.
+- **Axis: 6 cameras.** F2180-TE thermal sensor unit, M4348-PLR onboard fisheye, V5925 and V5938 broadcast PTZs, FA1105 and FA1125 sensor units.
+- **VIGI: 2 cameras** (C300P, C400P) and **Tapo: 4** (C425K, C550WS, C825, D315 Kit).
+- **Aliases:** 53 new Reolink series names on the cameras they rename (for example P327 for RLC-540A, W330 for RLC-810WA, B310 for Argus 3E, Duo P730 for Duo 2 PoE); Tapo TD20, TD21, TDB21, TD23, TD25L and D235L and VIGI C340HPWSM; Hikvision suffix variants; Ubiquiti UVC-AI-DSLR-LD.
+
+### Fixed
+- **Hikvision DS-2XS2T41G1-ID:** weight was the battery's 185 g; the camera weighs 1.42 kg.
+- **Hikvision DS-2XE6086G0-LIS:** the 304 stainless variant is a different camera (30 m IR, 12 VDC) and is no longer listed as its alias; it is part of the new DS-2XE6086G0-LIS(316L) record.
+- **HiLook IPC-B469HAA-LU:** the LUF/SL and LUF/SRB variants (microSD slot, speaker, strobe) moved to their own record.
+
 ## [2.34.0] — Unreleased
 
 ### Fixed
