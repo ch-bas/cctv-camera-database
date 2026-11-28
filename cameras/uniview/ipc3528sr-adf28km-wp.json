@@ -1,0 +1,122 @@
+{
+  "id": "uniview-ipc3528sr-adf28km-wp",
+  "brand": "Uniview",
+  "model": "IPC3528SR-ADF28KM-WP",
+  "type": "dome",
+  "connectivity": [
+    "ethernet"
+  ],
+  "power_source": [
+    "poe",
+    "dc"
+  ],
+  "resolution": {
+    "megapixels": 8,
+    "label": "8MP",
+    "max_width": 3840,
+    "max_height": 2160
+  },
+  "sensor": "1/1.8\" CMOS",
+  "field_of_view_deg": "111 horizontal, 63 vertical, 131 diagonal",
+  "lens": {
+    "count": 1,
+    "focal_length_mm": "2.8",
+    "aperture": "F1.0",
+    "varifocal": false
+  },
+  "night_vision": {
+    "type": "color",
+    "range_m": 30,
+    "min_lux_color": 0.0003
+  },
+  "video": {
+    "codecs": [
+      "Ultra265",
+      "H.265",
+      "H.264",
+      "MJPEG"
+    ],
+    "max_fps": 20,
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "3840x2160",
+        "fps": 20
+      },
+      {
+        "name": "sub",
+        "resolution": "1920x1080",
+        "fps": 30
+      }
+    ]
+  },
+  "power": {
+    "method": "DC 12 V±25%, PoE (IEEE 802.3af)",
+    "consumption_w": 5,
+    "voltage": "DC12V"
+  },
+  "storage": {
+    "onboard": true,
+    "max_microsd_gb": 512,
+    "nvr_compatible": true
+  },
+  "protocols": [
+    "onvif",
+    "rtsp"
+  ],
+  "ip_rating": "IP67",
+  "ik_rating": "IK10",
+  "audio": {
+    "microphone": true,
+    "speaker": false,
+    "two_way": false
+  },
+  "features": [
+    "ColorHunter 24/7 full-color (warm light 30m)",
+    "Wise-ISP",
+    "F1.0 large aperture",
+    "WDR 120 dB",
+    "smart intrusion prevention lite (cross line, intrusion; human/vehicle based)",
+    "9:16 corridor mode",
+    "built-in mic",
+    "3-axis adjustment",
+    "IK10 vandal-resistant"
+  ],
+  "operating_temp_c": "-30 to 60",
+  "dimensions_mm": "Ø128 x 100",
+  "weight_g": 610,
+  "environment": [
+    "outdoor"
+  ],
+  "network": {
+    "ethernet_speed_mbps": 100,
+    "ethernet_ports": 1
+  },
+  "sources": [
+    "https://global.uniview.com/us/Products/Network_Cameras/OwlView/Owlview/IPC3528SR-ADF28KM-WP/",
+    "https://ubox-eu.oss-eu-central-1.aliyuncs.com/datacenter/doc/9eb16a0a-9501-4673-bd2e-2d2c598727fe/78a2754a-e198-4e61-a36a-197183612819.pdf"
+  ],
+  "last_verified": "2026-11-28",
+  "configs": {
+    "frigate": {
+      "rtsp_url_template": "rtsp://{user}:{pass}@{ip}:554/unicast/c1/s0/live",
+      "best_substream": "rtsp://{user}:{pass}@{ip}:554/unicast/c1/s1/live",
+      "onvif_port": 80,
+      "verified": false,
+      "notes": "Main stream: /unicast/c1/s0/live, sub stream: /unicast/c1/s1/live. ONVIF on port 80."
+    },
+    "home_assistant": {
+      "integration": "onvif",
+      "notes": "Use the ONVIF integration with default ONVIF port 80. RTSP: rtsp://{user}:{pass}@{ip}:554/unicast/c1/s0/live"
+    },
+    "blue_iris": {
+      "profile": "Generic/ONVIF",
+      "notes": "Use Generic/ONVIF profile. RTSP paths: /unicast/c1/s0/live (main), /unicast/c1/s1/live (sub)."
+    }
+  },
+  "ndaa_compliant": true,
+  "cloud_dependency": "local",
+  "markets": [
+    "global"
+  ]
+}

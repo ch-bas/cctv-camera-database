@@ -1,0 +1,131 @@
+{
+  "id": "uniview-ipc6858er-x40-vf",
+  "brand": "Uniview",
+  "model": "IPC6858ER-X40-VF",
+  "type": "ptz",
+  "connectivity": [
+    "ethernet"
+  ],
+  "power_source": [
+    "dc",
+    "poe"
+  ],
+  "resolution": {
+    "megapixels": 8,
+    "label": "8MP",
+    "max_width": 3840,
+    "max_height": 2160
+  },
+  "sensor": "1/1.8\" CMOS",
+  "field_of_view_deg": "57.95 to 2.14 horizontal, 34.61 to 1.21 vertical, 71.28 to 2.5 diagonal",
+  "lens": {
+    "count": 1,
+    "focal_length_mm": "5.7 to 228",
+    "aperture": "F1.2 to F4.6",
+    "varifocal": true
+  },
+  "night_vision": {
+    "type": "ir",
+    "range_m": 250,
+    "min_lux_color": 0.003
+  },
+  "video": {
+    "codecs": [
+      "Ultra265",
+      "H.265",
+      "H.264",
+      "MJPEG"
+    ],
+    "max_fps": 30,
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "3840x2160",
+        "fps": 30
+      },
+      {
+        "name": "sub",
+        "resolution": "1280x720",
+        "fps": 30
+      },
+      {
+        "name": "third",
+        "resolution": "720x576",
+        "fps": 30
+      }
+    ]
+  },
+  "power": {
+    "method": "AC 24 V±25%, DC 24 V±25%, PoE++ (IEEE 802.3bt)",
+    "consumption_w": 61,
+    "voltage": "24 VAC/VDC"
+  },
+  "storage": {
+    "onboard": true,
+    "max_microsd_gb": 512,
+    "nvr_compatible": true
+  },
+  "protocols": [
+    "onvif",
+    "rtsp"
+  ],
+  "ip_rating": "IP66",
+  "audio": {
+    "microphone": false,
+    "speaker": false,
+    "two_way": true
+  },
+  "features": [
+    "40X optical zoom, 16X digital zoom",
+    "LightHunter low-light",
+    "smart IR, 850nm, 250m",
+    "EIS (gyroscope) image stabilization",
+    "optical defog",
+    "heatwave reduction",
+    "smart intrusion prevention (cross line, intrusion, enter/leave area) with human/vehicle classification",
+    "people counting and crowd density detection",
+    "best-snapshot face capture",
+    "1024 presets",
+    "alarm I/O 7/2, audio I/O 1/1, RS485",
+    "heater",
+    "ONVIF Profile M"
+  ],
+  "operating_temp_c": "-40 to 70",
+  "dimensions_mm": "Ø270 x 497",
+  "weight_g": 9690,
+  "environment": [
+    "outdoor"
+  ],
+  "network": {
+    "ethernet_speed_mbps": 100,
+    "ethernet_ports": 1
+  },
+  "sources": [
+    "https://global.uniview.com/us/Products/PTZ_Cameras/Pro_Series/Pro_Series/IPC6858ER-X40-VF/",
+    "https://ubox-eu.oss-eu-central-1.aliyuncs.com/datacenter/doc/c328a790-9e69-419d-bcff-dbb925423081/2be59660-d62b-464b-bc1b-f7104470733f.pdf"
+  ],
+  "last_verified": "2026-11-28",
+  "configs": {
+    "frigate": {
+      "rtsp_url_template": "rtsp://{user}:{pass}@{ip}:554/unicast/c1/s0/live",
+      "best_substream": "rtsp://{user}:{pass}@{ip}:554/unicast/c1/s1/live",
+      "onvif_port": 80,
+      "verified": false,
+      "notes": "Main stream: /unicast/c1/s0/live, sub stream: /unicast/c1/s1/live. ONVIF on port 80.",
+      "two_way_audio": true
+    },
+    "home_assistant": {
+      "integration": "onvif",
+      "notes": "Use the ONVIF integration with default ONVIF port 80. RTSP: rtsp://{user}:{pass}@{ip}:554/unicast/c1/s0/live"
+    },
+    "blue_iris": {
+      "profile": "Generic/ONVIF",
+      "notes": "Use Generic/ONVIF profile. RTSP paths: /unicast/c1/s0/live (main), /unicast/c1/s1/live (sub)."
+    }
+  },
+  "ndaa_compliant": true,
+  "cloud_dependency": "local",
+  "markets": [
+    "global"
+  ]
+}
