@@ -1,0 +1,120 @@
+{
+  "id": "imou-pu70l-12mp",
+  "brand": "IMOU",
+  "model": "PU70L 12MP",
+  "aliases": [
+    "IPC-PU70LN-12T0",
+    "IPC-PU70LP-12T0"
+  ],
+  "type": "dual-lens",
+  "connectivity": [
+    "ethernet"
+  ],
+  "power_source": [
+    "poe",
+    "dc"
+  ],
+  "resolution": {
+    "megapixels": 12,
+    "max_width": 3200,
+    "max_height": 1800,
+    "label": "12MP (6MP+6MP)"
+  },
+  "video": {
+    "codecs": [
+      "H.265",
+      "H.264"
+    ],
+    "max_fps": 15,
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "3200x1800",
+        "fps": 15,
+        "codec": "H.265"
+      }
+    ]
+  },
+  "sensor": "1/1.8\" Progressive CMOS (per lens)",
+  "lens": {
+    "count": 2,
+    "focal_length_mm": "3.6",
+    "aperture": "F1.0",
+    "varifocal": false
+  },
+  "field_of_view_deg": "89 H / 47 V / 107 D (per lens); fixed lens manual pan 0-180 / tilt 0-25; PT lens pan 0-340 / tilt 0-90",
+  "night_vision": {
+    "type": "color",
+    "range_m": 30
+  },
+  "ptz": {
+    "autotracking": true
+  },
+  "power": {
+    "method": "PoE (IEEE 802.3af) or DC 12V/1A; basic 2.8 W, max 12 W",
+    "consumption_w": 12
+  },
+  "operating_temp_c": "-30 to 60",
+  "dimensions_mm": "146.2 x 181.9 x 250",
+  "weight_g": 918,
+  "storage": {
+    "onboard": true,
+    "nvr_compatible": true,
+    "cloud": true,
+    "max_microsd_gb": 512
+  },
+  "protocols": [
+    "onvif",
+    "rtsp"
+  ],
+  "audio": {
+    "microphone": true,
+    "speaker": true,
+    "two_way": true
+  },
+  "features": [
+    "dual lens (fixed + motorized pan/tilt)",
+    "Aurora full-color night vision (warm light, 30 m)",
+    "auto cruise + smart tracking",
+    "red-blue warning lights + spotlight",
+    "IMOU SENSE human/vehicle detection",
+    "cross-line detection",
+    "AOR mode",
+    "8x digital zoom",
+    "two-way talk"
+  ],
+  "release_notes": "PU70L 12MP: dual-lens PoE camera (6MP fixed lens + 6MP PT lens); Ethernet only, no Wi-Fi in the spec. IP rating not stated (datasheet says weatherproof only). Listed on imou.com in 2026 (product page created 2026-09); specs from the official spec page and the per-variant datasheet.",
+  "sources": [
+    "https://www.imou.com/en/product/detail/pu70l-8mp-12mp",
+    "https://www.imou.com/en/product/specs/pu70l-8mp-12mp",
+    "https://static-website.imou.com/8afd93b6-c3cd-48e3-99c2-7edff89603e8.pdf"
+  ],
+  "last_verified": "2026-11-26",
+  "status": "available",
+  "configs": {
+    "frigate": {
+      "rtsp_url_template": "rtsp://{user}:{pass}@{ip}:554/cam/realmonitor?channel=1&subtype=0",
+      "best_substream": "rtsp://{user}:{pass}@{ip}:554/cam/realmonitor?channel=2&subtype=0",
+      "verified": false,
+      "notes": "IMOU uses the Dahua protocol; channel 1 = fixed lens, channel 2 = P&T lens (Dahua realmonitor convention, as on the Cruiser Dual line). ONVIF is listed for this model but the RTSP path is not independently verified on this SKU.",
+      "onvif_port": 80,
+      "two_way_audio": true
+    },
+    "home_assistant": {
+      "integration": "onvif",
+      "notes": "IMOU uses the Dahua protocol; the ONVIF integration works."
+    },
+    "blue_iris": {
+      "profile": "Dahua",
+      "notes": "Select the 'Dahua' profile — IMOU uses the Dahua protocol."
+    }
+  },
+  "environment": [
+    "outdoor"
+  ],
+  "markets": [
+    "global"
+  ],
+  "ndaa_compliant": false,
+  "cloud_dependency": "cloud-optional"
+}

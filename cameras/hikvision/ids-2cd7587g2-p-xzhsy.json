@@ -1,0 +1,167 @@
+{
+  "id": "hikvision-ids-2cd7587g2-p-xzhsy",
+  "brand": "Hikvision",
+  "model": "iDS-2CD7587G2/P-XZHSY",
+  "aliases": [
+    "iDS-2CD7587G2/P-XZHS",
+    "iDS-2CD7587G2/P-XZHS(Y)",
+    "8MP DarkfighterS DeepinView PTRZ ANPR Dome Camera"
+  ],
+  "generation": "DeepinView",
+  "type": "dome",
+  "power_source": [
+    "poe",
+    "dc",
+    "ac-mains"
+  ],
+  "release_year": 2026,
+  "resolution": {
+    "megapixels": 8,
+    "max_width": 3840,
+    "max_height": 2160,
+    "label": "4K UHD"
+  },
+  "video": {
+    "codecs": [
+      "H.265+",
+      "H.265",
+      "H.264+",
+      "H.264",
+      "MJPEG"
+    ],
+    "max_fps": 60,
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "3840x2160",
+        "fps": 60,
+        "codec": "H.265+"
+      },
+      {
+        "name": "sub",
+        "resolution": "1280x720",
+        "fps": 30,
+        "codec": "H.265"
+      },
+      {
+        "name": "third",
+        "resolution": "1920x1080",
+        "fps": 30,
+        "codec": "H.265"
+      },
+      {
+        "name": "fourth",
+        "resolution": "1280x720",
+        "fps": 30,
+        "codec": "H.265"
+      },
+      {
+        "name": "fifth",
+        "resolution": "1280x720",
+        "fps": 30,
+        "codec": "H.265"
+      }
+    ]
+  },
+  "sensor": "1/1.8\" Progressive Scan CMOS",
+  "lens": {
+    "count": 1,
+    "focal_length_mm": "2.8-12 (motorized)",
+    "aperture": "F1.0-F1.2",
+    "varifocal": true
+  },
+  "field_of_view_deg": "102.3-43.5 horizontal",
+  "night_vision": {
+    "type": "hybrid",
+    "range_m": 40,
+    "min_lux_color": 0.0005,
+    "min_lux": 0.0001
+  },
+  "power": {
+    "method": "PoE (IEEE 802.3at, Type 2, Class 4, max. 21.1 W) / 12 VDC (max. 20.8 W) / 24 VAC (max. 19.9 W)",
+    "consumption_w": 21.1,
+    "voltage": "12 VDC ± 20% / 24 VAC ± 20%",
+    "poe_class": 4
+  },
+  "storage": {
+    "onboard": true,
+    "max_microsd_gb": 1024,
+    "nvr_compatible": true,
+    "cloud": true
+  },
+  "protocols": [
+    "onvif",
+    "rtsp",
+    "http",
+    "rtmp"
+  ],
+  "ip_rating": "IP67",
+  "ik_rating": "IK10",
+  "audio": {
+    "microphone": true,
+    "speaker": true,
+    "two_way": true
+  },
+  "features": [
+    "license plate recognition (vehicles and motorcycles, checkpoint scenario) and vehicle attribute detection; blocklist/allowlist up to 50,000 records",
+    "parking management (distant view up to 40 spaces, close view up to 4 spaces)",
+    "line crossing, intrusion, region entrance/exiting with human/vehicle filtering",
+    "AcuSeek search (with AcuSeek NVR/servers)",
+    "PTRZ: pan 0-355, tilt 0-85, rotate 0-355 (installation adjustment)",
+    "motorized 2.8-12 mm lens with P-iris",
+    "IR + white supplement light up to 40 m",
+    "DarkFighter 2.0 low light, 140 dB true WDR, EIS",
+    "high frame rate in monitoring mode: up to 60 fps at 4K, 120 fps at 1080p",
+    "5 streams; Wiegand output",
+    "5 TOPS HEOP 2.0 open platform",
+    "built-in G-sensor (vibration detection) and power meter",
+    "2 built-in microphones and 1 built-in speaker",
+    "built-in heater; NEMA 4X anti-corrosion (-Y)",
+    "ONVIF Profile S/G/T/M"
+  ],
+  "operating_temp_c": "-40 to 60",
+  "dimensions_mm": "Ø182.7 x 150",
+  "weight_g": 1900,
+  "network": {
+    "ethernet_speed_mbps": 1000,
+    "ethernet_ports": 1
+  },
+  "sources": [
+    "https://assets.hikvision.com/prd/normal/all/doc/m000162057/iDS-2CD7587G2_P-XZHSY_Datasheet_20260428.pdf"
+  ],
+  "release_notes": "Per the official iDS-2CD7587G2/P-XZHS(Y) datasheet (20260428). /P is the ANPR version of the iDS-2CD7587G2-XZHSY PTRZ dome (separate record). Weight approx. 1900 g with -Y, 2170 g without. The 60 fps main stream applies in monitoring mode only (25/30 fps in smart mode).",
+  "connectivity": [
+    "ethernet"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "markets": [
+    "global"
+  ],
+  "ndaa_compliant": false,
+  "cloud_dependency": "local",
+  "last_verified": "2026-11-23",
+  "configs": {
+    "frigate": {
+      "detect": {
+        "width": 1280,
+        "height": 720,
+        "fps": 5
+      },
+      "rtsp_url_template": "rtsp://{user}:{pass}@{ip}:554/Streaming/Channels/101",
+      "best_substream": "rtsp://{user}:{pass}@{ip}:554/Streaming/Channels/102",
+      "onvif_port": 80,
+      "verified": false,
+      "two_way_audio": true
+    },
+    "home_assistant": {
+      "integration": "onvif",
+      "notes": "Use ONVIF integration. Default ONVIF port 80."
+    },
+    "blue_iris": {
+      "profile": "Hikvision",
+      "notes": "Select 'Hikvision' profile; main stream for recording, sub stream for live view."
+    }
+  }
+}

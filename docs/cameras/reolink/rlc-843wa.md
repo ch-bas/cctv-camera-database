@@ -1,5 +1,7 @@
 # Reolink RLC-843WA
 
+*Also known as: W437*
+
 | Field | Spec |
 |-------|------|
 | Brand | Reolink |
@@ -38,6 +40,7 @@
 ## Sources
 
 - https://reolink.com/product/rlc-843wa/
+- https://reolink.com/product/w437/
 
 ---
 *Auto-generated from reolink-rlc-843wa.json — do not edit by hand.*

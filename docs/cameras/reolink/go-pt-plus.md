@@ -1,5 +1,7 @@
 # Reolink Go PT Plus
 
+*Also known as: G430*
+
 | Field | Spec |
 |-------|------|
 | Brand | Reolink |
@@ -40,6 +42,7 @@
 
 - https://reolink.com/product/reolink-go-pt-plus/
 - https://support.reolink.com/articles/900000617826-Which-Reolink-Products-Support-CGI-RTSP-ONVIF/
+- https://reolink.com/product/go-series-g430/
 
 ---
 *Auto-generated from reolink-go-pt-plus.json — do not edit by hand.*

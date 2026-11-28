@@ -1,6 +1,6 @@
 # Hanwha XNZ-L6320A
 
-*Also known as: Wisenet 2MP H.265 32x Zoom Block Camera*
+*Also known as: Wisenet 2MP H.265 32x Zoom Block Camera, XNZ-L6320AG*
 
 | Field | Spec |
 |-------|------|

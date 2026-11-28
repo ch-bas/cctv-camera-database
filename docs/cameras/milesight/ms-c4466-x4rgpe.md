@@ -1,5 +1,7 @@
 # Milesight MS-C4466-X4RGPE
 
+*Also known as: TS4466-X4RGPE*
+
 | Field | Spec |
 |-------|------|
 | Brand | Milesight |

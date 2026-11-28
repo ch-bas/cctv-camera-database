@@ -1,6 +1,6 @@
 # Aqara Camera Hub G5 Pro
 
-*Also known as: Aqara G5 Pro PoE / WiFi*
+*Also known as: Aqara G5 Pro PoE / WiFi, CH-C03E, CH-C03D, CH-C07E, CH-C07D*
 
 | Field | Spec |
 |-------|------|
@@ -33,6 +33,7 @@
 ## Sources
 
 - https://eu.aqara.com/en-eu/products/aqara-camera-hub-g5-pro
+- https://www.aqara.com/us/product/camera-hub-g5-pro-specs/
 
 ---
 *Auto-generated from aqara-camera-hub-g5-pro.json — do not edit by hand.*

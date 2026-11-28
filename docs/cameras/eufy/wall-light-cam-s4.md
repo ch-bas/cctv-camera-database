@@ -1,6 +1,6 @@
 # Eufy Wall Light Cam S4
 
-*Also known as: T86C1121, T86C1*
+*Also known as: T86C1121, T86C1, T86C1320*
 
 | Field | Spec |
 |-------|------|
@@ -33,6 +33,7 @@
 
 - https://us.eufy.com/products/t86c1121
 - https://www.eufy.com/products/t86c1121
+- https://uk.eufy.com/products/t86c1320
 
 ---
 *Auto-generated from eufy-wall-light-cam-s4.json — do not edit by hand.*

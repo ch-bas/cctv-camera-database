@@ -1,5 +1,7 @@
 # Tiandy TC-H363U W/4G/U/SE/4mm/V4.0
 
+*Also known as: TC-H363U W/4G/U/SE/Eu/4mm/VJO*
+
 | Field | Spec |
 |-------|------|
 | Brand | Tiandy |
@@ -38,6 +40,7 @@
 
 - https://en.tiandy.com/index.php?s=/Home/Product/detail/id/1364.html
 - https://web.archive.org/web/20241110122224/https://en.tiandy.com/index.php?s=/Home/Product/detail/id/1364.html
+- https://en.tiandy.com/jordan-project/68342041.html
 
 ---
 *Auto-generated from tiandy-tc-h363u-w-4g-u-se-4mm-v4-0.json — do not edit by hand.*

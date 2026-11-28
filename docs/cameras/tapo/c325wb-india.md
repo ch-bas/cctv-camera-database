@@ -14,7 +14,7 @@
 | Field of view | 131 (Diagonal), 106 (Horizontal), 56 (Vertical)° |
 | Night vision | hybrid |
 | Power | 9V DC Power Adapter (100-240V 50/60Hz input, 9V 0.6A output) |
-| Storage | microSD ≤ 512GB |
+| Storage | microSD ≤ 512GB, NVR |
 | Protocols | rtsp, onvif |
 | IP rating | IP66 |
 | Two-way audio | Yes |
@@ -45,6 +45,8 @@
 - https://www.tapo.com/in/product/smart-camera/tapo-c325wb/
 - https://www.tp-link.com/us/home-networking/cloud-camera/tapo-c325wb/
 - https://static.tp-link.com/upload/product-overview/2025/202502/20250207/Tapo%20C325WB%202.0&2.6&2.8_Datasheet.pdf
+- https://www.tp-link.com/us/support/faq/4191/
+- https://www.tp-link.com/us/tapo-h500/product-list/
 
 ---
 *Auto-generated from tapo-c325wb-india.json — do not edit by hand.*

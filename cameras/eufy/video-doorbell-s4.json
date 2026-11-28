@@ -1,0 +1,104 @@
+{
+  "id": "eufy-video-doorbell-s4",
+  "brand": "Eufy",
+  "model": "Video Doorbell S4",
+  "aliases": [
+    "E82151F2",
+    "eufy Video Doorbell S4 (Wired) with Chime 2",
+    "eufy Video Doorbell S4 2-Pack with 2x Chime 2"
+  ],
+  "type": "doorbell",
+  "connectivity": [
+    "wifi"
+  ],
+  "resolution": {
+    "megapixels": 9,
+    "max_width": 3072,
+    "max_height": 3072,
+    "label": "3K (3072x3072) 180x180 panoramic"
+  },
+  "video": {
+    "max_fps": 15
+  },
+  "lens": {
+    "count": 1,
+    "varifocal": false
+  },
+  "field_of_view_deg": "180 horizontal x 180 vertical",
+  "night_vision": {
+    "type": "color"
+  },
+  "power": {
+    "method": "Hardwired only: AC 16-24V (10-40 VA) or DC 16-35V (12-40 W) via existing doorbell wiring or adapter"
+  },
+  "storage": {
+    "onboard": true,
+    "nvr_compatible": true,
+    "compatible_recorders": [
+      "eufy-homebase-s380",
+      "eufy-homebase-mini",
+      "eufy-homebase-professional-s1"
+    ],
+    "cloud": false,
+    "notes": "4 GB built-in eMMC, expandable up to 1 TB via SD card (not included). Maker lists HomeBase 3, Mini, Pro, NVR and Smart Display E10 (2K output only)."
+  },
+  "protocols": [
+    "rtsp"
+  ],
+  "audio": {
+    "microphone": true,
+    "speaker": true,
+    "two_way": true
+  },
+  "features": [
+    "180 x 180 panoramic view with VR Mode",
+    "OmniTrack AI tracking and auto-framing (digital)",
+    "9 MP sensor, 3072x3072 output, 15 fps (24 fps promised by firmware)",
+    "color night vision",
+    "human, motion, package and face detection",
+    "24/7 recording (wired)",
+    "includes eufy Chime 2 (80 dB, 10 tones)",
+    "dual-band Wi-Fi 2.4/5 GHz (802.11 b/g/n/ac/ax), WPA3",
+    "Alexa, Google Assistant; Apple HomeKit via HomeBase 3 only (1536p, no VR Mode/OmniTrack)",
+    "no monthly fees, local storage"
+  ],
+  "dimensions_mm": "50.8 x 167 x 38.6",
+  "weight_g": 287.2,
+  "sources": [
+    "https://us.eufy.com/products/e82151f2"
+  ],
+  "power_source": [
+    "ac-mains",
+    "dc"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "markets": [
+    "global"
+  ],
+  "last_verified": "2026-11-26",
+  "status": "available",
+  "configs": {
+    "frigate": {
+      "detect": {
+        "width": 960,
+        "height": 960,
+        "fps": 5
+      },
+      "rtsp_url_template": "rtsp://{ip}:8554/live0",
+      "notes": "RTSP is served via the HomeBase (Camera Settings > General > Storage > RTSP/NAS), not the doorbell directly. Square 1:1 aspect. No ONVIF. Hardwired doorbell.",
+      "verified": false,
+      "two_way_audio": true
+    },
+    "home_assistant": {
+      "integration": "eufy_security",
+      "notes": "Use eufy_security HACS integration. RTSP available via HomeBase when enabled. Doorbell press exposed as event."
+    },
+    "blue_iris": {
+      "profile": "Generic/ONVIF",
+      "notes": "Use the HomeBase RTSP URL as a Generic/RTSP source (no ONVIF). Square aspect ratio."
+    }
+  },
+  "cloud_dependency": "cloud-optional"
+}

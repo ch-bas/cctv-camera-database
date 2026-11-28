@@ -1,0 +1,119 @@
+{
+  "id": "imou-pu3e-6mp",
+  "brand": "IMOU",
+  "model": "PU3E 6MP",
+  "aliases": [
+    "IPC-PU3EN-6T0",
+    "IPC-PU3EP-6T0"
+  ],
+  "type": "bullet",
+  "connectivity": [
+    "ethernet"
+  ],
+  "power_source": [
+    "poe",
+    "dc"
+  ],
+  "resolution": {
+    "megapixels": 6,
+    "max_width": 3200,
+    "max_height": 1800,
+    "label": "6MP/3K"
+  },
+  "video": {
+    "codecs": [
+      "H.265",
+      "H.264"
+    ],
+    "max_fps": 25,
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "3200x1800",
+        "fps": 25,
+        "codec": "H.265"
+      }
+    ]
+  },
+  "sensor": "1/1.8\" Progressive CMOS",
+  "lens": {
+    "count": 1,
+    "focal_length_mm": "2.8 or 3.6 (fixed, buyer's choice)",
+    "aperture": "F1.0",
+    "varifocal": false
+  },
+  "field_of_view_deg": "2.8mm: 104 H / 56 V / 125 D; 3.6mm: 89 H / 47 V / 107 D",
+  "night_vision": {
+    "type": "color",
+    "range_m": 30,
+    "min_lux_color": 0.0005
+  },
+  "power": {
+    "method": "PoE or DC 12V/1A",
+    "consumption_w": 4.56
+  },
+  "operating_temp_c": "-30 to 60",
+  "dimensions_mm": "74.6 x 74.6 x 149.17",
+  "weight_g": 278,
+  "storage": {
+    "onboard": true,
+    "nvr_compatible": true,
+    "cloud": true,
+    "max_microsd_gb": 512
+  },
+  "protocols": [
+    "onvif",
+    "rtsp"
+  ],
+  "ip_rating": "IP67",
+  "audio": {
+    "microphone": true,
+    "speaker": true,
+    "two_way": true
+  },
+  "features": [
+    "Aurora full-color night vision (built-in spotlights)",
+    "red-blue warning lights",
+    "IMOU SENSE human/vehicle detection",
+    "cross-line detection",
+    "AOR (always-on-record) mode",
+    "privacy mask",
+    "8x digital zoom",
+    "two-way talk",
+    "PoE or 12V DC"
+  ],
+  "release_notes": "PU3E 6MP PoE bullet (IPC-PU3EN-6T0/IPC-PU3EP-6T0). Frame rate is quoted as 'up to 25/24fps' (PAL/NTSC); 1x 100 Mbps Ethernet, no Wi-Fi. Listed on imou.com in 2026 (product page created 2026-09); specs from the official spec page and the per-variant datasheet. IP67 from the datasheet.",
+  "sources": [
+    "https://www.imou.com/en/product/detail/pu3e-4mp-6mp",
+    "https://www.imou.com/en/product/specs/pu3e-4mp-6mp",
+    "https://static-website.imou.com/5d15afc0-c209-489f-bee9-3779be0c0a5a.pdf"
+  ],
+  "last_verified": "2026-11-26",
+  "status": "available",
+  "configs": {
+    "frigate": {
+      "rtsp_url_template": "rtsp://{user}:{pass}@{ip}:554/cam/realmonitor?channel=1&subtype=0",
+      "best_substream": "rtsp://{user}:{pass}@{ip}:554/cam/realmonitor?channel=1&subtype=1",
+      "verified": false,
+      "notes": "IMOU uses the Dahua protocol; the RTSP path follows the Dahua realmonitor convention. ONVIF is listed for this model but the exact path is not independently verified on this SKU.",
+      "onvif_port": 80,
+      "two_way_audio": true
+    },
+    "home_assistant": {
+      "integration": "onvif",
+      "notes": "IMOU uses the Dahua protocol; the ONVIF integration works."
+    },
+    "blue_iris": {
+      "profile": "Dahua",
+      "notes": "Select the 'Dahua' profile — IMOU uses the Dahua protocol."
+    }
+  },
+  "environment": [
+    "outdoor"
+  ],
+  "markets": [
+    "global"
+  ],
+  "ndaa_compliant": false,
+  "cloud_dependency": "cloud-optional"
+}

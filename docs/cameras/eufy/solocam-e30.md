@@ -1,6 +1,6 @@
 # Eufy SoloCam E30
 
-*Also known as: T8171121*
+*Also known as: T8171121, T8171321, T8171C22*
 
 | Field | Spec |
 |-------|------|
@@ -28,6 +28,8 @@
 ## Sources
 
 - https://www.eufy.com/products/t8171121
+- https://uk.eufy.com/products/t8171321
+- https://au.eufy.com/products/eufy-e30-solocam-v2
 
 ---
 *Auto-generated from eufy-solocam-e30.json — do not edit by hand.*

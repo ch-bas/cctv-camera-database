@@ -1,0 +1,133 @@
+{
+  "id": "milesight-ms-c2967-x25rpg1",
+  "brand": "Milesight",
+  "model": "MS-C2967-X25RPG1",
+  "aliases": [],
+  "ndaa_compliant": true,
+  "type": "ptz",
+  "connectivity": [
+    "ethernet"
+  ],
+  "resolution": {
+    "megapixels": 2,
+    "max_width": 1920,
+    "max_height": 1080,
+    "label": "2MP"
+  },
+  "sensor": "1/2.8\" Progressive Scan CMOS",
+  "video": {
+    "codecs": [
+      "H.264",
+      "H.264+",
+      "H.265",
+      "H.265+",
+      "MJPEG"
+    ],
+    "max_fps": 60,
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "1920x1080",
+        "fps": 60,
+        "codec": "H.265"
+      },
+      {
+        "name": "sub",
+        "resolution": "704x576",
+        "fps": 60,
+        "codec": "H.265"
+      },
+      {
+        "name": "third",
+        "resolution": "1920x1080",
+        "fps": 30,
+        "codec": "H.265"
+      },
+      {
+        "name": "fourth",
+        "resolution": "1920x1080",
+        "fps": 30,
+        "codec": "H.265"
+      }
+    ]
+  },
+  "lens": {
+    "count": 1,
+    "focal_length_mm": "4.8-120",
+    "aperture": "F1.5-F3.5",
+    "varifocal": true
+  },
+  "ptz": {
+    "autotracking": true,
+    "onvif_ptz": "continuous"
+  },
+  "field_of_view_deg": "H59.5-H3.8 / D65.8-D4.3 / V33.8-V1.6",
+  "night_vision": {
+    "type": "ir",
+    "range_m": 180,
+    "min_lux_color": 0.007
+  },
+  "ip_rating": "IP66",
+  "environment": [
+    "outdoor"
+  ],
+  "power": {
+    "method": "PoE (802.3at) Class4 / DC 12V",
+    "voltage": "DC 12V",
+    "consumption_w": 21,
+    "poe_class": 4
+  },
+  "power_source": [
+    "poe",
+    "dc"
+  ],
+  "storage": {
+    "onboard": true,
+    "max_microsd_gb": 1024
+  },
+  "audio": {
+    "two_way": true
+  },
+  "features": [
+    "25x optical zoom",
+    "360° endless pan (preset speed 50°/s)",
+    "tilt -45° to 30° (preset speed 30°/s)",
+    "300 preset positions",
+    "AI auto-tracking",
+    "3D positioning",
+    "4 video streams",
+    "PPE, fall and violence detection; face detection and attributes",
+    "Automatic face/body privacy mosaic"
+  ],
+  "protocols": [
+    "onvif",
+    "rtsp"
+  ],
+  "operating_temp_c": "-30 to 70",
+  "dimensions_mm": "110 x 337 x 220",
+  "weight_g": 2900,
+  "sources": [
+    "https://www.milesight.com/security/product/ai-mini-ptz-bullet-plus-camera",
+    "https://resource.milesight.com/milesight/security/document/datasheet/ipc/series-g1/ptz/milesight-ai-ptz-bullet-plus-network-camera-ndaa-ms-c2967-x25rpg1-datasheet-en.pdf"
+  ],
+  "last_verified": "2026-11-26",
+  "configs": {
+    "frigate": {
+      "rtsp_url_template": "rtsp://{user}:{pass}@{ip}:554/main",
+      "best_substream": "rtsp://{user}:{pass}@{ip}:554/sub",
+      "onvif_port": 80,
+      "verified": false,
+      "notes": "Milesight /main + /sub RTSP; ONVIF port 80; PTZ via ONVIF."
+    },
+    "home_assistant": {
+      "integration": "onvif"
+    },
+    "blue_iris": {
+      "profile": "Generic/ONVIF"
+    }
+  },
+  "cloud_dependency": "local",
+  "network": {
+    "ethernet_speed_mbps": 100
+  }
+}

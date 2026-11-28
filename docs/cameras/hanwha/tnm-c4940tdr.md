@@ -1,6 +1,6 @@
 # Hanwha TNM-C4940TDR
 
-*Also known as: Wisenet Bi-spectrum AI IR Thermal Camera*
+*Also known as: Wisenet Bi-spectrum AI IR Thermal Camera, TNM-C4940TDRG*
 
 | Field | Spec |
 |-------|------|

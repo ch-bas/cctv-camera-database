@@ -1,5 +1,7 @@
 # Reolink TrackMix WiFi
 
+*Also known as: W760*
+
 | Field | Spec |
 |-------|------|
 | Brand | Reolink |
@@ -40,6 +42,7 @@
 ## Sources
 
 - https://reolink.com/product/reolink-trackmix-wifi/
+- https://reolink.com/product/trackmix-series-w760/
 
 ---
 *Auto-generated from reolink-trackmix-wifi.json — do not edit by hand.*

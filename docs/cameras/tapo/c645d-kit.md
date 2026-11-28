@@ -1,6 +1,6 @@
 # Tapo C645D Kit
 
-*Also known as: Tapo C645D*
+*Also known as: Tapo C645D, Tapo HB410*
 
 | Field | Spec |
 |-------|------|
@@ -14,7 +14,7 @@
 | Field of view | Wide-angle lens: 165.1 diagonal / 137.6 horizontal / 73 vertical; Telephoto lens: 65.5 diagonal / 56.5 horizontal / 30.6 vertical° |
 | Night vision | hybrid (10m) |
 | Power | Built-in rechargeable lithium-ion battery; Tapo A201 solar panel (included, up to 2.5W output) |
-| Storage | microSD ≤ 512GB |
+| Storage | microSD ≤ 512GB, NVR |
 | IP rating | IP65 |
 | Two-way audio | Yes |
 | Operating temp | -20 to 45°C |
@@ -39,6 +39,9 @@
 
 - https://www.tapo.com/us/product/smart-camera/tapo-c645d-kit/v1/
 - https://www.tp-link.com/us/support/faq/2680/
+- https://www.tp-link.com/us/support/faq/4191/
+- https://www.tp-link.com/us/tapo-h500/product-list/
+- https://www.tapo.com/en/product/tapo-hb410-security-camera/specs
 
 ---
 *Auto-generated from tapo-c645d-kit.json — do not edit by hand.*

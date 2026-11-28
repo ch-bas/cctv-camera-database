@@ -12,7 +12,7 @@
 | Field of view | 122 diagonal° |
 | Night vision | hybrid (10m) |
 | Power | Rechargeable battery / solar optional |
-| Storage | microSD ≤ 128GB |
+| Storage | microSD ≤ 128GB, NVR |
 | IP rating | IP65 |
 | Two-way audio | Yes |
 | Operating temp | -10 to 55°C |
@@ -37,6 +37,7 @@
 ## Sources
 
 - https://reolink.com/product/argus-3/
+- https://support.reolink.com/articles/32379509281561-Reolink-Home-Hub-Compatibility/
 
 ---
 *Auto-generated from reolink-argus-3-2k.json — do not edit by hand.*

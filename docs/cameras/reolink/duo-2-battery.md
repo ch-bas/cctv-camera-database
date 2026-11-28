@@ -1,5 +1,7 @@
 # Reolink Duo 2 Battery
 
+*Also known as: B750*
+
 | Field | Spec |
 |-------|------|
 | Brand | Reolink |
@@ -12,7 +14,7 @@
 | Field of view | 170 horizontal° |
 | Night vision | hybrid (30m) |
 | Power | Rechargeable battery 37.44Wh / solar panel |
-| Storage | microSD ≤ 128GB |
+| Storage | microSD ≤ 128GB, NVR |
 | IP rating | IP66 |
 | Two-way audio | Yes |
 | Operating temp | -10 to 55°C |
@@ -39,6 +41,8 @@
 ## Sources
 
 - https://reolink.com/product/reolink-duo/
+- https://reolink.com/product/duo-series-b750/
+- https://support.reolink.com/articles/32379509281561-Reolink-Home-Hub-Compatibility/
 
 ---
 *Auto-generated from reolink-duo-2-battery.json — do not edit by hand.*

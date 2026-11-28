@@ -1,6 +1,6 @@
 # Avigilon H6A 4MP Indoor Dome Tele IR (4.0C-H6A-D2-IR)
 
-*Also known as: 4.0C-H6A-D2-IR*
+*Also known as: 4.0C-H6A-D2-IR, 4.0C-H6A-D2-IR-B*
 
 | Field | Spec |
 |-------|------|

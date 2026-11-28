@@ -1,0 +1,122 @@
+{
+  "id": "empiretech-ipc-t28ir-as-s4",
+  "brand": "EmpireTech",
+  "model": "IPC-T28IR-AS-S4",
+  "type": "turret",
+  "connectivity": [
+    "ethernet"
+  ],
+  "resolution": {
+    "megapixels": 8,
+    "max_width": 3840,
+    "max_height": 2160,
+    "label": "8MP"
+  },
+  "sensor": "1/2.7\" CMOS",
+  "lens": {
+    "count": 1,
+    "focal_length_mm": "2.8",
+    "aperture": "F1.6",
+    "varifocal": false
+  },
+  "field_of_view_deg": "2.8mm: H: 108; V: 60; D: 127; 3.6mm: H: 87; V: 49; D: 100",
+  "night_vision": {
+    "type": "hybrid",
+    "range_m": 30,
+    "min_lux_color": 0.008
+  },
+  "video": {
+    "codecs": [
+      "H.265",
+      "H.264",
+      "MJPEG"
+    ],
+    "max_fps": 30,
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "3840x2160",
+        "fps": 20,
+        "codec": "H.265"
+      },
+      {
+        "name": "sub",
+        "resolution": "704x480",
+        "fps": 30,
+        "codec": "H.265"
+      },
+      {
+        "name": "third",
+        "resolution": "352x240",
+        "fps": 1,
+        "codec": "H.265"
+      }
+    ]
+  },
+  "power": {
+    "method": "12 VDC / PoE (802.3af)",
+    "consumption_w": 5.6
+  },
+  "power_source": [
+    "poe",
+    "dc"
+  ],
+  "protocols": [
+    "rtsp",
+    "onvif",
+    "rtmp",
+    "http",
+    "p2p"
+  ],
+  "storage": {
+    "onboard": true,
+    "max_microsd_gb": 512
+  },
+  "audio": {
+    "microphone": true,
+    "speaker": false
+  },
+  "ip_rating": "IP67",
+  "environment": [
+    "outdoor"
+  ],
+  "operating_temp_c": "-40 to 60",
+  "dimensions_mm": "Ø121.9 x 99.1 (dia x H)",
+  "weight_g": 480,
+  "features": [
+    "8MP 1/2.7\" Smart Dual Light turret, fixed 2.8/3.6mm F1.6",
+    "Smart Dual Light: IR + warm light, IR up to 30m (warm light 20m @2.8mm, 30m @3.6mm)",
+    "4K@20fps, 2688x1520@30fps",
+    "120 dB WDR",
+    "SMD Plus",
+    "IVS intrusion and tripwire with vehicle/human classification",
+    "Super AI Coding (H.265/H.264), Smart H.265+/H.264+",
+    "built-in mic",
+    "ONVIF Profile S/G/T",
+    "up to 512GB microSD"
+  ],
+  "sources": [
+    "https://empiretech01.com/products/empiretech-ipc-t28ir-as-s4-8mp-smart-dual-light-fixed-focal-eyeball-wizsense-network-camera"
+  ],
+  "last_verified": "2026-11-24",
+  "markets": [
+    "global"
+  ],
+  "cloud_dependency": "local",
+  "configs": {
+    "frigate": {
+      "rtsp_url_template": "rtsp://{user}:{pass}@{ip}:554/cam/realmonitor?channel=1&subtype=0",
+      "onvif_port": 80,
+      "verified": false,
+      "notes": "Dahua-OEM RTSP path; independently unverified for the EmpireTech brand."
+    },
+    "home_assistant": {
+      "integration": "onvif",
+      "notes": "Use the ONVIF integration (Profile S)."
+    },
+    "blue_iris": {
+      "profile": "Dahua",
+      "notes": "ONVIF Profile S supported."
+    }
+  }
+}

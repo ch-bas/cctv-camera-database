@@ -1,6 +1,6 @@
 # Annke cr1eq
 
-*Also known as: ACL800, 4K Smart Dual Light Fixed Mini Bullet TVI Camera*
+*Also known as: ACL800, 4K Smart Dual Light Fixed Mini Bullet TVI Camera, CS1EQ, AN-CS1EQ0102, ADL800*
 
 | Field | Spec |
 |-------|------|

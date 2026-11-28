@@ -1,6 +1,6 @@
 # Hikvision DS-2XE6146G0-IS
 
-*Also known as: DS-2XE6146G0-IS(ADC)*
+*Also known as: DS-2XE6146G0-IS(ADC), DS-2XE6146G0-ISADC*
 
 | Field | Spec |
 |-------|------|

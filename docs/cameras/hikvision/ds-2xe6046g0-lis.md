@@ -1,6 +1,6 @@
 # Hikvision DS-2XE6046G0-LIS
 
-*Also known as: DS-2XE6046G0-LIS(ADC), DS-2XE6046G0-LISADC, DS-2XE6046G0-LIS(304), Aluminum Alloy 4MP Explosion-Proof Fixed Bullet*
+*Also known as: DS-2XE6046G0-LIS(ADC), DS-2XE6046G0-LISADC, Aluminum Alloy 4MP Explosion-Proof Fixed Bullet*
 
 | Field | Spec |
 |-------|------|
@@ -44,7 +44,6 @@
 ## Sources
 
 - https://assets.hikvision.com/prd/normal/all/doc/m000150316/DS-2XE6046G0-LISADC_Datasheet_20260602.pdf
-- https://assets.hikvision.com/prd/normal/all/doc/m000194299/DS-2XE6046G0-LIS304_Datasheet_20260805.pdf
 
 ---
 *Auto-generated from hikvision-ds-2xe6046g0-lis.json — do not edit by hand.*

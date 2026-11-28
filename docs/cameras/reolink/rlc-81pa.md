@@ -1,6 +1,6 @@
 # Reolink RLC-81PA
 
-*Also known as: 4K 180° Pan Rotation PoE*
+*Also known as: 4K 180° Pan Rotation PoE, P330P*
 
 | Field | Spec |
 |-------|------|
@@ -37,6 +37,7 @@
 ## Sources
 
 - https://reolink.com/product/rlc-81pa/
+- https://reolink.com/product/p330p/
 
 ---
 *Auto-generated from reolink-rlc-81pa.json — do not edit by hand.*

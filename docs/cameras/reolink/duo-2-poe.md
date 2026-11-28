@@ -1,6 +1,6 @@
 # Reolink Duo 2 PoE
 
-*Also known as: DLP4K, Duo 2 PoE 4K*
+*Also known as: DLP4K, Duo 2 PoE 4K, P730*
 
 | Field | Spec |
 |-------|------|
@@ -26,7 +26,7 @@
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
 | main | 4608x1728 | 20 | H.265 |
-| sub | 1536x576 | 10 | H.265 |
+| sub | 1536x576 | 10 | H.264 |
 
 ## Features
 
@@ -41,6 +41,7 @@
 
 - https://reolink.com/product/reolink-duo-poe/
 - https://support.reolink.com/articles/900000617826-Which-Reolink-Products-Support-CGI-RTSP-ONVIF/
+- https://reolink.com/product/duo-series-p730/
 
 ---
 *Auto-generated from reolink-duo-2-poe.json — do not edit by hand.*

@@ -1,6 +1,6 @@
 # Eufy Window Camera E10
 
-*Also known as: T8404121*
+*Also known as: T8404121, T8404221, T8404T21, E8404121*
 
 | Field | Spec |
 |-------|------|
@@ -34,6 +34,9 @@
 ## Sources
 
 - https://us.eufy.com/products/t8404121
+- https://uk.eufy.com/products/t8404221
+- https://au.eufy.com/products/t8404121
+- https://us.eufy.com/products/e8404121
 
 ---
 *Auto-generated from eufy-window-camera-e10.json — do not edit by hand.*

@@ -1,6 +1,6 @@
 # Avigilon H6X 4MP Short Bullet (4.0C-H6X-BO1-IR)
 
-*Also known as: 4.0C-H6X-BO1-IR*
+*Also known as: 4.0C-H6X-BO1-IR, 4.0C-H6X-BO1-IR-B*
 
 | Field | Spec |
 |-------|------|

@@ -1,5 +1,7 @@
 # Reolink Altas
 
+*Also known as: Altas Series B630*
+
 | Field | Spec |
 |-------|------|
 | Brand | Reolink |
@@ -12,7 +14,7 @@
 | Field of view | 90 horizontal/50 vertical° |
 | Night vision | color |
 | Power | Rechargeable battery (20000mAh) / solar panel |
-| Storage | microSD ≤ 512GB |
+| Storage | microSD ≤ 512GB, NVR |
 | IP rating | IP66 |
 | Two-way audio | Yes |
 | Released | 2024 |
@@ -37,6 +39,8 @@
 ## Sources
 
 - https://reolink.com/product/reolink-altas/
+- https://support.reolink.com/articles/32379509281561-Reolink-Home-Hub-Compatibility/
+- https://reolink.com/us/product/altas-series-b630/
 
 ---
 *Auto-generated from reolink-altas.json — do not edit by hand.*

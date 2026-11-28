@@ -1,6 +1,6 @@
 # Eufy SoloCam E50
 
-*Also known as: T8180, T81801*
+*Also known as: T8180, T81801, T81801W0, T81802W0, E81801W2, E81801W4, E81801W6*
 
 | Field | Spec |
 |-------|------|
@@ -33,6 +33,10 @@
 ## Sources
 
 - https://us.eufy.com/products/t81801w0
+- https://uk.eufy.com/products/t81802w0
+- https://us.eufy.com/products/e81801w2
+- https://us.eufy.com/products/e81801w4
+- https://us.eufy.com/products/e81801w6
 
 ---
 *Auto-generated from eufy-solocam-e50.json — do not edit by hand.*

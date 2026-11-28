@@ -1,5 +1,7 @@
 # Reolink FE-W
 
+*Also known as: W520*
+
 | Field | Spec |
 |-------|------|
 | Brand | Reolink |
@@ -35,6 +37,7 @@
 ## Sources
 
 - https://reolink.com/product/fe-w/
+- https://reolink.com/product/fisheye-series-w520/
 
 ---
 *Auto-generated from reolink-fe-w.json — do not edit by hand.*

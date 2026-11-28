@@ -1,5 +1,7 @@
 # Reolink Video Doorbell WiFi
 
+*Also known as: D340W*
+
 | Field | Spec |
 |-------|------|
 | Brand | Reolink |
@@ -44,6 +46,7 @@
 - https://reolink.com/product/reolink-video-doorbell-wifi/
 - https://support.reolink.com/articles/16929500357657-Introduction-to-Reolink-Video-Doorbell-Cameras/
 - https://cdn.reolink.com/files/docs/specs/Reolink-Video-Doorbell-WiFi-Specifications.pdf
+- https://reolink.com/product/d340w/
 
 ---
 *Auto-generated from reolink-video-doorbell-wifi.json — do not edit by hand.*

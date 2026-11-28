@@ -1,6 +1,6 @@
 # Reolink RLC-81MA
 
-*Also known as: Dual-Lens 4K Fixed Bullet*
+*Also known as: Dual-Lens 4K Fixed Bullet, P330M*
 
 | Field | Spec |
 |-------|------|
@@ -39,6 +39,7 @@
 ## Sources
 
 - https://reolink.com/product/rlc-81ma/
+- https://reolink.com/product/p330m/
 
 ---
 *Auto-generated from reolink-rlc-81ma.json — do not edit by hand.*

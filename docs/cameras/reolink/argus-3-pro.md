@@ -1,5 +1,7 @@
 # Reolink Argus 3 Pro
 
+*Also known as: B330*
+
 | Field | Spec |
 |-------|------|
 | Brand | Reolink |
@@ -12,7 +14,7 @@
 | Field of view | 105 horizontal / 55 vertical° |
 | Night vision | hybrid (10m) |
 | Power | Built-in 6000 mAh rechargeable battery / USB-C / optional Reolink Solar Panel 2 (6W) |
-| Storage | microSD ≤ 512GB |
+| Storage | microSD ≤ 512GB, NVR |
 | Protocols | p2p, rtsp |
 | IP rating | IP65 |
 | Two-way audio | Yes |
@@ -45,6 +47,8 @@
 - https://reolink.com/product/argus-3-pro/
 - https://reolink.com/blog/introduce-argus-3-pro/
 - https://support.reolink.com/articles/900000617826-Which-Reolink-Products-Support-CGI-RTSP-ONVIF/
+- https://reolink.com/product/argus-series-b330/
+- https://support.reolink.com/articles/32379509281561-Reolink-Home-Hub-Compatibility/
 
 ---
 *Auto-generated from reolink-argus-3-pro.json — do not edit by hand.*

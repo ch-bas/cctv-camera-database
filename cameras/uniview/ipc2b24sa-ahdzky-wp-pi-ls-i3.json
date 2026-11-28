@@ -1,0 +1,130 @@
+{
+  "id": "uniview-ipc2b24sa-ahdzky-wp-pi-ls-i3",
+  "brand": "Uniview",
+  "model": "IPC2B24SA-AHDZKY-WP-PI-LS-I3",
+  "ndaa_compliant": true,
+  "type": "bullet",
+  "connectivity": [
+    "ethernet"
+  ],
+  "resolution": {
+    "megapixels": 4,
+    "max_width": 2688,
+    "max_height": 1520,
+    "label": "4MP"
+  },
+  "sensor": "1/1.8\" CMOS",
+  "lens": {
+    "count": 1,
+    "focal_length_mm": "2.7-13.5",
+    "aperture": "F1.2",
+    "varifocal": true
+  },
+  "field_of_view_deg": "107.4 to 49.1 horizontal, 56.4 to 27.9 vertical, 111.3 to 54.94 diagonal",
+  "night_vision": {
+    "type": "hybrid",
+    "range_m": 60,
+    "min_lux_color": 0.0005
+  },
+  "power": {
+    "method": "PoE (IEEE 802.3at) / DC 12V",
+    "consumption_w": 14,
+    "voltage": "DC 12V"
+  },
+  "power_source": [
+    "poe",
+    "dc"
+  ],
+  "storage": {
+    "onboard": true,
+    "max_microsd_gb": 512,
+    "nvr_compatible": true,
+    "cloud": false
+  },
+  "protocols": [
+    "onvif",
+    "rtsp",
+    "rtmp",
+    "http"
+  ],
+  "ip_rating": "IP67",
+  "ik_rating": "IK10",
+  "audio": {
+    "microphone": true,
+    "speaker": true
+  },
+  "video": {
+    "codecs": [
+      "Ultra265",
+      "H.265",
+      "H.264",
+      "MJPEG"
+    ],
+    "max_fps": 60,
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "2688x1520",
+        "fps": 60
+      },
+      {
+        "name": "sub",
+        "resolution": "1920x1080",
+        "fps": 60
+      }
+    ]
+  },
+  "features": [
+    "LightHunter dual-light bullet",
+    "5x motorized zoom (2.7-13.5 mm)",
+    "smart dual light: 60m IR + 30m warm light",
+    "LightHunter super-starlight dual-light (IR + warm light)",
+    "140 dB WDR, Wise-ISP",
+    "60 fps main stream, five streams",
+    "smart intrusion prevention, people counting, road-traffic plate capture",
+    "privacy protection (real-time face masking)",
+    "built-in dual mic and speaker; audio I/O 1/1, alarm I/O 3/2, RS485",
+    "built-in heater (-40 C start-up), NEMA 4X",
+    "EIS"
+  ],
+  "operating_temp_c": "-40 to 60",
+  "dimensions_mm": "265.2 x 95.2 x 85.1",
+  "weight_g": 1110,
+  "environment": [
+    "outdoor"
+  ],
+  "network": {
+    "ethernet_speed_mbps": 100,
+    "ethernet_ports": 1
+  },
+  "markets": [
+    "global"
+  ],
+  "sources": [
+    "https://global.uniview.com/Products/Network_Cameras/Owlview_Series/Owlview_Ultra/IPC2B24SA-AHDZKY-WP-PI-LS-I3/",
+    "https://ubox-eu.oss-eu-central-1.aliyuncs.com/datacenter/doc/5a634a64-1a70-4a77-867c-a92790e68f7d/482ea78c-63f3-44cd-82b2-c9346a7a6a5b.pdf"
+  ],
+  "configs": {
+    "frigate": {
+      "detect": {
+        "width": 1920,
+        "height": 1080,
+        "fps": 5
+      },
+      "rtsp_url_template": "rtsp://{user}:{pass}@{ip}:554/unicast/c1/s0/live",
+      "best_substream": "rtsp://{user}:{pass}@{ip}:554/unicast/c1/s1/live",
+      "onvif_port": 80,
+      "verified": false
+    },
+    "home_assistant": {
+      "integration": "onvif",
+      "notes": "Use ONVIF integration. Default ONVIF port 80."
+    },
+    "blue_iris": {
+      "profile": "Generic/ONVIF",
+      "notes": "Select 'Uniview' or generic ONVIF profile."
+    }
+  },
+  "last_verified": "2026-11-26",
+  "cloud_dependency": "local"
+}

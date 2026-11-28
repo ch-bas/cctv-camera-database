@@ -1,5 +1,7 @@
 # Reolink TrackMix LTE
 
+*Also known as: G770*
+
 | Field | Spec |
 |-------|------|
 | Brand | Reolink |
@@ -39,6 +41,7 @@
 
 - https://reolink.com/product/reolink-trackmix-lte/
 - https://m.reolink.com/files/docs/specs/QSG/reolink-trackmix-lte/EN-TrackMix-LTE.pdf
+- https://reolink.com/product/trackmix-series-g770/
 
 ---
 *Auto-generated from reolink-trackmix-lte.json — do not edit by hand.*

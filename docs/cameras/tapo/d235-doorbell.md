@@ -1,6 +1,6 @@
 # Tapo D235
 
-*Also known as: TP-Link Tapo D235 3K Wired Doorbell*
+*Also known as: TP-Link Tapo D235 3K Wired Doorbell, D235L, Tapo D235L, TD25L*
 
 | Field | Spec |
 |-------|------|
@@ -14,7 +14,7 @@
 | Field of view | 170.6 (horizontal) / 140.1 (vertical) / up to 180 diagonal° |
 | Night vision | hybrid (10m) |
 | Power | 10000mAh built-in rechargeable Li-ion battery (up to ~210 days typical / 365 days max use), OR hardwired to existing doorbell transformer (8-24V AC, 10-40VA) / DC adapter (9-24V DC, >=10W, 2-pin no-polarity) |
-| Storage | microSD ≤ 512GB |
+| Storage | microSD ≤ 512GB, NVR |
 | Protocols | rtsp |
 | IP rating | IP66 |
 | Two-way audio | Yes |
@@ -29,8 +29,8 @@
 
 ## Features
 
-- 3K 5MP wired doorbell
-- F1.6 large aperture
+- 2K 5MP (2560x1920) wired doorbell
+- F1.8 aperture
 - colour night vision
 - AI person/package detection
 - two-way audio
@@ -39,13 +39,18 @@
 
 ## Sources
 
-- https://www.tapo.com/en/product/smart-doorbell/tapo-d235/
+- https://www.tapo.com/en/product/tapo-d235-security-camera/v1
+- https://www.tapo.com/en/product/tapo-d235-security-camera/v2
 - https://www.tapo.com/en/product/smart-camera/tapo-d235/
 - https://static.tp-link.com/upload/product-overview/2024/202412/20241231/Tapo%20D235%201.0_Datasheet.pdf
 - https://www.tp-link.com/us/support/faq/4465/
 - https://www.tp-link.com/us/support/faq/3972/
 - https://community.tp-link.com/en/smart-home/forum/topic/712770
 - https://www.tapo.com/us/faq/724/
+- https://www.tp-link.com/en/home-networking/cloud-camera/tapo-d235l/
+- https://www.tp-link.com/en/home-networking/cloud-camera/td25l/
+- https://www.tp-link.com/en/document/137207/
+- https://www.tp-link.com/us/support/faq/4191/
 
 ---
 *Auto-generated from tapo-d235.json — do not edit by hand.*

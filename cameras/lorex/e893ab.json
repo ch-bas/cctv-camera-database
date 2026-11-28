@@ -37,7 +37,9 @@
     "cloud": false,
     "notes": "microSD slot present but documented as 'for service use only' on the official spec sheet -- no user-recordable capacity confirmed."
   },
-  "protocols": [],
+  "protocols": [
+    "rtsp"
+  ],
   "ip_rating": "IP67",
   "audio": {
     "microphone": true,
@@ -55,7 +57,7 @@
     "IP67",
     "NVR compatible",
     "no monthly fees",
-    "no officially confirmed RTSP/ONVIF -- Lorex help center makes no mention of it for this model; the community Dahua-OEM RTSP path is unofficial"
+    "RTSP not documented by Lorex for this model; a community report (GitHub #433) says it is on by default and works in Frigate"
   ],
   "sources": [
     "https://www.lorextechnology.com/downloads/ip-cameras/E893AB/E893AB_Spec_Sheet_R1.pdf",
@@ -65,12 +67,34 @@
     "poe",
     "dc"
   ],
-  "last_verified": "2026-07-06",
+  "last_verified": "2026-11-26",
   "environment": [
     "outdoor"
   ],
   "markets": [
     "us"
   ],
-  "cloud_dependency": "cloud-required"
+  "cloud_dependency": "cloud-optional",
+  "configs": {
+    "frigate": {
+      "detect": {
+        "width": 640,
+        "height": 480,
+        "fps": 5
+      },
+      "rtsp_url_template": "rtsp://{user}:{pass}@{ip}:554/cam/realmonitor?channel=1&subtype=0",
+      "best_substream": "rtsp://{user}:{pass}@{ip}:554/cam/realmonitor?channel=1&subtype=1",
+      "verified": false,
+      "notes": "Lorex PoE camera (Dahua-OEM). A community report (GitHub #433) says RTSP is enabled by default and the camera works in Frigate; the report gave no stream path or Frigate version, so this uses the Dahua /cam/realmonitor path shared by other Lorex cameras. If it fails, use ONVIF auto-discovery.",
+      "two_way_audio": true
+    },
+    "home_assistant": {
+      "integration": "onvif",
+      "notes": "ONVIF (Dahua protocol)."
+    },
+    "blue_iris": {
+      "profile": "Dahua",
+      "notes": "Select the Dahua profile."
+    }
+  }
 }

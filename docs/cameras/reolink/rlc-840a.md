@@ -1,5 +1,7 @@
 # Reolink RLC-840A
 
+*Also known as: P337*
+
 | Field | Spec |
 |-------|------|
 | Brand | Reolink |
@@ -39,6 +41,7 @@
 ## Sources
 
 - https://reolink.com/product/rlc-840a/
+- https://reolink.com/product/p337/
 
 ---
 *Auto-generated from reolink-rlc-840a.json — do not edit by hand.*

@@ -1,6 +1,6 @@
 # Eufy eufyCam S4
 
-*Also known as: T8172, T81721W1*
+*Also known as: T8172, T81721W1, T81723W1, T8172TW1*
 
 | Field | Spec |
 |-------|------|
@@ -42,6 +42,8 @@
 
 - https://www.eufy.com/eufycam-s4
 - https://www.eufy.com/products/t81721w1
+- https://uk.eufy.com/products/t81723w1
+- https://au.eufy.com/products/t81721w1
 
 ---
 *Auto-generated from eufy-eufycam-s4.json — do not edit by hand.*

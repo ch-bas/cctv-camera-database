@@ -1,5 +1,7 @@
 # Reolink TrackMix PoE
 
+*Also known as: P760*
+
 | Field | Spec |
 |-------|------|
 | Brand | Reolink |
@@ -38,6 +40,7 @@
 ## Sources
 
 - https://reolink.com/product/reolink-trackmix-poe/
+- https://reolink.com/product/trackmix-series-p760/
 
 ---
 *Auto-generated from reolink-trackmix-poe.json — do not edit by hand.*

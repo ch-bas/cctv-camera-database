@@ -1,6 +1,6 @@
 # Eufy TrackLight Cam S1
 
-*Also known as: T8L601, T8L60120, T8L60110*
+*Also known as: T8L601, T8L60120, T8L60110, T8L60220, T8L60210*
 
 | Field | Spec |
 |-------|------|
@@ -32,6 +32,8 @@
 
 - https://us.eufy.com/products/t8l60120
 - https://www.eufy.com/products/t8l60120
+- https://uk.eufy.com/products/t8l60220
+- https://uk.eufy.com/products/t8l60210
 
 ---
 *Auto-generated from eufy-tracklight-cam-s1.json — do not edit by hand.*

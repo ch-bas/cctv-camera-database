@@ -1,5 +1,7 @@
 # Hikvision DS-2XS2T41G1-ID
 
+*Also known as: DS-2XS2T41G1-ID/4G*
+
 | Field | Spec |
 |-------|------|
 | Brand | Hikvision |
@@ -34,6 +36,7 @@
 ## Sources
 
 - https://assets.hikvision.com/prd/normal/all/doc/m000060523/DS-2XS2T41G1-ID_4G_Datasheet_20250804.pdf
+- https://assets.hikvision.com/prd/normal/all/doc/m000060523/DS-2XS2T41G1-ID_4G_Datasheet_20260511.pdf
 
 ---
 *Auto-generated from hikvision-ds-2xs2t41g1-id.json — do not edit by hand.*

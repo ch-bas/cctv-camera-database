@@ -14,7 +14,7 @@
 | Field of view | Fixed lens: 169.7 diagonal / 140.8 horizontal / 74.7 vertical; Pan-tilt lens: 66.5 diagonal / 57.3 horizontal / 31.0 vertical° |
 | Night vision | hybrid (16m) |
 | Power | Built-in rechargeable lithium-ion battery; Tapo A202 solar panel (included, up to 4.5W output) |
-| Storage | microSD ≤ 512GB |
+| Storage | microSD ≤ 512GB, NVR |
 | IP rating | IP65 |
 | Two-way audio | Yes |
 | Operating temp | -20 to 45°C |
@@ -45,6 +45,7 @@
 - https://www.tp-link.com/us/home-networking/cloud-camera/tapo-c675d-kit/
 - https://www.tp-link.com/us/document/113455/
 - https://www.tapo.com/us/product/smart-camera/tapo-c675d-kit/v1/#tapo-product-overview
+- https://www.tp-link.com/us/support/faq/4191/
 
 ---
 *Auto-generated from tapo-c675d-kit.json — do not edit by hand.*

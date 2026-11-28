@@ -1,6 +1,6 @@
 # Eufy PoE Bullet-PTZ Cam E50
 
-*Also known as: T7100120, T71001*
+*Also known as: T7100120, T71001, T7100220*
 
 | Field | Spec |
 |-------|------|
@@ -31,6 +31,7 @@
 ## Sources
 
 - https://us.eufy.com/products/t7100120
+- https://uk.eufy.com/products/t7100220
 
 ---
 *Auto-generated from eufy-poe-bullet-ptz-cam-e50.json — do not edit by hand.*

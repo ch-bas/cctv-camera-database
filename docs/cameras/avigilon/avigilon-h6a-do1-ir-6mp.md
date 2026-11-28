@@ -1,6 +1,6 @@
 # Avigilon H6A 6MP Outdoor Dome Wide IR (6.0C-H6A-DO1-IR)
 
-*Also known as: 6.0C-H6A-DO1-IR*
+*Also known as: 6.0C-H6A-DO1-IR, 6.0C-H6A-DO1-IR-B*
 
 | Field | Spec |
 |-------|------|

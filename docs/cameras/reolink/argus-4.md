@@ -1,5 +1,7 @@
 # Reolink Argus 4
 
+*Also known as: B740*
+
 | Field | Spec |
 |-------|------|
 | Brand | Reolink |
@@ -12,7 +14,7 @@
 | Field of view | 180 horizontal, 50 vertical° |
 | Night vision | hybrid (30m) |
 | Power | 18Wh (5000mAh) rechargeable battery / USB-C / Reolink Solar Panel 2 (6W) |
-| Storage | microSD ≤ 512GB |
+| Storage | microSD ≤ 512GB, NVR |
 | Protocols | p2p |
 | IP rating | IP66 |
 | Two-way audio | Yes |
@@ -36,6 +38,8 @@
 ## Sources
 
 - https://reolink.com/product/argus-4/
+- https://reolink.com/product/argus-series-b740/
+- https://support.reolink.com/articles/32379509281561-Reolink-Home-Hub-Compatibility/
 
 ---
 *Auto-generated from reolink-argus-4.json — do not edit by hand.*

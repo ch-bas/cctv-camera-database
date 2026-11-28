@@ -1,0 +1,133 @@
+{
+  "id": "hanwha-tno-a45080r",
+  "brand": "Hanwha",
+  "model": "TNO-A45080R",
+  "ndaa_compliant": true,
+  "markets": [
+    "global"
+  ],
+  "aliases": [
+    "Wisenet Ultra High Resolution 45MP T AI Camera (12-51mm)"
+  ],
+  "type": "bullet",
+  "connectivity": [
+    "ethernet"
+  ],
+  "resolution": {
+    "megapixels": 45,
+    "max_width": 8192,
+    "max_height": 5552,
+    "label": "45MP"
+  },
+  "sensor": "1.4\" CMOS (23.1mm diagonal)",
+  "lens": {
+    "count": 1,
+    "focal_length_mm": "12-51 (4.2x motorized varifocal)",
+    "aperture": "F1.6-F3.8",
+    "varifocal": true
+  },
+  "field_of_view_deg": "89.6-21.1 horizontal / 61.1-14.2 vertical",
+  "power": {
+    "method": "PoE+ (IEEE 802.3at, Class 4) / PoE++ (IEEE 802.3bt Type 3, Class 6) / 12VDC",
+    "poe_class": 6,
+    "voltage": "12VDC",
+    "consumption_w": 39.4
+  },
+  "power_source": [
+    "poe",
+    "dc"
+  ],
+  "storage": {
+    "onboard": true,
+    "max_microsd_gb": 1024,
+    "nvr_compatible": true,
+    "cloud": false,
+    "notes": "2 microSD/SDHC/SDXC slots (max 1TB each, 2TB total)."
+  },
+  "protocols": [
+    "onvif",
+    "rtsp",
+    "http"
+  ],
+  "audio": {
+    "microphone": false,
+    "speaker": false,
+    "two_way": false
+  },
+  "features": [
+    "45MP ultra-high-resolution AI camera (8192x5552), 8K mode 7680x4320 @ 25fps",
+    "15fps at 45MP",
+    "multi-view: 1 original + up to 4 ROI virtual channels",
+    "IR 80m, 850nm",
+    "WiseNR II (AI), BLC, SSDR",
+    "AI object/attribute detection (person, face, vehicle, license plate)",
+    "RJ-45 1000BASE-T + SFP",
+    "audio line in/out",
+    "dual microSD (2TB total)",
+    "Day & Night (ICR)",
+    "ONVIF Profile S/G/T/M, SUNAPI",
+    "IP66/IP67, IK10, NEMA 4X",
+    "NDAA compliant"
+  ],
+  "sources": [
+    "https://www.hanwhavision.com/global/products/product-details/TNO-A45080R",
+    "https://hvsgmpprdstorage.blob.core.windows.net/pim/TNO-A45080R/DataSheet_TNO-A45080R_20261118_EN_141944.pdf"
+  ],
+  "last_verified": "2026-11-26",
+  "configs": {
+    "frigate": {
+      "detect": {
+        "width": 1280,
+        "height": 720,
+        "fps": 5
+      },
+      "rtsp_url_template": "rtsp://{user}:{pass}@{ip}:554/profile2/media.smp",
+      "best_substream": "rtsp://{user}:{pass}@{ip}:554/profile3/media.smp",
+      "onvif_port": 80,
+      "verified": false,
+      "notes": "Hanwha profiles: profile1=MJPEG, profile2=main, profile3=sub (per Hanwha support)."
+    },
+    "home_assistant": {
+      "integration": "onvif",
+      "notes": "Use ONVIF integration (Profiles S/G/T/M). Default ONVIF port 80."
+    },
+    "blue_iris": {
+      "profile": "Samsung/Hanwha",
+      "notes": "Select 'Samsung' or 'Hanwha' profile depending on Blue Iris version."
+    }
+  },
+  "video": {
+    "codecs": [
+      "H.265",
+      "H.264",
+      "MJPEG"
+    ],
+    "max_fps": 25,
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "8192x5552",
+        "fps": 15,
+        "codec": "H.265"
+      }
+    ]
+  },
+  "environment": [
+    "outdoor"
+  ],
+  "night_vision": {
+    "type": "ir",
+    "range_m": 80,
+    "min_lux_color": 0.08
+  },
+  "network": {
+    "ethernet_speed_mbps": 1000,
+    "ethernet_ports": 1
+  },
+  "ip_rating": "IP67",
+  "ik_rating": "IK10",
+  "operating_temp_c": "-40 to 55",
+  "dimensions_mm": "120 x 120 x 350",
+  "weight_g": 4050,
+  "cloud_dependency": "local"
+}

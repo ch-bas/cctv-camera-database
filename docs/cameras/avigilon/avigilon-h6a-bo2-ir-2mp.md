@@ -1,6 +1,6 @@
 # Avigilon H6A 2MP Long Bullet (2.0C-H6A-BO2-IR)
 
-*Also known as: 2.0C-H6A-BO2-IR*
+*Also known as: 2.0C-H6A-BO2-IR, 2.0C-H6A-BO2-IR-B*
 
 | Field | Spec |
 |-------|------|

@@ -1,6 +1,6 @@
 # Reolink TrackMix Wired LTE
 
-*Also known as: Reolink TrackMix Wired LTE*
+*Also known as: Reolink TrackMix Wired LTE, G765*
 
 | Field | Spec |
 |-------|------|
@@ -38,6 +38,7 @@
 ## Sources
 
 - https://reolink.com/product/reolink-trackmix-wired-lte/
+- https://reolink.com/product/trackmix-series-g765/
 
 ---
 *Auto-generated from reolink-trackmix-wired-lte.json — do not edit by hand.*

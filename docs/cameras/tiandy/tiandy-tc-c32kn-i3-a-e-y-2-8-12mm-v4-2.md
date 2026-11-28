@@ -1,5 +1,7 @@
 # Tiandy TC-C32KN I3/A/E/Y/2.8-12mm/V4.2
 
+*Also known as: TC-C32KN I3/A/E/Y/2.8-12mm/V4.2/BG*
+
 | Field | Spec |
 |-------|------|
 | Brand | Tiandy |
@@ -35,6 +37,7 @@
 
 - https://en.tiandy.com/index.php?s=/Home/Product/detail/id/849.html
 - https://web.archive.org/web/20241110125802/https://en.tiandy.com/index.php?s=/Home/Product/detail/id/849.html
+- https://en.tiandy.com/bangladesh-product/68427933.html
 
 ---
 *Auto-generated from tiandy-tc-c32kn-i3-a-e-y-2-8-12mm-v4-2.json — do not edit by hand.*

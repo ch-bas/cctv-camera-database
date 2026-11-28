@@ -1,0 +1,141 @@
+{
+  "id": "avigilon-h6a-panoptz-ir-2mp",
+  "brand": "Avigilon",
+  "model": "H6A PanoPTZ 20MP Panoramic + 2MP IR PTZ (2.0C-H6A-PANOPTZ-IR)",
+  "aliases": [
+    "2.0C-H6A-PANOPTZ-IR",
+    "2.0C-H6A-PANOPTZ-IR-DT1"
+  ],
+  "type": "ptz",
+  "connectivity": [
+    "ethernet"
+  ],
+  "resolution": {
+    "megapixels": 20,
+    "max_width": 8064,
+    "max_height": 2240,
+    "label": "20MP panoramic (8064x2240) + 2MP 1080p PTZ"
+  },
+  "sensor": "1/2.8\" progressive scan CMOS (panoramic) + 1/1.8\" progressive scan CMOS (PTZ)",
+  "lens": {
+    "count": 2,
+    "focal_length_mm": "2.53 (panoramic, fixed) + 6.5-162.5 (PTZ, 30x optical)",
+    "aperture": "F1.6 (panoramic) / F1.6-F4.8 (PTZ)",
+    "varifocal": true
+  },
+  "field_of_view_deg": "360 x 100 (panoramic); 58.1 x 34.8 (wide) to 2.3 x 1.4 (tele) (PTZ)",
+  "night_vision": {
+    "type": "ir",
+    "range_m": 250,
+    "min_lux_color": 0.1
+  },
+  "video": {
+    "codecs": [
+      "H.264",
+      "H.265",
+      "MJPEG"
+    ],
+    "max_fps": 60,
+    "streams": [
+      {
+        "name": "panoramic main",
+        "resolution": "8064x2240",
+        "fps": 20,
+        "codec": "H.265"
+      },
+      {
+        "name": "panoramic secondary",
+        "resolution": "4032x1120",
+        "codec": "H.265"
+      },
+      {
+        "name": "PTZ main",
+        "resolution": "1920x1080",
+        "fps": 60,
+        "codec": "H.265"
+      }
+    ]
+  },
+  "power": {
+    "method": "PoE (IEEE 802.3bt Type 4 Class 8) or 48 VDC ±10% aux; seamless PoE/aux failover",
+    "consumption_w": 80,
+    "voltage": "48 VDC ±10% (Aux)"
+  },
+  "power_source": [
+    "poe",
+    "dc"
+  ],
+  "protocols": [
+    "onvif",
+    "rtsp",
+    "http"
+  ],
+  "storage": {
+    "onboard": true,
+    "nvr_compatible": true,
+    "notes": "Two microSD/microSDHC/microSDXC slots (Class V30 or better recommended)"
+  },
+  "ip_rating": "IP66/IP67",
+  "ik_rating": "IK10",
+  "audio": {
+    "microphone": true,
+    "speaker": false,
+    "two_way": true
+  },
+  "environment": [
+    "outdoor"
+  ],
+  "operating_temp_c": "-40 to 60 (with IEEE 802.3bt Type 4 Class 8; -10 to 60 with Type 3 Class 6)",
+  "dimensions_mm": "370.8 x 370.8 x 380.7",
+  "network": {
+    "ethernet_speed_mbps": 1000,
+    "ethernet_ports": 1
+  },
+  "ptz": {
+    "autotracking": true
+  },
+  "features": [
+    "Combined 360 deg stitched panoramic camera (10 deg above horizon, no center hole) and IR PTZ in one housing",
+    "Factory pano-to-PTZ calibration; click-to-track and analytics-driven PTZ auto-cueing (auto-cueing via launch firmware update)",
+    "30x enhanced optical zoom, 12x digital zoom (PTZ); 8x digital zoom (panoramic)",
+    "850 nm IR illumination up to 250 m (PTZ)",
+    "Pan 360 deg continuous at 0.05-800 deg/s, tilt -90 to +20 deg at 0.05-330 deg/s, 300 presets, 100 tours",
+    "High Frame Rate mode: panoramic 20 fps (10 fps otherwise), PTZ 60 fps",
+    "Built-in microphone array for audio analytics (gunshot, scream, glass break, etc.) with physical disable switch",
+    "Full duplex line-level audio I/O; 2 alarm in, 2 alarm out",
+    "AI video analytics: object, crowd, counting, PPE detection (via firmware update)",
+    "HDSM SmartCodec, idle scene mode",
+    "Onboard FIPS 140-3 Level 3 certified TPM and Secure Boot",
+    "IP66/IP67, IK10, NEMA Type 4X, NEMA TS2",
+    "ONVIF Profile S, T, G and M compliant",
+    "USB 2.0-C port",
+    "Limited 5-Year Warranty"
+  ],
+  "ndaa_compliant": true,
+  "sources": [
+    "https://www.avigilon.com/security-cameras/h6a-panoptz",
+    "https://docs-be.avigilon.com/bundle/h6a-panoptz-camera-datasheet/raw/resource/enus/h6a-panoptz-camera-datasheet.pdf"
+  ],
+  "last_verified": "2026-11-26",
+  "markets": [
+    "global"
+  ],
+  "cloud_dependency": "local",
+  "configs": {
+    "frigate": {
+      "rtsp_url_template": "rtsp://{user}:{pass}@{ip}:554/defaultPrimary?streamType=u",
+      "onvif_port": 80,
+      "verified": false
+    },
+    "home_assistant": {
+      "integration": "onvif",
+      "notes": "Use the ONVIF integration (Profile S)."
+    },
+    "blue_iris": {
+      "profile": "Generic/ONVIF",
+      "notes": "ONVIF Profile S supported."
+    }
+  },
+  "weight_g": 13000,
+  "release_notes": "Launched Nov 2026 (datasheet 20261104-en Rev 1). 2.0C-H6A-PANOPTZ-IR is NDAA 2019 Section 889 compliant; the -DT1 variant (Section 841 compliant, available Q1 2027) is listed as an alias. PTZ min illumination 0.06 lux B/W, 0.1 lux color without IR; panoramic 0.006 lux B/W, 0.040 lux color. Max power 71.3 W PoE / 80 W aux."
+}

@@ -1,6 +1,6 @@
 # Hanwha QND-C8013R
 
-*Also known as: Wisenet Q 5MP AI IR Dome Camera*
+*Also known as: Wisenet Q 5MP AI IR Dome Camera, KND-C5013R*
 
 | Field | Spec |
 |-------|------|
@@ -41,6 +41,7 @@
 
 - https://hvsgmpprdstorage.blob.core.windows.net/pim/QND-C8013R/DataSheet_QND-C8013R_20260806_EN_180920.pdf
 - https://www.hanwhavision.com/global/products/product-details/QND-C8013R
+- https://hvsgmpprdstorage.blob.core.windows.net/pim/KND-C5013R/DataSheet_KND-C5013R_20261126_KO_162119.pdf
 
 ---
 *Auto-generated from hanwha-qnd-c8013r.json — do not edit by hand.*

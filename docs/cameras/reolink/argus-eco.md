@@ -1,5 +1,7 @@
 # Reolink Argus Eco
 
+*Also known as: B320*
+
 | Field | Spec |
 |-------|------|
 | Brand | Reolink |
@@ -12,7 +14,7 @@
 | Field of view | 100 diagonal° |
 | Night vision | ir (10m) |
 | Power | Rechargeable battery / solar optional |
-| Storage | microSD ≤ 128GB |
+| Storage | microSD ≤ 128GB, NVR |
 | IP rating | IP65 |
 | Two-way audio | Yes |
 | Operating temp | -10 to 55°C |
@@ -36,6 +38,8 @@
 ## Sources
 
 - https://reolink.com/product/argus-eco/
+- https://reolink.com/product/argus-series-b320/
+- https://support.reolink.com/articles/32379509281561-Reolink-Home-Hub-Compatibility/
 
 ---
 *Auto-generated from reolink-argus-eco.json — do not edit by hand.*

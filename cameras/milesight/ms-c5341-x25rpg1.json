@@ -1,0 +1,135 @@
+{
+  "id": "milesight-ms-c5341-x25rpg1",
+  "brand": "Milesight",
+  "model": "MS-C5341-X25RPG1",
+  "aliases": [],
+  "ndaa_compliant": true,
+  "type": "ptz",
+  "connectivity": [
+    "ethernet"
+  ],
+  "resolution": {
+    "megapixels": 5,
+    "max_width": 2592,
+    "max_height": 1944,
+    "label": "5MP"
+  },
+  "sensor": "1/2.8\" Progressive Scan CMOS",
+  "video": {
+    "codecs": [
+      "H.264",
+      "H.264+",
+      "H.265",
+      "H.265+",
+      "MJPEG"
+    ],
+    "max_fps": 60,
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "2592x1944",
+        "fps": 60,
+        "codec": "H.265"
+      },
+      {
+        "name": "sub",
+        "resolution": "704x576",
+        "fps": 60,
+        "codec": "H.265"
+      },
+      {
+        "name": "third",
+        "resolution": "2048x1536",
+        "fps": 30,
+        "codec": "H.265"
+      },
+      {
+        "name": "fourth",
+        "resolution": "1920x1080",
+        "fps": 30,
+        "codec": "H.265"
+      }
+    ]
+  },
+  "lens": {
+    "count": 1,
+    "focal_length_mm": "4.8-120",
+    "aperture": "F1.5-F3.5",
+    "varifocal": true
+  },
+  "ptz": {
+    "autotracking": true,
+    "onvif_ptz": "continuous"
+  },
+  "field_of_view_deg": "H54.2-H3.4 / D68.2-D4.2 / V41.4-V2.5",
+  "night_vision": {
+    "type": "ir",
+    "range_m": 200,
+    "min_lux_color": 0.008
+  },
+  "ip_rating": "IP66",
+  "ik_rating": "IK10",
+  "environment": [
+    "outdoor"
+  ],
+  "power": {
+    "method": "PoE (802.3at) Class4 / AC 24V / DC 24V",
+    "voltage": "AC/DC 24V",
+    "consumption_w": 26.2,
+    "poe_class": 4
+  },
+  "power_source": [
+    "poe",
+    "dc"
+  ],
+  "storage": {
+    "onboard": true,
+    "max_microsd_gb": 1024
+  },
+  "audio": {
+    "two_way": true
+  },
+  "features": [
+    "25x optical zoom",
+    "360° endless pan (preset speed 250°/s)",
+    "tilt -5° to 90° auto-flip (preset speed 160°/s)",
+    "300 preset positions",
+    "AI auto-tracking",
+    "3D positioning",
+    "4 video streams",
+    "PPE, fall and violence detection; face detection and attributes",
+    "Automatic face/body privacy mosaic",
+    "NEMA 4X"
+  ],
+  "protocols": [
+    "onvif",
+    "rtsp"
+  ],
+  "operating_temp_c": "-40 to 70",
+  "dimensions_mm": "Ø205 x 310",
+  "weight_g": 4600,
+  "sources": [
+    "https://www.milesight.com/security/product/25x30x-ai-speed-dome",
+    "https://resource.milesight.com/milesight/security/document/datasheet/ipc/series-g1/ptz/milesight-ai-speed-dome-network-camera-ndaa-ms-c5341-x25rpg1-datasheet-en.pdf"
+  ],
+  "last_verified": "2026-11-26",
+  "configs": {
+    "frigate": {
+      "rtsp_url_template": "rtsp://{user}:{pass}@{ip}:554/main",
+      "best_substream": "rtsp://{user}:{pass}@{ip}:554/sub",
+      "onvif_port": 80,
+      "verified": false,
+      "notes": "Milesight /main + /sub RTSP; ONVIF port 80; PTZ via ONVIF."
+    },
+    "home_assistant": {
+      "integration": "onvif"
+    },
+    "blue_iris": {
+      "profile": "Generic/ONVIF"
+    }
+  },
+  "cloud_dependency": "local",
+  "network": {
+    "ethernet_speed_mbps": 100
+  }
+}

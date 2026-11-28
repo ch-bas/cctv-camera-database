@@ -14,7 +14,7 @@
 | Field of view | 113.3 horizontal / 62.7 vertical / 132 diagonal° |
 | Night vision | ir |
 | Power | 2x AA lithium batteries (up to 9 months) |
-| Storage | microSD ≤ 256GB |
+| Storage | microSD ≤ 256GB, NVR |
 | IP rating | IP67 |
 | Two-way audio | Yes |
 | Operating temp | -10 to 55°C |
@@ -39,6 +39,7 @@
 
 - https://reolink.com/product/argus-magicam/
 - https://reolink.com/blog/reolink-argus-magicam-review/
+- https://support.reolink.com/articles/32379509281561-Reolink-Home-Hub-Compatibility/
 
 ---
 *Auto-generated from reolink-argus-magicam.json — do not edit by hand.*

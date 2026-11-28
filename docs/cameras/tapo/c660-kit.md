@@ -14,7 +14,7 @@
 | Field of view | 105 (Diagonal), 88 (Horizontal), 45 (Vertical)° |
 | Night vision | hybrid (12m) |
 | Power | Solar panel (Tapo A201, 5.2V/2.5W max output) + built-in rechargeable Li-ion battery; USB Type-C port accepts an optional 5.0V/2.0A AC adapter (not included) for wired charging |
-| Storage | microSD ≤ 512GB |
+| Storage | microSD ≤ 512GB, NVR |
 | IP rating | IP65 |
 | Two-way audio | Yes |
 | Operating temp | -20 to 45°C |
@@ -46,6 +46,8 @@
 - https://static.tp-link.com/upload/product-overview/2025/202504/20250424/Tapo%20C660%20KIT%201.0&1.6_Datasheet.pdf
 - https://www.tp-link.com/us/press/news/21827/
 - https://www.tapo.com/us/product/smart-camera/tapo-c660-kit/v1/
+- https://www.tp-link.com/us/support/faq/4191/
+- https://www.tp-link.com/us/tapo-h500/product-list/
 
 ---
 *Auto-generated from tapo-c660-kit.json — do not edit by hand.*

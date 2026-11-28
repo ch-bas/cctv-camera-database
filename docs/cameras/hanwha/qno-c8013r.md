@@ -1,6 +1,6 @@
 # Hanwha QNO-C8013R
 
-*Also known as: Wisenet Q 5MP AI IR Bullet Camera*
+*Also known as: Wisenet Q 5MP AI IR Bullet Camera, KNO-C5013R*
 
 | Field | Spec |
 |-------|------|
@@ -44,6 +44,7 @@
 
 - https://hvsgmpprdstorage.blob.core.windows.net/pim/QNO-C8013R/DataSheet_QNO-C8013R_20260806_EN_181310.pdf
 - https://www.hanwhavision.com/global/products/product-details/QNO-C8013R
+- https://hvsgmpprdstorage.blob.core.windows.net/pim/KNO-C5013R/DataSheet_KNO-C5013R_20261026_KO_105400.pdf
 
 ---
 *Auto-generated from hanwha-qno-c8013r.json — do not edit by hand.*

@@ -14,7 +14,7 @@
 | Field of view | 70° |
 | Night vision | hybrid (15m) |
 | Power | 9000 mAh battery (2x 21700) / solar |
-| Storage | microSD ≤ 256GB |
+| Storage | microSD ≤ 256GB, NVR |
 | Protocols | p2p |
 | IP rating | IP65 |
 | Two-way audio | Yes |
@@ -38,6 +38,7 @@
 
 - https://www.annke.com/products/wb400p
 - https://cdn.shopify.com/s/files/1/0110/6385/3156/files/I51GV.pdf
+- https://www.annke.com/products/wbs400p-8ch-4-cam-system
 
 ---
 *Auto-generated from annke-wb400p-i51gv.json — do not edit by hand.*

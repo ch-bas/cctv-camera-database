@@ -29,6 +29,7 @@
 
 - https://www.annkecctv.com/products/i51cp
 - https://cdn.shopify.com/s/files/1/0110/6385/3156/files/WPT500-I51CP.pdf
+- https://www.annke.com/products/n98whr
 
 ---
 *Auto-generated from annke-i51cp.json — do not edit by hand.*

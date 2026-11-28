@@ -5,7 +5,9 @@
  *   - data/nvrs.csv   (flattened, for spreadsheets)
  * Validates each entry against schema/nvr.schema.json and checks that ids are
  * unique, match their filename and folder, and that the folder matches the
- * brand folder used under /cameras when one exists.
+ * brand folder used under /cameras when one exists, and that every id in a
+ * recorder's compatible_cameras list is a camera in /cameras (and every id in a
+ * camera's storage.compatible_recorders is a recorder here).
  *
  * Called from scripts/build.js (so CI and releases cover it); can also run on
  * its own: node scripts/build-nvrs.js
@@ -42,6 +44,25 @@ function loadRecorders() {
   return out;
 }
 
+// Every camera id in /cameras, plus the recorder ids each camera names in
+// storage.compatible_recorders.
+function cameraIds() {
+  const ids = new Set();
+  const refs = [];
+  if (!fs.existsSync(CAMERAS_DIR)) return { ids, refs };
+  for (const folder of fs.readdirSync(CAMERAS_DIR)) {
+    const dir = path.join(CAMERAS_DIR, folder);
+    if (!fs.statSync(dir).isDirectory()) continue;
+    for (const f of fs.readdirSync(dir)) {
+      if (!f.endsWith(".json")) continue;
+      const cam = JSON.parse(fs.readFileSync(path.join(dir, f), "utf8"));
+      ids.add(cam.id);
+      for (const r of (cam.storage && cam.storage.compatible_recorders) || []) refs.push([path.join("cameras", folder, f), r]);
+    }
+  }
+  return { ids, refs };
+}
+
 function validate(entries) {
   const ajv = new Ajv({ allErrors: true, strict: false });
   addFormats(ajv);
@@ -49,6 +70,7 @@ function validate(entries) {
   const errors = [];
   const ids = new Map();
   const cameraBrand = new Map();
+  const cams = cameraIds();
   for (const { file, folder, slug, rec } of entries) {
     if (!check(rec)) {
       for (const e of check.errors) errors.push(`${file}: ${e.instancePath || "/"} ${e.message}`);
@@ -67,9 +89,17 @@ function validate(entries) {
     }
     const b = cameraBrand.get(folder);
     if (b && rec.brand !== b) errors.push(`${file}: brand "${rec.brand}" differs from cameras/${folder} ("${b}")`);
+    if (rec.compatible_cameras) {
+      for (const id of rec.compatible_cameras) {
+        if (!cams.ids.has(id)) errors.push(`${file}: compatible_cameras lists "${id}", which is not a camera id in /cameras`);
+      }
+    }
     for (const a of rec.aliases || []) {
       if (/[^\x20-\x7e]/.test(a)) errors.push(`${file}: alias "${a}" is not plain ASCII`);
     }
+  }
+  for (const [file, id] of cams.refs) {
+    if (!ids.has(id)) errors.push(`${file}: storage.compatible_recorders lists "${id}", which is not a recorder id in /nvrs`);
   }
   if (errors.length) {
     console.error(`✗ ${errors.length} recorder validation error(s):`);

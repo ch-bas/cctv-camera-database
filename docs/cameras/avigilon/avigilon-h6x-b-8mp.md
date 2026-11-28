@@ -1,6 +1,6 @@
 # Avigilon H6X 8.0MP Box (8.0C-H6X-B)
 
-*Also known as: 8.0C-H6X-B*
+*Also known as: 8.0C-H6X-B, 8.0C-H6X-B-B*
 
 | Field | Spec |
 |-------|------|

@@ -1,6 +1,6 @@
 # Swann SWIFI-SEVDBC
 
-*Also known as: Swann EVO Wireless Video Doorbell with SwannShield AI Voice Assistant*
+*Also known as: Swann EVO Wireless Video Doorbell with SwannShield AI Voice Assistant, SWIFI-EVOVDB, SWIFI-EVOVDB-GL*
 
 | Field | Spec |
 |-------|------|
@@ -33,6 +33,8 @@
 ## Sources
 
 - https://us.swann.com/products/swifi-sevdbc-gl
+- https://support.swann.com/hc/en-us/articles/50769664572441-FAQ-about-SWIFI-EVOVDB
+- https://us.swann.com/products/swifi-evovdb-gl
 
 ---
 *Auto-generated from swifi-sevdbc.json — do not edit by hand.*

@@ -1,6 +1,6 @@
 # Eufy Floodlight Cam E340
 
-*Also known as: Eufy E340 Dual 3K Floodlight*
+*Also known as: Eufy E340 Dual 3K Floodlight, T8425121, T8425C21*
 
 | Field | Spec |
 |-------|------|
@@ -35,6 +35,8 @@
 ## Sources
 
 - https://www.eufy.com/floodlight-cam-e340
+- https://us.eufy.com/products/t8425121
+- https://au.eufy.com/products/floodlight-camera-e340
 
 ---
 *Auto-generated from eufy-floodlight-cam-e340.json — do not edit by hand.*

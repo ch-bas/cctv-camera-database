@@ -14,7 +14,7 @@
 | Field of view | 355 pan/90 tilt° |
 | Night vision | color |
 | Power | Built-in 20000 mAh (72Wh) rechargeable battery / USB-C / optional Reolink Solar Panel 2 (6W) for continuous recording |
-| Storage | microSD ≤ 512GB |
+| Storage | microSD ≤ 512GB, NVR |
 | Protocols | p2p |
 | IP rating | IP65 |
 | Two-way audio | Yes |
@@ -41,6 +41,7 @@
 
 - https://reolink.com/product/altas-pt-ultra/
 - https://reolink.com/product/altas-series-b660/
+- https://support.reolink.com/articles/32379509281561-Reolink-Home-Hub-Compatibility/
 
 ---
 *Auto-generated from reolink-altas-pt-ultra.json — do not edit by hand.*

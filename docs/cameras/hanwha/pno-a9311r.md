@@ -1,6 +1,6 @@
 # Hanwha PNO-A9311R
 
-*Also known as: Wisenet P AI 4K 31x Zoom IR Bullet Camera*
+*Also known as: Wisenet P AI 4K 31x Zoom IR Bullet Camera, PNO-A9311RG*
 
 | Field | Spec |
 |-------|------|

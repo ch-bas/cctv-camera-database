@@ -12,7 +12,7 @@
 | Field of view | 110 horizontal / 58 vertical / 132 diagonal° |
 | Night vision | hybrid (10m) |
 | Power | 6500mAh rechargeable battery / solar panel |
-| Storage | microSD ≤ 512GB |
+| Storage | microSD ≤ 512GB, NVR |
 | IP rating | IP67 |
 | Two-way audio | Yes |
 | Operating temp | -20 to 55°C |
@@ -37,6 +37,7 @@
 
 - https://reolink.com/product/argus-solar/
 - https://reolink.com/de/product/argus-solar/
+- https://support.reolink.com/articles/32379509281561-Reolink-Home-Hub-Compatibility/
 
 ---
 *Auto-generated from reolink-argus-solar.json — do not edit by hand.*

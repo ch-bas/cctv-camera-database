@@ -1,0 +1,121 @@
+{
+  "id": "milesight-ts2966-x12tvpe",
+  "brand": "Milesight",
+  "model": "TS2966-X12TVPE",
+  "aliases": [],
+  "ndaa_compliant": true,
+  "type": "bullet",
+  "connectivity": [
+    "ethernet"
+  ],
+  "resolution": {
+    "megapixels": 2,
+    "max_width": 1920,
+    "max_height": 1080,
+    "label": "2MP"
+  },
+  "sensor": "1/2.8\" Progressive Scan CMOS",
+  "video": {
+    "codecs": [
+      "H.264",
+      "H.264+",
+      "H.265",
+      "H.265+",
+      "MJPEG"
+    ],
+    "max_fps": 90,
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "1920x1080",
+        "fps": 90,
+        "codec": "H.265"
+      },
+      {
+        "name": "sub",
+        "resolution": "704x576",
+        "fps": 30,
+        "codec": "H.265"
+      },
+      {
+        "name": "third",
+        "resolution": "1920x1080",
+        "fps": 30,
+        "codec": "H.265"
+      }
+    ]
+  },
+  "lens": {
+    "count": 1,
+    "focal_length_mm": "5.3-64",
+    "aperture": "F1.6-F2.8",
+    "varifocal": true
+  },
+  "field_of_view_deg": "H61-H5 / D69-D5 / V36-V2",
+  "night_vision": {
+    "type": "ir",
+    "range_m": 50,
+    "min_lux_color": 0.005
+  },
+  "ip_rating": "IP67",
+  "environment": [
+    "outdoor"
+  ],
+  "power": {
+    "method": "PoE (802.3at) / DC 12V",
+    "voltage": "DC 12V",
+    "consumption_w": 17
+  },
+  "power_source": [
+    "poe",
+    "dc"
+  ],
+  "storage": {
+    "onboard": true,
+    "max_microsd_gb": 1024
+  },
+  "audio": {
+    "two_way": true
+  },
+  "features": [
+    "12x optical zoom (motorized, auto-focus)",
+    "Integrated 60GHz radar: ±5-120 km/h speed detection (±0.36 km/h), 1-4 lanes, up to 32 targets",
+    "LPR / ANPR up to 40m",
+    "Evidence Camera Linkage",
+    "Vehicle classification & counting",
+    "Radar"
+  ],
+  "protocols": [
+    "onvif",
+    "rtsp"
+  ],
+  "operating_temp_c": "-40 to 60",
+  "dimensions_mm": "320 x 134 x 171",
+  "weight_g": 1623,
+  "sources": [
+    "https://resource.milesight.com/milesight/security/document/datasheet/ipc/traffic/road-traffic-management/milesight-ai-road-traffic-radar-pro-bullet-plus-camera-ndaa-e-datasheet-en.pdf"
+  ],
+  "last_verified": "2026-11-26",
+  "markets": [
+    "global"
+  ],
+  "configs": {
+    "frigate": {
+      "rtsp_url_template": "rtsp://{user}:{pass}@{ip}:554/main",
+      "best_substream": "rtsp://{user}:{pass}@{ip}:554/sub",
+      "onvif_port": 80,
+      "verified": false,
+      "notes": "Milesight uses /main and /sub RTSP paths; ONVIF on port 80."
+    },
+    "home_assistant": {
+      "integration": "onvif"
+    },
+    "blue_iris": {
+      "profile": "Generic/ONVIF"
+    }
+  },
+  "cloud_dependency": "local",
+  "network": {
+    "ethernet_speed_mbps": 100
+  }
+}

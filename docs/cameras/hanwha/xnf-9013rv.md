@@ -1,6 +1,6 @@
 # Hanwha XNF-9013RV
 
-*Also known as: Wisenet X 12MP AI IR Fisheye*
+*Also known as: Wisenet X 12MP AI IR Fisheye, XNF-9013RVG*
 
 | Field | Spec |
 |-------|------|

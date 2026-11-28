@@ -1,5 +1,7 @@
 # Tiandy TC-C32RN I5/E/Y/QX/4mm/V4.2
 
+*Also known as: TC-C32RN I5/E/QX/4mm/VJO4.2*
+
 | Field | Spec |
 |-------|------|
 | Brand | Tiandy |
@@ -34,6 +36,7 @@
 ## Sources
 
 - https://en.tiandy.com/spark/63692787.html
+- https://en.tiandy.com/jordan-project/68342036.html
 
 ---
 *Auto-generated from tiandy-tc-c32rn-i5-e-y-qx-4mm-v4-2.json — do not edit by hand.*

@@ -1,0 +1,136 @@
+{
+  "id": "bosch-ndm-7712-a",
+  "brand": "Bosch",
+  "model": "FLEXIDOME multi 7100i 4x3MP (NDM-7712-A)",
+  "aliases": [
+    "NDM-7712-A",
+    "Multi dome 4x3MP 3.2-8.1mm IP66"
+  ],
+  "type": "panoramic",
+  "connectivity": [
+    "ethernet"
+  ],
+  "power_source": [
+    "poe",
+    "dc",
+    "ac-mains"
+  ],
+  "resolution": {
+    "megapixels": 12,
+    "max_width": 2048,
+    "max_height": 1536,
+    "label": "4x3MP multisensor (2048x1536 per imager)"
+  },
+  "video": {
+    "codecs": [
+      "H.265",
+      "H.264",
+      "MJPEG"
+    ],
+    "max_fps": 30,
+    "streams": [
+      {
+        "name": "main (per imager)",
+        "resolution": "2048x1536",
+        "fps": 30,
+        "codec": "H.265"
+      }
+    ]
+  },
+  "sensor": "4x 1/2.8\" CMOS",
+  "lens": {
+    "count": 4,
+    "focal_length_mm": "3.2-8.1 (per imager, motorized)",
+    "aperture": "F1.9-F3.2",
+    "varifocal": true
+  },
+  "field_of_view_deg": "104-37 horizontal / 73-28 vertical (per imager)",
+  "storage": {
+    "onboard": true,
+    "max_microsd_gb": 2000,
+    "nvr_compatible": true,
+    "notes": "Dual microSD slots (mirror, failover or extend modes), up to 2 TB each; AES-XTS local storage encryption"
+  },
+  "protocols": [
+    "onvif",
+    "rtsp",
+    "http"
+  ],
+  "ip_rating": "IP66",
+  "ik_rating": "IK10",
+  "audio": {
+    "microphone": true,
+    "speaker": false,
+    "two_way": true
+  },
+  "dimensions_mm": "260 x 115 (dia x H)",
+  "weight_g": 3100,
+  "environment": [
+    "outdoor"
+  ],
+  "network": {
+    "ethernet_speed_mbps": 1000,
+    "ethernet_ports": 1
+  },
+  "cloud_dependency": "cloud-optional",
+  "night_vision": {
+    "type": "none",
+    "min_lux": 0.003,
+    "min_lux_color": 0.035
+  },
+  "power": {
+    "method": "PoE++ (IEEE 802.3bt Type 3, Class 5) or PoE+ (802.3at Class 4, without heater), 24 VAC/24 VDC aux; redundant PoE + aux",
+    "voltage": "24 VAC / 24 VDC",
+    "poe_class": 5,
+    "consumption_w": 28.6
+  },
+  "features": [
+    "Four independent 1/2.8-inch imagers with motorized 3.2-8.1 mm zoom/focus, single IP address; 360 deg ceiling or 270 deg corner coverage",
+    "Starlight, HDR X 120 dB",
+    "Up to 12MP total at 30 fps",
+    "IVA Pro Buildings and IVA Pro Perimeter included (one licence covers all four imagers); auto-calibration",
+    "Built-in microphone, audio line in/out (two-way), 1 alarm input, 1 alarm output",
+    "CPP15 platform, 8 GB RAM",
+    "Secure Element 3.0 (CC EAL6+, FIPS 140-3 Level 3), signed firmware, secure boot",
+    "ONVIF Profile S, G, T and M",
+    "IP66, NEMA Type 4X, IK10",
+    "Remote Portal cloud connectivity"
+  ],
+  "operating_temp_c": "-50 to 55 (PoE++ with heater; -20 to 55 on PoE+)",
+  "generation": "FLEXIDOME multi 7100i",
+  "sources": [
+    "https://www.iqsight.com/en/products/cameras/multi-imager-cameras/flexidome-multi-7100i/multi-dome-4x3mp-3-2-8-1mm-ip66",
+    "https://www.iqsight.com/f/292130204896374/x/c76770ab17/flexidome_multi_7100i_datasheet_51_en_159891736203.pdf"
+  ],
+  "release_notes": "Specs per official IQSIGHT (formerly Bosch Video Systems) FLEXIDOME multi 7100i datasheet linked from the IQSIGHT product page. Minimum illumination 0.035 lx color / 0.003 lx monochrome (IEC 62676-5). Max power 28.6 W PoE++ with heater (22.2 W PoE+ without heater).",
+  "markets": [
+    "global"
+  ],
+  "last_verified": "2026-11-26",
+  "configs": {
+    "frigate": {
+      "detect": {
+        "width": 640,
+        "height": 480,
+        "fps": 5
+      },
+      "rtsp_url_template": "rtsp://{user}:{pass}@{ip}:554/?inst=1",
+      "best_substream": "rtsp://{user}:{pass}@{ip}:554/?inst=2",
+      "recommended_stream_type": "go2rtc",
+      "verified": false,
+      "notes": "Bosch official RTSP scheme: /?inst=1 main, /?inst=2 sub (per Bosch 'RTSP usage with Bosch Video IP Devices'). Default admin user is 'service' (no factory default password — set one first). ONVIF Profile S/G (T/M on INTEOX). Not individually bench-tested.",
+      "onvif_port": 80
+    },
+    "home_assistant": {
+      "integration": "onvif",
+      "connection_type": "local_push",
+      "onvif_events": true,
+      "notes": "Generic ONVIF integration; Bosch CPP cameras are ONVIF Profile S/G compliant. Use the 'service' account."
+    },
+    "blue_iris": {
+      "profile": "Generic/ONVIF",
+      "notes": "Bosch — use the ONVIF/RTSP (or 'Bosch') profile; default admin user is 'service'."
+    }
+  },
+  "ndaa_compliant": true
+}

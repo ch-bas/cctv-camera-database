@@ -1,6 +1,6 @@
 # Eufy eufyCam E52
 
-*Also known as: T8174, T81741*
+*Also known as: T8174, T81741, T81741W0, T81742W0, E81741W3*
 
 | Field | Spec |
 |-------|------|
@@ -31,6 +31,8 @@
 ## Sources
 
 - https://us.eufy.com/products/t81741w0
+- https://uk.eufy.com/products/t81742w0
+- https://us.eufy.com/products/e81741w3
 
 ---
 *Auto-generated from eufy-eufycam-e52.json — do not edit by hand.*

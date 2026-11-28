@@ -1,5 +1,7 @@
 # Reolink Duo 2V PoE
 
+*Also known as: P737*
+
 | Field | Spec |
 |-------|------|
 | Brand | Reolink |
@@ -38,6 +40,7 @@
 
 - https://reolink.com/product/reolink-duo-2v-poe/
 - https://support.reolink.com/articles/900000617826-Which-Reolink-Products-Support-CGI-RTSP-ONVIF/
+- https://reolink.com/product/reolink-duo-series-p737/
 
 ---
 *Auto-generated from reolink-duo-2v-poe.json — do not edit by hand.*

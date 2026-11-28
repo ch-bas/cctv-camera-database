@@ -1,0 +1,139 @@
+{
+  "id": "hikvision-ds-2dy5432ixg-m",
+  "brand": "Hikvision",
+  "model": "DS-2DY5432IXG-M",
+  "aliases": [
+    "4MP 32X DarkFighter IR Network Positioning System"
+  ],
+  "generation": "PTZ positioning system",
+  "type": "ptz",
+  "power_source": [
+    "dc"
+  ],
+  "resolution": {
+    "megapixels": 4,
+    "max_width": 2560,
+    "max_height": 1440,
+    "label": "4MP"
+  },
+  "video": {
+    "codecs": [
+      "H.265+",
+      "H.265",
+      "H.264+",
+      "H.264",
+      "MJPEG"
+    ],
+    "max_fps": 25,
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "2560x1440",
+        "fps": 25,
+        "codec": "H.265+"
+      },
+      {
+        "name": "sub",
+        "resolution": "704x576",
+        "fps": 25,
+        "codec": "H.265"
+      },
+      {
+        "name": "third",
+        "resolution": "1920x1080",
+        "fps": 25,
+        "codec": "H.265"
+      }
+    ]
+  },
+  "sensor": "1/1.8\" Progressive Scan CMOS",
+  "lens": {
+    "count": 1,
+    "focal_length_mm": "5.9-188.8",
+    "aperture": "F1.5",
+    "varifocal": true
+  },
+  "field_of_view_deg": "60.2-2.3 horizontal",
+  "night_vision": {
+    "type": "ir",
+    "range_m": 250,
+    "min_lux_color": 0.005,
+    "min_lux": 0.001
+  },
+  "ptz": {
+    "autotracking": true
+  },
+  "power": {
+    "method": "12 VDC (max. 60 W, incl. max. 12 W IR and 2 W heater)",
+    "consumption_w": 60,
+    "voltage": "12 VDC"
+  },
+  "storage": {
+    "onboard": true,
+    "max_microsd_gb": 512,
+    "nvr_compatible": true,
+    "cloud": false
+  },
+  "ip_rating": "IP66",
+  "features": [
+    "32x optical zoom, 16x digital zoom",
+    "IR up to 250 m",
+    "pan 360 endless, tilt +90 to -90 with auto flip; 300 presets",
+    "auto-tracking and manual tracking",
+    "face capture (up to 10 faces at once)",
+    "true WDR, digital defog, EIS",
+    "wiper",
+    "7 alarm inputs / 2 outputs; RS-485; 1 audio in / 1 out",
+    "TVS 6000 V lightning protection",
+    "ONVIF Profile S/G/T"
+  ],
+  "operating_temp_c": "-40 to 70",
+  "dimensions_mm": "Ø332 x 203 x 257",
+  "weight_g": 7700,
+  "network": {
+    "ethernet_speed_mbps": 100,
+    "ethernet_ports": 1
+  },
+  "sources": [
+    "https://assets.hikvision.com/prd/normal/all/doc/m000161504/DS-2DY5432IXG-M_Datasheet_20260212.pdf"
+  ],
+  "release_notes": "Per the official DS-2DY5432IXG-M datasheet (20260212). Distinct from the DS-2DY5432IXG1-M record: F1.5 vs F1.6 aperture, true WDR vs 120 dB, 24 fps at 60 Hz, and a different housing height (257 mm). The 60 Hz main stream is 24 fps.",
+  "connectivity": [
+    "ethernet"
+  ],
+  "protocols": [
+    "onvif",
+    "rtsp",
+    "http"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "markets": [
+    "global"
+  ],
+  "ndaa_compliant": false,
+  "cloud_dependency": "local",
+  "last_verified": "2026-11-23",
+  "configs": {
+    "frigate": {
+      "detect": {
+        "width": 704,
+        "height": 576,
+        "fps": 5
+      },
+      "rtsp_url_template": "rtsp://{user}:{pass}@{ip}:554/Streaming/Channels/101",
+      "best_substream": "rtsp://{user}:{pass}@{ip}:554/Streaming/Channels/102",
+      "onvif_port": 80,
+      "verified": false
+    },
+    "home_assistant": {
+      "integration": "onvif",
+      "notes": "Use ONVIF integration. Default ONVIF port 80."
+    },
+    "blue_iris": {
+      "profile": "Hikvision",
+      "notes": "Select 'Hikvision' profile; main stream for recording, sub stream for live view."
+    }
+  }
+}

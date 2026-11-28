@@ -1,0 +1,121 @@
+{
+  "id": "lorex-x-mini-ptz-5x",
+  "brand": "Lorex",
+  "model": "Connect X Series 2K+ Mini PTZ Dome Camera with 5x Optical Zoom",
+  "aliases": [
+    "CNU01P-5PW-AB1",
+    "CNU01P-5PW"
+  ],
+  "type": "ptz",
+  "connectivity": [
+    "ethernet"
+  ],
+  "release_year": 2026,
+  "resolution": {
+    "megapixels": 5,
+    "max_width": 2880,
+    "max_height": 1620,
+    "label": "2K+ (5MP)"
+  },
+  "sensor": "1/2.7\" CMOS",
+  "video": {
+    "codecs": [
+      "H.265",
+      "H.264",
+      "MJPEG"
+    ],
+    "max_fps": 30
+  },
+  "lens": {
+    "count": 1,
+    "focal_length_mm": "2.7-13.5 (5x motorized varifocal)",
+    "aperture": "F1.66-F3.03",
+    "varifocal": true
+  },
+  "field_of_view_deg": "Diagonal 115-36.5 / Horizontal 111.5-32.3 / Vertical 57.5-17.9",
+  "ptz": {
+    "autotracking": true
+  },
+  "night_vision": {
+    "type": "ir",
+    "range_m": 30,
+    "min_lux_color": 0.01
+  },
+  "power": {
+    "method": "12V DC / PoE (IEEE 802.3af); max <12W (PoE)"
+  },
+  "storage": {
+    "onboard": true,
+    "max_microsd_gb": 1024,
+    "nvr_compatible": true,
+    "compatible_recorders": [
+      "lorex-rne01p-82b-ab1",
+      "lorex-rnu01p-64b-ab1",
+      "lorex-rnu01p-c8b-ab1"
+    ],
+    "cloud": true,
+    "notes": "microSD card enables independent local recording (not uploaded to NVR/cloud). Lorex lists the Connect XC NVRs RNE01P-82B and RNU01P-64B/-C8B as compatible."
+  },
+  "protocols": [
+    "onvif",
+    "rtsp"
+  ],
+  "ip_rating": "IP67",
+  "ik_rating": "IK10",
+  "audio": {
+    "microphone": true
+  },
+  "dimensions_mm": "117.2 (diameter) x 99.3",
+  "weight_g": 530,
+  "operating_temp_c": "-30 to 60",
+  "environment": [
+    "outdoor"
+  ],
+  "features": [
+    "120dB True WDR, 55 dB SNR, 5x optical zoom, auto tracking",
+    "AI detection: person, vehicle, intrusion, loitering, wrong-way, unauthorized parking, area people limit",
+    "perimeter protection: line-crossing, dual-line-crossing",
+    "crowd analytics: people counting",
+    "1 alarm input / 1 alarm output",
+    "main / sub / third stream; Nano Codec (enhanced H.265)",
+    "ONVIF Profiles G/M/S/T, RTSP"
+  ],
+  "sources": [
+    "https://www.lorex.com/products/lorex-connect-x-series-2k-mini-ptz-dome-camera-with-5-optical-zoom",
+    "https://cdn.lorex.com/downloads/ip-cameras/CNU01P-5PW-AB1/XPTZ-CNU01P-5PW-AB1_Specifications_EN_R2.pdf",
+    "https://www.lorex.com/pages/compatibility"
+  ],
+  "power_source": [
+    "poe",
+    "dc"
+  ],
+  "last_verified": "2026-11-26",
+  "configs": {
+    "frigate": {
+      "detect": {
+        "width": 640,
+        "height": 480,
+        "fps": 5
+      },
+      "rtsp_url_template": "rtsp://{user}:{pass}@{ip}:554/cam/realmonitor?channel=1&subtype=0",
+      "best_substream": "rtsp://{user}:{pass}@{ip}:554/cam/realmonitor?channel=1&subtype=1",
+      "recommended_stream_type": "go2rtc",
+      "verified": false,
+      "notes": "Lorex PoE cameras expose RTSP once enabled in the web UI; newer Connect models are ONVIF-conformant — if the Dahua-style /cam/realmonitor path fails, use ONVIF auto-discovery.",
+      "onvif_port": 80
+    },
+    "home_assistant": {
+      "integration": "onvif",
+      "connection_type": "local_push",
+      "onvif_events": true
+    },
+    "blue_iris": {
+      "profile": "Generic/ONVIF",
+      "notes": "Add as ONVIF/RTSP; enable RTSP in the Lorex web UI first."
+    }
+  },
+  "markets": [
+    "us"
+  ],
+  "cloud_dependency": "cloud-optional"
+}

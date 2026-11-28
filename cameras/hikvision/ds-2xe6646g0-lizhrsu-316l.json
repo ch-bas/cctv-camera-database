@@ -1,0 +1,142 @@
+{
+  "id": "hikvision-ds-2xe6646g0-lizhrsu-316l",
+  "brand": "Hikvision",
+  "model": "DS-2XE6646G0-LIZHRSU(316L)",
+  "aliases": [
+    "DS-2XE6646G0-LIZHRSU316L"
+  ],
+  "type": "bullet",
+  "connectivity": [
+    "ethernet"
+  ],
+  "power_source": [
+    "poe",
+    "ac-mains"
+  ],
+  "resolution": {
+    "megapixels": 4,
+    "max_width": 2560,
+    "max_height": 1440,
+    "label": "4MP"
+  },
+  "video": {
+    "codecs": [
+      "H.265",
+      "H.264",
+      "MJPEG"
+    ],
+    "max_fps": 30,
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "2560x1440",
+        "fps": 30,
+        "codec": "H.265"
+      },
+      {
+        "name": "sub",
+        "resolution": "704x480",
+        "fps": 30,
+        "codec": "H.265"
+      },
+      {
+        "name": "third",
+        "resolution": "1920x1080",
+        "fps": 10,
+        "codec": "H.265"
+      },
+      {
+        "name": "fourth",
+        "resolution": "1280x720",
+        "fps": 10,
+        "codec": "H.265"
+      }
+    ]
+  },
+  "sensor": "1/1.8\" Progressive Scan CMOS",
+  "lens": {
+    "count": 1,
+    "focal_length_mm": "2.8-12 / 8-32 (motorized varifocal options)",
+    "varifocal": true
+  },
+  "field_of_view_deg": "107.4 to 39.8 horizontal (2.8-12mm) / 40.3 to 14.5 horizontal (8-32mm)",
+  "night_vision": {
+    "type": "hybrid",
+    "range_m": 80,
+    "min_lux": 0.0001,
+    "min_lux_color": 0.0005
+  },
+  "power": {
+    "method": "100-240 VAC / PoE (IEEE 802.3at), max. 16 W",
+    "consumption_w": 16,
+    "voltage": "100-240 VAC"
+  },
+  "storage": {
+    "onboard": true,
+    "max_microsd_gb": 512,
+    "nvr_compatible": true,
+    "cloud": false
+  },
+  "protocols": [
+    "onvif",
+    "rtsp",
+    "http"
+  ],
+  "ip_rating": "IP68",
+  "ik_rating": "IK10",
+  "audio": {
+    "microphone": true
+  },
+  "features": [
+    "4 MP explosion-proof motorized varifocal bullet, SUS316L with anti-corrosion coating (top-level anti-corrosion protection)",
+    "ATEX & IECEx certified (Ex db ib IIC T6 Gb / Ex ib tb IIIC T80 C Db), Zone 1/2/21/22",
+    "Smart hybrid light: IR up to 50 m / white light up to 30 m (2.8-12 mm); IR up to 80 m / white light up to 50 m (8-32 mm)",
+    "HEOP 2.0 open platform, 1.5 TOPS, built-in hard hat detection",
+    "Built-in fiber optical module (155M, single-mode, up to 20 km)",
+    "2 built-in microphones, audio line in/out, 1 alarm in/1 out, RS-485",
+    "120 dB WDR",
+    "TPM 2.0 (FIPS 140-2 level 2)",
+    "Armored cable 1.3 / 5 / 10 m"
+  ],
+  "operating_temp_c": "-40 to 60",
+  "dimensions_mm": "157.6 x 195.1 x 294",
+  "weight_g": 5500,
+  "environment": [
+    "outdoor"
+  ],
+  "ndaa_compliant": false,
+  "cloud_dependency": "local",
+  "markets": [
+    "global"
+  ],
+  "release_notes": "4 MP SUS316L explosion-proof motorized varifocal bullet (2.8-12 mm or 8-32 mm) with smart hybrid IR/white light up to 80 m, a 1.5 TOPS HEOP open platform, built-in fiber module and AC or PoE power. Verified against the official Hikvision datasheet DS-2XE6646G0-LIZHRSU316L_Datasheet_20260318.pdf.",
+  "sources": [
+    "https://assets.hikvision.com/prd/normal/all/doc/m000153385/DS-2XE6646G0-LIZHRSU316L_Datasheet_20260318.pdf"
+  ],
+  "last_verified": "2026-11-23",
+  "configs": {
+    "frigate": {
+      "detect": {
+        "width": 704,
+        "height": 480,
+        "fps": 5
+      },
+      "rtsp_url_template": "rtsp://{user}:{pass}@{ip}:554/Streaming/Channels/101",
+      "best_substream": "rtsp://{user}:{pass}@{ip}:554/Streaming/Channels/102",
+      "onvif_port": 80,
+      "verified": false
+    },
+    "home_assistant": {
+      "integration": "onvif",
+      "notes": "Hikvision ONVIF (default port 80)."
+    },
+    "blue_iris": {
+      "profile": "Hikvision",
+      "notes": "Select the 'Hikvision' profile."
+    }
+  },
+  "network": {
+    "ethernet_speed_mbps": 100,
+    "ethernet_ports": 1
+  }
+}

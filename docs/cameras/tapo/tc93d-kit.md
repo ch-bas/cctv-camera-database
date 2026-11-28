@@ -12,7 +12,7 @@
 | Field of view | 165.1 (Diagonal), 137.6 (Horizontal), 73 (Vertical)° |
 | Night vision | hybrid (10m) |
 | Power | Built-in rechargeable Li-ion battery + Tapo A201 solar panel; 5V DC |
-| Storage | microSD ≤ 512GB |
+| Storage | microSD ≤ 512GB, NVR |
 | IP rating | IP65 |
 | Two-way audio | Yes |
 
@@ -34,6 +34,7 @@
 ## Sources
 
 - https://www.tapo.com/en/product/smart-camera/tc93d-kit/
+- https://www.tp-link.com/us/support/faq/4191/
 
 ---
 *Auto-generated from tapo-tc93d-kit.json — do not edit by hand.*

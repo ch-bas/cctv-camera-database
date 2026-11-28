@@ -1,6 +1,6 @@
 # Avigilon H6A 4MP Outdoor Dome Wide IR (4.0C-H6A-DO1-IR)
 
-*Also known as: 4.0C-H6A-DO1-IR*
+*Also known as: 4.0C-H6A-DO1-IR, 4.0C-H6A-DO1-IR-B*
 
 | Field | Spec |
 |-------|------|

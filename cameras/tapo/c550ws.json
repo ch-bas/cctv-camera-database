@@ -1,0 +1,129 @@
+{
+  "id": "tapo-c550ws",
+  "brand": "Tapo",
+  "model": "Tapo C550WS",
+  "aliases": [
+    "TC45"
+  ],
+  "type": "ptz",
+  "connectivity": [
+    "wifi",
+    "ethernet"
+  ],
+  "power_source": [
+    "dc"
+  ],
+  "resolution": {
+    "label": "4K",
+    "max_width": 3840,
+    "max_height": 2160,
+    "megapixels": 8
+  },
+  "sensor": "1/2.7\" CMOS Starlight Sensor",
+  "lens": {
+    "focal_length_mm": "4",
+    "aperture": "F1.6",
+    "count": 1,
+    "varifocal": false
+  },
+  "field_of_view_deg": "105.4 (Diagonal), 88.0 (Horizontal), 46.0 (Vertical)",
+  "night_vision": {
+    "type": "hybrid",
+    "range_m": 30
+  },
+  "ptz": {
+    "autotracking": true
+  },
+  "power": {
+    "method": "12V/1A DC power adapter (100-240V AC input)",
+    "voltage": "12 VDC",
+    "consumption_w": 10.4
+  },
+  "storage": {
+    "onboard": true,
+    "max_microsd_gb": 512,
+    "nvr_compatible": true,
+    "cloud": true,
+    "notes": "Works with Tapo H500 / H200 hub storage (hub sold separately)."
+  },
+  "protocols": [
+    "rtsp",
+    "onvif"
+  ],
+  "ip_rating": "IP66",
+  "audio": {
+    "microphone": true,
+    "speaker": true,
+    "two_way": true
+  },
+  "video": {
+    "codecs": [
+      "H.264"
+    ],
+    "max_fps": 20,
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "3840x2160",
+        "fps": 20,
+        "codec": "H.264"
+      }
+    ]
+  },
+  "network": {
+    "ethernet_speed_mbps": 100,
+    "ethernet_ports": 1
+  },
+  "environment": [
+    "outdoor"
+  ],
+  "operating_temp_c": "-20 to 50",
+  "dimensions_mm": "89.9 x 140.5 x 185",
+  "weight_g": 345.8,
+  "markets": [
+    "global"
+  ],
+  "features": [
+    "4K outdoor pan/tilt",
+    "360deg pan coverage (355deg mechanical) / 130deg tilt coverage (90deg mechanical)",
+    "motion tracking",
+    "starlight color night vision, IR 30 m (2x 850nm IR + 2x white LED)",
+    "red & blue light alarm with 110 dB siren",
+    "AI person / pet / vehicle detection, line-crossing, camera tampering",
+    "18x digital zoom",
+    "Wi-Fi 6 (2.4 GHz) or Ethernet",
+    "ONVIF Profile S",
+    "Alexa / Google / SmartThings"
+  ],
+  "sources": [
+    "https://www.tp-link.com/en/home-networking/cloud-camera/tapo-c550ws/",
+    "https://www.tp-link.com/en/document/124390/",
+    "https://www.tp-link.com/en/home-networking/cloud-camera/tc45/",
+    "https://www.tp-link.com/us/support/faq/4191/"
+  ],
+  "configs": {
+    "frigate": {
+      "detect": {
+        "width": 640,
+        "height": 480,
+        "fps": 5
+      },
+      "rtsp_url_template": "rtsp://{user}:{pass}@{ip}:554/stream1",
+      "best_substream": "rtsp://{user}:{pass}@{ip}:554/stream2",
+      "autotracking": false,
+      "notes": "go2rtc alternative: TP-Link's proprietary protocol via go2rtc (tapo://<tapo-account-password>@{ip}) is often more stable than RTSP (fewer timeouts / non-monotonic-timestamp errors). The password form is firmware-dependent: either your Tapo app/cloud account password, or user `admin` + the UPPERCASE SHA-256 of the camera password (`tapo://admin:<UPPERCASE-SHA256>@{ip}`) — see go2rtc's Tapo docs. It is not the camera's plain RTSP/Device password. If non-monotonic-timestamp errors persist, disable audio for that camera in Frigate. Chrome may render the go2rtc live view with a squashed aspect ratio (a browser live-view quirk, not the stream); Firefox is correct. The go2rtc tapo:// source also carries a two-way-audio backchannel, so Frigate's live view gets a talk button (mic+speaker). Pan/tilt: Tapo exposes ONVIF PTZ on port 2020 (not 80) — point Frigate's onvif block at host:<ip> port:2020 with the camera Account credentials for manual pan/tilt. (Frigate autotracking stays off: Tapo only does continuous-move ONVIF, no reliable absolute/FOV positioning.)",
+      "onvif_port": 2020,
+      "two_way_audio": true
+    },
+    "home_assistant": {
+      "integration": "tapo",
+      "notes": "Native TP-Link Tapo integration. Requires Tapo cloud account credentials."
+    },
+    "blue_iris": {
+      "profile": "Generic/ONVIF",
+      "notes": "Use Generic/ONVIF profile. RTSP streams: /stream1 (main), /stream2 (sub). Must enable ONVIF in Tapo app."
+    }
+  },
+  "last_verified": "2026-11-23",
+  "cloud_dependency": "cloud-optional"
+}

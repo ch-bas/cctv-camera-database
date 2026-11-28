@@ -1,6 +1,6 @@
 # Ubiquiti UniFi Protect AI DSLR
 
-*Also known as: UVC-AI-DSLR*
+*Also known as: UVC-AI-DSLR, UVC-AI-DSLR-LD*
 
 | Field | Spec |
 |-------|------|
@@ -34,6 +34,7 @@
 ## Sources
 
 - https://techspecs.ui.com/unifi/cameras-nvrs/uvc-ai-dslr
+- https://store.ui.com/us/en/products/uvc-ai-dslr?variant=uvc-ai-dslr-ld
 
 ---
 *Auto-generated from ubiquiti-ai-dslr.json — do not edit by hand.*

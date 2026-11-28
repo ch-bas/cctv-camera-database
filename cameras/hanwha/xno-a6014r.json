@@ -1,0 +1,129 @@
+{
+  "id": "hanwha-xno-a6014r",
+  "brand": "Hanwha",
+  "model": "XNO-A6014R",
+  "ndaa_compliant": true,
+  "markets": [
+    "us"
+  ],
+  "aliases": [
+    "Wisenet 2MP AI IR Bullet Camera"
+  ],
+  "type": "bullet",
+  "connectivity": [
+    "ethernet"
+  ],
+  "resolution": {
+    "megapixels": 2,
+    "max_width": 1920,
+    "max_height": 1080,
+    "label": "1080p"
+  },
+  "sensor": "1/2.8\" CMOS",
+  "lens": {
+    "count": 1,
+    "focal_length_mm": "3.0",
+    "aperture": "F1.6",
+    "varifocal": false
+  },
+  "field_of_view_deg": "108 horizontal / 59 vertical",
+  "power": {
+    "method": "PoE (IEEE 802.3af, Class 3)",
+    "poe_class": 3,
+    "consumption_w": 7.1
+  },
+  "power_source": [
+    "poe"
+  ],
+  "storage": {
+    "onboard": true,
+    "max_microsd_gb": 1024,
+    "nvr_compatible": true,
+    "cloud": false,
+    "notes": "1 microSD/SDHC/SDXC slot (max 1TB)."
+  },
+  "protocols": [
+    "onvif",
+    "rtsp",
+    "http"
+  ],
+  "audio": {
+    "microphone": false,
+    "speaker": false,
+    "two_way": false
+  },
+  "features": [
+    "2MP AI IR bullet, fixed 3.0mm lens",
+    "up to 60fps",
+    "IR 25m, 850nm",
+    "150 dB WDR, WiseNR II (AI)",
+    "AI object/attribute detection (person, face, vehicle, license plate)",
+    "dynamic privacy masking (person/vehicle/license plate)",
+    "audio line in/out",
+    "Day & Night (ICR)",
+    "ONVIF Profile S/G/T/M, SUNAPI",
+    "IP66/IP67, IK10, NEMA 4X",
+    "NDAA compliant"
+  ],
+  "sources": [
+    "https://www.hanwhavision.com/us/products/product-details/XNO-A6014R",
+    "https://hvsgmpprdstorage.blob.core.windows.net/pim/XNO-A6014R/DataSheet_XNO-A6014R_20261124_US_205046.pdf"
+  ],
+  "last_verified": "2026-11-26",
+  "configs": {
+    "frigate": {
+      "detect": {
+        "width": 1280,
+        "height": 720,
+        "fps": 5
+      },
+      "rtsp_url_template": "rtsp://{user}:{pass}@{ip}:554/profile2/media.smp",
+      "best_substream": "rtsp://{user}:{pass}@{ip}:554/profile3/media.smp",
+      "onvif_port": 80,
+      "verified": false,
+      "notes": "Hanwha profiles: profile1=MJPEG, profile2=main, profile3=sub (per Hanwha support)."
+    },
+    "home_assistant": {
+      "integration": "onvif",
+      "notes": "Use ONVIF integration (Profiles S/G/T/M). Default ONVIF port 80."
+    },
+    "blue_iris": {
+      "profile": "Samsung/Hanwha",
+      "notes": "Select 'Samsung' or 'Hanwha' profile depending on Blue Iris version."
+    }
+  },
+  "video": {
+    "codecs": [
+      "H.265",
+      "H.264",
+      "MJPEG"
+    ],
+    "max_fps": 60,
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "1920x1080",
+        "fps": 60,
+        "codec": "H.265"
+      }
+    ]
+  },
+  "environment": [
+    "outdoor"
+  ],
+  "night_vision": {
+    "type": "ir",
+    "range_m": 25,
+    "min_lux_color": 0.04
+  },
+  "network": {
+    "ethernet_speed_mbps": 100,
+    "ethernet_ports": 1
+  },
+  "ip_rating": "IP67",
+  "ik_rating": "IK10",
+  "operating_temp_c": "-40 to 60",
+  "dimensions_mm": "93.4 (diameter) x 276.6",
+  "weight_g": 1420,
+  "cloud_dependency": "local"
+}

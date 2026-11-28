@@ -1,5 +1,7 @@
 # Tiandy TC-H363N I5W/WIFI/Eu/4mm/V4.0
 
+*Also known as: TC-H363N I5W/WIFI/4mm/VJO4.0*
+
 | Field | Spec |
 |-------|------|
 | Brand | Tiandy |
@@ -36,6 +38,7 @@
 ## Sources
 
 - https://en.tiandy.com/wireless/63692850.html
+- https://en.tiandy.com/jordan-project/68651440.html
 
 ---
 *Auto-generated from tiandy-tc-h363n-i5w-wifi-eu-4mm-v4-0.json — do not edit by hand.*

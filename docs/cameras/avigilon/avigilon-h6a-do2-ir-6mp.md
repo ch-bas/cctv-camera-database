@@ -1,6 +1,6 @@
 # Avigilon H6A 6MP Outdoor Dome Tele IR (6.0C-H6A-DO2-IR)
 
-*Also known as: 6.0C-H6A-DO2-IR*
+*Also known as: 6.0C-H6A-DO2-IR, 6.0C-H6A-DO2-IR-B*
 
 | Field | Spec |
 |-------|------|

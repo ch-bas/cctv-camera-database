@@ -1,6 +1,6 @@
 # Reolink Argus Track
 
-*Also known as: 8MP Battery PTZ*
+*Also known as: 8MP Battery PTZ, B730*
 
 | Field | Spec |
 |-------|------|
@@ -14,7 +14,7 @@
 | Field of view | 355 pan / 50 tilt° |
 | Night vision | hybrid (30m) |
 | Power | Built-in rechargeable battery / solar panel optional |
-| Storage | microSD ≤ 512GB |
+| Storage | microSD ≤ 512GB, NVR |
 | Protocols | p2p |
 | IP rating | IP65 |
 | Two-way audio | Yes |
@@ -41,6 +41,8 @@
 
 - https://reolink.com/product/argus-track/
 - https://reolink.com/blog/reolink-argus-track-review/
+- https://reolink.com/product/argus-series-b730/
+- https://support.reolink.com/articles/32379509281561-Reolink-Home-Hub-Compatibility/
 
 ---
 *Auto-generated from reolink-argus-track.json — do not edit by hand.*

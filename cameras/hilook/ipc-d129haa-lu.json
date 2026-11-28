@@ -1,0 +1,131 @@
+{
+  "id": "hilook-ipc-d129haa-lu",
+  "brand": "HiLook",
+  "model": "IPC-D129HAA-LU",
+  "aliases": [
+    "HiLook 2 MP ColorVu 3.0 Fixed Dome"
+  ],
+  "type": "dome",
+  "power_source": [
+    "poe",
+    "dc"
+  ],
+  "release_year": 2025,
+  "resolution": {
+    "megapixels": 2,
+    "max_width": 1920,
+    "max_height": 1080,
+    "label": "1080p"
+  },
+  "video": {
+    "codecs": [
+      "H.265+",
+      "H.265",
+      "H.264+",
+      "H.264",
+      "MJPEG"
+    ],
+    "max_fps": 30,
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "1920x1080",
+        "fps": 30,
+        "codec": "H.265+"
+      },
+      {
+        "name": "sub",
+        "resolution": "640x480",
+        "fps": 30,
+        "codec": "H.265"
+      }
+    ]
+  },
+  "sensor": "1/2.8\" Progressive Scan CMOS",
+  "lens": {
+    "count": 1,
+    "focal_length_mm": "2.8 / 4 (fixed)",
+    "aperture": "F1.0",
+    "varifocal": false
+  },
+  "field_of_view_deg": "106 horizontal (2.8mm) / 88 horizontal (4mm)",
+  "night_vision": {
+    "type": "hybrid",
+    "range_m": 30,
+    "min_lux_color": 0.0005
+  },
+  "power": {
+    "method": "PoE (IEEE 802.3af, Class 3, max. 7.5 W) / DC 12V (max. 6 W)",
+    "consumption_w": 7.5,
+    "voltage": "12 VDC ± 25%",
+    "poe_class": 3
+  },
+  "storage": {
+    "nvr_compatible": true,
+    "notes": "Datasheet lists on-board storage up to 512 GB (microSD slot) as optional."
+  },
+  "protocols": [
+    "onvif",
+    "rtsp"
+  ],
+  "ip_rating": "IP67",
+  "ik_rating": "IK08",
+  "audio": {
+    "microphone": true,
+    "speaker": false,
+    "two_way": false
+  },
+  "features": [
+    "ColorVu 3.0 24/7 colour imaging (F1.0)",
+    "HikAI-ISP noise reduction",
+    "Smart Hybrid Light (IR + white light, up to 30 m)",
+    "Motion Detection 3.0 human/vehicle detection",
+    "built-in microphone",
+    "digital WDR",
+    "ONVIF Profile S/T"
+  ],
+  "operating_temp_c": "-30 to 60",
+  "dimensions_mm": "Ø121.5 x 97.6",
+  "weight_g": 490,
+  "network": {
+    "ethernet_speed_mbps": 100,
+    "ethernet_ports": 1
+  },
+  "sources": [
+    "https://assets.hikvision.com/prd/normal/all/doc/sm000098791/IPC-D129HAA-LU_Datasheet_20250925.pdf"
+  ],
+  "release_notes": "Per the official HiLook IPC-D129HAA-LU datasheet (20250925).",
+  "connectivity": [
+    "ethernet"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "markets": [
+    "global"
+  ],
+  "ndaa_compliant": false,
+  "cloud_dependency": "local",
+  "last_verified": "2026-11-23",
+  "configs": {
+    "frigate": {
+      "detect": {
+        "width": 640,
+        "height": 480,
+        "fps": 5
+      },
+      "rtsp_url_template": "rtsp://{user}:{pass}@{ip}:554/Streaming/Channels/101",
+      "best_substream": "rtsp://{user}:{pass}@{ip}:554/Streaming/Channels/102",
+      "onvif_port": 80,
+      "verified": false
+    },
+    "home_assistant": {
+      "integration": "onvif",
+      "notes": "HiLook (Hikvision OEM); ONVIF integration works (default port 80)."
+    },
+    "blue_iris": {
+      "profile": "Hikvision",
+      "notes": "HiLook uses the Hikvision protocol - select the 'Hikvision' profile."
+    }
+  }
+}

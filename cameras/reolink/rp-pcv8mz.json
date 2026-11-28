@@ -1,0 +1,129 @@
+{
+  "id": "reolink-rp-pcv8mz",
+  "brand": "Reolink",
+  "ndaa_compliant": true,
+  "model": "RP-PCV8MZ",
+  "type": "dome",
+  "connectivity": [
+    "ethernet"
+  ],
+  "resolution": {
+    "megapixels": 8,
+    "max_width": 3840,
+    "max_height": 2160,
+    "label": "4K"
+  },
+  "sensor": "1/2.8\" CMOS",
+  "lens": {
+    "count": 1,
+    "focal_length_mm": "2.7-13.5",
+    "aperture": "F1.6",
+    "varifocal": true
+  },
+  "field_of_view_deg": "108-32 horizontal, 56.2-18 vertical, 133-36.7 diagonal",
+  "night_vision": {
+    "type": "hybrid",
+    "range_m": 30
+  },
+  "video": {
+    "codecs": [
+      "H.265+",
+      "H.265",
+      "H.264"
+    ],
+    "max_fps": 30,
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "3840x2160",
+        "fps": 30,
+        "codec": "H.265"
+      }
+    ]
+  },
+  "power": {
+    "method": "PoE (IEEE 802.3af, 48V active) / DC 12V/1A, <12W",
+    "consumption_w": 12
+  },
+  "power_source": [
+    "poe",
+    "dc"
+  ],
+  "protocols": [
+    "rtsp",
+    "onvif",
+    "rtmp",
+    "http",
+    "p2p"
+  ],
+  "storage": {
+    "onboard": true,
+    "max_microsd_gb": 512,
+    "nvr_compatible": true
+  },
+  "audio": {
+    "microphone": true,
+    "speaker": true,
+    "two_way": true
+  },
+  "ip_rating": "IP67",
+  "last_verified": "2026-11-23",
+  "markets": [
+    "global"
+  ],
+  "ik_rating": "IK10",
+  "environment": [
+    "outdoor"
+  ],
+  "operating_temp_c": "-30 to 55",
+  "dimensions_mm": "Ø138 x 100",
+  "weight_g": 845,
+  "network": {
+    "ethernet_speed_mbps": 100,
+    "ethernet_ports": 1
+  },
+  "features": [
+    "IK10 vandal-proof dome",
+    "5x optical zoom",
+    "spotlights 2 LEDs, 0-3W adjustable, 4000K, 350 lumens",
+    "HDR",
+    "alarm 1 in / 1 out",
+    "motor/non-motorized vehicle and package detection",
+    "people counting and zone crowd monitoring",
+    "AI video search",
+    "AI ISP",
+    "line crossing / zone intrusion / zone loitering alerts",
+    "object removal and forgotten object detection (beta)",
+    "person/vehicle/animal detection",
+    "two-way audio",
+    "microSD up to 512GB + Reolink NVR / FTP"
+  ],
+  "configs": {
+    "frigate": {
+      "detect": {
+        "width": 1280,
+        "height": 720,
+        "fps": 5
+      },
+      "rtsp_url_template": "rtsp://{user}:{pass}@{ip}:554/Preview_01_main",
+      "best_substream": "rtsp://{user}:{pass}@{ip}:554/Preview_01_sub",
+      "notes": "Use the official /Preview_01_main path (Reolink RTSP KB); it serves the stream at the codec configured in the camera. The legacy /h264Preview_01_main path forces an H.264 re-encode and delivers noticeably lower quality on current firmware (community report, GitHub #280).",
+      "onvif_port": 8000,
+      "two_way_audio": true
+    },
+    "home_assistant": {
+      "integration": "reolink",
+      "notes": "Native Reolink integration auto-discovers via ONVIF on port 8000."
+    },
+    "blue_iris": {
+      "profile": "Reolink",
+      "notes": "Select 'Reolink' profile. If not listed, use Generic/ONVIF with RTSP path /Preview_01_main."
+    }
+  },
+  "sources": [
+    "https://reolink.com/us/product/rp-pcv8mz/",
+    "https://reolink-storage.s3.us-east-1.amazonaws.com/website/shop/public/specs/rp-pcv8mz-1784718556289.pdf",
+    "https://support.reolink.com/articles/900000617826-Which-Reolink-Products-Support-CGI-RTSP-ONVIF/"
+  ],
+  "cloud_dependency": "cloud-optional"
+}

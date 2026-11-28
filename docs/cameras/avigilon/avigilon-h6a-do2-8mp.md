@@ -1,6 +1,6 @@
 # Avigilon H6A 8MP Outdoor Dome Tele (8.0C-H6A-DO2)
 
-*Also known as: 8.0C-H6A-DO2*
+*Also known as: 8.0C-H6A-DO2, 8.0C-H6A-DO2-B*
 
 | Field | Spec |
 |-------|------|

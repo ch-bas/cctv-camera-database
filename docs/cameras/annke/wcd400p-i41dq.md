@@ -14,7 +14,7 @@
 | Field of view | 170° |
 | Night vision | color (15m) |
 | Power | DC 12V / PoE |
-| Storage | microSD ≤ 256GB |
+| Storage | microSD ≤ 256GB, NVR |
 | Protocols | p2p |
 | IP rating | IP66 |
 | Two-way audio | Yes |
@@ -38,6 +38,7 @@
 
 - https://www.annke.com/products/wcd400p
 - https://cdn.shopify.com/s/files/1/0110/6385/3156/files/I41DQ.pdf
+- https://www.annke.com/products/wscd400p-8ch-4-cam-system
 
 ---
 *Auto-generated from annke-wcd400p-i41dq.json — do not edit by hand.*

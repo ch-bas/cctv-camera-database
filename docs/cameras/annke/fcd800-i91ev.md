@@ -1,6 +1,6 @@
 # Annke FCD800 I91EV
 
-*Also known as: FCD800, I91EV, AN-I91EV0102, 4K Seamless Dual-Lens Bullet*
+*Also known as: FCD800, I91EV, AN-I91EV0102, 4K Seamless Dual-Lens Bullet, I91EW, AN-I91EW0102*
 
 | Field | Spec |
 |-------|------|

@@ -1,5 +1,7 @@
 # Bosch FLEXIDOME 8100i - X series (NDE-8703-RXT)
 
+*Also known as: NDE-8703-RXT-H*
+
 | Field | Spec |
 |-------|------|
 | Brand | Bosch |

@@ -1,6 +1,6 @@
 # Avigilon H6X 6.0MP Box (6.0C-H6X-B)
 
-*Also known as: 6.0C-H6X-B*
+*Also known as: 6.0C-H6X-B, 6.0C-H6X-B-B*
 
 | Field | Spec |
 |-------|------|

@@ -1,0 +1,125 @@
+{
+  "id": "vigi-c400p",
+  "brand": "VIGI",
+  "model": "VIGI C400P",
+  "aliases": [
+    "VIGI C400P-2.8",
+    "VIGI C400P-4"
+  ],
+  "ndaa_compliant": true,
+  "type": "turret",
+  "connectivity": [
+    "ethernet"
+  ],
+  "power_source": [
+    "poe",
+    "dc"
+  ],
+  "resolution": {
+    "megapixels": 3,
+    "max_width": 2304,
+    "max_height": 1296,
+    "label": "3MP"
+  },
+  "sensor": "1/2.7\" Progressive Scan CMOS",
+  "lens": {
+    "count": 1,
+    "focal_length_mm": "2.8/4",
+    "aperture": "F2.0 (2.8mm), F2.4 (4mm)",
+    "varifocal": false
+  },
+  "field_of_view_deg": "2.8mm: H 105, V 56, D 125; 4mm: H 92, V 48, D 114",
+  "night_vision": {
+    "type": "ir",
+    "range_m": 30,
+    "min_lux_color": 0.1
+  },
+  "power": {
+    "method": "PoE (802.3af/at, class 0) or 12V DC ± 5% (5.5mm coaxial plug)",
+    "consumption_w": 3,
+    "voltage": "12V DC / 802.3af/at",
+    "poe_class": 0
+  },
+  "storage": {
+    "onboard": false,
+    "nvr_compatible": true,
+    "cloud": false
+  },
+  "protocols": [
+    "onvif",
+    "rtsp",
+    "http"
+  ],
+  "audio": {
+    "microphone": false,
+    "speaker": false,
+    "two_way": false
+  },
+  "video": {
+    "codecs": [
+      "H.264+",
+      "H.264"
+    ],
+    "max_fps": 30,
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "2304x1296",
+        "fps": 30,
+        "codec": "H.264+"
+      },
+      {
+        "name": "sub",
+        "resolution": "704x576",
+        "fps": 30,
+        "codec": "H.264"
+      }
+    ]
+  },
+  "dimensions_mm": "123 x 123 x 83",
+  "weight_g": 195,
+  "operating_temp_c": "-30 to 60",
+  "markets": [
+    "global"
+  ],
+  "features": [
+    "fixed focal lens (2.8mm or 4mm versions), M12 mount",
+    "Smart IR, 850nm, 30m",
+    "motion / area intrusion / line-crossing / video tampering detection",
+    "DWDR, 3D DNR, BLC",
+    "H.264+ (no H.265)",
+    "3-axis bracket: pan 0-360, tilt 0-85, rotate 0-360",
+    "PoE or 12V DC"
+  ],
+  "network": {
+    "ethernet_speed_mbps": 100,
+    "ethernet_ports": 1
+  },
+  "sources": [
+    "https://www.vigi.com/sg/business-networking/vigi-network-camera/vigi-c400p/",
+    "https://static.tp-link.com/2021/202102/20210205/VIGI%20C400P-4&VIGI%20C400P-2.8(UN)1.0_Datasheet.pdf"
+  ],
+  "configs": {
+    "frigate": {
+      "rtsp_url_template": "rtsp://{user}:{pass}@{ip}:554/stream1",
+      "best_substream": "rtsp://{user}:{pass}@{ip}:554/stream2",
+      "recommended_stream_type": "go2rtc",
+      "verified": false,
+      "onvif_port": 80,
+      "two_way_audio": false
+    },
+    "home_assistant": {
+      "integration": "onvif",
+      "connection_type": "local_push",
+      "two_way_audio": false,
+      "onvif_events": true
+    },
+    "blue_iris": {
+      "profile": "Generic/ONVIF",
+      "notes": "TP-Link VIGI is ONVIF/RTSP-conformant — use the Generic/ONVIF (or RTSP) profile; main /stream1, sub /stream2."
+    }
+  },
+  "status": "available",
+  "last_verified": "2026-11-23",
+  "cloud_dependency": "local"
+}

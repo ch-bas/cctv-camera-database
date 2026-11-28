@@ -1,5 +1,7 @@
 # Hanwha XNP-L6322R
 
+*Also known as: XNP-L6322RG*
+
 | Field | Spec |
 |-------|------|
 | Brand | Hanwha |

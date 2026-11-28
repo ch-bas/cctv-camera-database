@@ -1,5 +1,7 @@
 # Reolink Duo Floodlight WiFi
 
+*Also known as: F750W*
+
 | Field | Spec |
 |-------|------|
 | Brand | Reolink |
@@ -36,6 +38,7 @@
 ## Sources
 
 - https://reolink.com/product/reolink-duo-floodlight-wifi/
+- https://reolink.com/product/floodlight-series-f750w/
 
 ---
 *Auto-generated from reolink-duo-floodlight-wifi.json — do not edit by hand.*

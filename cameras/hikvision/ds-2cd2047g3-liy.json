@@ -1,0 +1,136 @@
+{
+  "id": "hikvision-ds-2cd2047g3-liy",
+  "brand": "Hikvision",
+  "model": "DS-2CD2047G3-LIY",
+  "aliases": [
+    "4MP Smart Hybrid Light with ColorVu Fixed Mini Bullet"
+  ],
+  "generation": "Pro Series ColorVu 3.0 (G3)",
+  "type": "bullet",
+  "power_source": [
+    "poe",
+    "dc"
+  ],
+  "release_year": 2026,
+  "resolution": {
+    "megapixels": 4,
+    "max_width": 2688,
+    "max_height": 1520,
+    "label": "4MP"
+  },
+  "video": {
+    "codecs": [
+      "H.265+",
+      "H.265",
+      "H.264+",
+      "H.264",
+      "MJPEG"
+    ],
+    "max_fps": 30,
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "2688x1520",
+        "fps": 30,
+        "codec": "H.265+"
+      },
+      {
+        "name": "sub",
+        "resolution": "1280x720",
+        "fps": 30,
+        "codec": "H.265"
+      },
+      {
+        "name": "third",
+        "resolution": "1920x1080",
+        "fps": 10,
+        "codec": "H.265"
+      }
+    ]
+  },
+  "sensor": "1/1.8\" Progressive Scan CMOS",
+  "lens": {
+    "count": 1,
+    "focal_length_mm": "2.8 / 4 (fixed)",
+    "aperture": "F1.0",
+    "varifocal": false
+  },
+  "field_of_view_deg": "111.1 horizontal (2.8mm) / 95.2 horizontal (4mm)",
+  "night_vision": {
+    "type": "hybrid",
+    "range_m": 40,
+    "min_lux_color": 0.0001
+  },
+  "power": {
+    "method": "PoE (IEEE 802.3af, Class 3, max. 6.5 W) / DC 12V (max. 4.8 W)",
+    "consumption_w": 6.5,
+    "voltage": "12 VDC ± 25%",
+    "poe_class": 3
+  },
+  "storage": {
+    "onboard": true,
+    "max_microsd_gb": 512,
+    "nvr_compatible": true,
+    "cloud": false
+  },
+  "ip_rating": "IP67",
+  "features": [
+    "ColorVu 24/7 colour imaging (F1.0, 0.0001 lux colour)",
+    "Smart Hybrid Light (IR + white light, 3 supplemental lighting modes, up to 40 m)",
+    "HikAI-ISP noise reduction",
+    "human/vehicle classification (deep learning)",
+    "face capture; line crossing, intrusion, region entrance/exiting",
+    "130 dB WDR, EIS, distortion correction, defog",
+    "NEMA 4X anti-corrosion, metal housing",
+    "ONVIF Profile S/G/T"
+  ],
+  "operating_temp_c": "-30 to 60",
+  "dimensions_mm": "Ø74.4 x 176.3",
+  "weight_g": 530,
+  "network": {
+    "ethernet_speed_mbps": 100,
+    "ethernet_ports": 1
+  },
+  "sources": [
+    "https://assets.hikvision.com/prd/normal/all/doc/sm000077843/DS-2CD2047G3-LIY_Datasheet_20260105.pdf"
+  ],
+  "release_notes": "Per the official DS-2CD2047G3-LIY datasheet (20260105). This is the version without the -2U arrayed microphone (the datasheet's audio rows apply to -2U only), so audio is left out; the -LI2UY is a separate record.",
+  "connectivity": [
+    "ethernet"
+  ],
+  "protocols": [
+    "onvif",
+    "rtsp",
+    "http"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "markets": [
+    "global"
+  ],
+  "ndaa_compliant": false,
+  "cloud_dependency": "local",
+  "last_verified": "2026-11-23",
+  "configs": {
+    "frigate": {
+      "detect": {
+        "width": 1280,
+        "height": 720,
+        "fps": 5
+      },
+      "rtsp_url_template": "rtsp://{user}:{pass}@{ip}:554/Streaming/Channels/101",
+      "best_substream": "rtsp://{user}:{pass}@{ip}:554/Streaming/Channels/102",
+      "onvif_port": 80,
+      "verified": false
+    },
+    "home_assistant": {
+      "integration": "onvif",
+      "notes": "Use ONVIF integration. Default ONVIF port 80."
+    },
+    "blue_iris": {
+      "profile": "Hikvision",
+      "notes": "Select 'Hikvision' profile; main stream for recording, sub stream for live view."
+    }
+  }
+}

@@ -1,5 +1,7 @@
 # TVT Digital TD-9846SP1(BA/G4/WR2)
 
+*Also known as: TD-9846SP1-B(BA/G4/WR2)*
+
 | Field | Spec |
 |-------|------|
 | Brand | TVT Digital |
@@ -40,6 +42,7 @@
 
 - https://en.tvt.net.cn/products/1555.html
 - https://www.manualslib.com/manual/2558336/Tvt-Digital-Td-5422e1.html?page=58
+- https://en.tvt.net.cn/products/2020.html
 
 ---
 *Auto-generated from tvt-td-9846sp1-ba-g4-wr2.json — do not edit by hand.*

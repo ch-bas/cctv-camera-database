@@ -1,5 +1,7 @@
 # Milesight MS-C8266-X4RIWG1
 
+*Also known as: TS8266-X4RIWG1*
+
 | Field | Spec |
 |-------|------|
 | Brand | Milesight |

@@ -1,6 +1,6 @@
 # Avigilon H6A 6MP Indoor Dome Tele (6.0C-H6A-D2)
 
-*Also known as: 6.0C-H6A-D2*
+*Also known as: 6.0C-H6A-D2, 6.0C-H6A-D2-B*
 
 | Field | Spec |
 |-------|------|

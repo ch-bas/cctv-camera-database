@@ -1,6 +1,6 @@
 # Eufy Indoor Cam E30
 
-*Also known as: T8417, T8417121*
+*Also known as: T8417, T8417121, T8417221, T8417T21*
 
 | Field | Spec |
 |-------|------|
@@ -29,6 +29,8 @@
 ## Sources
 
 - https://www.eufy.com/products/t8417121
+- https://uk.eufy.com/products/t8417221
+- https://au.eufy.com/products/indoor-cam-e30
 
 ---
 *Auto-generated from eufy-indoor-cam-e30.json — do not edit by hand.*

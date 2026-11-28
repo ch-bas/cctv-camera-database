@@ -1,0 +1,139 @@
+{
+  "id": "axis-m4348-plr",
+  "brand": "Axis",
+  "model": "M4348-PLR",
+  "aliases": [
+    "AXIS M4348-PLR",
+    "AXIS M4348-PLR Panoramic Camera",
+    "AXIS M4348-PLR M12",
+    "AXIS M4348-PLR RJ45"
+  ],
+  "type": "panoramic",
+  "connectivity": [
+    "ethernet"
+  ],
+  "resolution": {
+    "megapixels": 12,
+    "max_width": 3536,
+    "max_height": 3536,
+    "label": "12MP"
+  },
+  "sensor": "1/1.6\" progressive scan RGB CMOS, pixel size 2.0 um",
+  "lens": {
+    "count": 1,
+    "focal_length_mm": "1.7",
+    "varifocal": false,
+    "aperture": "F2.0"
+  },
+  "field_of_view_deg": "185 horizontal / 185 vertical",
+  "night_vision": {
+    "type": "ir",
+    "range_m": 20,
+    "min_lux_color": 0.08
+  },
+  "video": {
+    "codecs": [
+      "H.264",
+      "H.265",
+      "MJPEG",
+      "AV1"
+    ],
+    "max_fps": 60,
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "3536x3536",
+        "fps": 30,
+        "codec": "H.265"
+      },
+      {
+        "name": "8MP 50/60 mode (WDR off)",
+        "resolution": "2880x2880",
+        "fps": 60,
+        "codec": "H.265"
+      }
+    ]
+  },
+  "power": {
+    "method": "PoE (IEEE 802.3at Type 2)",
+    "consumption_w": 16.7,
+    "poe_class": 4
+  },
+  "power_source": [
+    "poe"
+  ],
+  "protocols": [
+    "onvif",
+    "rtsp"
+  ],
+  "storage": {
+    "onboard": true,
+    "nvr_compatible": true,
+    "cloud": false
+  },
+  "audio": {
+    "microphone": true,
+    "speaker": false,
+    "two_way": false
+  },
+  "ip_rating": "IP66",
+  "ik_rating": "IK10",
+  "environment": [
+    "indoor",
+    "outdoor"
+  ],
+  "operating_temp_c": "-40 to 55",
+  "weight_g": 890,
+  "soc": "ARTPEC-9",
+  "network": {
+    "ethernet_speed_mbps": 100
+  },
+  "features": [
+    "Onboard/vehicle panoramic camera: EN 50155 OT2/ST2/H1, EN 45545-2, NFPA 130, IEC 61373 Cat 1 Class B (M12 variant)",
+    "Variants with M12 (D-coded) or RJ45 connector",
+    "Sharpdome 360, camera-side dewarped views, digital PTZ and preset positions",
+    "Lightfinder 2.0",
+    "Forensic WDR (up to 120 dB)",
+    "OptimizedIR, 850 nm IR LEDs, range 20 m or more depending on scene",
+    "Four built-in microphones (one-way audio)",
+    "Axis Zipstream in H.264, H.265 and AV1",
+    "ARTPEC-9 SoC with deep learning processing unit (DLPU); AXIS Scene Metadata",
+    "Axis Edge Vault cybersecurity (secure element CC EAL 6+, FIPS 140-3 Level 3)",
+    "ONVIF Profile G, M, S and T",
+    "1 digital/supervised input and 1 output",
+    "microSD/microSDHC/microSDXC slot with encryption",
+    "IP66, NEMA 4X, IK10",
+    "TAA compliant"
+  ],
+  "ndaa_compliant": true,
+  "cloud_dependency": "local",
+  "markets": [
+    "global"
+  ],
+  "release_notes": "Specs per official Axis datasheet (T10235408/EN/M1.8/202609). Max 60 fps applies to the 8 MP (2880x2880) 50/60 mode with WDR off; full 12 MP runs at 25/30 fps.",
+  "sources": [
+    "https://www.axis.com/products/axis-m4348-plr",
+    "https://www.axis.com/dam/public/permalink/286359/datasheet-axis-m4348-plr-panoramic-camera-en-US_286359.pdf"
+  ],
+  "last_verified": "2026-11-23",
+  "configs": {
+    "frigate": {
+      "detect": {
+        "width": 640,
+        "height": 480,
+        "fps": 5
+      },
+      "rtsp_url_template": "rtsp://{user}:{pass}@{ip}/axis-media/media.amp",
+      "onvif_port": 80,
+      "verified": false
+    },
+    "home_assistant": {
+      "integration": "axis",
+      "notes": "Native Axis integration with auto-discovery via Zeroconf."
+    },
+    "blue_iris": {
+      "profile": "Axis",
+      "notes": "Select 'Axis' profile. Auto-discovery via ONVIF usually works."
+    }
+  }
+}

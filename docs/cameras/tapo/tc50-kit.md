@@ -12,7 +12,7 @@
 | Field of view | 100 (Diagonal), 84 (Horizontal), 44 (Vertical)° |
 | Night vision | hybrid (10m) |
 | Power | Built-in rechargeable Li-ion battery + Tapo A201 solar panel; USB-C 5V |
-| Storage | microSD ≤ 512GB |
+| Storage | microSD ≤ 512GB, NVR |
 | IP rating | IP65 |
 | Two-way audio | Yes |
 
@@ -34,6 +34,7 @@
 ## Sources
 
 - https://www.tapo.com/en/product/smart-camera/tc50-kit/
+- https://www.tp-link.com/us/support/faq/4191/
 
 ---
 *Auto-generated from tapo-tc50-kit.json — do not edit by hand.*

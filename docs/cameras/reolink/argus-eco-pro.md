@@ -1,5 +1,7 @@
 # Reolink Argus Eco Pro
 
+*Also known as: B340*
+
 | Field | Spec |
 |-------|------|
 | Brand | Reolink |
@@ -11,7 +13,7 @@
 | Field of view | Horizontal 105, Vertical 55, Diagonal 125° |
 | Night vision | hybrid (10m) |
 | Power | 21.6Wh rechargeable battery / USB-C / Reolink Solar Panel (3W) |
-| Storage | microSD ≤ 128GB |
+| Storage | microSD ≤ 128GB, NVR |
 | Protocols | p2p |
 | IP rating | IP66 |
 | Two-way audio | Yes |
@@ -35,6 +37,8 @@
 ## Sources
 
 - https://reolink.com/product/argus-eco-pro/
+- https://reolink.com/product/argus-series-b340/
+- https://support.reolink.com/articles/32379509281561-Reolink-Home-Hub-Compatibility/
 
 ---
 *Auto-generated from reolink-argus-eco-pro.json — do not edit by hand.*

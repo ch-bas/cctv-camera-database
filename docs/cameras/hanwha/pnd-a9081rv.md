@@ -1,6 +1,6 @@
 # Hanwha PND-A9081RV
 
-*Also known as: Wisenet P 4K AI IR Indoor Vandal Dome*
+*Also known as: Wisenet P 4K AI IR Indoor Vandal Dome, PND-A9081RVG*
 
 | Field | Spec |
 |-------|------|
