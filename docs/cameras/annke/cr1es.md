@@ -1,6 +1,6 @@
 # Annke cr1es
 
-*Also known as: ACL800, 4K Smart Dual Light Fixed Mini Turret TVI Camera*
+*Also known as: ACL800, 4K Smart Dual Light Fixed Mini Turret TVI Camera, CS1ES, AN-CS1ES0102, ADL800*
 
 | Field | Spec |
 |-------|------|

@@ -10,8 +10,8 @@
 | Connectivity | ethernet |
 | Resolution | 4MP (4MP, 2688×1520) |
 | Sensor | 1/1.8" Progressive Scan CMOS |
-| Lens | 1× F1.0 |
-| Field of view | 104.2 / 37.8° |
+| Lens | 1× 2.8 to 12 / 8 to 32 / 10 to 50 (motorized options)mm F1.0 to F1.2 (2.8-12mm, 8-32mm) / F1.4 to F1.6 (10-50mm) |
+| Field of view | 104.2 to 44.1 horizontal (2.8-12mm) / 37.8 to 16.0 horizontal (8-32mm) / 41.5 to 9.3 horizontal (10-50mm)° |
 | Night vision | 0.0001 lux, 0.0003 lux color |
 | Power | 12 VDC ± 20% / PoE: IEEE 802.3at, Type 2, Class 4 |
 | Storage | NVR |

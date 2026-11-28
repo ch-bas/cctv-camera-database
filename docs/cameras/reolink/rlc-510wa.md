@@ -1,5 +1,7 @@
 # Reolink RLC-510WA
 
+*Also known as: W320*
+
 | Field | Spec |
 |-------|------|
 | Brand | Reolink |
@@ -36,6 +38,8 @@
 ## Sources
 
 - https://reolink.com/product/rlc-510wa/
+- https://reolink-storage.s3.us-east-1.amazonaws.com/website/shop/public/specs/rlc-510wa-1784725527914.pdf
+- https://reolink.com/us/product/w320/
 
 ---
 *Auto-generated from reolink-rlc-510wa.json — do not edit by hand.*

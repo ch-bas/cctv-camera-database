@@ -1,5 +1,7 @@
 # EmpireTech H4C
 
+*Also known as: IPC-H4W*
+
 | Field | Spec |
 |-------|------|
 | Brand | EmpireTech |
@@ -38,6 +40,7 @@
 ## Sources
 
 - https://empiretech01.com/products/empiretech-h4c-4mp-indoor-fixed-focal-wi-fi-network-pt-camera
+- https://empiretech01.com/products/empiretech-h4c-ipc-h4w-4mp-indoor-fixed-focal-wi-fi-network-pt-camera
 
 ---
 *Auto-generated from empiretech-h4c.json — do not edit by hand.*

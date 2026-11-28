@@ -29,8 +29,8 @@
 
 ## Features
 
-- 3K 5MP wired doorbell
-- F1.6 large aperture
+- 2K 5MP (2560x1920) wired doorbell
+- F1.8 aperture
 - colour night vision
 - AI person/package detection
 - two-way audio
@@ -39,7 +39,8 @@
 
 ## Sources
 
-- https://www.tapo.com/en/product/smart-doorbell/tapo-d235/
+- https://www.tapo.com/en/product/tapo-d235-security-camera/v1
+- https://www.tapo.com/en/product/tapo-d235-security-camera/v2
 - https://www.tapo.com/en/product/smart-camera/tapo-d235/
 - https://static.tp-link.com/upload/product-overview/2024/202412/20241231/Tapo%20D235%201.0_Datasheet.pdf
 - https://www.tp-link.com/us/support/faq/4465/

@@ -1,6 +1,6 @@
 # Dahua EPT9A1445-HNR-F
 
-*Also known as: DH-EPT9A1445-HNR-F*
+*Also known as: DH-EPT9A1445-HNR-F, EPT9A1445-HNR-F-ATC, DH-EPT9A1445-HNR-F-ATC*
 
 | Field | Spec |
 |-------|------|
@@ -49,6 +49,7 @@
 
 - https://www.dahuasecurity.com/my/products/network-products/explosion-proof/optical-series/ept9a1445-hnr-f
 - https://materialfile.dahuasecurity.com/uploads/cpq/82979/datasheet/DH-EPT9A1445-HNR-F_S0_datasheet_20250903.pdf
+- https://www.dahuasecurity.com/products/network-products/explosion-proof/optical-series/ept9a1445-hnr-f-atc=v1
 
 ---
 *Auto-generated from dahua-ept9a1445-hnr-f.json — do not edit by hand.*

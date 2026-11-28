@@ -1,6 +1,6 @@
 # Annke FCD800 I91ET
 
-*Also known as: FCD800, I91ET, AN-I91ET0102, 4K Seamless Dual-Lens Turret*
+*Also known as: FCD800, I91ET, AN-I91ET0102, 4K Seamless Dual-Lens Turret, I91EU, AN-I91EU0102*
 
 | Field | Spec |
 |-------|------|
