@@ -9,7 +9,7 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 ## [2.35.0] — Unreleased
 
 ### Added
-- **Reolink: 22 cameras.** P320, P324, P330, P334 and RLC-1010A PoE cameras; Go G330; E320 and E321 indoor pan-tilt; TrackFlex WiFi; Argus B320-5MP and a new hardware version of the Argus 3 Ultra (3 mm lens, IP66); the B500W and B800W kit cameras; and nine Reolink Professional models (RP-PCB12M, RP-PCB8M, RP-PCB8MX, RP-PCB8MZ, RP-PCT12M, RP-PCT8M, RP-PCT16MD, RP-PCT8MD, RP-PCV8MZ).
+- **Reolink: 24 cameras.** W430, Floodlight Series F751W, P320, P324, P330, P334 and RLC-1010A PoE cameras; Go G330; E320 and E321 indoor pan-tilt; TrackFlex WiFi; Argus B320-5MP and a new hardware version of the Argus 3 Ultra (3 mm lens, IP66); the B500W and B800W kit cameras; and nine Reolink Professional models (RP-PCB12M, RP-PCB8M, RP-PCB8MX, RP-PCB8MZ, RP-PCT12M, RP-PCT8M, RP-PCT16MD, RP-PCT8MD, RP-PCV8MZ).
 - **Hikvision: 18 cameras.** ColorVu 3.0 and G3 models (including DS-2CD1327G3-LIU, DS-2CD1043G3-LIU/SX, DS-2CD2047G3-LIY, DS-2CD20126G3-IUY, DS-2CD23166G3-IS2UY/SL), DeepinView and DeepinViewX bullets, the DS-2DF8C435MHS-DEL, DS-2DF8C842IXG2/LM-ELY and DS-2DY5432IXG-M PTZs, and stainless-steel explosion-proof and anti-corrosion models, including DS-2XE6046G0-LIS(304).
 - **HiLook: 3 cameras.** IPC-D129HAA-LU, IPC-D149HAA-LU and IPC-B469HAA-LUF/SL.
 - **Axis: 6 cameras.** F2180-TE thermal sensor unit, M4348-PLR onboard fisheye, V5925 and V5938 broadcast PTZs, FA1105 and FA1125 sensor units.
@@ -17,9 +17,31 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 - **EmpireTech: 4 cameras.** IPC-T28IR-AS-S4, PTZ5A4K-25X-S2, the DB02F door station and IPC-T2387G3-SL.
 - **Dahua: 3 cameras.** ECA7B1231-HNP-XA-F-ATC explosion-proof bullet, and the Picoo P8X and Hero H8JE 4K Wi-Fi pan-tilt cameras.
 - **VIGI: 2 cameras** (C300P, C400P) and **Tapo: 4** (C425K, C550WS, C825, D315 Kit).
-- **Aliases:** 53 new Reolink series names on the cameras they rename (for example P327 for RLC-540A, W330 for RLC-810WA, B310 for Argus 3E, Duo P730 for Duo 2 PoE); Tapo TD20, TD21, TDB21, TD23, TD25L and D235L and VIGI C340HPWSM; Hikvision suffix variants; Ubiquiti UVC-AI-DSLR-LD; Reolink W320 on RLC-510WA; EmpireTech IPC-H4W on H4C; Dahua EPT9A1825-HNR-F-ATC and EPT9A1445-HNR-F-ATC; ANNKE black-colour SKUs and AN- order codes.
+- **Uniview: 50 cameras.** 29 Prime I1 bullets, turrets and domes (the IPC2124SB to IPC3638SB -I1 generation, in 2.8 mm and 4 mm), 10 OwlView WP2 warm-light models, 8 LightHunter I3 dual-light bullets and domes with 60 fps and 140 dB WDR, and the Uho-B2R-M2F3-U, Uho-B2R-M2F4-U and Uho-P4SG-M44F34DH-EU 4G solar dual-lens pan-tilt.
+- **Milesight: 43 cameras.** 8 G1 AI speed domes, mini PTZ domes and PTZ bullets, the MS-C9574-YPG1 fisheye, 21 TS road-traffic cameras (radar, pro bullet plus, PTZ bullet, speed dome and supplement-light models; the traffic editions differ from their MS-C security counterparts, mainly in IR range and I/O), the PMC8266-FPE and PMC8266-FGPE parking cameras, 5 TrafficX cameras, 5 4G solar kits (SP111 and SP112) and the SC411 solar perimeter sensing camera.
+- **Imou: 18 cameras.** PU3E, PU5E, PU8E and PU7L in 4MP and 6MP, PU70L in 8MP and 12MP, Titan Pro, Titan Pro 4G, Titan Dual Pro, Titan Dual Pro 4G, Titan Z 4G and Cruiser SC 4G 3MP.
+- **i-PRO: 24 cameras.** WV-S41500-F1, WV-S41700-F1, WV-S45500-F1L and WV-S45700-F1L AI fisheyes, WV-X45702-F1L, the WV-X45500-F1LS and WV-X45700-F1LS salt-resistant fisheyes, four U-series -V2 models, the WV-S71301-F2LW Wi-Fi camera, five remote-head cameras (WV-SC11300/SC11301/SC15300, which need a WV-SU1311-1 or WV-SU1301-1 main unit), the Remo.-only WV-B61300-ZYR, WV-B65300-ZYR and WV-B71301-F2LWR, WV-S1536LDN, WV-S2136LD, WV-S1136D and the Advidia M-5360.
+- **Hanwha Vision: 10 cameras.** XNV-A9085RZ and XNV-A9095RZ PTRZ domes, XNV-A6085R and XND-A6085RV, XNO-A6014R and XNO-A8014R, the TNO-A9084ER explosion-proof bullet, the TNO-A45080R and TNO-A45090R 45MP cameras, and the Korea-market KNP-2550RHG PTZ.
+- **EZVIZ: 18 cameras.** H90f Triple, C90f Triple, TY8 3K, CB30 Dual, and the CB90f Triple, CB60 Dual 4G, CB9c Dual 3K, CB90 Dual 3K, CB90x Dual 4G 3K and CB8 Lite 4G 3K+ kits with their HB versions (HB90f Triple, HB30 Dual 3K, HB60 Dual 4G, HB9c Dual 3K, HB9c Dual 3K 4G, HB90 Dual 3K, HB90x Dual 3K 4G, HB8 Lite 4G 3K+).
+- **Avigilon: 8 cameras.** H6A 4MP, 6MP and 8MP short and long bullets (BO1/BO2-IR-B) and the H6A PanoPTZ (20MP panoramic with a 2MP or 4MP IR PTZ).
+- **Bosch: 6 cameras.** FLEXIDOME multi 7100i and 7100i IR (NDM-7712-A, NDM-7713-A, NDM-7712-AL, NDM-7713-AL) and the MIC 7100s 4MP 30x (MIC-7803S-Z30B and the enhanced Z30BR).
+- **Lorex: 7 cameras.** Connect X3 4K fixed turret, fixed bullet and vandal-resistant dome, the Connect X Series 2K+ mini PTZ dome with 5x zoom, the CN101A 4K deterrence turret, and the CA101A and CA501A analog turrets. Each names the Lorex recorders Lorex lists as compatible.
+- **Eufy: 4 cameras.** PoE Cam E40, PoE Cam E41 and PoE Cam S4 (for the NVR S4), and Video Doorbell S4.
+- **Digital Watchdog: 4 cameras.** DWC-MSBD08BW, DWC-MSBD08MW, DWC-MSDG08BW and DWC-MSDG08MW.
+- **Sunell: 3 cameras.** SN-IPR808EDQAN-SZ-C, SN-IPR808dBZAN-VZ and SN-IPV808dEEAR-VZ.
+- **Wyze: 2 cameras.** Window Bird Cam and Battery Cam (also sold with a panel as the Solar Cam).
+- **Recorders: 10 added.** Reolink Home Hub, Home Hub Mini and Home Hub 2, Tapo H200 and H500 hubs, the ANNKE N48WHR and N48WEE kit NVRs and DT41BE DVR, Uniview NVR501-16E-IX-G and Hanwha PRN-3205B4.
+- **Aliases:** 53 new Reolink series names on the cameras they rename (for example P327 for RLC-540A, W330 for RLC-810WA, B310 for Argus 3E, Duo P730 for Duo 2 PoE); Tapo TD20, TD21, TDB21, TD23, TD25L and D235L and VIGI C340HPWSM; Hikvision suffix variants; Ubiquiti UVC-AI-DSLR-LD; Reolink W320 on RLC-510WA; EmpireTech IPC-H4W on H4C; Dahua EPT9A1825-HNR-F-ATC and EPT9A1445-HNR-F-ATC; ANNKE black-colour SKUs and AN- order codes; Korean public-sector "G" SKUs on 31 Hanwha cameras and 22 Korea-market KND/KNO/KNP codes on 18 Hanwha cameras; Milesight's new TS road-traffic codes on 8 MS-C traffic cameras; i-PRO colour SKUs on 4 cameras; Milesight TS4441-X36RPE/W; Imou U7LP-1L6T0N on Titan Pro 6MP; the AS and LA regional versions of the Uniview Uho-P4SG; 50 black-housing and closed-dome Avigilon H6A/H6X SKUs; Bosch hydrophilic-bubble (-H) and TAA (-GOV) versions; Reolink's Hub 1, Hub P1, Hub 1 Lite and Hub 1 Pro names on the Home Hub range; Reolink Altas Series B630, D340B and Floodlight Series F310B; and Tapo multi-pack and kit SKUs (C110P2/P4, TC70P2, TC72P2, C420S4, HB112, HB410, HB610); regional Eufy SKU codes on 14 cameras; Aqara G5 Pro and G3 model and kit codes; Swann SWIFI-EVOVDB and NVW-MAXV2CAM; Lorex W881AAD-F and E895AB-Z4-R; Sunell SN-IPV808eEEAR-SZ-C; TVT TD-9846SP1-B(BA/G4/WR2); and Tiandy project-market codes on 17 cameras.
+
+### Schema
+- **Recorders: new `compatible_cameras` field.** A list of camera ids for hubs and wireless-kit recorders that only take the cameras their maker lists. When it is set, the recorder is matched to those cameras only, instead of by brand, ONVIF and resolution. The recorder build checks that every id is a camera in the dataset. Set on the Reolink Home Hub, Home Hub Pro, Home Hub Mini and Home Hub 2 (37 cameras each), the Tapo H200 and H500 (98 each), and the ANNKE N48WHR, N98WHR and N48WEE kit recorders.
+- **Cameras: new `storage.compatible_recorders` field.** The recorder ids the maker names for a camera. They are always matched to it, and a camera with no RTSP or ONVIF of its own is matched only to them and to the hubs that list it. The recorder build checks every id. Set on the Reolink E1, E320 and E321, which Reolink says work with PoE NVRs on hardware N7MB01, N6MB01 and N5MB01 (RLN8-410, RLN16-410 and RLN36) as well as the Home Hub range.
+
+### Removed
+- **Reolink Home Hub, Home Hub Pro and Home Hub Mini camera records.** They are recorders, not cameras, and are now only listed as recorders. Their aliases and sources moved to the recorder records.
 
 ### Fixed
+- **Hub and kit-recorder compatibility:** cameras on the makers' official lists now say which hubs or kit recorders they work with: 98 Tapo cameras (H200 and H500, with the hardware versions TP-Link excludes noted), 27 Reolink battery cameras (Home Hub, Home Hub Pro, Home Hub Mini and Home Hub 2) and 9 ANNKE kit cameras.
 - **Reolink RLC-1224A** is IP67, as its datasheet states (was IP66).
 - **Reolink E1:** the record now matches the current 4MP model; the first 3MP generation is noted in its release notes. It was labelled 1080p.
 - **Tapo D235:** resolution and aperture in the feature list corrected to 2K 5MP and F1.8.
@@ -32,6 +54,16 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 - **Hikvision DS-2XS2T41G1-ID:** weight was the battery's 185 g; the camera weighs 1.42 kg.
 - **Hikvision DS-2XE6086G0-LIS:** the 304 stainless variant is a different camera (30 m IR, 12 VDC) and is no longer listed as its alias; it is part of the new DS-2XE6086G0-LIS(316L) record.
 - **HiLook IPC-B469HAA-LU:** the LUF/SL and LUF/SRB variants (microSD slot, speaker, strobe) moved to their own record.
+- **Imou Titan Pro 6MP** weighs 790 g and **Cruiser SC 4G 5MP** 526 g (128 x 159 x 196 mm), as the current official pages and datasheets state; the earlier hardware revisions' values are kept in the release notes. Reseller and dead sources were replaced with official ones.
+- **i-PRO WV-B71301-F2LR** is a Remo. cloud-service camera that i-PRO says can't connect to recorders; it is no longer listed as NVR-compatible.
+- **Recorder compatibility:** 23 new cameras now name the recorders or hubs their maker lists for them (Reolink, Tapo, ANNKE and i-PRO), with the official compatibility page as a source.
+- **Lorex E893AB (#433):** a community report says RTSP is on by default and the camera works in Frigate. The record no longer says it needs the cloud, and it now has an unverified Frigate config using the Dahua stream path that other Lorex cameras use. Reported via the website by TS07.
+
+### Verified Frigate configs
+- **Reolink RLC-811A (#434):** verified on Frigate 0.18.2, with main for record and sub for detect. The detect size is now the 640x360 sub stream, and the notes say RTSP is off by default (Network > Advanced > Server Settings). Reported by talllguy.
+- **Reolink Duo 2 PoE (#435):** verified on Frigate 0.18.2 at the 1536x576 detect size. The sub stream is H.264, not H.265. Reported by talllguy.
+- **Reolink RLC-1224A (#436):** verified on Frigate 0.18.2. The record now lists the 896x512 H.264 sub stream, and detect uses that size. Reported by talllguy.
+- **ANNKE I81EM (#432):** the streams were reported working on Frigate 0.17, but Frigate PTZ autotracking does not work on this camera, so the config now says so. Reported via the website.
 
 ## [2.34.0] — Unreleased
 

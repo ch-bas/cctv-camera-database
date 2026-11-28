@@ -1,0 +1,132 @@
+{
+  "id": "hanwha-xnd-a6085rv",
+  "brand": "Hanwha",
+  "model": "XND-A6085RV",
+  "ndaa_compliant": true,
+  "markets": [
+    "global"
+  ],
+  "aliases": [
+    "Wisenet 2MP AI IR Indoor Dome"
+  ],
+  "type": "dome",
+  "connectivity": [
+    "ethernet"
+  ],
+  "resolution": {
+    "megapixels": 2,
+    "max_width": 1920,
+    "max_height": 1080,
+    "label": "1080p"
+  },
+  "sensor": "1/2.8\" CMOS",
+  "lens": {
+    "count": 1,
+    "focal_length_mm": "2.8-12 (4.3x motorized varifocal)",
+    "aperture": "F1.4-F3.6",
+    "varifocal": true
+  },
+  "field_of_view_deg": "120-27 horizontal / 63-15 vertical",
+  "power": {
+    "method": "PoE (IEEE 802.3af, Class 3) / PoE+ (IEEE 802.3at, Class 4) / 12VDC",
+    "poe_class": 4,
+    "voltage": "12VDC",
+    "consumption_w": 18.9
+  },
+  "power_source": [
+    "poe",
+    "dc"
+  ],
+  "storage": {
+    "onboard": true,
+    "max_microsd_gb": 1024,
+    "nvr_compatible": true,
+    "cloud": true,
+    "notes": "2 microSD/SDHC/SDXC slots (max 1TB each, 2TB total); OnCloud edge recording supported."
+  },
+  "protocols": [
+    "onvif",
+    "rtsp",
+    "http"
+  ],
+  "audio": {
+    "microphone": true,
+    "speaker": false,
+    "two_way": false
+  },
+  "features": [
+    "2MP AI IR indoor dome (Wisenet 9, dual NPU)",
+    "up to 60fps",
+    "WiseIR 50m (PoE+) / 30m (PoE), 850nm",
+    "150 dB WDR, WiseNR II (AI), digital image stabilization",
+    "AI object/attribute detection (person, face, vehicle, license plate)",
+    "built-in microphone, audio line in/out",
+    "dual microSD (2TB total), OnCloud",
+    "Day & Night (ICR)",
+    "ONVIF Profile S/G/T/M, SUNAPI",
+    "IP52, IK10",
+    "NDAA compliant"
+  ],
+  "sources": [
+    "https://www.hanwhavision.com/global/products/product-details/XND-A6085RV",
+    "https://hvsgmpprdstorage.blob.core.windows.net/pim/XND-A6085RV/DataSheet_XND-A6085RV_20261109_EN_134040.pdf"
+  ],
+  "last_verified": "2026-11-26",
+  "configs": {
+    "frigate": {
+      "detect": {
+        "width": 1280,
+        "height": 720,
+        "fps": 5
+      },
+      "rtsp_url_template": "rtsp://{user}:{pass}@{ip}:554/profile2/media.smp",
+      "best_substream": "rtsp://{user}:{pass}@{ip}:554/profile3/media.smp",
+      "onvif_port": 80,
+      "verified": false,
+      "notes": "Hanwha profiles: profile1=MJPEG, profile2=main, profile3=sub (per Hanwha support)."
+    },
+    "home_assistant": {
+      "integration": "onvif",
+      "notes": "Use ONVIF integration (Profiles S/G/T/M). Default ONVIF port 80."
+    },
+    "blue_iris": {
+      "profile": "Samsung/Hanwha",
+      "notes": "Select 'Samsung' or 'Hanwha' profile depending on Blue Iris version."
+    }
+  },
+  "video": {
+    "codecs": [
+      "H.265",
+      "H.264",
+      "MJPEG"
+    ],
+    "max_fps": 60,
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "1920x1080",
+        "fps": 60,
+        "codec": "H.265"
+      }
+    ]
+  },
+  "environment": [
+    "indoor"
+  ],
+  "night_vision": {
+    "type": "ir",
+    "range_m": 50,
+    "min_lux_color": 0.02
+  },
+  "network": {
+    "ethernet_speed_mbps": 1000,
+    "ethernet_ports": 1
+  },
+  "ip_rating": "IP52",
+  "ik_rating": "IK10",
+  "operating_temp_c": "-25 to 50",
+  "dimensions_mm": "160 (diameter) x 125",
+  "weight_g": 1560,
+  "soc": "Wisenet 9",
+  "cloud_dependency": "local"
+}

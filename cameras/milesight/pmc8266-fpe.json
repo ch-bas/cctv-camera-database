@@ -1,0 +1,122 @@
+{
+  "id": "milesight-pmc8266-fpe",
+  "brand": "Milesight",
+  "model": "PMC8266-FPE",
+  "aliases": [],
+  "ndaa_compliant": true,
+  "type": "bullet",
+  "connectivity": [
+    "ethernet"
+  ],
+  "resolution": {
+    "megapixels": 8,
+    "max_width": 3840,
+    "max_height": 2160,
+    "label": "4K"
+  },
+  "sensor": "1/1.8\" Progressive Scan CMOS",
+  "video": {
+    "codecs": [
+      "H.264",
+      "H.264+",
+      "H.265",
+      "H.265+",
+      "MJPEG"
+    ],
+    "max_fps": 30,
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "3840x2160",
+        "fps": 30,
+        "codec": "H.265"
+      },
+      {
+        "name": "sub",
+        "resolution": "704x576",
+        "fps": 30,
+        "codec": "H.265"
+      },
+      {
+        "name": "third",
+        "resolution": "1920x1080",
+        "fps": 30,
+        "codec": "H.265"
+      }
+    ]
+  },
+  "lens": {
+    "count": 1,
+    "focal_length_mm": "3.6-10",
+    "aperture": "F1.4",
+    "varifocal": true
+  },
+  "field_of_view_deg": "H116-H48 / D134-D55 / V65-V27",
+  "night_vision": {
+    "type": "ir",
+    "range_m": 65,
+    "min_lux_color": 0.009
+  },
+  "ip_rating": "IP67",
+  "ik_rating": "IK10",
+  "environment": [
+    "outdoor"
+  ],
+  "power": {
+    "method": "PoE (802.3af) / DC 12V",
+    "voltage": "DC 12V",
+    "consumption_w": 13.7
+  },
+  "power_source": [
+    "poe",
+    "dc"
+  ],
+  "storage": {
+    "onboard": true,
+    "max_microsd_gb": 1024
+  },
+  "audio": {
+    "two_way": true
+  },
+  "features": [
+    "Motorized varifocal 3.6-10mm",
+    "Parking detection with LPR (up to 6 spaces)",
+    "Occupancy detection (up to 100 spaces @10m)",
+    "Parking violation detection (up to 2 zones)",
+    "120dB Super WDR"
+  ],
+  "protocols": [
+    "onvif",
+    "rtsp"
+  ],
+  "operating_temp_c": "-40 to 60",
+  "dimensions_mm": "301 x 108 x 126",
+  "weight_g": 1630,
+  "sources": [
+    "https://www.milesight.com/security/product/ai-parking-management-pro-bullet-plus-camera",
+    "https://resource.milesight.com/milesight/security/document/datasheet/ipc/traffic/parking-management/milesight-ai-parking-management-pro-bullet-plus-camera-ndaa-e-datasheet-en.pdf"
+  ],
+  "last_verified": "2026-11-26",
+  "markets": [
+    "global"
+  ],
+  "configs": {
+    "frigate": {
+      "rtsp_url_template": "rtsp://{user}:{pass}@{ip}:554/main",
+      "best_substream": "rtsp://{user}:{pass}@{ip}:554/sub",
+      "onvif_port": 80,
+      "verified": false,
+      "notes": "Milesight uses /main and /sub RTSP paths; ONVIF on port 80."
+    },
+    "home_assistant": {
+      "integration": "onvif"
+    },
+    "blue_iris": {
+      "profile": "Generic/ONVIF"
+    }
+  },
+  "cloud_dependency": "local",
+  "network": {
+    "ethernet_speed_mbps": 100
+  }
+}

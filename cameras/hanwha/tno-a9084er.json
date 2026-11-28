@@ -1,0 +1,131 @@
+{
+  "id": "hanwha-tno-a9084er",
+  "brand": "Hanwha",
+  "model": "TNO-A9084ER",
+  "ndaa_compliant": true,
+  "markets": [
+    "global"
+  ],
+  "aliases": [
+    "Wisenet Division 2 / Zone 2 8MP IR Explosion-proof AI Camera"
+  ],
+  "type": "bullet",
+  "connectivity": [
+    "ethernet"
+  ],
+  "resolution": {
+    "megapixels": 8,
+    "max_width": 3840,
+    "max_height": 2160,
+    "label": "4K UHD"
+  },
+  "sensor": "1/1.8\" CMOS",
+  "lens": {
+    "count": 1,
+    "focal_length_mm": "4.4-9.3 (2.1x motorized varifocal)",
+    "aperture": "F1.3-F2.15",
+    "varifocal": true
+  },
+  "field_of_view_deg": "113-47 horizontal / 58-26 vertical",
+  "power": {
+    "method": "PoE (IEEE 802.3af, Class 3)",
+    "poe_class": 3,
+    "consumption_w": 11.2
+  },
+  "power_source": [
+    "poe"
+  ],
+  "storage": {
+    "onboard": true,
+    "max_microsd_gb": 1024,
+    "nvr_compatible": true,
+    "cloud": true,
+    "notes": "1 microSD/SDHC/SDXC slot (max 1TB); OnCloud edge recording supported."
+  },
+  "protocols": [
+    "onvif",
+    "rtsp",
+    "http"
+  ],
+  "audio": {
+    "microphone": false,
+    "speaker": false,
+    "two_way": false
+  },
+  "features": [
+    "8MP IR explosion-proof AI bullet (Wisenet 9, dual NPU)",
+    "cULus Class I/II Division 2; ATEX & IECEx Zone 2 (Ex ec IIC T5 Gc, Ex tc IIIC T66C Dc)",
+    "built-in AI smoke detection",
+    "WiseIR 50m, 850nm",
+    "120 dB WDR, WiseNR II (AI), digital image stabilization",
+    "AI object/attribute detection (person, face, vehicle, license plate)",
+    "conduit compatibility via optional adaptor",
+    "audio line in/out",
+    "Day & Night (ICR)",
+    "ONVIF Profile S/G/T/M, SUNAPI",
+    "IP66/IP67, IK10, NEMA 4X",
+    "NDAA compliant"
+  ],
+  "sources": [
+    "https://www.hanwhavision.com/global/products/product-details/TNO-A9084ER",
+    "https://hvsgmpprdstorage.blob.core.windows.net/pim/TNO-A9084ER/DataSheet_TNO-A9084ER_20261126_EN_124231.pdf"
+  ],
+  "last_verified": "2026-11-26",
+  "configs": {
+    "frigate": {
+      "detect": {
+        "width": 1280,
+        "height": 720,
+        "fps": 5
+      },
+      "rtsp_url_template": "rtsp://{user}:{pass}@{ip}:554/profile2/media.smp",
+      "best_substream": "rtsp://{user}:{pass}@{ip}:554/profile3/media.smp",
+      "onvif_port": 80,
+      "verified": false,
+      "notes": "Hanwha profiles: profile1=MJPEG, profile2=main, profile3=sub (per Hanwha support)."
+    },
+    "home_assistant": {
+      "integration": "onvif",
+      "notes": "Use ONVIF integration (Profiles S/G/T/M). Default ONVIF port 80."
+    },
+    "blue_iris": {
+      "profile": "Samsung/Hanwha",
+      "notes": "Select 'Samsung' or 'Hanwha' profile depending on Blue Iris version."
+    }
+  },
+  "video": {
+    "codecs": [
+      "H.265",
+      "H.264",
+      "MJPEG"
+    ],
+    "max_fps": 30,
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "3840x2160",
+        "fps": 30,
+        "codec": "H.265"
+      }
+    ]
+  },
+  "environment": [
+    "outdoor"
+  ],
+  "night_vision": {
+    "type": "ir",
+    "range_m": 50,
+    "min_lux_color": 0.04
+  },
+  "network": {
+    "ethernet_speed_mbps": 100,
+    "ethernet_ports": 1
+  },
+  "ip_rating": "IP67",
+  "ik_rating": "IK10",
+  "operating_temp_c": "-40 to 60",
+  "dimensions_mm": "93.4 (diameter) x 276.6",
+  "weight_g": 1630,
+  "soc": "Wisenet 9",
+  "cloud_dependency": "local"
+}

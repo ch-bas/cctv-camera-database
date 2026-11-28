@@ -1,0 +1,145 @@
+{
+  "id": "bosch-mic-7803s-z30b",
+  "brand": "Bosch",
+  "model": "MIC 7100s 4MP 30x (MIC-7803S-Z30B)",
+  "aliases": [
+    "MIC-7803S-Z30B",
+    "MIC-7803S-Z30G",
+    "MIC-7803S-Z30W",
+    "PTZ 4MP 30x IP68 black GenAI+"
+  ],
+  "type": "ptz",
+  "connectivity": [
+    "ethernet"
+  ],
+  "power_source": [
+    "poe",
+    "ac-mains",
+    "dc"
+  ],
+  "resolution": {
+    "label": "4MP (1440p)",
+    "max_width": 2560,
+    "max_height": 1440,
+    "megapixels": 4
+  },
+  "video": {
+    "codecs": [
+      "H.265",
+      "H.264",
+      "MJPEG"
+    ],
+    "max_fps": 60,
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "2560x1440",
+        "fps": 60,
+        "codec": "H.265"
+      }
+    ]
+  },
+  "sensor": "1/1.8-inch CMOS",
+  "lens": {
+    "count": 1,
+    "focal_length_mm": "6.6-198",
+    "aperture": "F1.5-F4.8",
+    "varifocal": true
+  },
+  "field_of_view_deg": "58.5-2.1 horizontal / 34-1.3 vertical",
+  "ptz": {
+    "autotracking": true
+  },
+  "storage": {
+    "onboard": true,
+    "max_microsd_gb": 2000,
+    "nvr_compatible": true,
+    "notes": "Dual microSD slots (mirror, failover or extend), up to 2 TB; industrial card health monitoring; AES-XTS encryption"
+  },
+  "protocols": [
+    "onvif",
+    "rtsp",
+    "http"
+  ],
+  "ip_rating": "IP66/IP67/IP68",
+  "ik_rating": "IK10",
+  "audio": {
+    "microphone": false,
+    "speaker": false,
+    "two_way": false
+  },
+  "dimensions_mm": "287.93 x 400.34 x 210.65 (H x W x D, upright/inverted)",
+  "weight_g": 8700,
+  "environment": [
+    "outdoor"
+  ],
+  "network": {
+    "ethernet_speed_mbps": 1000,
+    "ethernet_ports": 1
+  },
+  "cloud_dependency": "cloud-optional",
+  "night_vision": {
+    "type": "none",
+    "min_lux": 0.0017,
+    "min_lux_color": 0.0168
+  },
+  "power": {
+    "method": "PoE (IEEE 802.3bt Type 4, Class 8), 24 VAC or 36 VDC; PoE and aux can be connected together for redundancy",
+    "voltage": "24 VAC / 36 VDC",
+    "poe_class": 8,
+    "consumption_w": 51
+  },
+  "features": [
+    "Ruggedized MIC PTZ: 4MP 1/1.8-inch starlight sensor, 30x optical zoom (6.6-198 mm), 16x digital zoom",
+    "4MP at 60 fps (single exposure) / 30 fps HDR X (133 dB)",
+    "Pan 360 deg continuous, tilt 290 deg, 0.2-140 deg/s; 256 presets; 0.05 deg preset accuracy",
+    "Upright, inverted or canted (35 deg) mounting",
+    "Integrated silicone window wiper; RS485 washer-pump control",
+    "Optional MIC illuminator accessory (850/940 nm IR + white light, IR detection up to 600 m); 0 lx with IR accessory",
+    "Electronic image stabilization (gyro)",
+    "IVA Pro Buildings and IVA Pro Perimeter included; Intelligent Tracking",
+    "GenAI+ on CPP16 (future firmware, 2027)",
+    "Secure Element (CC EAL6+, FIPS 140-3 Level 3)",
+    "IP66/IP67/IP68, UL Type 6P, IK10, C5-High corrosion, wind load to 354 km/h",
+    "Audio via AMN-P15-SIP accessory",
+    "ONVIF Profile S, G, T and M",
+    "Colours: black (B), gray (G), white (W)"
+  ],
+  "operating_temp_c": "-40 to 65",
+  "generation": "MIC 7100s",
+  "sources": [
+    "https://www.iqsight.com/en/products/cameras/moving-cameras/mic-7100s/mic-7803s-z30b",
+    "https://www.iqsight.com/f/292130204896374/x/99bf4b4327/mic_7100s_data_sheet_enus_184956435595.pdf"
+  ],
+  "release_notes": "Specs per official IQSIGHT MIC 7100s datasheet (all six colour/enhanced variants). Standard models lack the enhanced models' anti-backlash drive train and window defroster. Power typical 19-51 W PoE (71.3 W max with illuminator); 28-59 W on 24 VAC (134 W max with illuminator). Gray/white SKUs are colour variants listed as aliases. NDAA and TAA compliant per datasheet. Made in Portugal.",
+  "markets": [
+    "global"
+  ],
+  "last_verified": "2026-11-26",
+  "configs": {
+    "frigate": {
+      "detect": {
+        "width": 640,
+        "height": 480,
+        "fps": 5
+      },
+      "rtsp_url_template": "rtsp://{user}:{pass}@{ip}:554/?inst=1",
+      "best_substream": "rtsp://{user}:{pass}@{ip}:554/?inst=2",
+      "recommended_stream_type": "go2rtc",
+      "verified": false,
+      "notes": "Bosch official RTSP scheme: /?inst=1 main, /?inst=2 sub (per Bosch 'RTSP usage with Bosch Video IP Devices'). Default admin user is 'service' (no factory default password — set one first). ONVIF Profile S/G (T/M on INTEOX). Not individually bench-tested.",
+      "onvif_port": 80
+    },
+    "home_assistant": {
+      "integration": "onvif",
+      "connection_type": "local_push",
+      "onvif_events": true,
+      "notes": "Generic ONVIF integration; Bosch CPP cameras are ONVIF Profile S/G compliant. Use the 'service' account."
+    },
+    "blue_iris": {
+      "profile": "Generic/ONVIF",
+      "notes": "Bosch — use the ONVIF/RTSP (or 'Bosch') profile; default admin user is 'service'."
+    }
+  },
+  "ndaa_compliant": true
+}

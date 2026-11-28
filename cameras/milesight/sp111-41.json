@@ -1,0 +1,118 @@
+{
+  "id": "milesight-sp111-41",
+  "brand": "Milesight",
+  "model": "SP111/41",
+  "aliases": [],
+  "type": "bullet",
+  "connectivity": [
+    "ethernet",
+    "wifi",
+    "4g"
+  ],
+  "resolution": {
+    "megapixels": 4,
+    "max_width": 2688,
+    "max_height": 1520,
+    "label": "4MP"
+  },
+  "sensor": "1/2.8\" Progressive Scan CMOS",
+  "video": {
+    "codecs": [
+      "H.264",
+      "H.264+",
+      "H.265",
+      "H.265+"
+    ],
+    "max_fps": 15,
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "2688x1520",
+        "fps": 15,
+        "codec": "H.265"
+      },
+      {
+        "name": "sub",
+        "resolution": "1280x720",
+        "fps": 15,
+        "codec": "H.265"
+      }
+    ]
+  },
+  "lens": {
+    "count": 1,
+    "focal_length_mm": "2.8 / 6",
+    "aperture": "F1.6",
+    "varifocal": false
+  },
+  "field_of_view_deg": "H111 / D128 / V61 (2.8mm); H52.8 / D60.4 / V29.7 (6mm)",
+  "night_vision": {
+    "type": "ir",
+    "range_m": 20,
+    "min_lux_color": 0.005
+  },
+  "ip_rating": "IP67",
+  "environment": [
+    "outdoor"
+  ],
+  "power": {
+    "method": "DC 12V (solar power system / battery)",
+    "voltage": "DC 12V",
+    "consumption_w": 3.89
+  },
+  "power_source": [
+    "solar",
+    "battery",
+    "dc"
+  ],
+  "storage": {
+    "onboard": true,
+    "max_microsd_gb": 1024
+  },
+  "audio": {
+    "two_way": true
+  },
+  "features": [
+    "Part of the 4G Solar-powered Security Camera Kit (S100 solar power system)",
+    "Fixed lens, 2.8mm or 6mm option",
+    "120dB Super WDR",
+    "Intrusion, line-crossing, object-left detection",
+    "Built-in GPS",
+    "4G LTE (Nano SIM)",
+    "Wi-Fi 802.11n/g"
+  ],
+  "protocols": [
+    "onvif",
+    "rtsp"
+  ],
+  "operating_temp_c": "-20 to 60",
+  "dimensions_mm": "120 x 120 x 260",
+  "weight_g": 2200,
+  "sources": [
+    "https://www.milesight.com/security/product/solar-powered-security-camera",
+    "https://resource.milesight.com/milesight/security/document/datasheet/ipc/milesight-4g-solar-powered-security-camera-kit-datasheet-en.pdf"
+  ],
+  "last_verified": "2026-11-26",
+  "markets": [
+    "global"
+  ],
+  "configs": {
+    "frigate": {
+      "rtsp_url_template": "rtsp://{user}:{pass}@{ip}:554/main",
+      "best_substream": "rtsp://{user}:{pass}@{ip}:554/sub",
+      "onvif_port": 80,
+      "verified": false,
+      "notes": "4G solar camera (sleep/wake power modes); Milesight /main + /sub RTSP pattern assumed from sibling records (unverified); ONVIF Profile G/M/S/T."
+    },
+    "home_assistant": {
+      "integration": "onvif"
+    },
+    "blue_iris": {
+      "profile": "Generic/ONVIF"
+    }
+  },
+  "cloud_dependency": "local",
+  "network": {
+    "ethernet_speed_mbps": 100
+  }
+}

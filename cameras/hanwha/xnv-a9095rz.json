@@ -1,0 +1,133 @@
+{
+  "id": "hanwha-xnv-a9095rz",
+  "brand": "Hanwha",
+  "model": "XNV-A9095RZ",
+  "ndaa_compliant": true,
+  "markets": [
+    "global"
+  ],
+  "aliases": [
+    "Wisenet 8MP AI IR PTRZ Outdoor Vandal Dome (10.9-29mm)"
+  ],
+  "type": "dome",
+  "connectivity": [
+    "ethernet"
+  ],
+  "resolution": {
+    "megapixels": 8,
+    "max_width": 3840,
+    "max_height": 2160,
+    "label": "4K UHD"
+  },
+  "sensor": "1/1.8\" CMOS",
+  "lens": {
+    "count": 1,
+    "focal_length_mm": "10.9-29 (2.7x motorized varifocal)",
+    "aperture": "F1.7-F1.73",
+    "varifocal": true
+  },
+  "field_of_view_deg": "42-15 horizontal / 23-8 vertical",
+  "power": {
+    "method": "PoE (IEEE 802.3af, Class 3) / PoE+ (IEEE 802.3at, Class 4) / 12VDC",
+    "poe_class": 4,
+    "voltage": "12VDC",
+    "consumption_w": 17.9
+  },
+  "power_source": [
+    "poe",
+    "dc"
+  ],
+  "storage": {
+    "onboard": true,
+    "max_microsd_gb": 1024,
+    "nvr_compatible": true,
+    "cloud": false,
+    "notes": "2 microSD/SDHC/SDXC slots (max 1TB each, 2TB total)."
+  },
+  "protocols": [
+    "onvif",
+    "rtsp",
+    "http"
+  ],
+  "audio": {
+    "microphone": false,
+    "speaker": false,
+    "two_way": false
+  },
+  "features": [
+    "8MP AI IR PTRZ outdoor vandal dome, telephoto 10.9-29mm (Wisenet 9, dual NPU)",
+    "PTRZ remote pan/tilt/rotate adjustment (pan 0-350, tilt 0-85, rotate -95 to 95)",
+    "WiseIR 50m (PoE+), 850nm",
+    "120 dB WDR, WiseNR II (AI), digital image stabilization",
+    "AI object/attribute detection (person, face, vehicle, license plate)",
+    "magnetic modular design, case tampering detection",
+    "audio line in/out",
+    "dual microSD (2TB total)",
+    "Day & Night (ICR)",
+    "ONVIF Profile S/G/T/M, SUNAPI",
+    "IP66/IP67, IP6K9K, IK11, NEMA 4X",
+    "NDAA compliant"
+  ],
+  "sources": [
+    "https://www.hanwhavision.com/global/products/product-details/XNV-A9095RZ",
+    "https://hvsgmpprdstorage.blob.core.windows.net/pim/XNV-A9095RZ/DataSheet_XNV-A9095RZ_20261112_EN_134135.pdf"
+  ],
+  "last_verified": "2026-11-26",
+  "configs": {
+    "frigate": {
+      "detect": {
+        "width": 1280,
+        "height": 720,
+        "fps": 5
+      },
+      "rtsp_url_template": "rtsp://{user}:{pass}@{ip}:554/profile2/media.smp",
+      "best_substream": "rtsp://{user}:{pass}@{ip}:554/profile3/media.smp",
+      "onvif_port": 80,
+      "verified": false,
+      "notes": "Hanwha profiles: profile1=MJPEG, profile2=main, profile3=sub (per Hanwha support)."
+    },
+    "home_assistant": {
+      "integration": "onvif",
+      "notes": "Use ONVIF integration (Profiles S/G/T/M). Default ONVIF port 80."
+    },
+    "blue_iris": {
+      "profile": "Samsung/Hanwha",
+      "notes": "Select 'Samsung' or 'Hanwha' profile depending on Blue Iris version."
+    }
+  },
+  "video": {
+    "codecs": [
+      "H.265",
+      "H.264",
+      "MJPEG"
+    ],
+    "max_fps": 30,
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "3840x2160",
+        "fps": 30,
+        "codec": "H.265"
+      }
+    ]
+  },
+  "environment": [
+    "outdoor"
+  ],
+  "night_vision": {
+    "type": "ir",
+    "range_m": 50,
+    "min_lux_color": 0.04
+  },
+  "network": {
+    "ethernet_speed_mbps": 1000,
+    "ethernet_ports": 1
+  },
+  "ip_rating": "IP67",
+  "ik_rating": "IK11",
+  "operating_temp_c": "-50 to 55",
+  "dimensions_mm": "180 (diameter) x 138",
+  "weight_g": 2020,
+  "soc": "Wisenet 9",
+  "cloud_dependency": "local"
+}

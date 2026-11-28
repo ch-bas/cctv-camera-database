@@ -1,0 +1,115 @@
+{
+  "id": "milesight-ms-c9574-ypg1",
+  "brand": "Milesight",
+  "model": "MS-C9574-YPG1",
+  "aliases": [],
+  "ndaa_compliant": true,
+  "type": "fisheye",
+  "connectivity": [
+    "ethernet"
+  ],
+  "resolution": {
+    "megapixels": 9,
+    "max_width": 3024,
+    "max_height": 3024,
+    "label": "9MP"
+  },
+  "sensor": "1/2.7\" Progressive Scan CMOS",
+  "video": {
+    "codecs": [
+      "H.264",
+      "H.264+",
+      "H.265",
+      "H.265+"
+    ],
+    "max_fps": 30,
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "3024x3024",
+        "fps": 30,
+        "codec": "H.265"
+      },
+      {
+        "name": "sub",
+        "resolution": "720x720",
+        "fps": 30,
+        "codec": "H.265"
+      }
+    ]
+  },
+  "lens": {
+    "count": 1,
+    "focal_length_mm": "1.4",
+    "aperture": "F2.2",
+    "varifocal": false
+  },
+  "field_of_view_deg": "360",
+  "night_vision": {
+    "type": "ir",
+    "range_m": 15,
+    "min_lux_color": 0.01
+  },
+  "ip_rating": "IP67",
+  "ik_rating": "IK10",
+  "environment": [
+    "outdoor"
+  ],
+  "power": {
+    "method": "PoE (802.3af) / DC 12V",
+    "voltage": "DC 12V",
+    "consumption_w": 10
+  },
+  "power_source": [
+    "poe",
+    "dc"
+  ],
+  "storage": {
+    "onboard": true,
+    "max_microsd_gb": 1024,
+    "notes": "Dual microSD slots, up to 1TB each"
+  },
+  "audio": {
+    "microphone": true,
+    "speaker": true,
+    "two_way": true
+  },
+  "features": [
+    "360° fisheye with on-board dewarping (180° panorama, 4PTZ, fisheye + 3PTZ)",
+    "Ceiling, wall and pedestal mount modes",
+    "Heat map",
+    "Sound classification (gunshot, glass-break, scream)",
+    "Automatic face/body privacy mosaic"
+  ],
+  "protocols": [
+    "onvif",
+    "rtsp"
+  ],
+  "operating_temp_c": "-40 to 60",
+  "dimensions_mm": "140 x 140 x 61",
+  "weight_g": 733.7,
+  "sources": [
+    "https://www.milesight.com/security/product/ai-fisheye-new",
+    "https://resource.milesight.com/milesight/security/document/datasheet/ipc/series-g1/milesight-ai-360-panoramic-fisheye-network-camera-ndaa-ms-c9574-ypg1-datasheet-en.pdf"
+  ],
+  "last_verified": "2026-11-26",
+  "configs": {
+    "frigate": {
+      "rtsp_url_template": "rtsp://{user}:{pass}@{ip}:554/main",
+      "best_substream": "rtsp://{user}:{pass}@{ip}:554/sub",
+      "onvif_port": 80,
+      "verified": false,
+      "notes": "Milesight /main + /sub RTSP; ONVIF port 80. Fisheye: dewarp views on-board or via client."
+    },
+    "home_assistant": {
+      "integration": "onvif"
+    },
+    "blue_iris": {
+      "profile": "Generic/ONVIF"
+    }
+  },
+  "cloud_dependency": "local",
+  "network": {
+    "ethernet_speed_mbps": 1000
+  }
+}

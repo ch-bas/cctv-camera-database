@@ -1,0 +1,121 @@
+{
+  "id": "lorex-x3-fixed-bullet",
+  "brand": "Lorex",
+  "model": "Connect X3 4K Fixed PoE Bullet Camera with Advanced Deterrence",
+  "aliases": [
+    "CNL01P-1BB-AB1",
+    "CNL01P-1BW-AB1",
+    "CNL01P-1B"
+  ],
+  "type": "bullet",
+  "connectivity": [
+    "ethernet"
+  ],
+  "release_year": 2026,
+  "resolution": {
+    "megapixels": 8,
+    "max_width": 3840,
+    "max_height": 2160,
+    "label": "4K"
+  },
+  "sensor": "1/2.7\" CMOS",
+  "video": {
+    "codecs": [
+      "H.265",
+      "H.264",
+      "MJPEG"
+    ],
+    "max_fps": 25
+  },
+  "lens": {
+    "count": 1,
+    "focal_length_mm": "2.8",
+    "aperture": "F1.6",
+    "varifocal": false
+  },
+  "field_of_view_deg": "Diagonal 130 / Horizontal 109.5 / Vertical 59.8",
+  "night_vision": {
+    "type": "hybrid",
+    "range_m": 30,
+    "min_lux_color": 0.01
+  },
+  "power": {
+    "method": "12V DC / PoE (IEEE 802.3af); max 7W (DC) / 8.8W (PoE)"
+  },
+  "storage": {
+    "onboard": true,
+    "max_microsd_gb": 1024,
+    "nvr_compatible": true,
+    "compatible_recorders": [
+      "lorex-rne01p-82b-ab1",
+      "lorex-rnu01p-64b-ab1",
+      "lorex-rnu01p-c8b-ab1"
+    ],
+    "cloud": true,
+    "notes": "microSD card enables independent local recording (not uploaded to NVR/cloud). Lorex lists the Connect XC NVRs RNE01P-82B and RNU01P-64B/-C8B as compatible."
+  },
+  "protocols": [
+    "onvif",
+    "rtsp"
+  ],
+  "ip_rating": "IP66",
+  "audio": {
+    "microphone": true,
+    "speaker": true,
+    "two_way": true
+  },
+  "dimensions_mm": "158.75 x 70 x 63.86",
+  "weight_g": 402,
+  "operating_temp_c": "-30 to 60",
+  "environment": [
+    "outdoor"
+  ],
+  "features": [
+    "120dB True WDR, min illumination color 0.01 lux / B&W 0.005 lux",
+    "AI detection: person, vehicle, intrusion, loitering, wrong-way, unauthorized parking",
+    "perimeter protection: line-crossing, dual-line-crossing",
+    "crowd analytics: people counting",
+    "active deterrence: white light, red/blue light, siren, pre-recorded messages",
+    "main / sub / third stream; Nano Codec (enhanced H.265)",
+    "mechanical adjustment: pan 360 / tilt 90 / rotation 360",
+    "ONVIF Profiles G/M/S/T, RTSP, SDK, CGI"
+  ],
+  "sources": [
+    "https://www.lorex.com/products/lorex-connect-x3-4k-fixed-poe-bullet-camera-with-advanced-deterrence",
+    "https://cdn.lorex.com/downloads/ip-cameras/CNL01P/X3-CNL01P-1BB(W)-AB1_Specifications_EN_R1.pdf",
+    "https://www.lorex.com/pages/compatibility"
+  ],
+  "power_source": [
+    "poe",
+    "dc"
+  ],
+  "last_verified": "2026-11-26",
+  "configs": {
+    "frigate": {
+      "detect": {
+        "width": 640,
+        "height": 480,
+        "fps": 5
+      },
+      "rtsp_url_template": "rtsp://{user}:{pass}@{ip}:554/cam/realmonitor?channel=1&subtype=0",
+      "best_substream": "rtsp://{user}:{pass}@{ip}:554/cam/realmonitor?channel=1&subtype=1",
+      "recommended_stream_type": "go2rtc",
+      "verified": false,
+      "notes": "Lorex PoE cameras expose RTSP once enabled in the web UI; newer Connect models are ONVIF-conformant — if the Dahua-style /cam/realmonitor path fails, use ONVIF auto-discovery.",
+      "onvif_port": 80
+    },
+    "home_assistant": {
+      "integration": "onvif",
+      "connection_type": "local_push",
+      "onvif_events": true
+    },
+    "blue_iris": {
+      "profile": "Generic/ONVIF",
+      "notes": "Add as ONVIF/RTSP; enable RTSP in the Lorex web UI first."
+    }
+  },
+  "markets": [
+    "us"
+  ],
+  "cloud_dependency": "cloud-optional"
+}

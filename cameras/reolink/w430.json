@@ -1,0 +1,123 @@
+{
+  "id": "reolink-w430",
+  "brand": "Reolink",
+  "ndaa_compliant": true,
+  "model": "W430",
+  "type": "bullet",
+  "connectivity": [
+    "wifi",
+    "ethernet"
+  ],
+  "resolution": {
+    "megapixels": 8,
+    "max_width": 3840,
+    "max_height": 2160,
+    "label": "4K UHD"
+  },
+  "sensor": "1/2.8\" CMOS",
+  "lens": {
+    "count": 1,
+    "focal_length_mm": "2.7-13.5",
+    "aperture": "F1.6-3.3",
+    "varifocal": true
+  },
+  "field_of_view_deg": "105-31 horizontal / 55-17 vertical",
+  "night_vision": {
+    "type": "hybrid",
+    "range_m": 30
+  },
+  "power": {
+    "method": "DC 12V/1A; PoE IEEE 802.3af (48V active)"
+  },
+  "storage": {
+    "onboard": true,
+    "max_microsd_gb": 256,
+    "nvr_compatible": true,
+    "cloud": false,
+    "notes": "Product page names Reolink's 12-channel Wi-Fi 6 NVR (RLN12W); Reolink lists current plug-in Wi-Fi cameras as Home Hub / Home Hub Pro compatible."
+  },
+  "protocols": [
+    "rtsp",
+    "rtmp",
+    "p2p"
+  ],
+  "ip_rating": "IP67",
+  "audio": {
+    "microphone": true,
+    "speaker": true,
+    "two_way": true
+  },
+  "features": [
+    "5x optical zoom (motorized 2.7-13.5 mm)",
+    "Wi-Fi 6 dual-band 2.4/5 GHz, 2T2R MIMO",
+    "person/vehicle/animal detection",
+    "spotlight (450 lm, 6500K) + siren",
+    "IR night vision 30 m (4x 850nm IR LED)",
+    "color night vision",
+    "time-lapse",
+    "no subscription"
+  ],
+  "sources": [
+    "https://reolink.com/us/product/w430/",
+    "https://support.reolink.com/articles/32379509281561-Reolink-Home-Hub-Compatibility/"
+  ],
+  "last_verified": "2026-11-26",
+  "power_source": [
+    "dc",
+    "poe"
+  ],
+  "configs": {
+    "frigate": {
+      "detect": {
+        "width": 1280,
+        "height": 720,
+        "fps": 5
+      },
+      "rtsp_url_template": "rtsp://{user}:{pass}@{ip}:554/Preview_01_main",
+      "best_substream": "rtsp://{user}:{pass}@{ip}:554/Preview_01_sub",
+      "notes": "Use the official /Preview_01_main path (Reolink RTSP KB); it serves the stream at the codec configured in the camera. The legacy /h264Preview_01_main path forces an H.264 re-encode and delivers noticeably lower quality on current firmware (community report, GitHub #280).",
+      "two_way_audio": true
+    },
+    "home_assistant": {
+      "integration": "reolink",
+      "notes": "Native Reolink integration."
+    },
+    "blue_iris": {
+      "profile": "Reolink",
+      "notes": "Select 'Reolink' profile. If not listed, use Generic/RTSP with RTSP path /Preview_01_main."
+    }
+  },
+  "dimensions_mm": "80 x 72 x 238",
+  "weight_g": 838,
+  "operating_temp_c": "-10 to 55",
+  "video": {
+    "codecs": [
+      "H.265"
+    ],
+    "max_fps": 25,
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "3840x2160",
+        "fps": 25,
+        "codec": "H.265"
+      },
+      {
+        "name": "sub",
+        "fps": 15
+      }
+    ]
+  },
+  "network": {
+    "ethernet_speed_mbps": 100,
+    "ethernet_ports": 1
+  },
+  "environment": [
+    "indoor",
+    "outdoor"
+  ],
+  "markets": [
+    "global"
+  ],
+  "cloud_dependency": "cloud-optional"
+}

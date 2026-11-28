@@ -1,0 +1,121 @@
+{
+  "id": "milesight-sp112-42l-lte-8-32mm",
+  "brand": "Milesight",
+  "model": "SP112/42L/LTE/8-32mm",
+  "aliases": [],
+  "type": "bullet",
+  "connectivity": [
+    "ethernet",
+    "wifi",
+    "4g"
+  ],
+  "resolution": {
+    "megapixels": 4,
+    "max_width": 2688,
+    "max_height": 1520,
+    "label": "4MP"
+  },
+  "sensor": "1/1.8\" Progressive Scan CMOS",
+  "video": {
+    "codecs": [
+      "H.264",
+      "H.264+",
+      "H.265",
+      "H.265+"
+    ],
+    "max_fps": 30,
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "2688x1520",
+        "fps": 30,
+        "codec": "H.265"
+      },
+      {
+        "name": "sub",
+        "resolution": "1280x720",
+        "fps": 30,
+        "codec": "H.265"
+      }
+    ]
+  },
+  "lens": {
+    "count": 1,
+    "focal_length_mm": "8-32",
+    "aperture": "F1.6-F1.7",
+    "varifocal": true
+  },
+  "field_of_view_deg": "H45.1-H14.7 / D52.8-D16.8 / V24.6-V8.4",
+  "night_vision": {
+    "type": "ir",
+    "range_m": 50,
+    "min_lux_color": 0.001
+  },
+  "ip_rating": "IP67",
+  "environment": [
+    "outdoor"
+  ],
+  "power": {
+    "method": "DC 12V (solar power system / battery)",
+    "voltage": "DC 12V",
+    "consumption_w": 5.61
+  },
+  "power_source": [
+    "solar",
+    "battery",
+    "dc"
+  ],
+  "storage": {
+    "onboard": true,
+    "max_microsd_gb": 1024
+  },
+  "audio": {
+    "two_way": true
+  },
+  "features": [
+    "4x optical zoom 8-32mm, P-iris",
+    "ANPR up to 50m, 2 lanes, up to 120 km/h",
+    "Specific lane management, vehicle classification & counting",
+    "Wiegand output",
+    "IR 850nm / 740nm",
+    "eSIM support",
+    "Wake-up via call, MQTT or TCP",
+    "Built-in GPS",
+    "4G LTE (Nano SIM)",
+    "Wi-Fi 802.11n/g"
+  ],
+  "protocols": [
+    "onvif",
+    "rtsp"
+  ],
+  "operating_temp_c": "-40 to 60",
+  "dimensions_mm": "120 x 120 x 260",
+  "weight_g": 2310,
+  "sources": [
+    "https://www.milesight.com/security/product/solar-powered-anpr-road-traffic-camera",
+    "https://resource.milesight.com/milesight/security/document/datasheet/ipc/Solar-powered-series/milesight-4g-solar-powered-anpr-road-traffic-camera-datasheet.pdf"
+  ],
+  "last_verified": "2026-11-26",
+  "markets": [
+    "global"
+  ],
+  "configs": {
+    "frigate": {
+      "rtsp_url_template": "rtsp://{user}:{pass}@{ip}:554/main",
+      "best_substream": "rtsp://{user}:{pass}@{ip}:554/sub",
+      "onvif_port": 80,
+      "verified": false,
+      "notes": "4G solar camera (sleep/wake power modes); Milesight /main + /sub RTSP pattern assumed from sibling records (unverified); ONVIF Profile G/M/S/T."
+    },
+    "home_assistant": {
+      "integration": "onvif"
+    },
+    "blue_iris": {
+      "profile": "Generic/ONVIF"
+    }
+  },
+  "cloud_dependency": "local",
+  "network": {
+    "ethernet_speed_mbps": 100
+  }
+}

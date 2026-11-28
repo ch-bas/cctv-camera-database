@@ -1,0 +1,120 @@
+{
+  "id": "lorex-x3-dome",
+  "brand": "Lorex",
+  "model": "Connect X3 4K PoE Vandal-Resistant Dome Camera",
+  "aliases": [
+    "CNL01P-1DB-AB1",
+    "CNL01P-1DW-AB1",
+    "CNL01P-1D"
+  ],
+  "type": "dome",
+  "connectivity": [
+    "ethernet"
+  ],
+  "release_year": 2026,
+  "resolution": {
+    "megapixels": 8,
+    "max_width": 3840,
+    "max_height": 2160,
+    "label": "4K"
+  },
+  "sensor": "1/2.7\" CMOS",
+  "video": {
+    "codecs": [
+      "H.265",
+      "H.264",
+      "MJPEG"
+    ],
+    "max_fps": 25
+  },
+  "lens": {
+    "count": 1,
+    "focal_length_mm": "2.8",
+    "aperture": "F2.0",
+    "varifocal": false
+  },
+  "field_of_view_deg": "Diagonal 126 / Horizontal 105 / Vertical 56",
+  "night_vision": {
+    "type": "hybrid",
+    "range_m": 30,
+    "min_lux_color": 0.01
+  },
+  "power": {
+    "method": "12V DC / PoE (IEEE 802.3af); max 4.5W (DC) / approx. 5.5W (PoE)"
+  },
+  "storage": {
+    "onboard": true,
+    "max_microsd_gb": 1024,
+    "nvr_compatible": true,
+    "compatible_recorders": [
+      "lorex-rne01p-82b-ab1",
+      "lorex-rnu01p-64b-ab1",
+      "lorex-rnu01p-c8b-ab1"
+    ],
+    "cloud": true,
+    "notes": "microSD card enables independent local recording (not uploaded to NVR/cloud). Lorex lists the Connect XC NVRs RNE01P-82B and RNU01P-64B/-C8B as compatible."
+  },
+  "protocols": [
+    "onvif",
+    "rtsp"
+  ],
+  "ip_rating": "IP67",
+  "ik_rating": "IK10",
+  "audio": {
+    "microphone": true
+  },
+  "dimensions_mm": "110 (diameter) x 85.4",
+  "weight_g": 420,
+  "operating_temp_c": "-30 to 60",
+  "environment": [
+    "outdoor"
+  ],
+  "features": [
+    "120dB True WDR, min illumination color 0.01 lux / B&W 0.005 lux",
+    "AI detection: person, vehicle, intrusion, loitering, wrong-way, unauthorized parking",
+    "perimeter protection: line-crossing, dual-line-crossing",
+    "crowd analytics: people counting",
+    "IK10 vandal-resistant aluminium housing",
+    "main / sub / third stream; Nano Codec (enhanced H.265)",
+    "mechanical adjustment: pan 335 / tilt 75 / rotation 350",
+    "ONVIF Profiles G/M/S/T, RTSP, SDK, CGI"
+  ],
+  "sources": [
+    "https://www.lorex.com/products/lorex-connect-x3-4k-poe-vandal-resistant-dome-camera",
+    "https://cdn.lorex.com/downloads/ip-cameras/CNL01P/X3-CNL01P-1DB(W)-AB1_Specifications_EN_R1.pdf",
+    "https://www.lorex.com/pages/compatibility"
+  ],
+  "power_source": [
+    "poe",
+    "dc"
+  ],
+  "last_verified": "2026-11-26",
+  "configs": {
+    "frigate": {
+      "detect": {
+        "width": 640,
+        "height": 480,
+        "fps": 5
+      },
+      "rtsp_url_template": "rtsp://{user}:{pass}@{ip}:554/cam/realmonitor?channel=1&subtype=0",
+      "best_substream": "rtsp://{user}:{pass}@{ip}:554/cam/realmonitor?channel=1&subtype=1",
+      "recommended_stream_type": "go2rtc",
+      "verified": false,
+      "notes": "Lorex PoE cameras expose RTSP once enabled in the web UI; newer Connect models are ONVIF-conformant — if the Dahua-style /cam/realmonitor path fails, use ONVIF auto-discovery.",
+      "onvif_port": 80
+    },
+    "home_assistant": {
+      "integration": "onvif",
+      "connection_type": "local_push",
+      "onvif_events": true
+    },
+    "blue_iris": {
+      "profile": "Generic/ONVIF",
+      "notes": "Add as ONVIF/RTSP; enable RTSP in the Lorex web UI first."
+    }
+  },
+  "markets": [
+    "us"
+  ],
+  "cloud_dependency": "cloud-optional"
+}
