@@ -1,12 +1,14 @@
 # Uniview IPC3618SS-ADF28K-I1
 
+*Also known as: IPC3618SS-ADF40K-I1*
+
 | Field | Spec |
 |-------|------|
 | Brand | Uniview |
 | Model | IPC3618SS-ADF28K-I1 |
 | Type | turret |
 | Connectivity | ethernet |
-| Resolution | 8MP (8MP) |
+| Resolution | 8MP (8MP, 3840×2160) |
 | Sensor | 1/2.8" CMOS |
 | Lens | 1× 2.8mm F1.6 |
 | Field of view | 97.49 horizontal, 52.31 vertical, 102.29 diagonal° |
@@ -17,6 +19,12 @@
 | IP rating | IP67 |
 | Two-way audio | No |
 | Operating temp | -30 to 60°C |
+
+## Streams
+
+| Stream | Resolution | FPS | Codec |
+|--------|-----------|-----|-------|
+| main | 3840x2160 | 30 | H.265 |
 
 ## Features
 

@@ -1,6 +1,6 @@
 # Hanwha XNP-A6374RH
 
-*Also known as: Wisenet X 2MP 37x AI IR PTZ Camera*
+*Also known as: Wisenet X 2MP 37x AI IR PTZ Camera, XNP-A6374RH-INJ*
 
 | Field | Spec |
 |-------|------|
@@ -46,6 +46,7 @@
 
 - https://hvsgmpprdstorage.blob.core.windows.net/pim/XNP-A6374RH/DataSheet_XNP-A6374RH_20260723_EN_135653.pdf
 - https://www.hanwhavision.com/global/products/product-details/XNP-A6374RH
+- https://www.hanwhavision.com/us/products/product-details/XNP-A6374RH-INJ
 
 ---
 *Auto-generated from hanwha-xnp-a6374rh.json — do not edit by hand.*

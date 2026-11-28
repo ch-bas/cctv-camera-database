@@ -6,7 +6,7 @@
 | Model | IPC3638SB-ADZKM-DL-I1 |
 | Type | turret |
 | Connectivity | ethernet |
-| Resolution | 8MP (8MP) |
+| Resolution | 8MP (8MP, 3840×2160) |
 | Sensor | 1/2.7" CMOS |
 | Lens | 1× 2.8-12mm F1.4 |
 | Field of view | 111.5 to 34.4 horizontal, 58.7 to 19.2 vertical, 132.5 to 39.4 diagonal° |
@@ -18,6 +18,12 @@
 | IK rating | IK10 |
 | Two-way audio | No |
 | Operating temp | -30 to 60°C |
+
+## Streams
+
+| Stream | Resolution | FPS | Codec |
+|--------|-----------|-----|-------|
+| main | 3840x2160 | 30 | H.265 |
 
 ## Features
 
@@ -31,6 +37,7 @@
 
 - https://www.uniview.com/Products/Network_Cameras/Prime_Series/PRIMEI_Series/IPC3638SB-ADZKM-DL-I1/
 - https://ubox-eu.oss-eu-central-1.aliyuncs.com/datacenter/doc/9f6e8cb7-f606-443f-b461-3f92a7f93f0a/18a7b818-ffe9-4767-a061-23b74479d169.pdf
+- https://ubox-eu.oss-eu-central-1.aliyuncs.com/datacenter/doc/ba7dab5f-107a-4120-bcc3-8478faf90c1d/d09917cc-6938-4149-9f5c-ad38b84e4b61.pdf
 
 ---
 *Auto-generated from uniview-ipc3638sb-adzkm-dl-i1.json — do not edit by hand.*

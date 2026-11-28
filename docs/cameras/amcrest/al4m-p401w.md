@@ -1,6 +1,6 @@
 # Amcrest AL4M-P401W
 
-*Also known as: Amcrest AL4M-P401W, AmLink AL4M-P401W, AL-P401W*
+*Also known as: Amcrest AL4M-P401W, AmLink AL4M-P401W, AL-P401W, Amcrest AL-P401W, Amcrest Link AL-P401W*
 
 | Field | Spec |
 |-------|------|
@@ -41,6 +41,7 @@
 
 - https://support.amcrest.com/hc/en-us/articles/33533728299405-Technical-Specifications-AL-P401W
 - https://amcrest.com/amlink-4mp-wifi-camera-pan-tilt-al-p401w.html
+- https://amcrest.com/4mp-wifi-camera-pan-tilt-al-p401w.html
 
 ---
 *Auto-generated from amcrest-al4m-p401w.json — do not edit by hand.*

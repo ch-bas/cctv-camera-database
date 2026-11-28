@@ -6,7 +6,7 @@
 | Model | IPC312SB-ADF28KMC-DL-I1 |
 | Type | dome |
 | Connectivity | ethernet |
-| Resolution | 2MP (2MP) |
+| Resolution | 2MP (2MP, 1920×1080) |
 | Sensor | 1/2.8" CMOS |
 | Lens | 1× 2.8mm F1.6 |
 | Field of view | 100.3 horizontal, 56.0 vertical, 116.4 diagonal° |

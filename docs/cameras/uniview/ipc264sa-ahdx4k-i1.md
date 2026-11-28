@@ -6,7 +6,7 @@
 | Model | IPC264SA-AHDX4K-I1 |
 | Type | bullet |
 | Connectivity | ethernet |
-| Resolution | 4MP (4MP) |
+| Resolution | 4MP (4MP, 2688×1520) |
 | Sensor | 1/1.8" CMOS |
 | Lens | 1× 8-32mm F1.6 |
 | Field of view | 42.6 to 15.2 horizontal, 23.5 to 8.9 vertical, 52.4 to 17.9 diagonal° |

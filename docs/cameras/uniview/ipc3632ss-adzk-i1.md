@@ -6,7 +6,7 @@
 | Model | IPC3632SS-ADZK-I1 |
 | Type | turret |
 | Connectivity | ethernet |
-| Resolution | 2MP (2MP) |
+| Resolution | 2MP (2MP, 1920×1080) |
 | Sensor | 1/2.8" CMOS |
 | Lens | 1× 2.7-13.5mm F1.0 |
 | Field of view | 96.2 to 26.0 horizontal, 39.2 to 18.7 vertical, 99.1 to 31.1 diagonal° |
@@ -18,6 +18,14 @@
 | IK rating | IK10 |
 | Two-way audio | Yes |
 | Operating temp | -30 to 60°C |
+
+## Streams
+
+| Stream | Resolution | FPS | Codec |
+|--------|-----------|-----|-------|
+| main | 1920x1080 | 60 | H.265 |
+| sub | 1280x720 | 30 | H.265 |
+| third | 720x576 | 30 | H.265 |
 
 ## Features
 

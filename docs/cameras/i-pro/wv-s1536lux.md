@@ -1,6 +1,6 @@
 # i-PRO WV-S1536LUX
 
-*Also known as: WV-S1536L*
+*Also known as: WV-S1536L, WV-S1536LBUX*
 
 | Field | Spec |
 |-------|------|
@@ -37,6 +37,7 @@
 - https://i-pro.com/products_and_solutions/ja/surveillance/media/documentation_file/doc/support_and_documentation/spec-wv-s1536lux
 - https://i-pro.com/products_and_solutions/en/surveillance/products/wv-s1536l
 - https://i-pro.com/products_and_solutions/sites/default/files/2023-11/WV-S1536L%20_%20i-PRO%20Global_R3_231129.pdf
+- https://i-pro.com/products_and_solutions/ja/surveillance/products/wv-s1536lbux
 
 ---
 *Auto-generated from i-pro-s1536lux.json — do not edit by hand.*

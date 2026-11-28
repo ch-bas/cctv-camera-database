@@ -6,7 +6,7 @@
 | Model | IPC3238SB-ADZKM-DL-I1 |
 | Type | dome |
 | Connectivity | ethernet |
-| Resolution | 8MP (8MP) |
+| Resolution | 8MP (8MP, 3840×2160) |
 | Sensor | 1/2.7" CMOS |
 | Lens | 1× 2.8-12mm F1.4 |
 | Field of view | 111.5 to 34.4 horizontal, 58.7 to 19.2 vertical, 132.5 to 39.4 diagonal° |

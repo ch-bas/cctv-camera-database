@@ -1,5 +1,7 @@
 # i-PRO WV-S1536LTN
 
+*Also known as: WV-S1536LTNUX*
+
 | Field | Spec |
 |-------|------|
 | Brand | i-PRO |
@@ -34,6 +36,7 @@
 
 - https://i-pro.com/products_and_solutions/en/surveillance/products/wv-s1536ltn
 - https://i-pro.com/products_and_solutions/sites/default/files/2023-11/WV-S1536LTN%20_%20i-PRO%20Global_R3_231129.pdf
+- https://i-pro.com/products_and_solutions/ja/surveillance/products/wv-s1536ltnux
 
 ---
 *Auto-generated from i-pro-wv-s1536ltn.json — do not edit by hand.*

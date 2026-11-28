@@ -40,6 +40,7 @@
 ## Sources
 
 - https://www.uniview.com/Products/Network_Cameras/Prime_Series/PRIMEI_Series/IPC314SB-ADF28KMC-DL-I1/
+- https://ubox-eu.oss-eu-central-1.aliyuncs.com/datacenter/doc/9726590f-ba26-469f-b581-3d41cff824b6/90905685-4f9f-490d-a932-4107c26f149a.pdf
 
 ---
 *Auto-generated from uniview-ipc314sb-adf28kmc-dl-i1.json — do not edit by hand.*

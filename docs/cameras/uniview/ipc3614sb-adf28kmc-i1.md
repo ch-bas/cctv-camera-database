@@ -1,5 +1,7 @@
 # Uniview IPC3614SB-ADF28KMC-I1
 
+*Also known as: IPC3614SB-ADF40KMC-I1*
+
 | Field | Spec |
 |-------|------|
 | Brand | Uniview |

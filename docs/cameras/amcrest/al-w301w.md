@@ -1,6 +1,6 @@
 # Amcrest AL-W301W
 
-*Also known as: Amcrest AL-W301W, Amcrest Link AL-W301W*
+*Also known as: Amcrest AL-W301W, Amcrest Link AL-W301W, AL4M-W301W, Amcrest AL4M-W301W*
 
 | Field | Spec |
 |-------|------|
@@ -32,6 +32,7 @@
 ## Sources
 
 - https://support.amcrest.com/hc/en-us/articles/37723509098637-Technical-Specifications-AL-W301W
+- https://support.amcrest.com/hc/en-us/articles/49339563367565-Technical-Specifications-AL4M-W301W
 
 ---
 *Auto-generated from amcrest-al-w301w.json — do not edit by hand.*

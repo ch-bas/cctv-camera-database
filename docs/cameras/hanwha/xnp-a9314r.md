@@ -1,6 +1,6 @@
 # Hanwha XNP-A9314R
 
-*Also known as: Wisenet X 8MP 31x AI IR PTZ Camera*
+*Also known as: Wisenet X 8MP 31x AI IR PTZ Camera, XNP-A9314R-INJ*
 
 | Field | Spec |
 |-------|------|
@@ -46,6 +46,7 @@
 
 - https://hvsgmpprdstorage.blob.core.windows.net/pim/XNP-A9314R/DataSheet_XNP-A9314R_20260723_EN_140022.pdf
 - https://www.hanwhavision.com/global/products/product-details/XNP-A9314R
+- https://www.hanwhavision.com/us/products/product-details/XNP-A9314R-INJ
 
 ---
 *Auto-generated from hanwha-xnp-a9314r.json — do not edit by hand.*

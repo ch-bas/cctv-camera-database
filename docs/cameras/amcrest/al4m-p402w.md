@@ -1,6 +1,6 @@
 # Amcrest AL4M-P402W
 
-*Also known as: Amcrest AL4M-P402W, AmLink AL4M-P402W*
+*Also known as: Amcrest AL4M-P402W, AmLink AL4M-P402W, AL-P402W, Amcrest AL-P402W, Amcrest Link AL-P402W*
 
 | Field | Spec |
 |-------|------|

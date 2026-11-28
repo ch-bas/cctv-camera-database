@@ -1,12 +1,14 @@
 # Uniview IPC328SS-ADF28K-I1
 
+*Also known as: IPC328SS-ADF40K-I1*
+
 | Field | Spec |
 |-------|------|
 | Brand | Uniview |
 | Model | IPC328SS-ADF28K-I1 |
 | Type | dome |
 | Connectivity | ethernet |
-| Resolution | 8MP (8MP) |
+| Resolution | 8MP (8MP, 3840×2160) |
 | Sensor | 1/2.8" CMOS |
 | Lens | 1× 2.8mm F1.6 |
 | Field of view | 97.49 horizontal, 52.31 vertical, 102.29 diagonal° |

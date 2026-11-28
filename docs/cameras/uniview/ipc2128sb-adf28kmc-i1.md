@@ -1,5 +1,7 @@
 # Uniview IPC2128SB-ADF28KMC-I1
 
+*Also known as: IPC2128SB-ADF40KMC-I1*
+
 | Field | Spec |
 |-------|------|
 | Brand | Uniview |
@@ -38,6 +40,7 @@
 ## Sources
 
 - https://www.uniview.com/Products/Network_Cameras/Prime_Series/PRIMEI_Series/IPC2128SB-ADF28KMC-I1/
+- https://ubox-eu.oss-eu-central-1.aliyuncs.com/datacenter/doc/c8901057-6ca8-4def-bed0-90042c606821/5c07c7d4-95d5-41df-89d1-a2bd0e01f527.pdf
 
 ---
 *Auto-generated from uniview-ipc2128sb-adf28kmc-i1.json — do not edit by hand.*

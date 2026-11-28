@@ -1,9 +1,9 @@
 # CCTV Camera Database
 
-An open, structured database of 29,943 CCTV / IP camera models and their technical specifications, covering 238 brands across every market segment — from budget consumer WiFi cameras to enterprise PTZ domes and thermal imaging systems. Each camera is a validated JSON file, aggregated into a single queryable dataset (JSON + CSV).
+An open, structured database of 29,948 CCTV / IP camera models and their technical specifications, covering 238 brands across every market segment — from budget consumer WiFi cameras to enterprise PTZ domes and thermal imaging systems. Each camera is a validated JSON file, aggregated into a single queryable dataset (JSON + CSV).
 
 [![build](https://github.com/ch-bas/cctv-camera-database/actions/workflows/build.yml/badge.svg)](https://github.com/ch-bas/cctv-camera-database/actions/workflows/build.yml)
-[![cameras](https://img.shields.io/badge/cameras-29%2C943-blue)](data/cameras.json)
+[![cameras](https://img.shields.io/badge/cameras-29%2C948-blue)](data/cameras.json)
 [![brands](https://img.shields.io/badge/brands-238-green)](cameras/)
 [![license](https://img.shields.io/badge/license-CC0-lightgrey)](LICENSE)
 
@@ -19,10 +19,10 @@ An open, structured database of 29,943 CCTV / IP camera models and their technic
 
 <p align="center">
   <a href="https://cctv-database.com">
-    <img src="assets/cctv-database-showcase.gif" alt="CCTV Camera Database — search 29,943 cameras, browse full specs, copy ready-to-use Frigate configs, and audit the open dataset with the built-in QA tool" width="640">
+    <img src="assets/cctv-database-showcase.gif" alt="CCTV Camera Database — search 29,948 cameras, browse full specs, copy ready-to-use Frigate configs, and audit the open dataset with the built-in QA tool" width="640">
   </a>
   <br>
-  <sub><b><a href="https://cctv-database.com">cctv-database.com</a></b> — search 29,943 cameras · full spec sheets · copy-paste Frigate configs · open &amp; auditable</sub>
+  <sub><b><a href="https://cctv-database.com">cctv-database.com</a></b> — search 29,948 cameras · full spec sheets · copy-paste Frigate configs · open &amp; auditable</sub>
 </p>
 
 ---
@@ -53,7 +53,7 @@ The whole dataset is committed and ready to use — **no build step, no API key,
 
 | Format | File | Contents |
 |--------|------|----------|
-| JSON | [`data/cameras.json`](data/cameras.json) | all 29,943 cameras as one array |
+| JSON | [`data/cameras.json`](data/cameras.json) | all 29,948 cameras as one array |
 | CSV | [`data/cameras.csv`](data/cameras.csv) | flattened, spreadsheet-friendly |
 | ZIP | [`cameras.zip`](../../releases/latest) | versioned + checksummed, attached to each release |
 
@@ -119,7 +119,7 @@ Prefer to self-host or browse offline? A [standalone demo](docs/demo.html) (just
 - **Sort** — click any column header to sort ascending/descending
 - **Detail drawer** — click a row to slide open the full spec sheet (resolution, connectivity, protocols, storage, audio, source links)
 - **Community notes** — user-reported quirks and behaviors per camera, sourced and attributed, kept separate from datasheet specs
-- **Pagination** — page through all 29,943 cameras, 25 per page
+- **Pagination** — page through all 29,948 cameras, 25 per page
 - **Stats bar** — live counts for total cameras, brands, 4K+, WiFi, and no-subscription models
 
 ---
@@ -234,17 +234,17 @@ A device type is only emitted when the camera has a known RJ45 link speed (`netw
 
 | Metric | Count |
 |--------|-------|
-| Total cameras | **29,943** |
+| Total cameras | **29,948** |
 | Brands | **238** |
 | Form factors | 11 (bullet, dome, turret, PTZ, dual-lens, panoramic, covert, box, fisheye, floodlight, doorbell) |
-| PoE wired | 20,589 |
-| WiFi | 2,670 |
-| Battery / wire-free | 777 |
+| PoE wired | 20,582 |
+| WiFi | 2,669 |
+| Battery / wire-free | 778 |
 | 4K / 8MP+ | 5,667 |
-| 4–7MP | 11,663 |
-| Under 4MP | 12,613 |
+| 4–7MP | 11,655 |
+| Under 4MP | 12,626 |
 | With integration configs (Frigate / Home Assistant) | 23,424 |
-| With color-lux rating (`night_vision.min_lux_color`) | 20,183 |
+| With color-lux rating (`night_vision.min_lux_color`) | 20,175 |
 
 ### All 238 brands
 
@@ -256,34 +256,34 @@ A device type is only emitted when the camera has a known RJ45 link speed (`netw
 |-------|---------|---------|
 | Hikvision | 3,912 | Enterprise + consumer, global |
 | Dahua | 2,711 | Enterprise + consumer, global |
-| Hanwha | 857 | Enterprise AI, Korea/global |
+| Hanwha | 864 | Enterprise AI, Korea/global |
 | ACTi | 851 | Enterprise IP + analog, NDAA, TW/global |
-| i-PRO | 709 | Enterprise AI (ex-Panasonic), JP/global |
-| Uniview | 696 | Enterprise NDAA, global |
+| i-PRO | 713 | Enterprise AI (ex-Panasonic), JP/global |
 | Intelbras | 679 | #1 Latin America, BR/AR/LATAM |
+| Uniview | 640 | Enterprise NDAA, global |
 | Sunell | 629 | — |
+| Pelco | 619 | Enterprise legacy, NA/global |
+| Axis | 618 | Enterprise premium, global |
 | RVi | 616 | — |
-| Axis | 610 | Enterprise premium, global |
-| Pelco | 609 | Enterprise legacy, NA/global |
 | Mapesen | 531 | OEM/budget IP + analog, CN/global |
 | Avigilon | 525 | Enterprise NDAA, global |
 | Vivotek | 500 | Enterprise AI, global |
+| TVT | 458 | Prosumer budget, CN/IN/SE Asia |
 | Longse | 455 | OEM/budget, CN/global |
-| TVT | 446 | Prosumer budget, CN/IN/SE Asia |
 | HiLook (Hikvision) | 428 | Budget installer, EU/UK/AU |
-| Bosch | 419 | Enterprise + thermal, EU/global |
+| Bosch | 420 | Enterprise + thermal, EU/global |
 | Tiandy | 411 | Enterprise + prosumer, CN/ME/Africa |
 | Alibi | 377 | — |
 | BEWARD | 361 | — |
 | LILIN | 334 | — |
-| Milesight | 318 | Prosumer/Enterprise IoT, global |
+| Milesight | 321 | Prosumer/Enterprise IoT, global |
 | LTS | 278 | Prosumer/installer, US |
-| Amcrest | 270 | Prosumer, global |
+| Amcrest | 268 | Prosumer, global |
 | Comelit | 238 | Installer IP + door-entry, IT/EU |
+| Kedacom | 216 | Enterprise, CN/global |
+| Honeywell | 213 | Enterprise, US/IN |
 | Trassir | 213 | — |
-| Kedacom | 210 | Enterprise, CN/global |
 | CP Plus | 205 | India #2 brand, IN |
-| Honeywell | 203 | Enterprise, US/IN |
 | Speco | 198 | Professional/commercial (NDAA), US |
 | AVYCON | 195 | Prosumer/commercial (NDAA), US |
 | Safire | 194 | — |
@@ -349,8 +349,8 @@ A device type is only emitted when the camera has a known RJ45 link speed (`netw
 | Luminys | 58 | — |
 | Srihome | 58 | Budget consumer WiFi, CN/global |
 | Hiseeu | 57 | Budget consumer kits, CN/global |
+| Ubiquiti UniFi | 56 | Prosumer/SMB, US/global |
 | Turing | 54 | — |
-| Ubiquiti UniFi | 54 | Prosumer/SMB, US/global |
 | Unicam | 53 | — |
 | Vstarcam | 49 | — |
 | ClareVision | 48 | Custom-install (SnapAV), US |
@@ -514,13 +514,13 @@ cctv-camera-database/
 ├── cameras/              # source of truth — one JSON file per camera, grouped by brand
 │   ├── hikvision/        # 3912 cameras
 │   ├── dahua/            # 2711 cameras
-│   ├── hanwha/           # 857 cameras
+│   ├── hanwha/           # 864 cameras
 │   ├── acti/             # 851 cameras
-│   ├── i-pro/            # 709 cameras
-│   ├── uniview/          # 696 cameras
+│   ├── i-pro/            # 713 cameras
+│   ├── intelbras/        # 679 cameras
 │   └── …232 more brands
 ├── data/                 # GENERATED — do not edit by hand
-│   ├── cameras.json      # all 29,943 cameras as one array
+│   ├── cameras.json      # all 29,948 cameras as one array
 │   ├── cameras.csv       # flattened, spreadsheet-friendly
 │   └── rtsp-patterns.json  # CC0 brand-level RTSP URL layer (203 brands)
 ├── strix/
@@ -554,8 +554,8 @@ Shipped: JSON Schema CI, the [web frontend](https://cctv-database.com) (search /
 Open — contributions very welcome:
 
 - [ ] **Re-source ~1,051 reseller-only cameras** to official OEM datasheets (#164 / #165)
-- [ ] **Backfill pixel resolution** for the ~2,790 entries that state megapixels but no width×height (#169)
-- [ ] **Frigate verification drive** — only 43 of 23,190 shipped configs are community-verified; [confirm one you run](../../issues/new?template=verify-frigate-config.yml)
+- [ ] **Backfill pixel resolution** for the ~2,753 entries that state megapixels but no width×height (#169)
+- [ ] **Frigate verification drive** — only 43 of 23,180 shipped configs are community-verified; [confirm one you run](../../issues/new?template=verify-frigate-config.yml)
 - [ ] **Grow `community_notes`** — the per-camera quirks/behaviors layer (#297)
 
 ---

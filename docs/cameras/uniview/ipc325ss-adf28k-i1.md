@@ -1,12 +1,14 @@
 # Uniview IPC325SS-ADF28K-I1
 
+*Also known as: IPC325SS-ADF40K-I1*
+
 | Field | Spec |
 |-------|------|
 | Brand | Uniview |
 | Model | IPC325SS-ADF28K-I1 |
 | Type | dome |
 | Connectivity | ethernet |
-| Resolution | 5MP (5MP) |
+| Resolution | 5MP (5MP, 2880×1620) |
 | Sensor | 1/2.7" CMOS |
 | Lens | 1× 2.8mm F1.6 |
 | Field of view | 110.0 horizontal, 58.7 vertical, 130 diagonal° |

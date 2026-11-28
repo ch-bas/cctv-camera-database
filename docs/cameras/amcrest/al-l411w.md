@@ -1,6 +1,6 @@
 # Amcrest AL-L411W
 
-*Also known as: Amcrest AL-L411W, Amcrest Link AL-L411W*
+*Also known as: Amcrest AL-L411W, Amcrest Link AL-L411W, AL4M-L411W, Amcrest AL4M-L411W*
 
 | Field | Spec |
 |-------|------|
@@ -37,6 +37,7 @@
 ## Sources
 
 - https://support.amcrest.com/hc/en-us/articles/37715436748557-Technical-Specifications-AL-L411W
+- https://support.amcrest.com/hc/en-us/articles/49335508387853-Technical-Specifications-AL4M-L411W
 
 ---
 *Auto-generated from amcrest-al-l411w.json — do not edit by hand.*

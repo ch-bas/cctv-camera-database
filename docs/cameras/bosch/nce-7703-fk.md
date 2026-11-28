@@ -1,5 +1,7 @@
 # Bosch FLEXIDOME corner 7100i IR (NCE-7703-FK)
 
+*Also known as: NCE-7703-FK-GOV*
+
 | Field | Spec |
 |-------|------|
 | Brand | Bosch |
