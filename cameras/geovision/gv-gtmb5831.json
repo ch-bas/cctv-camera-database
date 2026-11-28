@@ -1,0 +1,135 @@
+{
+  "id": "geovision-gv-gtmb5831",
+  "brand": "GeoVision",
+  "model": "GV-GTMB5831",
+  "type": "bullet",
+  "connectivity": [
+    "ethernet"
+  ],
+  "power_source": [
+    "poe",
+    "dc"
+  ],
+  "resolution": {
+    "megapixels": 0.11,
+    "max_width": 384,
+    "max_height": 288,
+    "label": "384x288 thermal (1280x720 output)"
+  },
+  "video": {
+    "codecs": [
+      "H.265",
+      "H.264",
+      "MJPEG"
+    ],
+    "max_fps": 30,
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "2592x1944",
+        "fps": 30
+      },
+      {
+        "name": "sub",
+        "resolution": "1280x720"
+      },
+      {
+        "name": "third",
+        "resolution": "704x480"
+      }
+    ]
+  },
+  "sensor": "Vanadium oxide uncooled focal plane detector, 12 um pixel size (thermal); 1/2.7\" progressive scan CMOS (optical, 2592x1944)",
+  "lens": {
+    "count": 2,
+    "focal_length_mm": "9.1 (thermal) / 8 (optical)",
+    "aperture": "F1.0 (thermal) / F2.0 (optical)",
+    "varifocal": false
+  },
+  "field_of_view_deg": "28.4 horizontal (thermal) / 38 horizontal (optical)",
+  "night_vision": {
+    "type": "ir",
+    "range_m": 70,
+    "min_lux_color": 0.03
+  },
+  "power": {
+    "method": "DC 12V, 1.5A / PoE (IEEE 802.3af)",
+    "consumption_w": 9
+  },
+  "storage": {
+    "onboard": true,
+    "max_microsd_gb": 256,
+    "nvr_compatible": true,
+    "cloud": false
+  },
+  "protocols": [
+    "onvif",
+    "rtsp",
+    "rtmp"
+  ],
+  "ip_rating": "IP66",
+  "audio": {
+    "microphone": false,
+    "speaker": true,
+    "two_way": true
+  },
+  "environment": [
+    "outdoor"
+  ],
+  "operating_temp_c": "-30 to 60",
+  "dimensions_mm": "278.3 x 100.2 x 88.7",
+  "weight_g": 1180,
+  "network": {
+    "ethernet_speed_mbps": 100,
+    "ethernet_ports": 1
+  },
+  "cloud_dependency": "local",
+  "features": [
+    "bispectral thermal + optical bullet camera",
+    "thermal sensor 384x288, 12 um pixel size, output 1280x720 at up to 25 fps",
+    "thermal sensitivity (NETD) <=35 mK (@25C, F#=1.0)",
+    "spectral range 8-14 um",
+    "optical channel 5MP (2592x1944) at up to 30 fps",
+    "fire point detection (object 0.1x0.1 m up to 37.9 m)",
+    "temperature measurement (object 1x1 m up to 20 m)",
+    "temperature alarm range -20C to 150C, accuracy +/-8C or +/-8%",
+    "dual image fusion (thermal + optical overlay)",
+    "AI perimeter protection with human/vehicle classification (optical and thermal channels)",
+    "AI analytics: line crossing, region intrusion/entrance/exiting, loitering, illegal parking, target counting",
+    "face detection",
+    "active deterrence: white LED and alarm sound",
+    "WDR Pro (up to 120 dB)",
+    "defog",
+    "3D noise reduction",
+    "intelligent IR (2 IR LEDs)",
+    "4 alarm inputs / 4 relay outputs, RS-485",
+    "built-in speaker; external microphone required for two-way audio",
+    "color palettes: black hot, white hot, iron oxide red, rainbow",
+    "ONVIF Profile G / S / T / M"
+  ],
+  "sources": [
+    "https://dlcdn.geovision.com.tw/Manual/IPCAM/Datasheet/TM/Datasheet_GV-GTMB5831.pdf",
+    "https://dlcdn.geovision.com.tw/Manual/IPCAM/GV-IPCAM_Spec_table.pdf"
+  ],
+  "last_verified": "2026-11-28",
+  "configs": {
+    "frigate": {
+      "detect": {
+        "width": 640,
+        "height": 480,
+        "fps": 5
+      },
+      "rtsp_url_template": "rtsp://{user}:{pass}@{ip}:8554/CH001.sdp",
+      "onvif_port": 80,
+      "two_way_audio": true
+    },
+    "home_assistant": {
+      "integration": "onvif",
+      "notes": "Use ONVIF integration. RTSP port may vary (8554 or 554)."
+    },
+    "blue_iris": {
+      "profile": "GeoVision",
+      "notes": "Select 'GeoVision' profile. Default RTSP port may be 8554. Channel 1 is the optical camera; channel 2 is the thermal camera."
+    }
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "id": "geovision-ua-r580f2",
+  "brand": "GeoVision",
+  "model": "UA-R580F2",
+  "type": "dome",
+  "connectivity": [
+    "ethernet"
+  ],
+  "power_source": [
+    "poe",
+    "dc"
+  ],
+  "resolution": {
+    "megapixels": 5,
+    "max_width": 2880,
+    "max_height": 1620,
+    "label": "5MP"
+  },
+  "video": {
+    "codecs": [
+      "H.265",
+      "H.264"
+    ],
+    "max_fps": 30,
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "2880x1620",
+        "fps": 30
+      },
+      {
+        "name": "sub",
+        "resolution": "1280x720",
+        "fps": 30
+      },
+      {
+        "name": "third",
+        "resolution": "640x480",
+        "fps": 30
+      }
+    ]
+  },
+  "sensor": "1/2.7\" progressive scan CMOS",
+  "lens": {
+    "count": 1,
+    "focal_length_mm": "2.8",
+    "aperture": "F1.0",
+    "varifocal": false
+  },
+  "field_of_view_deg": "110 horizontal",
+  "night_vision": {
+    "type": "hybrid",
+    "range_m": 30,
+    "min_lux_color": 0.005
+  },
+  "power": {
+    "method": "PoE (IEEE 802.3af) / DC 12V",
+    "consumption_w": 7
+  },
+  "storage": {
+    "onboard": true,
+    "max_microsd_gb": 256,
+    "nvr_compatible": true,
+    "cloud": false
+  },
+  "protocols": [
+    "onvif",
+    "rtsp",
+    "p2p"
+  ],
+  "ip_rating": "IP66",
+  "audio": {
+    "microphone": true,
+    "speaker": false,
+    "two_way": false
+  },
+  "environment": [
+    "outdoor"
+  ],
+  "operating_temp_c": "-30 to 55",
+  "dimensions_mm": "Ø 100 x 90",
+  "weight_g": 413,
+  "network": {
+    "ethernet_speed_mbps": 100,
+    "ethernet_ports": 1
+  },
+  "cloud_dependency": "cloud-optional",
+  "features": [
+    "smart warm LED full color (2 warm LEDs, up to 25 m)",
+    "default warm light, switchable infrared light (2 IR LEDs, up to 30 m)",
+    "AI human & vehicle detection",
+    "AI analytics: line crossing, perimeter intrusion, stationary object, cross counting, queue length, crowd density, heat map, license plate detection, face detection, rare sound detection",
+    "WDR Pro (up to 120 dB)",
+    "3D DNR",
+    "defog",
+    "triple streams (main / sub / mobile)",
+    "built-in microphone (one-way audio)",
+    "P2P via GV-Eye app",
+    "ONVIF Profile S / G / T"
+  ],
+  "sources": [
+    "https://s3.amazonaws.com/geovision_downloads/Manual/IPCAM/UVSline/IP/Datasheet_UA-R580F2.pdf",
+    "https://www.geovision.com.tw/us/product/UA-R580F2"
+  ],
+  "last_verified": "2026-11-28",
+  "configs": {
+    "frigate": {
+      "detect": {
+        "width": 640,
+        "height": 480,
+        "fps": 5
+      },
+      "rtsp_url_template": "rtsp://{user}:{pass}@{ip}:8554/CH001.sdp",
+      "onvif_port": 80
+    },
+    "home_assistant": {
+      "integration": "onvif",
+      "notes": "Use ONVIF integration. RTSP port may vary (8554 or 554)."
+    },
+    "blue_iris": {
+      "profile": "GeoVision",
+      "notes": "Select 'GeoVision' profile. USAVision (UA) sub-brand. Default RTSP port may be 8554."
+    }
+  }
+}
