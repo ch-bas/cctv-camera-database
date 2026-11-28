@@ -1,17 +1,10 @@
 {
-  "id": "uniview-ipc322ss-adf28k-i12",
+  "id": "uniview-ipc3232sb-adzkm-i1",
   "brand": "Uniview",
-  "model": "IPC322SS-ADF28K-I12",
-  "aliases": [
-    "IPC322SS-ADF40K-I12"
-  ],
+  "model": "IPC3232SB-ADZKM-I1",
   "type": "dome",
   "connectivity": [
     "ethernet"
-  ],
-  "power_source": [
-    "poe",
-    "dc"
   ],
   "resolution": {
     "megapixels": 2,
@@ -20,12 +13,12 @@
     "label": "1080p"
   },
   "sensor": "1/2.8\" CMOS",
-  "field_of_view_deg": "100.15 horizontal, 54.5 vertical, 104.92 diagonal (2.8mm)",
+  "field_of_view_deg": "112.0 to 33.0 horizontal, 59.4 to 19.0 vertical, 130.0 to 38.1 diagonal",
   "lens": {
     "count": 1,
-    "focal_length_mm": "2.8",
-    "aperture": "F1.6",
-    "varifocal": false
+    "focal_length_mm": "2.7-13.5",
+    "aperture": "F1.2",
+    "varifocal": true
   },
   "night_vision": {
     "type": "ir",
@@ -39,12 +32,12 @@
       "H.264",
       "MJPEG"
     ],
-    "max_fps": 60,
+    "max_fps": 30,
     "streams": [
       {
         "name": "main",
         "resolution": "1920x1080",
-        "fps": 60,
+        "fps": 30,
         "codec": "H.265"
       },
       {
@@ -52,17 +45,23 @@
         "resolution": "1280x720",
         "fps": 30,
         "codec": "H.265"
+      },
+      {
+        "name": "third",
+        "resolution": "720x576",
+        "fps": 30,
+        "codec": "H.265"
       }
     ]
   },
   "power": {
-    "method": "PoE (IEEE 802.3af) / DC 12V",
-    "consumption_w": 6.5
+    "method": "DC 12V, PoE (IEEE 802.3af)",
+    "consumption_w": 3.3,
+    "voltage": "DC 12V"
   },
   "storage": {
     "onboard": true,
     "nvr_compatible": true,
-    "cloud": false,
     "max_microsd_gb": 512
   },
   "protocols": [
@@ -77,18 +76,18 @@
     "two_way": true
   },
   "operating_temp_c": "-30 to 60",
-  "weight_g": 420,
-  "dimensions_mm": "Ø111 x 83",
+  "weight_g": 970,
+  "dimensions_mm": "148.0 x 148.0 x 111.4",
   "sources": [
-    "https://ubox-eu.oss-eu-central-1.aliyuncs.com/datacenter/doc/02775fef-903b-4a3b-b59d-1c2d72427909/0fc284c7-7324-424b-9f26-dbdc7233658f.pdf"
+    "https://ubox-eu.oss-eu-central-1.aliyuncs.com/datacenter/doc/1d8f4235-e44d-433a-ace2-2edaa6194359/a7c723a3-24cd-418e-a447-333105ded716.pdf"
   ],
   "markets": [
     "global"
   ],
-  "environment": [
-    "outdoor"
+  "power_source": [
+    "poe",
+    "dc"
   ],
-  "last_verified": "2026-09-03",
   "configs": {
     "frigate": {
       "detect": {
@@ -100,17 +99,21 @@
       "best_substream": "rtsp://{user}:{pass}@{ip}:554/unicast/c1/s1/live",
       "onvif_port": 80,
       "verified": false,
-      "notes": "Main stream /unicast/c1/s0/live, sub stream /unicast/c1/s1/live. ONVIF on port 80."
+      "notes": "RTSP paths: /unicast/c1/s0/live (main), /unicast/c1/s1/live (sub)."
     },
     "home_assistant": {
       "integration": "onvif",
-      "notes": "Use the ONVIF integration. Default ONVIF port 80."
+      "notes": "Use ONVIF integration. Default ONVIF port 80."
     },
     "blue_iris": {
       "profile": "Generic/ONVIF",
       "notes": "Use Generic/ONVIF profile. RTSP paths: /unicast/c1/s0/live (main), /unicast/c1/s1/live (sub)."
     }
   },
+  "last_verified": "2026-09-03",
+  "environment": [
+    "outdoor"
+  ],
   "ndaa_compliant": true,
   "cloud_dependency": "local"
 }

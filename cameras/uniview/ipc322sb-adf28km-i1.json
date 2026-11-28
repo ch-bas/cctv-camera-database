@@ -1,26 +1,19 @@
 {
-  "id": "uniview-ipc3615ss-adf28k-i15",
+  "id": "uniview-ipc322sb-adf28km-i1",
   "brand": "Uniview",
-  "model": "IPC3615SS-ADF28K-I15",
-  "aliases": [
-    "IPC3615SS-ADF40K-I15"
-  ],
-  "type": "turret",
+  "model": "IPC322SB-ADF28KM-I1",
+  "type": "dome",
   "connectivity": [
     "ethernet"
   ],
-  "power_source": [
-    "poe",
-    "dc"
-  ],
   "resolution": {
-    "megapixels": 5,
-    "max_width": 2880,
-    "max_height": 1620,
-    "label": "5MP"
+    "megapixels": 2,
+    "max_width": 1920,
+    "max_height": 1080,
+    "label": "1080p"
   },
-  "sensor": "1/2.7\" CMOS",
-  "field_of_view_deg": "110.0 horizontal, 58.7 vertical, 130 diagonal (2.8mm)",
+  "sensor": "1/2.8\" CMOS",
+  "field_of_view_deg": "108.6 horizontal, 59.4 vertical, 123.5 diagonal (2.8mm)",
   "lens": {
     "count": 1,
     "focal_length_mm": "2.8",
@@ -29,8 +22,8 @@
   },
   "night_vision": {
     "type": "ir",
-    "range_m": 40,
-    "min_lux_color": 0.002
+    "range_m": 30,
+    "min_lux_color": 0.001
   },
   "video": {
     "codecs": [
@@ -43,13 +36,19 @@
     "streams": [
       {
         "name": "main",
-        "resolution": "2880x1620",
+        "resolution": "1920x1080",
         "fps": 30,
         "codec": "H.265"
       },
       {
         "name": "sub",
-        "resolution": "1920x1080",
+        "resolution": "1280x720",
+        "fps": 30,
+        "codec": "H.265"
+      },
+      {
+        "name": "third",
+        "resolution": "720x576",
         "fps": 30,
         "codec": "H.265"
       }
@@ -57,7 +56,7 @@
   },
   "power": {
     "method": "PoE (IEEE 802.3af) / DC 12V",
-    "consumption_w": 6.5
+    "consumption_w": 2.4
   },
   "storage": {
     "onboard": true,
@@ -70,46 +69,51 @@
     "rtsp"
   ],
   "ip_rating": "IP67",
+  "ik_rating": "IK10",
   "audio": {
     "microphone": true,
     "speaker": false,
-    "two_way": false
+    "two_way": true
   },
   "operating_temp_c": "-30 to 60",
   "weight_g": 430,
-  "dimensions_mm": "Ø126 x 98.7",
+  "dimensions_mm": "111 x 82.5",
   "sources": [
-    "https://ubox-eu.oss-eu-central-1.aliyuncs.com/datacenter/doc/263cf723-05d1-4b27-8221-49912cf326e9/b48b0725-d885-414b-9ed7-357616594e5a.pdf"
+    "https://ubox-eu.oss-eu-central-1.aliyuncs.com/datacenter/doc/7a87f189-a47f-4cdd-b242-bb7010c0b279/771b780f-b55c-4d6c-96fe-78cfd89ae361.pdf"
   ],
   "markets": [
     "global"
   ],
-  "environment": [
-    "outdoor"
+  "power_source": [
+    "poe",
+    "dc"
   ],
-  "last_verified": "2026-09-03",
   "configs": {
     "frigate": {
       "detect": {
-        "width": 1920,
-        "height": 1080,
+        "width": 1280,
+        "height": 720,
         "fps": 5
       },
       "rtsp_url_template": "rtsp://{user}:{pass}@{ip}:554/unicast/c1/s0/live",
       "best_substream": "rtsp://{user}:{pass}@{ip}:554/unicast/c1/s1/live",
       "onvif_port": 80,
       "verified": false,
-      "notes": "Main stream /unicast/c1/s0/live, sub stream /unicast/c1/s1/live. ONVIF on port 80."
+      "notes": "RTSP main stream: /unicast/c1/s0/live, sub stream: /unicast/c1/s1/live. Port 554."
     },
     "home_assistant": {
       "integration": "onvif",
-      "notes": "Use the ONVIF integration. Default ONVIF port 80."
+      "notes": "Use ONVIF integration. Default ONVIF port 80."
     },
     "blue_iris": {
       "profile": "Generic/ONVIF",
       "notes": "Use Generic/ONVIF profile. RTSP paths: /unicast/c1/s0/live (main), /unicast/c1/s1/live (sub)."
     }
   },
+  "last_verified": "2026-09-03",
+  "environment": [
+    "outdoor"
+  ],
   "ndaa_compliant": true,
   "cloud_dependency": "local"
 }

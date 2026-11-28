@@ -1,32 +1,29 @@
 {
-  "id": "uniview-ipc2128sb-adf28kmc-i18",
+  "id": "uniview-ipc3612sb-adf28km-i1",
   "brand": "Uniview",
-  "model": "IPC2128SB-ADF28KMC-I18",
-  "aliases": [
-    "IPC2128SB-ADF40KMC-I18"
-  ],
-  "type": "bullet",
+  "model": "IPC3612SB-ADF28KM-I1",
+  "type": "turret",
   "connectivity": [
     "ethernet"
   ],
   "resolution": {
-    "megapixels": 8,
-    "max_width": 3840,
-    "max_height": 2160,
-    "label": "8MP"
+    "megapixels": 2,
+    "max_width": 1920,
+    "max_height": 1080,
+    "label": "1080p"
   },
-  "sensor": "1/2.7\" CMOS",
-  "field_of_view_deg": "98.7 horizontal, 53.6 vertical, 113.4 diagonal (2.8mm)",
+  "sensor": "1/2.8\" CMOS",
+  "field_of_view_deg": "108.6 horizontal, 59.4 vertical, 123.5 diagonal (2.8mm)",
   "lens": {
     "count": 1,
     "focal_length_mm": "2.8",
-    "aperture": "F1.4",
+    "aperture": "F1.6",
     "varifocal": false
   },
   "night_vision": {
-    "type": "hybrid",
-    "range_m": 40,
-    "min_lux_color": 0.002
+    "type": "ir",
+    "range_m": 30,
+    "min_lux_color": 0.001
   },
   "video": {
     "codecs": [
@@ -39,13 +36,19 @@
     "streams": [
       {
         "name": "main",
-        "resolution": "3840x2160",
+        "resolution": "1920x1080",
         "fps": 30,
         "codec": "H.265"
       },
       {
         "name": "sub",
-        "resolution": "1920x1080",
+        "resolution": "1280x720",
+        "fps": 30,
+        "codec": "H.265"
+      },
+      {
+        "name": "third",
+        "resolution": "720x576",
         "fps": 30,
         "codec": "H.265"
       }
@@ -53,8 +56,7 @@
   },
   "power": {
     "method": "PoE (IEEE 802.3af) / DC 12V",
-    "consumption_w": 11,
-    "voltage": "DC 12V ±25%"
+    "consumption_w": 2.4
   },
   "storage": {
     "onboard": true,
@@ -69,22 +71,14 @@
   "ip_rating": "IP67",
   "audio": {
     "microphone": true,
-    "speaker": true,
-    "two_way": true
+    "speaker": false,
+    "two_way": false
   },
-  "features": [
-    "ColorHunter with Wise-ISP 24-hour full-color imaging",
-    "Smart dual-light (IR + warm light) with sound and light alarm linkage",
-    "Ultra 265 (U-code) smart encoding",
-    "smart intrusion prevention with human/vehicle/non-motor classification",
-    "people flow counting and crowd density monitoring",
-    "130 dB true WDR / HLC / BLC / digital defog"
-  ],
   "operating_temp_c": "-30 to 60",
-  "weight_g": 420,
-  "dimensions_mm": "192 x 75 x 74",
+  "weight_g": 440,
+  "dimensions_mm": "110.5 x 97.3",
   "sources": [
-    "https://ubox-eu.oss-eu-central-1.aliyuncs.com/datacenter/doc/c8901057-6ca8-4def-bed0-90042c606821/5c07c7d4-95d5-41df-89d1-a2bd0e01f527.pdf"
+    "https://ubox-eu.oss-eu-central-1.aliyuncs.com/datacenter/doc/c952c79d-a9ae-41fb-b97f-00921530f8af/7181a8af-15b1-430f-9c63-2c17862109e7.pdf"
   ],
   "markets": [
     "global"
@@ -96,15 +90,15 @@
   "configs": {
     "frigate": {
       "detect": {
-        "width": 1920,
-        "height": 1080,
+        "width": 1280,
+        "height": 720,
         "fps": 5
       },
       "rtsp_url_template": "rtsp://{user}:{pass}@{ip}:554/unicast/c1/s0/live",
       "best_substream": "rtsp://{user}:{pass}@{ip}:554/unicast/c1/s1/live",
       "onvif_port": 80,
       "verified": false,
-      "notes": "Main stream c1/s0/live, sub stream c1/s1/live. ONVIF on port 80."
+      "notes": "RTSP main stream: /unicast/c1/s0/live, sub stream: /unicast/c1/s1/live. Port 554."
     },
     "home_assistant": {
       "integration": "onvif",
@@ -119,10 +113,6 @@
   "environment": [
     "outdoor"
   ],
-  "network": {
-    "ethernet_speed_mbps": 100,
-    "ethernet_ports": 1
-  },
   "ndaa_compliant": true,
   "cloud_dependency": "local"
 }
