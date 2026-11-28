@@ -29,6 +29,8 @@
 
 - https://www.annke.com/products/ws300-add-on-camera-3-mpx-resoluluton-ip66-2-pcs
 - https://www.annke.com/products/ws300-8ch-4-cam-system
+- https://www.annke.com/products/n98whr
+- https://www.annke.com/products/ws300-8ch-8-cam-system
 
 ---
 *Auto-generated from annke-i71gk.json — do not edit by hand.*

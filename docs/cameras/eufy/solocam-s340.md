@@ -1,6 +1,6 @@
 # Eufy SoloCam S340
 
-*Also known as: T81701W1, 3K Dual-Lens Solar Pan & Tilt*
+*Also known as: T81701W1, 3K Dual-Lens Solar Pan & Tilt, T81701W2*
 
 | Field | Spec |
 |-------|------|
@@ -32,6 +32,7 @@
 ## Sources
 
 - https://www.eufy.com/products/t81701w1
+- https://us.eufy.com/products/t81701w2
 
 ---
 *Auto-generated from eufy-solocam-s340.json — do not edit by hand.*

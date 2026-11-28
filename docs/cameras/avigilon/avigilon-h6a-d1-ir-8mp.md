@@ -1,6 +1,6 @@
 # Avigilon H6A 8MP Indoor Dome Wide IR (8.0C-H6A-D1-IR)
 
-*Also known as: 8.0C-H6A-D1-IR*
+*Also known as: 8.0C-H6A-D1-IR, 8.0C-H6A-D1-IR-B*
 
 | Field | Spec |
 |-------|------|

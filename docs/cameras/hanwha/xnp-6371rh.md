@@ -1,6 +1,6 @@
 # Hanwha XNP-6371RH
 
-*Also known as: Wisenet X series 2MP 37x IR PTZ Camera*
+*Also known as: Wisenet X series 2MP 37x IR PTZ Camera, XNP-6371RHG*
 
 | Field | Spec |
 |-------|------|

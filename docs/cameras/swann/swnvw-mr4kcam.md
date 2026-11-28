@@ -1,6 +1,6 @@
 # Swann SWNVW-MR4KCAM
 
-*Also known as: Swann MaxRanger4K Add-on Camera, NVW-MR4KCAM*
+*Also known as: Swann MaxRanger4K Add-on Camera, NVW-MR4KCAM, NVW-MAXV2CAM, SWNVW-MAXV2CAM*
 
 | Field | Spec |
 |-------|------|
@@ -32,6 +32,8 @@
 ## Sources
 
 - https://eu.swann.com/products/maxranger4k%E2%84%A2-add-on-camera
+- https://support.swann.com/hc/en-us/articles/54473079195929-What-Are-The-Differences-Between-NVW-MR4KCAM-and-NVW-MAXV2CAM
+- https://au.swann.com/products/swnvw-maxv2cam-gl
 
 ---
 *Auto-generated from swnvw-mr4kcam.json — do not edit by hand.*

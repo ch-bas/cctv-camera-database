@@ -45,6 +45,7 @@
 - https://support.reolink.com/articles/900000617826-Which-Reolink-Products-Support-CGI-RTSP-ONVIF/
 - https://web.archive.org/web/20190718214913/https://reolink.com/product/e1/
 - https://web.archive.org/web/20210805211506/https://reolink.com/product/e1/
+- https://support.reolink.com/hc/en-us/articles/900000602543-Comprehensive-Guide-to-Reolink-NVR-Hardware-Versions/
 
 ---
 *Auto-generated from reolink-e1-indoor.json — do not edit by hand.*

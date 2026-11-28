@@ -1,6 +1,6 @@
 # Avigilon H6A 2MP Indoor Dome Wide IR (2.0C-H6A-D1-IR)
 
-*Also known as: 2.0C-H6A-D1-IR*
+*Also known as: 2.0C-H6A-D1-IR, 2.0C-H6A-D1-IR-B*
 
 | Field | Spec |
 |-------|------|

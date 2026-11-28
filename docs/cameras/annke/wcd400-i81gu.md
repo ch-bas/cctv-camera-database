@@ -14,7 +14,7 @@
 | Field of view | 75 H / 41 V° |
 | Night vision | hybrid (20m) |
 | Power | DC 12V |
-| Storage | microSD ≤ 256GB |
+| Storage | microSD ≤ 256GB, NVR |
 | Protocols | p2p |
 | IP rating | IP66 |
 | Two-way audio | Yes |
@@ -37,6 +37,7 @@
 ## Sources
 
 - https://www.annke.com/products/wcd400
+- https://www.annke.com/products/wcds400-8ch-4-cam-system
 
 ---
 *Auto-generated from annke-wcd400-i81gu.json — do not edit by hand.*

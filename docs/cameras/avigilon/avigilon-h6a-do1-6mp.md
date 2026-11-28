@@ -1,6 +1,6 @@
 # Avigilon H6A 6MP Outdoor Dome Wide (6.0C-H6A-DO1)
 
-*Also known as: 6.0C-H6A-DO1*
+*Also known as: 6.0C-H6A-DO1, 6.0C-H6A-DO1-B*
 
 | Field | Spec |
 |-------|------|

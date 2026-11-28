@@ -14,7 +14,7 @@
 | Field of view | 180 horizontal° |
 | Night vision | color (10m) |
 | Power | Built-in rechargeable battery / USB-C / solar panel optional |
-| Storage | microSD ≤ 512GB |
+| Storage | microSD ≤ 512GB, NVR |
 | IP rating | IP66 |
 | Two-way audio | Yes |
 | Operating temp | -10 to 55°C |
@@ -40,6 +40,7 @@
 
 - https://reolink.com/product/argus-4-pro/
 - https://reolink.com/product/argus-series-b740x/
+- https://support.reolink.com/articles/32379509281561-Reolink-Home-Hub-Compatibility/
 
 ---
 *Auto-generated from reolink-argus-4-pro.json — do not edit by hand.*

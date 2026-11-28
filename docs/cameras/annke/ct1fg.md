@@ -14,6 +14,7 @@
 | Field of view | 70° |
 | Night vision | ir (20m), 0.02 lux color |
 | Power | DC 12V |
+| Storage | NVR |
 | IP rating | IP66 |
 | Operating temp | -20 to 60°C |
 

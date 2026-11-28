@@ -1,6 +1,6 @@
 # Avigilon H6A 2MP Outdoor Dome Wide (2.0C-H6A-DO1)
 
-*Also known as: 2.0C-H6A-DO1*
+*Also known as: 2.0C-H6A-DO1, 2.0C-H6A-DO1-B*
 
 | Field | Spec |
 |-------|------|

@@ -14,7 +14,7 @@
 | Field of view | 180 horizontal / 50 vertical° |
 | Night vision | color (10m) |
 | Power | Built-in 5000mAh rechargeable battery / USB-C / Reolink Solar Panel 2 (6W) optional |
-| Storage | microSD ≤ 512GB |
+| Storage | microSD ≤ 512GB, NVR |
 | Protocols | p2p, rtsp |
 | IP rating | IP66 |
 | Two-way audio | Yes |
@@ -45,6 +45,7 @@
 - https://reolink.com/product/argus-4-pro/
 - https://reolink.com/blog/argus-4-pro-review/
 - https://support.reolink.com/articles/900000617826-Which-Reolink-Products-Support-CGI-RTSP-ONVIF/
+- https://support.reolink.com/articles/32379509281561-Reolink-Home-Hub-Compatibility/
 
 ---
 *Auto-generated from reolink-argus-4-pro-at.json — do not edit by hand.*

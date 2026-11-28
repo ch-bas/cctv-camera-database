@@ -1,5 +1,7 @@
 # Tiandy TC-C320N 1CNB-28
 
+*Also known as: TC-C320N 1CNB-28-VJO*
+
 | Field | Spec |
 |-------|------|
 | Brand | Tiandy |
@@ -35,6 +37,7 @@
 ## Sources
 
 - https://en.tiandy.com/ak-network-camera/68343181.html
+- https://en.tiandy.com/jordan-project/68651482.html
 
 ---
 *Auto-generated from tiandy-tc-c320n-1cnb-28.json — do not edit by hand.*

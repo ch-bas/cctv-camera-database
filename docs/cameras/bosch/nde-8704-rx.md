@@ -1,5 +1,7 @@
 # Bosch FLEXIDOME 8100i - X series (NDE-8704-RX)
 
+*Also known as: NDE-8704-RX-H*
+
 | Field | Spec |
 |-------|------|
 | Brand | Bosch |

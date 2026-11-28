@@ -14,7 +14,7 @@
 | Field of view | 88 diagonal / 75 horizontal / 41 vertical° |
 | Night vision | ir (12m) |
 | Power | 9V DC power adapter (100-240V AC input) |
-| Storage | microSD ≤ 512GB |
+| Storage | microSD ≤ 512GB, NVR |
 | Protocols | rtsp, onvif |
 | Two-way audio | Yes |
 | Operating temp | 0 to 40°C |
@@ -42,6 +42,8 @@
 ## Sources
 
 - https://www.tp-link.com/us/home-networking/cloud-camera/tcb72/
+- https://www.tp-link.com/us/support/faq/4191/
+- https://www.tp-link.com/us/tapo-h500/product-list/
 
 ---
 *Auto-generated from tapo-tcb72.json — do not edit by hand.*

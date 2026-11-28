@@ -1,5 +1,7 @@
 # Tiandy TC-C38US 3LHA-27135
 
+*Also known as: TC-C38US 3LHA-27135-VJO*
+
 | Field | Spec |
 |-------|------|
 | Brand | Tiandy |
@@ -36,6 +38,7 @@
 ## Sources
 
 - https://en.tiandy.com/pro-2023790/68144717.html
+- https://en.tiandy.com/jordan-project/68419458.html
 
 ---
 *Auto-generated from tiandy-tc-c38us-3lha-27135.json — do not edit by hand.*

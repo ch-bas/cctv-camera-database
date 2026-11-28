@@ -10,8 +10,8 @@
 | Connectivity | 4g, ethernet |
 | Resolution | 5MP (5MP, 2880×1620) |
 | Sensor | 1/3" 5MP progressive CMOS |
-| Lens | 1× 3.6mm |
-| Field of view | 73 H / 40 V / 89 D; pan 355 / tilt 0-90° |
+| Lens | 1× 3.6mm F1.6 |
+| Field of view | 76 H / 41 V / 91 D; pan 355 / tilt 0-90° |
 | Night vision | hybrid (30m) |
 | Power | DC 12V/1A |
 | Storage | microSD ≤ 512GB, NVR |
@@ -24,22 +24,26 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 2880x1620 | 20 | H.265 |
+| main | 2880x1620 | 15 | H.265 |
 
 ## Features
 
 - 4G LTE pan/tilt
 - full-color night vision
-- spotlight + 110 dB siren
+- spotlight + siren
 - red-blue warning lights
-- AI human detection
+- AI human/vehicle detection
 - 8x digital zoom
 - two-way talk
+- smart tracking + auto cruise
+- cross-line detection
+- AOR mode
 
 ## Sources
 
-- https://www.imou.com/en/product/detail/cruiser-sc4g
-- https://www.visiotechsecurity.com/en/products/ip-cctv-1/consumer-ip-10/imou-652/ipc-k7fp-5h0te-eu-imou-detail
+- https://www.imou.com/en/product/detail/cruiser-sc4g-3mp-5mp
+- https://www.imou.com/en/product/specs/cruiser-sc4g-3mp-5mp
+- https://static-website.imou.com/2255a106-a7c1-4661-bf99-be61d0a994b8.pdf
 - https://www.imou.com/au/product/specs/cruiser-sc4g
 - https://static-website.imou.com/c866ad4f-7c7d-420e-9276-0916455bbe77.pdf
 

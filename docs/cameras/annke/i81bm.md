@@ -14,6 +14,7 @@
 | Field of view | 70° |
 | Night vision | hybrid (15m) |
 | Power | Type-C / 9000 mAh battery (2x 21700) / solar |
+| Storage | NVR |
 | Protocols | p2p |
 | IP rating | IP65 |
 | Two-way audio | Yes |
@@ -37,6 +38,10 @@
 
 - https://www.annke.com/products/i81bm
 - https://cdn.shopify.com/s/files/1/0110/6385/3156/files/I81BM.pdf
+- https://www.annke.com/products/n98whr
+- https://www.annke.com/products/wbs400-8ch-6-cam-system
+- https://www.annke.com/products/wbs400-16ch-10-cam-system
+- https://www.annke.com/products/wtb400-10ch-4-cam-system
 
 ---
 *Auto-generated from annke-i81bm.json — do not edit by hand.*

@@ -14,7 +14,7 @@
 | Field of view | 355 pan/140 tilt° |
 | Night vision | hybrid (10m) |
 | Power | Rechargeable battery / solar optional |
-| Storage | microSD ≤ 128GB |
+| Storage | microSD ≤ 128GB, NVR |
 | Protocols | p2p |
 | IP rating | IP64 |
 | Two-way audio | Yes |
@@ -40,6 +40,7 @@
 
 - https://reolink.com/product/argus-pt/
 - https://reolink.com/product/argus-series-b430/
+- https://support.reolink.com/articles/32379509281561-Reolink-Home-Hub-Compatibility/
 
 ---
 *Auto-generated from reolink-argus-pt.json — do not edit by hand.*

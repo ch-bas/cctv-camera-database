@@ -1,6 +1,6 @@
 # Avigilon H6A 4MP Indoor Dome Wide (4.0C-H6A-D1)
 
-*Also known as: 4.0C-H6A-D1*
+*Also known as: 4.0C-H6A-D1, 4.0C-H6A-D1-B*
 
 | Field | Spec |
 |-------|------|

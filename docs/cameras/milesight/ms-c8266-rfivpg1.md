@@ -1,5 +1,7 @@
 # Milesight MS-C8266-RFIVPG1
 
+*Also known as: TS8266-RFIVPG1*
+
 | Field | Spec |
 |-------|------|
 | Brand | Milesight |

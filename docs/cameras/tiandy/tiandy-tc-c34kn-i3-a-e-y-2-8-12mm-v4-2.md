@@ -1,5 +1,7 @@
 # Tiandy TC-C34KN I3/A/E/Y/2.8-12mm/V4.2
 
+*Also known as: TC-C34KN I3/A/E/2.8-12mm/VJO4.2*
+
 | Field | Spec |
 |-------|------|
 | Brand | Tiandy |
@@ -36,6 +38,7 @@
 
 - https://en.tiandy.com/index.php?s=/Home/Product/detail/id/884.html
 - https://web.archive.org/web/20250318034212/https://en.tiandy.com/index.php?s=/Home/Product/detail/id/884.html
+- https://en.tiandy.com/jordan-project/68342046.html
 
 ---
 *Auto-generated from tiandy-tc-c34kn-i3-a-e-y-2-8-12mm-v4-2.json — do not edit by hand.*

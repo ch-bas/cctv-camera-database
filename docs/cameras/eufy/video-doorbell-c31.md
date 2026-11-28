@@ -1,6 +1,6 @@
 # Eufy Video Doorbell C31
 
-*Also known as: T8223111, E8223111, T8223112, eufy Security Video Doorbell C31, Video Doorbell C31 with Battery Pack*
+*Also known as: T8223111, E8223111, T8223112, eufy Security Video Doorbell C31, Video Doorbell C31 with Battery Pack, T8223311*
 
 | Field | Spec |
 |-------|------|
@@ -32,6 +32,7 @@
 - https://www.eufy.com/products/t8223111
 - https://www.eufy.com/products/e8223111
 - https://service.eufy.com/product-description/a08J1000000YA4KIAW
+- https://uk.eufy.com/products/t8223311
 
 ---
 *Auto-generated from eufy-video-doorbell-c31.json — do not edit by hand.*

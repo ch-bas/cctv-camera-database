@@ -1,6 +1,6 @@
 # Hanwha TNO-C8083E
 
-*Also known as: Wisenet 5MP Compact Explosion-proof AI Camera*
+*Also known as: Wisenet 5MP Compact Explosion-proof AI Camera, TNO-C8083EG*
 
 | Field | Spec |
 |-------|------|

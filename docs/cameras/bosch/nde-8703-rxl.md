@@ -1,5 +1,7 @@
 # Bosch FLEXIDOME 8100i IR 4MP - X series (NDE-8703-RXL)
 
+*Also known as: NDE-8703-RXL-H*
+
 | Field | Spec |
 |-------|------|
 | Brand | Bosch |

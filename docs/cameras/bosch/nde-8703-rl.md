@@ -1,5 +1,7 @@
 # Bosch FLEXIDOME 8100i IR (NDE-8703-RL)
 
+*Also known as: NDE-8703-RL-H*
+
 | Field | Spec |
 |-------|------|
 | Brand | Bosch |

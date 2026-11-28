@@ -14,7 +14,7 @@
 | Field of view | 116.7 diagonal / 99.7 horizontal / 53.8 vertical° |
 | Night vision | hybrid (10m) |
 | Power | Built-in rechargeable lithium-ion battery; included solar panel (monocrystalline silicon, angle-adjustable bracket); optional USB Type-C AC adapter (not included); up to 180-day battery life |
-| Storage | microSD ≤ 512GB |
+| Storage | microSD ≤ 512GB, NVR |
 | IP rating | IP65 |
 | Two-way audio | Yes |
 | Operating temp | -20 to 45°C |
@@ -36,6 +36,8 @@
 ## Sources
 
 - https://www.tapo.com/us/product/smart-camera/tapo-c400-kit/v2/
+- https://www.tp-link.com/us/support/faq/4191/
+- https://www.tp-link.com/us/tapo-h500/product-list/
 
 ---
 *Auto-generated from tapo-c400-kit.json — do not edit by hand.*

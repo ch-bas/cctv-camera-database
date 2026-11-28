@@ -30,6 +30,9 @@
 - https://www.annke.com/products/was500-add-on-camera-5-mpx-resoluluton-ip66-2-pcs
 - https://www.annke.com/products/au-ki51cn0203-v3-op
 - https://cdn.shopify.com/s/files/1/0110/6385/3156/files/I71GK.pdf
+- https://www.annke.com/products/n98whr
+- https://www.annke.com/products/was500-8ch-4-cam-system
+- https://www.annke.com/products/wtl500-10ch-4-cam-system
 
 ---
 *Auto-generated from annke-i51cn.json — do not edit by hand.*

@@ -14,7 +14,7 @@
 | Field of view | 105 horizontal° |
 | Night vision | hybrid (10m) |
 | Power | Rechargeable battery / solar panel |
-| Storage | microSD ≤ 512GB |
+| Storage | microSD ≤ 512GB, NVR |
 | IP rating | IP66 |
 | Two-way audio | Yes |
 | Operating temp | -10 to 55°C |
@@ -41,6 +41,7 @@
 
 - https://reolink.com/product/argus-eco-ultra/
 - https://reolink.com/product/argus-series-b360/
+- https://support.reolink.com/articles/32379509281561-Reolink-Home-Hub-Compatibility/
 
 ---
 *Auto-generated from reolink-argus-eco-ultra.json — do not edit by hand.*

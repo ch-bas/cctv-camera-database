@@ -1,6 +1,6 @@
 # Lorex W881AAD
 
-*Also known as: 4K Spotlight Indoor/Outdoor Wi-Fi Security Camera*
+*Also known as: 4K Spotlight Indoor/Outdoor Wi-Fi Security Camera, W881AAD-F*
 
 | Field | Spec |
 |-------|------|

@@ -1,6 +1,6 @@
 # Avigilon H6A 4MP Outdoor Dome Tele (4.0C-H6A-DO2)
 
-*Also known as: 4.0C-H6A-DO2*
+*Also known as: 4.0C-H6A-DO2, 4.0C-H6A-DO2-B*
 
 | Field | Spec |
 |-------|------|

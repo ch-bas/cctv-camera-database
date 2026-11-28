@@ -1,5 +1,7 @@
 # Hanwha XNO-L6120R
 
+*Also known as: XNO-L6120RG*
+
 | Field | Spec |
 |-------|------|
 | Brand | Hanwha |

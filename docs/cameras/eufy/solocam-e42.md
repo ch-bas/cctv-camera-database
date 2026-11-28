@@ -1,6 +1,6 @@
 # Eufy SoloCam E42
 
-*Also known as: T8173121, T8173, eufy Security SoloCam E42*
+*Also known as: T8173121, T8173, eufy Security SoloCam E42, T8173321, T8173C21*
 
 | Field | Spec |
 |-------|------|
@@ -35,6 +35,8 @@
 
 - https://www.eufy.com/products/t8173121
 - https://service.eufy.com/article-description/Basic-Information-of-SoloCam-E42
+- https://uk.eufy.com/products/t8173321
+- https://au.eufy.com/products/t8173121
 
 ---
 *Auto-generated from eufy-solocam-e42.json — do not edit by hand.*

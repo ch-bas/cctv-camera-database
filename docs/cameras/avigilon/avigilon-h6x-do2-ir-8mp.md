@@ -1,6 +1,6 @@
 # Avigilon H6X 8MP Outdoor Dome Tele IR (8.0C-H6X-DO2-IR)
 
-*Also known as: 8.0C-H6X-DO2-IR*
+*Also known as: 8.0C-H6X-DO2-IR, 8.0C-H6X-DO2-IR-B*
 
 | Field | Spec |
 |-------|------|

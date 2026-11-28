@@ -1,5 +1,7 @@
 # Avigilon H6A Closed Dome 4MP (4.4-9.3mm)
 
+*Also known as: 4.0C-H6A-DO1-IR-CD*
+
 | Field | Spec |
 |-------|------|
 | Brand | Avigilon |

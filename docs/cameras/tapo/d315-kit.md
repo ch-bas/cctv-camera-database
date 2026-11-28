@@ -13,6 +13,7 @@
 | Field of view | 152.2 (Diagonal), 133.8 (Horizontal), 77.1 (Vertical)° |
 | Night vision | hybrid (30m) |
 | Power | Hardwired 24V DC (24VDC 1A) over a 2-wire connection |
+| Storage | NVR |
 | IP rating | IP65 |
 | Two-way audio | Yes |
 | Operating temp | -30 to 55°C |
@@ -41,6 +42,7 @@
 
 - https://www.tp-link.com/en/home-networking/cloud-camera/tapo-d315-kit/
 - https://www.tapo.com/en/product/tapo-d315-kit-security-camera-system
+- https://www.tp-link.com/us/support/faq/4191/
 
 ---
 *Auto-generated from tapo-d315-kit.json — do not edit by hand.*

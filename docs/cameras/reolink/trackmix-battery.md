@@ -14,7 +14,7 @@
 | Field of view | 108.4-38 horizontal, 57.3-21.2 vertical° |
 | Night vision | hybrid (30m) |
 | Power | 5100mAh (7.2V) rechargeable battery / solar (Reolink Solar Panel 2, 6W) |
-| Storage | microSD ≤ 512GB |
+| Storage | microSD ≤ 512GB, NVR |
 | IP rating | IP65 |
 | Two-way audio | Yes |
 | Operating temp | -10 to 55°C |
@@ -38,6 +38,7 @@
 
 - https://reolink.com/product/reolink-trackmix/
 - https://reolink.com/product/trackmix-series-b770/
+- https://support.reolink.com/articles/32379509281561-Reolink-Home-Hub-Compatibility/
 
 ---
 *Auto-generated from reolink-trackmix-battery.json — do not edit by hand.*

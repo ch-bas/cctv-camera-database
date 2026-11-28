@@ -1,6 +1,6 @@
 # Avigilon H6X 8MP Short Bullet (8.0C-H6X-BO1-IR)
 
-*Also known as: 8.0C-H6X-BO1-IR*
+*Also known as: 8.0C-H6X-BO1-IR, 8.0C-H6X-BO1-IR-B*
 
 | Field | Spec |
 |-------|------|

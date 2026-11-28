@@ -1,6 +1,6 @@
 # Hanwha PNO-A9081R
 
-*Also known as: Wisenet P 4K AI IR Bullet*
+*Also known as: Wisenet P 4K AI IR Bullet, PNO-A9081RG*
 
 | Field | Spec |
 |-------|------|

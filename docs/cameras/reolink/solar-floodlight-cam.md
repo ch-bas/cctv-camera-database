@@ -1,6 +1,6 @@
 # Reolink Solar Floodlight Cam
 
-*Also known as: Power-Efficient Series Solar*
+*Also known as: Power-Efficient Series Solar, Floodlight Series F310B*
 
 | Field | Spec |
 |-------|------|
@@ -14,7 +14,7 @@
 | Field of view | 150 diagonal (124.5 horizontal, 69.6 vertical)° |
 | Night vision | hybrid (10m) |
 | Power | Built-in 3W solar panel + 7800mAh rechargeable battery (wire-free) |
-| Storage | microSD ≤ 512GB |
+| Storage | microSD ≤ 512GB, NVR |
 | Protocols | p2p |
 | IP rating | IP66 |
 | Two-way audio | Yes |
@@ -42,6 +42,8 @@
 - https://reolink.com/product/reolink-solar-floodlight-cam/
 - https://reolink.com/blog/reolink-new-products-at-ces/
 - https://support.reolink.com/articles/900000617826-Which-Reolink-Products-Support-CGI-RTSP-ONVIF/
+- https://support.reolink.com/articles/32379509281561-Reolink-Home-Hub-Compatibility/
+- https://reolink.com/us/product/floodlight-series-f310b/
 
 ---
 *Auto-generated from reolink-solar-floodlight-cam.json — do not edit by hand.*

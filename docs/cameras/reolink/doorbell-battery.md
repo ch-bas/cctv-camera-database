@@ -1,6 +1,6 @@
 # Reolink Video Doorbell (Battery)
 
-*Also known as: Reolink Video Doorbell Battery, Doorbell Battery*
+*Also known as: Reolink Video Doorbell Battery, Doorbell Battery, D340B*
 
 | Field | Spec |
 |-------|------|
@@ -14,7 +14,7 @@
 | Field of view | 150 horizontal / 150 vertical / 180 diagonal° |
 | Night vision | ir |
 | Power | 7000mAh rechargeable battery or hardwired 8-24V AC / 24V DC |
-| Storage | microSD ≤ 256GB |
+| Storage | microSD ≤ 256GB, NVR |
 | Protocols | p2p |
 | IP rating | IP65 |
 | Two-way audio | Yes |
@@ -40,6 +40,8 @@
 ## Sources
 
 - https://reolink.com/product/reolink-doorbell-battery/
+- https://support.reolink.com/articles/32379509281561-Reolink-Home-Hub-Compatibility/
+- https://reolink.com/us/product/d340b/
 
 ---
 *Auto-generated from reolink-doorbell-battery.json — do not edit by hand.*

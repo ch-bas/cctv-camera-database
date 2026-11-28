@@ -1,5 +1,7 @@
 # Tiandy TC-C38WS 3LRA-28
 
+*Also known as: TC-C38WS 3LRA-28-VJO*
+
 | Field | Spec |
 |-------|------|
 | Brand | Tiandy |
@@ -36,6 +38,7 @@
 ## Sources
 
 - https://en.tiandy.com/pro-2023790/68145124.html
+- https://en.tiandy.com/jordan-project/68419470.html
 
 ---
 *Auto-generated from tiandy-tc-c38ws-3lra-28.json — do not edit by hand.*

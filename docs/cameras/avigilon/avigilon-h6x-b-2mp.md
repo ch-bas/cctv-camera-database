@@ -1,6 +1,6 @@
 # Avigilon H6X 2.0MP Box (2.0C-H6X-B)
 
-*Also known as: 2.0C-H6X-B*
+*Also known as: 2.0C-H6X-B, 2.0C-H6X-B-B*
 
 | Field | Spec |
 |-------|------|

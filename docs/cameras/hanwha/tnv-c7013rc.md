@@ -1,6 +1,6 @@
 # Hanwha TNV-C7013RC
 
-*Also known as: Wisenet T 3MP AI Corner Mount Camera*
+*Also known as: Wisenet T 3MP AI Corner Mount Camera, TNV-C7013RCG*
 
 | Field | Spec |
 |-------|------|

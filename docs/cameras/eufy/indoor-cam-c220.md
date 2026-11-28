@@ -1,6 +1,6 @@
 # Eufy Indoor Cam C220
 
-*Also known as: T8W11, T8W11321*
+*Also known as: T8W11, T8W11321, T8W11C21*
 
 | Field | Spec |
 |-------|------|
@@ -30,6 +30,7 @@
 
 - https://www.eufy.com/eu-en/products/t8w11321
 - https://service.eufy.com/article-description/Indoor-Cam-C220-User-Guide-T8W11
+- https://au.eufy.com/products/t8w11121
 
 ---
 *Auto-generated from eufy-indoor-cam-c220.json — do not edit by hand.*

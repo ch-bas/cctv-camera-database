@@ -1,6 +1,6 @@
 # Avigilon H6A 2MP Outdoor Dome Tele (2.0C-H6A-DO2)
 
-*Also known as: 2.0C-H6A-DO2*
+*Also known as: 2.0C-H6A-DO2, 2.0C-H6A-DO2-B*
 
 | Field | Spec |
 |-------|------|

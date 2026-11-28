@@ -14,7 +14,7 @@
 | Field of view | 100 diagonal / 84 horizontal / 44 vertical° |
 | Night vision | hybrid (10m) |
 | Power | Built-in rechargeable lithium-ion battery + included Tapo A201 solar panel; optional 5V/2.0A USB Type-C charging input (adapter not included) |
-| Storage | microSD ≤ 512GB |
+| Storage | microSD ≤ 512GB, NVR |
 | IP rating | IP65 |
 | Two-way audio | Yes |
 | Operating temp | -20 to 45°C |
@@ -48,6 +48,8 @@
 - https://www.tapo.com/us/product/smart-camera/tapo-c615f-kit/
 - https://community.tp-link.com/us/smart-home/forum/topic/852836
 - https://www.tapo.com/us/product/smart-camera/tapo-c615f-kit/v1/
+- https://www.tp-link.com/us/support/faq/4191/
+- https://www.tp-link.com/us/tapo-h500/product-list/
 
 ---
 *Auto-generated from tapo-c615f-kit.json — do not edit by hand.*

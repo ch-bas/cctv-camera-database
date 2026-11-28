@@ -1,6 +1,6 @@
 # Avigilon H6X 4.0MP Box (4.0C-H6X-B)
 
-*Also known as: 4.0C-H6X-B*
+*Also known as: 4.0C-H6X-B, 4.0C-H6X-B-B*
 
 | Field | Spec |
 |-------|------|

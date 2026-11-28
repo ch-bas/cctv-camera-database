@@ -14,7 +14,7 @@
 | Field of view | 170.6 (horizontal) / 140.1 (vertical) / up to 180 diagonal° |
 | Night vision | hybrid (10m) |
 | Power | 10000mAh built-in rechargeable Li-ion battery (up to ~210 days typical / 365 days max use), OR hardwired to existing doorbell transformer (8-24V AC, 10-40VA) / DC adapter (9-24V DC, >=10W, 2-pin no-polarity) |
-| Storage | microSD ≤ 512GB |
+| Storage | microSD ≤ 512GB, NVR |
 | Protocols | rtsp |
 | IP rating | IP66 |
 | Two-way audio | Yes |
@@ -50,6 +50,7 @@
 - https://www.tp-link.com/en/home-networking/cloud-camera/tapo-d235l/
 - https://www.tp-link.com/en/home-networking/cloud-camera/td25l/
 - https://www.tp-link.com/en/document/137207/
+- https://www.tp-link.com/us/support/faq/4191/
 
 ---
 *Auto-generated from tapo-d235.json — do not edit by hand.*

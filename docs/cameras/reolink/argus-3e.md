@@ -14,7 +14,7 @@
 | Field of view | Horizontal 88, Vertical 50, Diagonal 115° |
 | Night vision | hybrid (10m) |
 | Power | 5200mAh rechargeable battery / USB-C / Reolink Solar Panel (3W) |
-| Storage | microSD ≤ 128GB |
+| Storage | microSD ≤ 128GB, NVR |
 | Protocols | p2p |
 | IP rating | IP65 |
 | Two-way audio | Yes |
@@ -39,6 +39,7 @@
 
 - https://reolink.com/product/argus-3e/
 - https://reolink.com/product/argus-series-b310/
+- https://support.reolink.com/articles/32379509281561-Reolink-Home-Hub-Compatibility/
 
 ---
 *Auto-generated from reolink-argus-3e.json — do not edit by hand.*

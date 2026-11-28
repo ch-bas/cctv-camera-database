@@ -1,5 +1,7 @@
 # Aqara Camera Hub G3
 
+*Also known as: Camera Protect Kit Y100, CPK-T01E*
+
 | Field | Spec |
 |-------|------|
 | Brand | Aqara |
@@ -29,6 +31,7 @@
 ## Sources
 
 - https://eu.aqara.com/en-eu/products/aqara-2k-security-indoor-camera-hub-g3
+- https://www.aqara.com/us/product/camera-protect-kit-y100-specs/
 
 ---
 *Auto-generated from aqara-camera-hub-g3.json — do not edit by hand.*

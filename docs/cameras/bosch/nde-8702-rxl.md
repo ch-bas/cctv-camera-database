@@ -1,5 +1,7 @@
 # Bosch FLEXIDOME 8100i IR - X series (NDE-8702-RXL)
 
+*Also known as: NDE-8702-RXL-H*
+
 | Field | Spec |
 |-------|------|
 | Brand | Bosch |

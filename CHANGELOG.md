@@ -6,7 +6,9 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 
 ---
 
-## [2.35.0] — Unreleased
+## [2.35.0] — 2026-11-28
+
+Dataset reaches **29,943 cameras / 238 brands** (+271) and **4,544 recorders**. 275 new cameras from official manufacturer sources, hubs and kit recorders matched to the exact cameras their makers list, and verified Frigate configs from community reports.
 
 ### Added
 - **Reolink: 24 cameras.** W430, Floodlight Series F751W, P320, P324, P330, P334 and RLC-1010A PoE cameras; Go G330; E320 and E321 indoor pan-tilt; TrackFlex WiFi; Argus B320-5MP and a new hardware version of the Argus 3 Ultra (3 mm lens, IP66); the B500W and B800W kit cameras; and nine Reolink Professional models (RP-PCB12M, RP-PCB8M, RP-PCB8MX, RP-PCB8MZ, RP-PCT12M, RP-PCT8M, RP-PCT16MD, RP-PCT8MD, RP-PCV8MZ).

@@ -1,6 +1,6 @@
 # IMOU Titan Pro 6MP
 
-*Also known as: IPC-U7LP-6V0NE, IPC-U7LN-6V0NE*
+*Also known as: IPC-U7LP-6V0NE, IPC-U7LN-6V0NE, U7LP-1L6T0N*
 
 | Field | Spec |
 |-------|------|
@@ -40,10 +40,11 @@
 
 ## Sources
 
-- https://www.imou.com/en/product/detail/titan-pro
+- https://www.imou.com/en/product/detail/titan-pro-4mp-6mp
+- https://www.imou.com/en/product/specs/titan-pro-4mp-6mp
+- https://static-website.imou.com/765b552e-c782-41c1-b941-f3b28645e757.pdf
 - https://www.megateh.eu/products/imou-cloud-cameras/imou-titan-pro-6mp-ptz-camera-with-aurora-color-night-vision
 - https://static-website.imou.com/673b89be-cf64-4782-b9cf-30f4779c1d81.pdf
-- https://www.imou.com/en/product/specs/titan-pro
 - https://static-website.imou.com/e997cf47-4525-4a82-b760-65d68bc0d8ea.pdf
 
 ---

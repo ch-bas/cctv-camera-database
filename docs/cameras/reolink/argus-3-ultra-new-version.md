@@ -12,7 +12,7 @@
 | Field of view | 110 horizontal / 58 vertical / 132 diagonal° |
 | Night vision | hybrid |
 | Power | Rechargeable battery / USB-C / integrated or separate Reolink solar panel |
-| Storage | microSD ≤ 512GB |
+| Storage | microSD ≤ 512GB, NVR |
 | IP rating | IP66 |
 | Two-way audio | Yes |
 | Operating temp | -10 to 55°C |
@@ -38,6 +38,7 @@
 
 - https://reolink.com/us/product/argus-3-ultra-new-version/
 - https://support.reolink.com/articles/900000617826-Which-Reolink-Products-Support-CGI-RTSP-ONVIF/
+- https://support.reolink.com/articles/32379509281561-Reolink-Home-Hub-Compatibility/
 
 ---
 *Auto-generated from reolink-argus-3-ultra-new-version.json — do not edit by hand.*

@@ -29,6 +29,8 @@
 
 - https://www.annke.com/products/ws800-add-on-camera
 - https://www.annke.com/products/wtl800-10ch-4-cam-system
+- https://www.annke.com/products/n98whr
+- https://www.annke.com/products/ws800-8ch-4-cam-system
 
 ---
 *Auto-generated from annke-i91fb.json — do not edit by hand.*

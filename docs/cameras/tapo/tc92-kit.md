@@ -12,7 +12,7 @@
 | Field of view | 105 (Diagonal), 88 (Horizontal), 45 (Vertical)° |
 | Night vision | hybrid (12m) |
 | Power | Built-in 10000 mAh rechargeable Li-ion battery + solar panel; USB-C 5V |
-| Storage | microSD ≤ 512GB |
+| Storage | microSD ≤ 512GB, NVR |
 | IP rating | IP65 |
 | Two-way audio | Yes |
 
@@ -34,6 +34,7 @@
 ## Sources
 
 - https://www.tapo.com/en/product/smart-camera/tc92-kit/
+- https://www.tp-link.com/us/support/faq/4191/
 
 ---
 *Auto-generated from tapo-tc92-kit.json — do not edit by hand.*
