@@ -8,10 +8,13 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 
 ## [2.36.0] — 2026-11-28
 
-Dataset: **29,948 cameras** (+5 net: 75 new models, 70 duplicate records merged) and **4,544 recorders**. Recorders now carry the date they entered the dataset, and 133 recorder records were re-checked against their makers' datasheets and product pages.
+Dataset passes **30,000 cameras: 30,019** (+76 net: 146 new models, 70 duplicate records merged) and **4,544 recorders**. Recorders now carry the date they entered the dataset, and 133 recorder records were re-checked against their makers' datasheets and product pages.
 
 ### Added
-- **TVT Digital: 12 cameras.** The S5 line (TD-9421S5, TD-9442S5, TD-9462S5-PA, TD-9522S5, TD-9525S5, TD-9543S5, TD-9545S5, TD-9547S5, TD-9563S5), TD-9462C4-A, TD-9430S5L-E and the TD-9342E4B-A box camera.
+- **TVT Digital: 36 cameras.** The full S5 line of bullets, turrets and domes (TD-9421S5 to TD-9567S5, including the -PA active-deterrence models and the motorized and non-IR versions sold under their own order codes), TD-9462C4-A, TD-9462C4-A-PA, TD-9565C4-A and -PA, TD-9430S5L-E, TD-9530S5L-E, TD-9547E4B and the TD-9342E4B-A box camera.
+- **ACTi: 25 cameras.** J31, J32, J33 and their -P1 versions, J51 and J52 turrets, Z66, Z723M and Z726M dual-light domes, Z820 and Z821, the Q750 4G solar pan-tilt, Y36 and Y56 analog cameras, Z412-P1, Z812-P1, Z412-P9, Z323, Z725, the A370 and A370-P1 thermal bullets, and the A426-P9, A432-P8 and A962-P1 ALPR cameras.
+- **Infinova: 12 cameras.** Earlier VT, VS, V6202, V6822, V6812 and V1772N models still documented on infinova.com.
+- **GeoVision: 10 cameras.** UA-R500F2, UA-R580F2 and UA-R800F2 eyeball domes, UA-B40004F, five UA coax analog cameras (UA-CB550F3, UA-CR200F2, UA-CR250F2, UA-CR510F2, UA-CR550F2) and the GV-GTMB5831 thermal bullet.
 - **Uniview: 12 cameras.** Sharp IR and dual-light bullets, turrets and domes (IPC2128SR-ADF28KM-H, IPC3618SR-ADF28KM-H, IPC2328SR-ADZK-DL3, IPC3638SR-ADZK-DL3, IPC3538SR-ADZK-DL3), IPC3616SS-ADF28K-I1, IPC3528SR-ADF28KM-WP, EC-B8F28M-V1, the PKC2641-Z28-P LPR camera and the IPC6434LR-X10-VG1, IPC6858ER-X40-VF and IPC7628EL-L-X41-VH1 PTZs.
 - **Honeywell: 10 cameras.** The 30 Series IP domes, bullets, ball turrets and fisheye (HC30W42R3, HC30W45R2, HC30W45R3, HC30WB2R1, HC30WB5R1, HC30WB5R2, HC30WE2R3, HC30WE5R2, HC30WE5R3, HC30WF5R1).
 - **Pelco: 10 cameras.** Sarix Enhanced 4 and 4P surface-mount IR domes with the 10.9–29 mm lens (SRXE4-2V29 to -8V29, EMD and IMD; SRXE4P-4V29 and -8V29).
