@@ -9,14 +9,26 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 ## [2.35.0] — Unreleased
 
 ### Added
-- **Reolink: 20 cameras.** P320, P324, P330 and RLC-1010A PoE cameras; E320 and E321 indoor pan-tilt; TrackFlex WiFi; Argus B320-5MP and a new hardware version of the Argus 3 Ultra (3 mm lens, IP66); the B500W and B800W kit cameras; and nine Reolink Professional models (RP-PCB12M, RP-PCB8M, RP-PCB8MX, RP-PCB8MZ, RP-PCT12M, RP-PCT8M, RP-PCT16MD, RP-PCT8MD, RP-PCV8MZ).
-- **Hikvision: 17 cameras.** ColorVu 3.0 and G3 models (including DS-2CD1327G3-LIU, DS-2CD1043G3-LIU/SX, DS-2CD2047G3-LIY, DS-2CD20126G3-IUY, DS-2CD23166G3-IS2UY/SL), DeepinView and DeepinViewX bullets, the DS-2DF8C435MHS-DEL, DS-2DF8C842IXG2/LM-ELY and DS-2DY5432IXG-M PTZs, and stainless-steel explosion-proof and anti-corrosion models.
+- **Reolink: 22 cameras.** P320, P324, P330, P334 and RLC-1010A PoE cameras; Go G330; E320 and E321 indoor pan-tilt; TrackFlex WiFi; Argus B320-5MP and a new hardware version of the Argus 3 Ultra (3 mm lens, IP66); the B500W and B800W kit cameras; and nine Reolink Professional models (RP-PCB12M, RP-PCB8M, RP-PCB8MX, RP-PCB8MZ, RP-PCT12M, RP-PCT8M, RP-PCT16MD, RP-PCT8MD, RP-PCV8MZ).
+- **Hikvision: 18 cameras.** ColorVu 3.0 and G3 models (including DS-2CD1327G3-LIU, DS-2CD1043G3-LIU/SX, DS-2CD2047G3-LIY, DS-2CD20126G3-IUY, DS-2CD23166G3-IS2UY/SL), DeepinView and DeepinViewX bullets, the DS-2DF8C435MHS-DEL, DS-2DF8C842IXG2/LM-ELY and DS-2DY5432IXG-M PTZs, and stainless-steel explosion-proof and anti-corrosion models, including DS-2XE6046G0-LIS(304).
 - **HiLook: 3 cameras.** IPC-D129HAA-LU, IPC-D149HAA-LU and IPC-B469HAA-LUF/SL.
 - **Axis: 6 cameras.** F2180-TE thermal sensor unit, M4348-PLR onboard fisheye, V5925 and V5938 broadcast PTZs, FA1105 and FA1125 sensor units.
+- **ANNKE: 14 cameras.** C800P (I91DS), C1200P bullet and turret (I91FR, I91HR), C500P turret (I51HJ), C300 turret (I71EG), the CT1FG, C51BG and C51BM analog cameras, the I81HW four-lens multisensor, the I51CN, I71GK and I91FB Wi-Fi kit cameras, WPT800 (I91CP) and the Whiffle ML006 doorbell.
+- **EmpireTech: 4 cameras.** IPC-T28IR-AS-S4, PTZ5A4K-25X-S2, the DB02F door station and IPC-T2387G3-SL.
+- **Dahua: 3 cameras.** ECA7B1231-HNP-XA-F-ATC explosion-proof bullet, and the Picoo P8X and Hero H8JE 4K Wi-Fi pan-tilt cameras.
 - **VIGI: 2 cameras** (C300P, C400P) and **Tapo: 4** (C425K, C550WS, C825, D315 Kit).
-- **Aliases:** 53 new Reolink series names on the cameras they rename (for example P327 for RLC-540A, W330 for RLC-810WA, B310 for Argus 3E, Duo P730 for Duo 2 PoE); Tapo TD20, TD21, TDB21, TD23, TD25L and D235L and VIGI C340HPWSM; Hikvision suffix variants; Ubiquiti UVC-AI-DSLR-LD.
+- **Aliases:** 53 new Reolink series names on the cameras they rename (for example P327 for RLC-540A, W330 for RLC-810WA, B310 for Argus 3E, Duo P730 for Duo 2 PoE); Tapo TD20, TD21, TDB21, TD23, TD25L and D235L and VIGI C340HPWSM; Hikvision suffix variants; Ubiquiti UVC-AI-DSLR-LD; Reolink W320 on RLC-510WA; EmpireTech IPC-H4W on H4C; Dahua EPT9A1825-HNR-F-ATC and EPT9A1445-HNR-F-ATC; ANNKE black-colour SKUs and AN- order codes.
 
 ### Fixed
+- **Reolink RLC-1224A** is IP67, as its datasheet states (was IP66).
+- **Reolink E1:** the record now matches the current 4MP model; the first 3MP generation is noted in its release notes. It was labelled 1080p.
+- **Tapo D235:** resolution and aperture in the feature list corrected to 2K 5MP and F1.8.
+- **Hikvision iDS-2CD7587G2-ZHS and iDS-2CD7547G2-ZHS:** now list their 2.8–12, 8–32 and 10–50 mm motorised lens options.
+- **Hikvision iDS-2CD5T87G2/V-XZHSY:** lens, aperture, field of view, size and weight removed; they came from the fixed-lens model's datasheet.
+- **Hikvision DS-2CD20126G3-IY:** audio and alarm ports removed (the datasheet lists none); codecs, streams and power now follow the datasheet.
+- **Hikvision DS-2XE6046G0-LIS:** the 304 stainless variant is a different camera and has its own record now.
+- **HiLook IPC-B469HAA-LU:** a duplicate copy filed under Hikvision was removed.
+- **ANNKE C300 (I71EP) and C500P (I51FV)** are bullets, not turrets; I51FV's size and weight corrected.
 - **Hikvision DS-2XS2T41G1-ID:** weight was the battery's 185 g; the camera weighs 1.42 kg.
 - **Hikvision DS-2XE6086G0-LIS:** the 304 stainless variant is a different camera (30 m IR, 12 VDC) and is no longer listed as its alias; it is part of the new DS-2XE6086G0-LIS(316L) record.
 - **HiLook IPC-B469HAA-LU:** the LUF/SL and LUF/SRB variants (microSD slot, speaker, strobe) moved to their own record.
