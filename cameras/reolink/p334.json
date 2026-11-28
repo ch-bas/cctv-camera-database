@@ -1,0 +1,113 @@
+{
+  "id": "reolink-p334",
+  "brand": "Reolink",
+  "ndaa_compliant": true,
+  "model": "P334",
+  "type": "dome",
+  "connectivity": [
+    "ethernet"
+  ],
+  "resolution": {
+    "megapixels": 8,
+    "max_width": 3840,
+    "max_height": 2160,
+    "label": "4K UHD"
+  },
+  "sensor": "1/2.7\" CMOS",
+  "lens": {
+    "count": 1,
+    "focal_length_mm": "4.0 (fixed)",
+    "aperture": "F2.0",
+    "varifocal": false
+  },
+  "field_of_view_deg": "87 horizontal / 44 vertical",
+  "night_vision": {
+    "type": "hybrid",
+    "range_m": 30
+  },
+  "video": {
+    "codecs": [
+      "H.265"
+    ],
+    "max_fps": 25,
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "3840x2160",
+        "fps": 25,
+        "codec": "H.265"
+      }
+    ]
+  },
+  "power": {
+    "method": "PoE (IEEE 802.3af, 48V active) / DC 12V/1A"
+  },
+  "power_source": [
+    "poe",
+    "dc"
+  ],
+  "protocols": [
+    "rtsp",
+    "rtmp",
+    "http",
+    "p2p"
+  ],
+  "storage": {
+    "onboard": true,
+    "max_microsd_gb": 256,
+    "nvr_compatible": true
+  },
+  "audio": {
+    "microphone": true,
+    "speaker": false,
+    "two_way": false
+  },
+  "ip_rating": "IP67",
+  "environment": [
+    "outdoor"
+  ],
+  "operating_temp_c": "-10 to 55",
+  "dimensions_mm": "Φ105 x 95",
+  "weight_g": 467.5,
+  "network": {
+    "ethernet_speed_mbps": 100,
+    "ethernet_ports": 1
+  },
+  "features": [
+    "person/vehicle/animal detection",
+    "spotlight color night vision (1 x 4.3W, 6500K, 700 lumens)",
+    "IR night vision up to 30m (18 x 850nm LEDs)",
+    "audio recording (built-in microphone)",
+    "time-lapse",
+    "microSD up to 256GB + Reolink NVR / FTP",
+    "Google Assistant"
+  ],
+  "configs": {
+    "frigate": {
+      "detect": {
+        "width": 1280,
+        "height": 720,
+        "fps": 5
+      },
+      "rtsp_url_template": "rtsp://{user}:{pass}@{ip}:554/Preview_01_main",
+      "best_substream": "rtsp://{user}:{pass}@{ip}:554/Preview_01_sub",
+      "notes": "Use the official /Preview_01_main path (Reolink RTSP KB); it serves the stream at the codec configured in the camera. The legacy /h264Preview_01_main path forces an H.264 re-encode and delivers noticeably lower quality on current firmware (community report, GitHub #280). The official P334 spec sheet lists RTSP/RTMP but not ONVIF, so ONVIF support is not recorded here."
+    },
+    "home_assistant": {
+      "integration": "reolink",
+      "notes": "Native Reolink integration."
+    },
+    "blue_iris": {
+      "profile": "Reolink",
+      "notes": "Select 'Reolink' profile. If not listed, use Generic with RTSP path /Preview_01_main."
+    }
+  },
+  "sources": [
+    "https://reolink.com/us/product/p334/"
+  ],
+  "cloud_dependency": "cloud-optional",
+  "last_verified": "2026-11-24",
+  "markets": [
+    "global"
+  ]
+}

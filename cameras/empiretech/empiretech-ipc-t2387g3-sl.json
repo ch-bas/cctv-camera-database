@@ -1,0 +1,126 @@
+{
+  "id": "empiretech-ipc-t2387g3-sl",
+  "brand": "EmpireTech",
+  "model": "IPC-T2387G3-SL",
+  "aliases": [
+    "DS-2CD2387G3-LI2UY"
+  ],
+  "type": "turret",
+  "connectivity": [
+    "ethernet"
+  ],
+  "resolution": {
+    "megapixels": 8,
+    "max_width": 3840,
+    "max_height": 2160,
+    "label": "8MP"
+  },
+  "sensor": "1/1.8\" Progressive Scan CMOS",
+  "lens": {
+    "count": 1,
+    "focal_length_mm": "2.8",
+    "aperture": "F1.0",
+    "varifocal": false
+  },
+  "field_of_view_deg": "2.8mm: H: 108.8; V: 56.4; D: 134.3; 4mm: H: 93.3; V: 47.2; D: 114.2",
+  "night_vision": {
+    "type": "hybrid",
+    "range_m": 30,
+    "min_lux_color": 0.0005
+  },
+  "video": {
+    "codecs": [
+      "H.265",
+      "H.264",
+      "H.265+",
+      "H.264+",
+      "MJPEG"
+    ],
+    "max_fps": 30,
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "3840x2160",
+        "fps": 30,
+        "codec": "H.265"
+      },
+      {
+        "name": "sub",
+        "resolution": "1280x720",
+        "fps": 30,
+        "codec": "H.265"
+      },
+      {
+        "name": "third",
+        "resolution": "1920x1080",
+        "fps": 10,
+        "codec": "H.265"
+      }
+    ]
+  },
+  "power": {
+    "method": "12 VDC / PoE (802.3af)",
+    "consumption_w": 11,
+    "poe_class": 3
+  },
+  "power_source": [
+    "poe",
+    "dc"
+  ],
+  "protocols": [
+    "rtsp",
+    "onvif",
+    "http"
+  ],
+  "storage": {
+    "onboard": true,
+    "max_microsd_gb": 512
+  },
+  "audio": {
+    "microphone": true,
+    "speaker": false
+  },
+  "ip_rating": "IP67",
+  "environment": [
+    "outdoor"
+  ],
+  "operating_temp_c": "-30 to 60",
+  "dimensions_mm": "Ø138.3 x 115.4 (dia x H)",
+  "weight_g": 750,
+  "features": [
+    "8MP 1/1.8\" ColorVu turret (Hikvision DS-2CD2387G3-LI(2U)Y OEM), fixed 2.8/4mm F1.0",
+    "24/7 full-color ColorVu, 0.0005 lux",
+    "Smart Hybrid Light: IR (850nm) + white light, up to 30m, 3 modes",
+    "130 dB WDR, EIS",
+    "deep learning perimeter protection (line crossing/intrusion/region entrance/exit) with human/vehicle classification",
+    "face capture",
+    "arrayed dual-microphone (-2U)",
+    "up to 512GB microSD, ONVIF Profile S/G/T, ISAPI",
+    "NEMA 4X anti-corrosion"
+  ],
+  "sources": [
+    "https://empiretech01.com/products/empiretech-ipc-t2387g3-sl-1-1-8cmos-8mp-smart-hybrid-light-with-colorvu-fixed-turret-network-camera"
+  ],
+  "last_verified": "2026-11-24",
+  "markets": [
+    "global"
+  ],
+  "cloud_dependency": "local",
+  "configs": {
+    "frigate": {
+      "rtsp_url_template": "rtsp://{user}:{pass}@{ip}:554/Streaming/Channels/101",
+      "best_substream": "rtsp://{user}:{pass}@{ip}:554/Streaming/Channels/102",
+      "onvif_port": 80,
+      "verified": false,
+      "notes": "Hikvision-OEM (ISAPI firmware, Hik-Connect/iVMS-4200 clients): Hikvision /Streaming/Channels RTSP path; independently unverified for the EmpireTech brand."
+    },
+    "home_assistant": {
+      "integration": "onvif",
+      "notes": "Use the ONVIF integration (Profile S)."
+    },
+    "blue_iris": {
+      "profile": "Hikvision",
+      "notes": "Select the Hikvision profile; ONVIF Profile S supported."
+    }
+  }
+}
