@@ -1,0 +1,126 @@
+{
+  "id": "hikvision-ds-kv8114t-kwqe1",
+  "brand": "Hikvision",
+  "model": "DS-KV8114T-KWQE1",
+  "type": "doorbell",
+  "connectivity": [
+    "ethernet",
+    "wifi"
+  ],
+  "markets": [
+    "global"
+  ],
+  "resolution": {
+    "megapixels": 4,
+    "max_width": 2688,
+    "max_height": 1520,
+    "label": "4MP"
+  },
+  "lens": {
+    "count": 3
+  },
+  "field_of_view_deg": "180 horizontal, 105 vertical (center lens); 75 horizontal, 150 vertical (side lenses)",
+  "night_vision": {
+    "type": "ir",
+    "range_m": 3
+  },
+  "video": {
+    "codecs": [
+      "H.265",
+      "H.264",
+      "MJPEG"
+    ],
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "2688x1520"
+      },
+      {
+        "name": "sub",
+        "resolution": "1920x1080"
+      }
+    ]
+  },
+  "power": {
+    "method": "12 VDC 2 A / PoE (IEEE 802.3at); < 20 W with lock, < 14 W without lock",
+    "voltage": "12VDC"
+  },
+  "power_source": [
+    "poe",
+    "dc"
+  ],
+  "storage": {
+    "onboard": true,
+    "max_microsd_gb": 128,
+    "notes": "TF card up to 128 GB (FAT32/exFAT)."
+  },
+  "protocols": [
+    "onvif",
+    "rtsp",
+    "http"
+  ],
+  "ip_rating": "IP66",
+  "ik_rating": "IK08",
+  "audio": {
+    "microphone": true,
+    "speaker": true,
+    "two_way": true
+  },
+  "features": [
+    "Three lenses: 4MP 180 degree center lens + two side lenses (4MP + 2MP + 2MP)",
+    "13 physical buttons (keypad, PIN code entry)",
+    "Face recognition (0.3 to 1.5 m)",
+    "M1 / DESFire card reader, 13.56 MHz",
+    "QR code access",
+    "Bluetooth BLE 5.2 unlock",
+    "Mobile app / Hik-Connect unlock",
+    "Wi-Fi 6 (2.4 GHz, 802.11b/g/n/ax)",
+    "SIP v2 (RFC3261)",
+    "120 dB WDR, AI-ISP",
+    "IR supplement light up to 3 m",
+    "4 built-in microphones, 2 loudspeakers, AI noise reduction",
+    "Sound classification detection (scream, glass breaking, crying, gunshot)",
+    "Perimeter detection (intrusion, line crossing, region entrance/exit) with person and vehicle detection",
+    "Fall down detection",
+    "Call elevator",
+    "2 lock relays (max 30 VDC 2 A), 4 alarm inputs, RS-485, tamper; 12 VDC 500 mA power output",
+    "Surface and flush mounting"
+  ],
+  "operating_temp_c": "-40 to 60",
+  "dimensions_mm": "202.6 x 95.6 x 34.1",
+  "weight_g": 550,
+  "environment": [
+    "outdoor"
+  ],
+  "network": {
+    "ethernet_speed_mbps": 100,
+    "ethernet_ports": 1
+  },
+  "sources": [
+    "https://www.hikvision.com/en/products/Video-Intercom-Products/IP-Series/Pro-Series/ds-kv8114t-kwqe1/"
+  ],
+  "last_verified": "2026-12-05",
+  "release_notes": "Villa door station (KV8 Pro series), specs per the official Hikvision product page specification table. Max fps is not stated. Main stream resolution is that listed for the camera (4MP); per-lens resolutions of the side lenses are not broken out in the spec table.",
+  "configs": {
+    "frigate": {
+      "detect": {
+        "width": 640,
+        "height": 480,
+        "fps": 5
+      },
+      "rtsp_url_template": "rtsp://{user}:{pass}@{ip}:554/Streaming/Channels/101",
+      "best_substream": "rtsp://{user}:{pass}@{ip}:554/Streaming/Channels/102",
+      "onvif_port": 80,
+      "two_way_audio": true
+    },
+    "home_assistant": {
+      "integration": "onvif",
+      "notes": "Use ONVIF integration. Default ONVIF port 80. Enable in Configuration > Network > Integration Protocol."
+    },
+    "blue_iris": {
+      "profile": "Hikvision",
+      "notes": "Select 'Hikvision' profile. Use main stream for recording, sub stream for live view."
+    }
+  },
+  "ndaa_compliant": false
+}

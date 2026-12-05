@@ -1,0 +1,101 @@
+{
+  "id": "hikvision-ds-kd8003-ime1-b",
+  "brand": "Hikvision",
+  "model": "DS-KD8003-IME1(B)",
+  "aliases": [
+    "DS-KD8003-IME1(B)/Flush",
+    "DS-KD8003-IME1(B)/S",
+    "DS-KD8003-IME1(B)/NS"
+  ],
+  "type": "doorbell",
+  "connectivity": [
+    "ethernet"
+  ],
+  "markets": [
+    "global"
+  ],
+  "resolution": {
+    "megapixels": 2,
+    "label": "2MP"
+  },
+  "lens": {
+    "count": 1
+  },
+  "field_of_view_deg": "146 horizontal, 82 vertical",
+  "night_vision": {
+    "type": "ir"
+  },
+  "video": {
+    "codecs": [
+      "H.264",
+      "H.265",
+      "MJPEG"
+    ]
+  },
+  "power": {
+    "method": "12 VDC / PoE (IEEE 802.3af)",
+    "consumption_w": 5,
+    "voltage": "12 VDC"
+  },
+  "power_source": [
+    "poe",
+    "dc"
+  ],
+  "protocols": [
+    "onvif",
+    "rtsp"
+  ],
+  "ip_rating": "IP65",
+  "audio": {
+    "microphone": true,
+    "speaker": true,
+    "two_way": true
+  },
+  "features": [
+    "KD8 Series Pro modular door station main unit (camera module) with 1 physical call button",
+    "Pairs with KD8 add-on modules over its RS-485 sub-module bus",
+    "2 MP fisheye camera with IR supplement light, WDR",
+    "Two-lock control: 2 relays (max. 30 VDC, 2 A); 12 V / 500 mA output powers one electronic lock directly",
+    "4 alarm inputs (2 exit buttons, 2 door contacts by default), tamper switch",
+    "User capacity 2,000, card capacity 6,000; up to 500 linked indoor stations and 16 sub door stations",
+    "Built-in omnidirectional microphone and loudspeaker with noise suppression and echo cancellation",
+    "Surface or flush mounting; web configuration"
+  ],
+  "operating_temp_c": "-40 to 60",
+  "weight_g": 380,
+  "environment": [
+    "outdoor"
+  ],
+  "network": {
+    "ethernet_speed_mbps": 100,
+    "ethernet_ports": 1
+  },
+  "cloud_dependency": "local",
+  "sources": [
+    "https://www.hikvision.com/en/products/Video-Intercom-Products/IP-Series/Pro-Series/ds-kd8003-ime1-b-/",
+    "https://www.hikvision.com/en/products/Video-Intercom-Products/IP-Series/Pro-Series/ds-kd8003-ime1-b--flush/",
+    "https://www.hikvision.com/en/products/Video-Intercom-Products/IP-Series/Pro-Series/ds-kd8003-ime1-b--s/",
+    "https://www.hikvision.com/en/products/Video-Intercom-Products/IP-Series/Pro-Series/ds-kd8003-ime1-b--ns/"
+  ],
+  "last_verified": "2026-12-05",
+  "release_notes": "Specs per the official Hikvision product pages. Versions share the same 2 MP fisheye camera (146 x 82 degrees, IR supplement): /Flush is the flush-mounting main unit (375 g); /S is the stainless-steel version (410 g); /NS is the stainless-steel version without a call button (0 buttons, 98 x 100 x 42 mm, 410 g; its page lists only H.264 and G.711 audio). The base page states no dimensions and no IR range, sensor, lens focal length or frame rate, so those are omitted.",
+  "configs": {
+    "frigate": {
+      "rtsp_url_template": "rtsp://{user}:{pass}@{ip}:554/Streaming/Channels/101",
+      "best_substream": "rtsp://{user}:{pass}@{ip}:554/Streaming/Channels/102",
+      "onvif_port": 80,
+      "two_way_audio": true,
+      "verified": false,
+      "notes": "Standard Hikvision RTSP channel layout (101 main, 102 sub); not yet verified on this door station."
+    },
+    "home_assistant": {
+      "integration": "onvif",
+      "notes": "Hikvision ONVIF (default port 80)."
+    },
+    "blue_iris": {
+      "profile": "Hikvision",
+      "notes": "Select the 'Hikvision' profile."
+    }
+  },
+  "ndaa_compliant": false
+}

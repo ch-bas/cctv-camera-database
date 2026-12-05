@@ -1,0 +1,111 @@
+{
+  "id": "hikvision-ds-kv6114-e1",
+  "brand": "Hikvision",
+  "model": "DS-KV6114-E1",
+  "type": "doorbell",
+  "connectivity": [
+    "ethernet"
+  ],
+  "power_source": [
+    "poe",
+    "dc"
+  ],
+  "resolution": {
+    "megapixels": 4,
+    "max_width": 2688,
+    "max_height": 1520,
+    "label": "4MP"
+  },
+  "video": {
+    "codecs": [
+      "H.264",
+      "H.265",
+      "MJPEG"
+    ],
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "2688x1520"
+      },
+      {
+        "name": "sub",
+        "resolution": "1920x1080"
+      }
+    ]
+  },
+  "lens": {
+    "count": 1
+  },
+  "field_of_view_deg": "150 horizontal / 75 vertical",
+  "night_vision": {
+    "type": "ir",
+    "range_m": 3
+  },
+  "power": {
+    "method": "12 VDC 1.2 A / IEEE 802.3at PoE"
+  },
+  "protocols": [
+    "onvif",
+    "rtsp"
+  ],
+  "storage": {
+    "onboard": true,
+    "max_microsd_gb": 128,
+    "notes": "TF card up to 128 GB (FAT32/exFAT)."
+  },
+  "ip_rating": "IP65",
+  "audio": {
+    "microphone": true,
+    "speaker": true,
+    "two_way": true
+  },
+  "features": [
+    "villa door station (video intercom)",
+    "one physical call button",
+    "120 dB WDR",
+    "IR supplement light up to 3 m",
+    "built-in M1 (13.56 MHz) card reader, 6,000 cards, 2,000 users",
+    "2 lock relays (max 30 VDC 2 A); 4 alarm inputs (incl. exit button and door contact)",
+    "sound classification detection: scream, glass breaking, crying",
+    "motion detection; video recording and playback via Hik-Connect or PC web",
+    "call elevator",
+    "Hik-Connect app"
+  ],
+  "operating_temp_c": "-40 to 60",
+  "dimensions_mm": "164 x 69 x 24.7",
+  "weight_g": 273,
+  "environment": [
+    "outdoor"
+  ],
+  "cloud_dependency": "cloud-optional",
+  "markets": [
+    "global"
+  ],
+  "network": {
+    "ethernet_speed_mbps": 100,
+    "ethernet_ports": 1
+  },
+  "sources": [
+    "https://www.hikvision.com/en/products/Video-Intercom-Products/IP-Series/Pro-Series/ds-kv6114-e1/"
+  ],
+  "last_verified": "2026-12-05",
+  "release_notes": "Specs per the official Hikvision product page specification table (datasheet not downloaded). Frame rates are not stated, so max_fps and stream fps are omitted. The page lists power consumption as under 10 W. Main stream 4MP/2MP/1MP, sub stream 2MP/1MP/0.3MP. Surface mounting.",
+  "configs": {
+    "frigate": {
+      "rtsp_url_template": "rtsp://{user}:{pass}@{ip}:554/Streaming/Channels/101",
+      "best_substream": "rtsp://{user}:{pass}@{ip}:554/Streaming/Channels/102",
+      "two_way_audio": true,
+      "verified": false,
+      "notes": "Standard Hikvision channel paths (101 = main, 102 = sub); not yet verified on this door station."
+    },
+    "home_assistant": {
+      "integration": "onvif",
+      "notes": "Use the ONVIF integration (enable ONVIF on the device first)."
+    },
+    "blue_iris": {
+      "profile": "Hikvision",
+      "notes": "Select the Hikvision profile."
+    }
+  },
+  "ndaa_compliant": false
+}

@@ -1,0 +1,100 @@
+{
+  "id": "hikvision-ds-kd8005-ime1",
+  "brand": "Hikvision",
+  "model": "DS-KD8005-IME1",
+  "aliases": [
+    "DS-KD8005-IME1/S"
+  ],
+  "type": "doorbell",
+  "connectivity": [
+    "ethernet"
+  ],
+  "markets": [
+    "global"
+  ],
+  "resolution": {
+    "megapixels": 5,
+    "max_width": 3200,
+    "max_height": 1800,
+    "label": "5MP"
+  },
+  "lens": {
+    "count": 1
+  },
+  "field_of_view_deg": "134 horizontal, 82 vertical",
+  "night_vision": {
+    "type": "ir"
+  },
+  "video": {
+    "codecs": [
+      "H.264",
+      "H.265",
+      "MJPEG"
+    ]
+  },
+  "power": {
+    "method": "12 VDC, 1.5 A / PoE (IEEE 802.3af)",
+    "consumption_w": 5,
+    "voltage": "12 VDC"
+  },
+  "power_source": [
+    "poe",
+    "dc"
+  ],
+  "protocols": [
+    "onvif",
+    "rtsp"
+  ],
+  "ip_rating": "IP65",
+  "ik_rating": "IK08",
+  "audio": {
+    "microphone": true,
+    "speaker": true,
+    "two_way": true
+  },
+  "features": [
+    "KD8 Series modular door station main unit (camera module) with flexible 0/1/2 call buttons",
+    "Pairs with KD8 add-on modules over its RS-485 sub-module bus",
+    "5 MP camera (3200 x 1800) with IR supplement light, 100 dB WDR",
+    "Two-lock control: 2 relays (max. 30 VDC, 2 A)",
+    "4 alarm inputs (2 exit buttons, 2 door contacts by default), tamper switch",
+    "SIP support; user capacity 2,000; up to 1,000 linked indoor stations and 99 sub door stations",
+    "Built-in omnidirectional microphone and loudspeaker (80 dB at 30 cm) with noise suppression and echo cancellation",
+    "Aluminium housing (/S: stainless steel); surface or flush mounting; web configuration"
+  ],
+  "operating_temp_c": "-40 to 60",
+  "weight_g": 260,
+  "environment": [
+    "outdoor"
+  ],
+  "network": {
+    "ethernet_speed_mbps": 100,
+    "ethernet_ports": 1
+  },
+  "cloud_dependency": "local",
+  "sources": [
+    "https://www.hikvision.com/en/products/Video-Intercom-Products/IP-Series/Pro-Series/ds-kd8005-ime1/",
+    "https://www.hikvision.com/en/products/Video-Intercom-Products/IP-Series/Pro-Series/ds-kd8005-ime1-s/"
+  ],
+  "last_verified": "2026-12-05",
+  "release_notes": "Specs per the official Hikvision product pages. Hikvision markets the camera as 5 MP; the stated resolution is 3200 x 1800. DS-KD8005-IME1/S is the stainless-steel version with identical specifications on its page, so it is an alias. The pages state no dimensions, IR range, sensor, lens focal length or frame rate, so those are omitted.",
+  "configs": {
+    "frigate": {
+      "rtsp_url_template": "rtsp://{user}:{pass}@{ip}:554/Streaming/Channels/101",
+      "best_substream": "rtsp://{user}:{pass}@{ip}:554/Streaming/Channels/102",
+      "onvif_port": 80,
+      "two_way_audio": true,
+      "verified": false,
+      "notes": "Standard Hikvision RTSP channel layout (101 main, 102 sub); not yet verified on this door station."
+    },
+    "home_assistant": {
+      "integration": "onvif",
+      "notes": "Hikvision ONVIF (default port 80)."
+    },
+    "blue_iris": {
+      "profile": "Hikvision",
+      "notes": "Select the 'Hikvision' profile."
+    }
+  },
+  "ndaa_compliant": false
+}
