@@ -1,0 +1,92 @@
+{
+  "id": "hikvision-ds-kv9503-wbe1",
+  "brand": "Hikvision",
+  "model": "DS-KV9503-WBE1",
+  "type": "doorbell",
+  "connectivity": [
+    "ethernet",
+    "wifi"
+  ],
+  "power_source": [
+    "poe",
+    "dc"
+  ],
+  "resolution": {
+    "megapixels": 2,
+    "label": "2MP"
+  },
+  "video": {
+    "codecs": [
+      "H.264",
+      "H.265"
+    ]
+  },
+  "lens": {
+    "count": 2
+  },
+  "field_of_view_deg": "88 horizontal, 44 vertical",
+  "night_vision": {
+    "type": "ir",
+    "range_m": 3
+  },
+  "power": {
+    "method": "12 VDC, 1.5 A / standard PoE (IEEE 802.3af)",
+    "voltage": "12 VDC"
+  },
+  "protocols": [
+    "rtsp"
+  ],
+  "ip_rating": "IP65",
+  "ik_rating": "IK08",
+  "audio": {
+    "microphone": true,
+    "speaker": true,
+    "two_way": true
+  },
+  "features": [
+    "Ultra (9) Series metal vandal-resistant villa door station with facial recognition",
+    "Dual 2 MP cameras (2 x 2 MP), 120 dB WDR, IR supplement light up to 3 m",
+    "4.3-inch 800 x 480 IPS capacitive touch screen, 1 physical call button",
+    "Face recognition (10,000 faces, 0.3 to 2 m), 13.56 MHz card reader (100,000 cards), 20,000 users",
+    "Wi-Fi 802.11b/g/n and Bluetooth",
+    "2 lock relays (max. 30 VDC, 2 A), 4 alarm inputs (2 exit buttons, 2 door contacts by default), RS-485, tamper",
+    "Up to 500 linked indoor stations and 16 sub door stations",
+    "Built-in microphone and loudspeaker with noise suppression and echo cancellation"
+  ],
+  "operating_temp_c": "-40 to 60",
+  "dimensions_mm": "182 x 85 x 26",
+  "weight_g": 405,
+  "environment": [
+    "outdoor"
+  ],
+  "markets": [
+    "global"
+  ],
+  "network": {
+    "ethernet_speed_mbps": 100,
+    "ethernet_ports": 1
+  },
+  "sources": [
+    "https://www.hikvision.com/en/products/Video-Intercom-Products/IP-Series/ultra-series/ds-kv9503-wbe1/"
+  ],
+  "last_verified": "2026-12-05",
+  "release_notes": "Specs per the official Hikvision product page specification table (datasheet not downloaded). The page gives the camera as 2 lenses at 2 x 2 MP but no stream resolutions or frame rates, so streams and max_fps are omitted. Main and sub streams are H.264; the third stream is H.265. IR supplement light is stated as up to 3 m. Power consumption is listed as up to 6 W (not a single figure, so not recorded). TF card slot is reserved. Surface mounting. Net weight 0.405 kg (gross 0.752 kg).",
+  "configs": {
+    "frigate": {
+      "rtsp_url_template": "rtsp://{user}:{pass}@{ip}:554/Streaming/Channels/101",
+      "best_substream": "rtsp://{user}:{pass}@{ip}:554/Streaming/Channels/102",
+      "two_way_audio": true,
+      "verified": false,
+      "notes": "Standard Hikvision RTSP channel layout (101 main, 102 sub); not yet verified on this door station."
+    },
+    "home_assistant": {
+      "integration": "generic",
+      "notes": "The product page lists RTSP but not ONVIF; add the RTSP URLs with the Generic Camera integration."
+    },
+    "blue_iris": {
+      "profile": "Hikvision",
+      "notes": "Select the 'Hikvision' profile."
+    }
+  },
+  "ndaa_compliant": false
+}

@@ -1,0 +1,86 @@
+{
+  "id": "hikvision-ds-kd8003y-ime2",
+  "brand": "Hikvision",
+  "model": "DS-KD8003Y-IME2",
+  "aliases": [
+    "DS-KD8003Y-IME2/S",
+    "DS-KD8003Y-IME2/NS"
+  ],
+  "type": "doorbell",
+  "resolution": {
+    "megapixels": 2,
+    "label": "2MP"
+  },
+  "video": {
+    "codecs": [
+      "H.264",
+      "H.265",
+      "MJPEG"
+    ]
+  },
+  "lens": {
+    "count": 1
+  },
+  "field_of_view_deg": "146 horizontal, 82 vertical",
+  "night_vision": {
+    "type": "ir",
+    "range_m": 3
+  },
+  "power": {
+    "method": "Powered over the two-wire bus by a DS-KAD704Y or DS-KAD706Y series distributor"
+  },
+  "protocols": [
+    "onvif",
+    "rtsp"
+  ],
+  "ip_rating": "IP65",
+  "audio": {
+    "microphone": true,
+    "speaker": true,
+    "two_way": true
+  },
+  "features": [
+    "2-Wire IP Series modular door station main unit (camera module) with 1 call button",
+    "2 MP camera with WDR and IR supplement light up to 3 m",
+    "Two-wire IP interface (no RJ-45); connects through a DS-KAD704Y/DS-KAD706Y distributor",
+    "2 lock relays (max. 30 VDC, 2 A), 4 alarm inputs (2 exit buttons, 2 door contacts by default), RS-485 for sub modules, tamper",
+    "2,000 users; up to 500 linked indoor stations and 16 sub door stations",
+    "Built-in microphone and loudspeaker with noise suppression and echo cancellation",
+    "Surface or flush mounting"
+  ],
+  "operating_temp_c": "-40 to 60",
+  "dimensions_mm": "100 x 98 x 42",
+  "weight_g": 380,
+  "environment": [
+    "outdoor"
+  ],
+  "markets": [
+    "global"
+  ],
+  "sources": [
+    "https://www.hikvision.com/en/products/Video-Intercom-Products/2-wire-Series/2-wire-ip/ds-kd8003y-ime2/",
+    "https://www.hikvision.com/en/products/Video-Intercom-Products/2-wire-Series/2-wire-ip/ds-kd8003y-ime2-s/",
+    "https://www.hikvision.com/en/products/Video-Intercom-Products/2-wire-Series/2-wire-ip/ds-kd8003y-ime2-ns/"
+  ],
+  "last_verified": "2026-12-05",
+  "release_notes": "Specs per the official Hikvision product pages (datasheet not downloaded). Two-wire IP version of the KD8 Pro main unit: video and power run over a two-wire bus from a DS-KAD704Y/DS-KAD706Y distributor, so connectivity is left empty (the schema has no two-wire value) and no PoE/DC input is recorded. Versions share the same 2 MP camera (146 x 82 degrees): /S is the stainless-steel version (net 0.430 kg); /NS has no call button (net 0.425 kg; its page lists only IPv6 and ONVIF protocols). Base version net weight 0.380 kg (gross 0.541 kg). Power consumption is listed as up to 4 W (not recorded). Stream resolutions and frame rates are not stated.",
+  "configs": {
+    "frigate": {
+      "rtsp_url_template": "rtsp://{user}:{pass}@{ip}:554/Streaming/Channels/101",
+      "best_substream": "rtsp://{user}:{pass}@{ip}:554/Streaming/Channels/102",
+      "onvif_port": 80,
+      "two_way_audio": true,
+      "verified": false,
+      "notes": "Standard Hikvision RTSP channel layout (101 main, 102 sub); not yet verified on this door station. The unit has no RJ-45 port; it is reached over IP through the two-wire distributor."
+    },
+    "home_assistant": {
+      "integration": "onvif",
+      "notes": "Hikvision ONVIF (default port 80)."
+    },
+    "blue_iris": {
+      "profile": "Hikvision",
+      "notes": "Select the 'Hikvision' profile."
+    }
+  },
+  "ndaa_compliant": false
+}

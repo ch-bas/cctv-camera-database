@@ -1,0 +1,99 @@
+{
+  "id": "hikvision-ds-kd3003-e6",
+  "brand": "Hikvision",
+  "model": "DS-KD3003-E6",
+  "type": "doorbell",
+  "connectivity": [
+    "ethernet"
+  ],
+  "power_source": [
+    "dc"
+  ],
+  "resolution": {
+    "megapixels": 2,
+    "max_width": 1920,
+    "max_height": 1080,
+    "label": "2MP"
+  },
+  "video": {
+    "codecs": [
+      "H.264"
+    ],
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "1920x1080"
+      },
+      {
+        "name": "sub",
+        "resolution": "640x480"
+      }
+    ]
+  },
+  "lens": {
+    "count": 1
+  },
+  "field_of_view_deg": "70 horizontal, 118 vertical",
+  "night_vision": {
+    "type": "ir",
+    "range_m": 3
+  },
+  "power": {
+    "method": "12 VDC, 1 A",
+    "voltage": "12 VDC"
+  },
+  "protocols": [
+    "rtsp"
+  ],
+  "ip_rating": "IP65",
+  "audio": {
+    "microphone": true,
+    "speaker": true,
+    "two_way": true
+  },
+  "features": [
+    "Value (3) Series flush-mount IP door station (apartment) with 14 physical buttons",
+    "2 MP HD camera, 120 dB digital WDR, IR supplement light up to 3 m",
+    "3.5-inch 480 x 320 colour LCD",
+    "M1 card reader, 10,000 cards",
+    "2 lock relays (max. 30 VDC, 2 A), 8 alarm inputs, 2 alarm outputs, 2 exit buttons, 2 door contacts, RS-485, tamper",
+    "Gigabit Ethernet (10/100/1000 Mbps)",
+    "Built-in microphone and loudspeaker with noise suppression and echo cancellation"
+  ],
+  "operating_temp_c": "-40 to 55",
+  "dimensions_mm": "357.3 x 124.3 x 55.3",
+  "weight_g": 1050,
+  "environment": [
+    "outdoor"
+  ],
+  "markets": [
+    "global"
+  ],
+  "network": {
+    "ethernet_speed_mbps": 1000,
+    "ethernet_ports": 1
+  },
+  "sources": [
+    "https://www.hikvision.com/en/products/Video-Intercom-Products/IP-Series/Value-Series/ds-kd3003-e6/"
+  ],
+  "last_verified": "2026-12-05",
+  "release_notes": "Specs per the official Hikvision product page specification table (datasheet not downloaded). The page states FOV as horizontal 70, vertical 118, diagonal 132 degrees (vertical larger than horizontal, as published). Main stream 1920 x 1080 / 720p; sub stream 640 x 480; frame rates not stated. Power consumption is listed as up to 10 W (not recorded). Flush mounting. Net weight 1.05 kg (gross 2.166 kg).",
+  "configs": {
+    "frigate": {
+      "rtsp_url_template": "rtsp://{user}:{pass}@{ip}:554/Streaming/Channels/101",
+      "best_substream": "rtsp://{user}:{pass}@{ip}:554/Streaming/Channels/102",
+      "two_way_audio": true,
+      "verified": false,
+      "notes": "Standard Hikvision RTSP channel layout (101 main, 102 sub); not yet verified on this door station."
+    },
+    "home_assistant": {
+      "integration": "generic",
+      "notes": "The product page lists RTSP but not ONVIF; add the RTSP URLs with the Generic Camera integration."
+    },
+    "blue_iris": {
+      "profile": "Hikvision",
+      "notes": "Select the 'Hikvision' profile."
+    }
+  },
+  "ndaa_compliant": false
+}
