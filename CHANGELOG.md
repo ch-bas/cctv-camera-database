@@ -8,16 +8,22 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 
 ## [2.37.0] — 2026-12-05
 
-Dataset: **30,087 cameras / 239 brands** (+68 net: 69 new models, 1 duplicate merged) and **4,544 recorders**. A new brand, FlexWatch, and the first Hikvision video intercom door stations.
+Dataset: **30,166 cameras / 239 brands** (+147 net: 148 new models, 1 duplicate merged) and **4,544 recorders**. A new brand, FlexWatch; the first Hikvision video intercom door stations; and new Canon, Grandstream, CohuHD, ACTi, Pelco, Rhombus and Avigilon models.
 
 ### Added
 - **FlexWatch (Seyeon Tech): 39 cameras, new brand.** Bullets, domes, PTZs, a pan-tilt bullet, a miniature camera, global-shutter LPR box cameras and all-in-one LPR units from 2 MP to 8 MP, from FlexWatch's official spec sheets. Where FlexWatch states the chip, the record carries it in `soc` (17 Ambarella, 11 Eyenix).
-- **Hikvision: 24 IP video intercom door stations** from the Pro Series: the KV8 and KV6 villa door stations and the KD8003 and KD8005 modular main units, typed `doorbell`. Flush-mount and stainless versions are listed as aliases.
+- **Hikvision: 34 IP video intercom door stations**, typed `doorbell`: from the Pro Series the KV8 and KV6 villa door stations and the KD8003 and KD8005 modular main units, and from the Ultra, Value and 2-wire IP series the KV9503, KD9203, KD9403, KD9633, KD9434, KD9664, KD3003 and KD8003Y. Flush-mount, stainless and fingerprint versions with the same camera are listed as aliases.
+- **Canon: 17 network cameras** from Canon Marketing Japan's spec pages: VB-H730F Mk II, VB-S905F Mk II, VB-M620VE/D, VB-M741LE and VB-M740E (H2), the VB-R10VE, VB-R11VE, VB-R11, VB-R12VE and VB-R13 PTZs, VB-S32VE/D, VB-S820D, VB-S920F, and the VB-H45 and VB-H43 PTZs.
+- **Grandstream: 15 cameras.** The discontinued GXV3610, GXV3611IR, GXV3615 (PoE and Wi-Fi), GXV3615WP, GXV3651, GXV3662, GXV3672 and GXV3674 HD and FHD models, from Grandstream's archived manuals and datasheets.
+- **CohuHD: 13 cameras.** Helios 3920HD, 3960HD, 3930HD and 3920SD, RISE 4220HD and 4290HD, the 3430HD, 3440HD and 3490HD thermal bullet, and the 8800HD positioner and stand-alone camera, mostly from archived CohuHD datasheets (CohuHD is now CostarHD).
+- **ACTi: 11 cameras** (B412-P1, Z84-P1, Z42-P1, A819, B915H, KCM-8111, KCM-8211, ACM-3101, ACM-4201, TCM-3411, TCM-4511) and **Pelco: 8** Sarix Enhanced 4 non-IR 10.9–29 mm domes (2, 4, 6 and 8 MP, outdoor and indoor).
+- **Rhombus: 5 cameras** (R650 PTZ, R400, R510, R360 fisheye, R170).
 - **Avigilon: 6 cameras.** The Universal H6A Fisheye (8 MP 360° and 180°, 12 MP 360° and in-ceiling) and the H5A Dual Head Indoor in 6 MP and 10 MP.
 
 ### Changed
 - **Avigilon aliases.** 28 Alta cloud retention-plan part numbers (-30, -60, -120, -365) for the H6A PTZ, H6M, H6SL and H6A Dual Head are listed as aliases on the matching camera, with the Alta datasheet as a source.
 - **Avigilon H3 micro dome 1 MP:** model codes corrected from 10-H3M-… to 1.0-H3M-…, as the datasheet prints them.
+- **ACTi E99M and E929M:** the E-99M-THR and E-929M-THR codes are listed as aliases.
 
 ### Removed
 - **Duplicate Avigilon record.** `avigilon-h5dh-do1-ir-3mp` described the same 6.0C-H5DH-DO1-IR as `avigilon-h5dh-do1-ir-6mp` and is merged into it.
