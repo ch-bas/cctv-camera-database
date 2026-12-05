@@ -1,6 +1,6 @@
 # Avigilon H6A 6MP Dual Head Dome (6.0C-H6ADH-DO1-IR)
 
-*Also known as: 6.0C-H6ADH-DO1-IR*
+*Also known as: 6.0C-H6ADH-DO1-IR, 6.0C-H6ADH-DO1-IR-30*
 
 | Field | Spec |
 |-------|------|
@@ -43,6 +43,7 @@
 ## Sources
 
 - https://docs.avigilon.com/bundle/avigilon-h6a-dual-head-camera-datasheet-en/resource/avigilon-h6a-dual-head-camera-datasheet-en.pdf
+- https://docs.avigilon.com/bundle/alta-h6a-dh-camera/
 
 ---
 *Auto-generated from avigilon-h6adh-do1-ir-6mp.json — do not edit by hand.*

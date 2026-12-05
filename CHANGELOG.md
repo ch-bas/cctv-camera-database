@@ -6,6 +6,24 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 
 ---
 
+## [2.37.0] — 2026-12-05
+
+Dataset: **30,087 cameras / 239 brands** (+68 net: 69 new models, 1 duplicate merged) and **4,544 recorders**. A new brand, FlexWatch, and the first Hikvision video intercom door stations.
+
+### Added
+- **FlexWatch (Seyeon Tech): 39 cameras, new brand.** Bullets, domes, PTZs, a pan-tilt bullet, a miniature camera, global-shutter LPR box cameras and all-in-one LPR units from 2 MP to 8 MP, from FlexWatch's official spec sheets. Where FlexWatch states the chip, the record carries it in `soc` (17 Ambarella, 11 Eyenix).
+- **Hikvision: 24 IP video intercom door stations** from the Pro Series: the KV8 and KV6 villa door stations and the KD8003 and KD8005 modular main units, typed `doorbell`. Flush-mount and stainless versions are listed as aliases.
+- **Avigilon: 6 cameras.** The Universal H6A Fisheye (8 MP 360° and 180°, 12 MP 360° and in-ceiling) and the H5A Dual Head Indoor in 6 MP and 10 MP.
+
+### Changed
+- **Avigilon aliases.** 28 Alta cloud retention-plan part numbers (-30, -60, -120, -365) for the H6A PTZ, H6M, H6SL and H6A Dual Head are listed as aliases on the matching camera, with the Alta datasheet as a source.
+- **Avigilon H3 micro dome 1 MP:** model codes corrected from 10-H3M-… to 1.0-H3M-…, as the datasheet prints them.
+
+### Removed
+- **Duplicate Avigilon record.** `avigilon-h5dh-do1-ir-3mp` described the same 6.0C-H5DH-DO1-IR as `avigilon-h5dh-do1-ir-6mp` and is merged into it.
+
+---
+
 ## [2.36.0] — 2026-11-28
 
 Dataset passes **30,000 cameras: 30,019** (+76 net: 146 new models, 70 duplicate records merged) and **4,544 recorders**. Recorders now carry the date they entered the dataset, and 133 recorder records were re-checked against their makers' datasheets and product pages.

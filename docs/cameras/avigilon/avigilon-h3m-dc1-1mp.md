@@ -1,11 +1,11 @@
-# Avigilon H3M 1MP In-Ceiling Dome (10-H3M-DC1)
+# Avigilon H3M 1MP In-Ceiling Dome (1.0-H3M-DC1)
 
-*Also known as: 10-H3M-DC1*
+*Also known as: 1.0-H3M-DC1*
 
 | Field | Spec |
 |-------|------|
 | Brand | Avigilon |
-| Model | H3M 1MP In-Ceiling Dome (10-H3M-DC1) |
+| Model | H3M 1MP In-Ceiling Dome (1.0-H3M-DC1) |
 | Type | dome |
 | Connectivity | ethernet |
 | Resolution | 1MP (1MP, 1280×720) |

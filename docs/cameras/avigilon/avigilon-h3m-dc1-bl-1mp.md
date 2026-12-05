@@ -1,11 +1,11 @@
-# Avigilon H3M 1MP In-Ceiling Dome Black (10-H3M-DC1-BL)
+# Avigilon H3M 1MP In-Ceiling Dome Black (1.0-H3M-DC1-BL)
 
-*Also known as: 10-H3M-DC1-BL*
+*Also known as: 1.0-H3M-DC1-BL*
 
 | Field | Spec |
 |-------|------|
 | Brand | Avigilon |
-| Model | H3M 1MP In-Ceiling Dome Black (10-H3M-DC1-BL) |
+| Model | H3M 1MP In-Ceiling Dome Black (1.0-H3M-DC1-BL) |
 | Type | dome |
 | Connectivity | ethernet |
 | Resolution | 1MP (1MP, 1280×720) |

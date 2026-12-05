@@ -1,0 +1,112 @@
+{
+  "id": "flexwatch-fw7930-pxm",
+  "brand": "FlexWatch",
+  "model": "FW7930-PXM",
+  "type": "bullet",
+  "connectivity": [
+    "ethernet"
+  ],
+  "power_source": [
+    "poe",
+    "dc"
+  ],
+  "resolution": {
+    "megapixels": 5,
+    "max_width": 2592,
+    "max_height": 1944,
+    "label": "5MP"
+  },
+  "sensor": "1/2.9\" 6.82MP Sony Starvis CMOS",
+  "lens": {
+    "count": 1,
+    "focal_length_mm": "5-50",
+    "varifocal": true
+  },
+  "night_vision": {
+    "type": "ir",
+    "range_m": 50,
+    "min_lux_color": 0.06
+  },
+  "video": {
+    "codecs": [
+      "H.265",
+      "H.264",
+      "MJPEG",
+      "JPEG"
+    ],
+    "max_fps": 15,
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "2592x1944",
+        "fps": 15
+      }
+    ]
+  },
+  "audio": {
+    "two_way": true
+  },
+  "power": {
+    "method": "PoE (IEEE 802.3at) / DC 12V",
+    "consumption_w": 14.4,
+    "voltage": "DC 12V"
+  },
+  "protocols": [
+    "onvif",
+    "rtsp",
+    "http"
+  ],
+  "storage": {
+    "onboard": true,
+    "nvr_compatible": true
+  },
+  "ip_rating": "IP66",
+  "environment": [
+    "outdoor"
+  ],
+  "operating_temp_c": "-20 to 60",
+  "dimensions_mm": "85 (dia) x 280 (L) x 80 (H)",
+  "weight_g": 1250,
+  "network": {
+    "ethernet_speed_mbps": 100,
+    "ethernet_ports": 1
+  },
+  "soc": "Ambarella",
+  "cloud_dependency": "local",
+  "features": [
+    "motorized auto-focus lens",
+    "Sony Starvis sensor",
+    "15fps at 5MP (2592x1944), 30fps at 4MP (2688x1520)",
+    "quadruple streaming",
+    "DOL WDR (>120dB)",
+    "4 power IR LEDs",
+    "motion detection",
+    "optional analytics (ROI, tripwire, tampering, face detection)",
+    "audio line in/out (G.711)",
+    "1 alarm input / 1 alarm output",
+    "RS485",
+    "CVBS analog video out",
+    "ONVIF Profile S"
+  ],
+  "configs": {
+    "frigate": {
+      "notes": "FlexWatch states ONVIF Profile S and RTSP (unicast/multicast) but does not publish a fixed RTSP path; use ONVIF auto-discovery or the camera web UI to obtain the stream URL.",
+      "verified": false,
+      "two_way_audio": true
+    },
+    "home_assistant": {
+      "integration": "onvif",
+      "notes": "Add via the generic ONVIF integration."
+    },
+    "blue_iris": {
+      "profile": "Generic/ONVIF",
+      "notes": "Use 'Generic/ONVIF' — find/inspect to auto-fill the RTSP path."
+    }
+  },
+  "release_notes": "Spec sheet lists 2592x1944 at 15fps and 2688x1520 at 30fps; the max resolution here is 2592x1944. Audio is via line in/out terminals (no built-in microphone or speaker stated).",
+  "sources": [
+    "https://flexwatch.co.kr/uploads/En_FW_7930_PXM_08c8cc803c.pdf",
+    "https://flexwatch.com/product/FW7930-PXM"
+  ],
+  "last_verified": "2026-12-05"
+}

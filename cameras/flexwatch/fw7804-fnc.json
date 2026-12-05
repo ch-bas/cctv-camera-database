@@ -1,0 +1,122 @@
+{
+  "id": "flexwatch-fw7804-fnc",
+  "brand": "FlexWatch",
+  "model": "FW7804-FNC",
+  "type": "ptz",
+  "connectivity": [
+    "ethernet"
+  ],
+  "power_source": [
+    "poe",
+    "dc"
+  ],
+  "resolution": {
+    "megapixels": 2,
+    "max_width": 1920,
+    "max_height": 1080,
+    "label": "1080p"
+  },
+  "video": {
+    "codecs": [
+      "H.265",
+      "H.264",
+      "MJPEG",
+      "JPEG"
+    ],
+    "max_fps": 30,
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "1920x1080",
+        "fps": 30
+      }
+    ]
+  },
+  "sensor": "1/3\" Panasonic 2.48MP CMOS",
+  "lens": {
+    "count": 1,
+    "focal_length_mm": "5.1-51",
+    "aperture": "F1.6-F1.8",
+    "varifocal": true
+  },
+  "field_of_view_deg": "54-4.9",
+  "night_vision": {
+    "type": "none",
+    "min_lux": 0.005,
+    "min_lux_color": 0.05
+  },
+  "power": {
+    "method": "PoE IEEE 802.3at or 12VDC",
+    "voltage": "12VDC"
+  },
+  "storage": {
+    "onboard": true,
+    "max_microsd_gb": 1024,
+    "nvr_compatible": true
+  },
+  "protocols": [
+    "onvif",
+    "rtsp",
+    "http"
+  ],
+  "ip_rating": "IP66",
+  "audio": {
+    "two_way": true
+  },
+  "features": [
+    "Ambarella platform, backdoor-issue free (per vendor)",
+    "10x optical zoom, 32x digital zoom",
+    "pan 360 endless, tilt 0-90",
+    "209 presets, 4 patterns, 10 swings, 8 groups",
+    "auto flip",
+    "BLC/HLC/WDR",
+    "audio line in/out (G.711)",
+    "4 alarm inputs / 2 alarm outputs",
+    "RS485",
+    "CVBS analog video out",
+    "motion detection",
+    "audio detection",
+    "privacy masking (8 areas)",
+    "ROI (8 areas)",
+    "optional tripwire, tampering and face detection analytics",
+    "indoor (in-ceiling) and outdoor (heater/fan) versions",
+    "ONVIF Profile S"
+  ],
+  "operating_temp_c": "-40 to 60",
+  "dimensions_mm": "172 (diameter) x 171.2 (L) x 161.6 (H)",
+  "weight_g": 2200,
+  "environment": [
+    "indoor",
+    "outdoor"
+  ],
+  "soc": "Ambarella",
+  "network": {
+    "ethernet_speed_mbps": 100,
+    "ethernet_ports": 1
+  },
+  "sources": [
+    "https://flexwatch.co.kr/uploads/En_FW_7804_FNC_d4d0704424.pdf",
+    "https://flexwatch.com/product/FW7804-FNC"
+  ],
+  "last_verified": "2026-12-05",
+  "configs": {
+    "frigate": {
+      "detect": {
+        "width": 640,
+        "height": 480,
+        "fps": 5
+      },
+      "onvif_port": 80,
+      "two_way_audio": true,
+      "notes": "FlexWatch states ONVIF Profile S and RTSP but publishes no fixed RTSP path; use ONVIF auto-discovery or the camera web UI to obtain the stream URL."
+    },
+    "home_assistant": {
+      "integration": "onvif",
+      "notes": "Add via the generic ONVIF integration (port 80)."
+    },
+    "blue_iris": {
+      "profile": "Generic/ONVIF",
+      "notes": "Use 'Generic/ONVIF' — find/inspect to auto-fill RTSP."
+    }
+  }
+}

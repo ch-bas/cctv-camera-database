@@ -1,0 +1,124 @@
+{
+  "id": "flexwatch-fw7930-txm",
+  "brand": "FlexWatch",
+  "model": "FW7930-TXM",
+  "aliases": [
+    "FW7930-TXM-LPR"
+  ],
+  "type": "bullet",
+  "connectivity": [
+    "ethernet"
+  ],
+  "power_source": [
+    "poe",
+    "dc"
+  ],
+  "resolution": {
+    "megapixels": 3,
+    "max_width": 2048,
+    "max_height": 1536,
+    "label": "3MP"
+  },
+  "video": {
+    "codecs": [
+      "H.265",
+      "H.264",
+      "MJPEG",
+      "JPEG"
+    ],
+    "max_fps": 30,
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "2048x1536",
+        "fps": 30
+      }
+    ]
+  },
+  "sensor": "1/2.8\" 3.21MP Sony STARVIS progressive scan CMOS",
+  "lens": {
+    "count": 1,
+    "focal_length_mm": "5-50",
+    "varifocal": true
+  },
+  "night_vision": {
+    "type": "ir",
+    "range_m": 50,
+    "min_lux_color": 0.05
+  },
+  "power": {
+    "method": "PoE (IEEE 802.3at) / DC 12V",
+    "voltage": "12V DC",
+    "consumption_w": 7.8
+  },
+  "storage": {
+    "onboard": true,
+    "nvr_compatible": true,
+    "max_microsd_gb": 1024
+  },
+  "protocols": [
+    "onvif",
+    "rtsp",
+    "http"
+  ],
+  "ip_rating": "IP67",
+  "audio": {
+    "two_way": true
+  },
+  "features": [
+    "LPR (5-15 m, 0-80 km/h)",
+    "motorized autofocus lens",
+    "4x 750nm high-power IR LEDs",
+    "electronic shutter 1/25-1/32,000 s",
+    "DOL WDR (>120dB)",
+    "BLC",
+    "D-WDR",
+    "3D noise reduction",
+    "ROI (8 areas)",
+    "motion detection (4 areas)",
+    "privacy masking (8 areas)",
+    "audio line in / line out",
+    "alarm I/O: 1 DI / 1 DO (NO/NC)",
+    "RS485",
+    "CVBS video output",
+    "quadruple streaming"
+  ],
+  "operating_temp_c": "-20 to 60",
+  "dimensions_mm": "85 (diameter) x 280 (L) x 80 (H)",
+  "weight_g": 1250,
+  "environment": [
+    "outdoor"
+  ],
+  "soc": "Ambarella",
+  "network": {
+    "ethernet_speed_mbps": 100,
+    "ethernet_ports": 1
+  },
+  "cloud_dependency": "local",
+  "sources": [
+    "https://flexwatch.co.kr/uploads/En_FW_7930_TXM_LPR_0491740f24.pdf",
+    "https://flexwatch.com/product/FW7930-TXM"
+  ],
+  "last_verified": "2026-12-05",
+  "release_notes": "Spec sheet titles the model FW7930-TXM-LPR.",
+  "configs": {
+    "frigate": {
+      "detect": {
+        "width": 640,
+        "height": 480,
+        "fps": 5
+      },
+      "notes": "FlexWatch states ONVIF Profile S and RTSP (uni/multicast) but publishes no fixed RTSP path; use ONVIF auto-discovery or the camera web UI to obtain the stream URL.",
+      "verified": false,
+      "two_way_audio": true
+    },
+    "home_assistant": {
+      "integration": "onvif",
+      "notes": "Add via the generic ONVIF integration."
+    },
+    "blue_iris": {
+      "profile": "Generic/ONVIF",
+      "notes": "Use 'Generic/ONVIF' — find/inspect to auto-fill RTSP."
+    }
+  }
+}

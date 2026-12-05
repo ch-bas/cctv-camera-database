@@ -1,11 +1,11 @@
-# Avigilon H3M 1MP Surface Dome (10-H3M-DO1)
+# Avigilon H3M 1MP Surface Dome (1.0-H3M-DO1)
 
-*Also known as: 10-H3M-DO1*
+*Also known as: 1.0-H3M-DO1*
 
 | Field | Spec |
 |-------|------|
 | Brand | Avigilon |
-| Model | H3M 1MP Surface Dome (10-H3M-DO1) |
+| Model | H3M 1MP Surface Dome (1.0-H3M-DO1) |
 | Type | dome |
 | Connectivity | ethernet |
 | Resolution | 1MP (1MP, 1280×720) |

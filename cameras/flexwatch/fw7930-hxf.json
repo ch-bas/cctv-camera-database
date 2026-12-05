@@ -1,0 +1,119 @@
+{
+  "id": "flexwatch-fw7930-hxf",
+  "brand": "FlexWatch",
+  "model": "FW7930-HXF",
+  "type": "bullet",
+  "connectivity": [
+    "ethernet"
+  ],
+  "power_source": [
+    "poe",
+    "dc"
+  ],
+  "resolution": {
+    "megapixels": 2,
+    "max_width": 1920,
+    "max_height": 1080,
+    "label": "1080p"
+  },
+  "video": {
+    "codecs": [
+      "H.265",
+      "H.264",
+      "MJPEG",
+      "JPEG"
+    ],
+    "max_fps": 30,
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "1920x1080",
+        "fps": 30
+      }
+    ]
+  },
+  "sensor": "1/1.9\" 2.42MP Sony PS CMOS",
+  "lens": {
+    "count": 1,
+    "focal_length_mm": "3.6",
+    "varifocal": false
+  },
+  "night_vision": {
+    "type": "ir",
+    "range_m": 50,
+    "min_lux_color": 0.04
+  },
+  "power": {
+    "method": "PoE IEEE 802.3at or 12VDC",
+    "consumption_w": 13.5,
+    "voltage": "12VDC"
+  },
+  "storage": {
+    "onboard": true,
+    "nvr_compatible": true
+  },
+  "protocols": [
+    "onvif",
+    "rtsp",
+    "http"
+  ],
+  "ip_rating": "IP67",
+  "ik_rating": "IK10",
+  "audio": {
+    "two_way": true
+  },
+  "features": [
+    "Ambarella platform, backdoor-issue free (per vendor)",
+    "Night Watch low-light series",
+    "4 power IR LEDs",
+    "H.265/H.264/MJPEG/JPEG quadruple streaming",
+    "DOL WDR (>120 dB)",
+    "ROI",
+    "night color level adjustment",
+    "image mode switching by day/night/DI/motion",
+    "motion detection",
+    "audio detection",
+    "privacy masking (8 areas)",
+    "optional face detection, tampering and tripwire analytics",
+    "1 audio in / 1 audio out (G.711)",
+    "1 alarm input / 1 alarm output (optional)",
+    "CVBS analog video out",
+    "ONVIF Profile S"
+  ],
+  "operating_temp_c": "-20 to 60",
+  "dimensions_mm": "85 (diameter) x 280 (L) x 80 (H)",
+  "weight_g": 1250,
+  "environment": [
+    "outdoor"
+  ],
+  "soc": "Ambarella",
+  "network": {
+    "ethernet_speed_mbps": 100,
+    "ethernet_ports": 1
+  },
+  "sources": [
+    "https://flexwatch.co.kr/uploads/En_FW_7930_HXF_599a7657e0.pdf",
+    "https://flexwatch.com/product/FW7930-HXF"
+  ],
+  "last_verified": "2026-12-05",
+  "configs": {
+    "frigate": {
+      "detect": {
+        "width": 640,
+        "height": 352,
+        "fps": 5
+      },
+      "onvif_port": 80,
+      "two_way_audio": true,
+      "notes": "FlexWatch states ONVIF Profile S and RTSP but publishes no fixed RTSP path; use ONVIF auto-discovery or the camera web UI to obtain the stream URL."
+    },
+    "home_assistant": {
+      "integration": "onvif",
+      "notes": "Add via the generic ONVIF integration (port 80)."
+    },
+    "blue_iris": {
+      "profile": "Generic/ONVIF",
+      "notes": "Use 'Generic/ONVIF' — find/inspect to auto-fill RTSP."
+    }
+  }
+}

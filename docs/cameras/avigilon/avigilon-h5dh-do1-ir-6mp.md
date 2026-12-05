@@ -14,10 +14,18 @@
 | Field of view | 43-91 horizontal x 32-67 vertical (per head)° |
 | Night vision | ir (15m), 0.05 lux, 0.1 lux color |
 | Power | PoE (IEEE 802.3af Class 3) |
+| Storage | NVR |
 | Protocols | onvif, rtsp, http |
 | IP rating | IP66/IP67 |
 | IK rating | IK10 |
+| Two-way audio | No |
 | Operating temp | -30 to 60°C |
+
+## Streams
+
+| Stream | Resolution | FPS | Codec |
+|--------|-----------|-----|-------|
+| main | 2048x1536 | 30 | H.265 |
 
 ## Features
 

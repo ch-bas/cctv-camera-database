@@ -1,11 +1,11 @@
-# Avigilon H3M 1MP Pendant Dome (10-H3M-DP1)
+# Avigilon H3M 1MP Pendant Dome (1.0-H3M-DP1)
 
-*Also known as: 10-H3M-DP1*
+*Also known as: 1.0-H3M-DP1*
 
 | Field | Spec |
 |-------|------|
 | Brand | Avigilon |
-| Model | H3M 1MP Pendant Dome (10-H3M-DP1) |
+| Model | H3M 1MP Pendant Dome (1.0-H3M-DP1) |
 | Type | dome |
 | Connectivity | ethernet |
 | Resolution | 1MP (1MP, 1280×720) |

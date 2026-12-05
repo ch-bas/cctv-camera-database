@@ -1,6 +1,6 @@
 # Avigilon H6A PTZ 30x (2.0C-H6A-PTZ-DP30)
 
-*Also known as: 2.0C-H6A-PTZ-DP30*
+*Also known as: 2.0C-H6A-PTZ-DP30, 2.0C-H6A-PTZ-DP30-30, 2.0C-H6A-PTZ-DP30-60, 2.0C-H6A-PTZ-DP30-120, 2.0C-H6A-PTZ-DP30-365*
 
 | Field | Spec |
 |-------|------|
@@ -34,6 +34,7 @@
 
 - https://www.avigilon.com/security-cameras/h6a-ptz
 - https://d8eqw8u9b6kgn.cloudfront.net/documents/avigilon-h6a-ptz-2mp-4mp-camera-datasheet-en.pdf
+- https://docs.avigilon.com/bundle/alta-h6a-ptz-camera/resource/alta-h6a-ptz-camera.pdf
 
 ---
 *Auto-generated from avigilon-h6ptze-dp30.json — do not edit by hand.*
