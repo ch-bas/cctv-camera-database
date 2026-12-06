@@ -1,0 +1,100 @@
+{
+  "id": "ubiquiti-g3-dome",
+  "brand": "Ubiquiti",
+  "model": "UniFi Protect G3 Dome",
+  "aliases": [
+    "UVC-G3-DOME"
+  ],
+  "type": "dome",
+  "connectivity": [
+    "ethernet"
+  ],
+  "resolution": {
+    "megapixels": 2,
+    "max_width": 1920,
+    "max_height": 1080,
+    "label": "1080p HD"
+  },
+  "sensor": "1/3\" 4MP HDR",
+  "lens": {
+    "count": 1,
+    "focal_length_mm": "2.8",
+    "aperture": "F2.0",
+    "varifocal": false
+  },
+  "field_of_view_deg": "100.4 horizontal / 59.1 vertical / 117.3 diagonal (before lens correction); 87.8 horizontal / 55.4 vertical / 96.4 diagonal (after lens correction)",
+  "night_vision": {
+    "type": "ir"
+  },
+  "video": {
+    "codecs": [
+      "H.264"
+    ],
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "1920x1080",
+        "fps": 30,
+        "codec": "H.264"
+      }
+    ]
+  },
+  "power": {
+    "method": "802.3af PoE or 24V Passive PoE; 4W max"
+  },
+  "storage": {
+    "onboard": false,
+    "nvr_compatible": true,
+    "cloud": false
+  },
+  "protocols": [
+    "rtsp"
+  ],
+  "dimensions_mm": "132 (diameter) x 60",
+  "weight_g": 260,
+  "operating_temp_c": "-30 to 70",
+  "audio": {
+    "microphone": true,
+    "speaker": false,
+    "two_way": false
+  },
+  "features": [
+    "1080p (1920x1080) dome camera, 30 FPS, H.264",
+    "wide-angle 2.8 mm lens",
+    "IR LEDs with mechanical IR cut filter",
+    "wall or ceiling mount",
+    "official datasheet gives no IP rating or IR range figure for this model",
+    "PoE powered",
+    "UniFi Protect ecosystem",
+    "legacy/vintage product (UniFi Video/Protect G3 generation)"
+  ],
+  "sources": [
+    "https://dl.ubnt.com/datasheets/unifi/UniFi_Video_G3_DS.pdf"
+  ],
+  "power_source": [
+    "poe"
+  ],
+  "configs": {
+    "frigate": {
+      "detect": {
+        "width": 640,
+        "height": 480,
+        "fps": 5
+      },
+      "rtsp_url_template": "rtsps://{ip}:7441/{camera_id}?enableSrtp"
+    },
+    "home_assistant": {
+      "integration": "unifiprotect",
+      "notes": "Native UniFi Protect integration. Requires UniFi Protect console."
+    },
+    "blue_iris": {
+      "profile": "Generic/ONVIF",
+      "notes": "Use Generic/RTSP profile with RTSPS URL from UniFi Protect. Requires Protect RTSP stream enabled per camera."
+    }
+  },
+  "last_verified": "2026-12-06",
+  "markets": [
+    "global"
+  ],
+  "cloud_dependency": "local"
+}
