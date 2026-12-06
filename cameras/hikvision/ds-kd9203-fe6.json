@@ -1,0 +1,116 @@
+{
+  "id": "hikvision-ds-kd9203-fe6",
+  "brand": "Hikvision",
+  "model": "DS-KD9203-FE6",
+  "aliases": [
+    "DS-KD9203-FTE6",
+    "DS-KD9203-MFE6",
+    "DS-KD9203-MFTE6",
+    "DS-KD9203-MTE6"
+  ],
+  "type": "doorbell",
+  "connectivity": [
+    "ethernet"
+  ],
+  "power_source": [
+    "dc"
+  ],
+  "resolution": {
+    "megapixels": 2,
+    "max_width": 1920,
+    "max_height": 1080,
+    "label": "2MP"
+  },
+  "video": {
+    "codecs": [
+      "H.264",
+      "H.265",
+      "MJPEG"
+    ],
+    "max_fps": 30,
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "1920x1080",
+        "fps": 30
+      },
+      {
+        "name": "sub",
+        "resolution": "640x480",
+        "fps": 30
+      }
+    ]
+  },
+  "lens": {
+    "count": 2
+  },
+  "field_of_view_deg": "107 horizontal, 58 vertical",
+  "night_vision": {
+    "type": "ir",
+    "range_m": 3
+  },
+  "power": {
+    "method": "12 VDC, 1.5 A",
+    "voltage": "12 VDC"
+  },
+  "protocols": [
+    "onvif",
+    "rtsp"
+  ],
+  "ip_rating": "IP65",
+  "audio": {
+    "microphone": true,
+    "speaker": true,
+    "two_way": true
+  },
+  "features": [
+    "Ultra (9) Series flush-mount facial-recognition door station (apartment)",
+    "Dual 2 MP cameras (2 x 2 MP), 120 dB digital WDR, IR supplement light up to 3 m",
+    "4.3-inch 800 x 480 colour LCD",
+    "2 lock relays (max. 30 VDC, 2 A), 4 alarm inputs, 1 exit button, 1 door contact input, 2 RS-485, tamper",
+    "Gigabit Ethernet (10/100/1000 Mbps)",
+    "Built-in microphone and loudspeaker with noise suppression and echo cancellation",
+    "Physical buttons",
+    "Face recognition: 5,000 faces (20,000 on -FTE6/-MFTE6/-MTE6), 10,000 to 20,000 users, 50,000 to 100,000 cards; fingerprint (5,000) on -FE6/-FTE6/-MFE6/-MFTE6"
+  ],
+  "operating_temp_c": "-30 to 60",
+  "dimensions_mm": "373 x 124 x 43.7",
+  "environment": [
+    "outdoor"
+  ],
+  "markets": [
+    "global"
+  ],
+  "network": {
+    "ethernet_speed_mbps": 1000,
+    "ethernet_ports": 1
+  },
+  "sources": [
+    "https://www.hikvision.com/en/products/Video-Intercom-Products/IP-Series/ultra-series/ds-kd9203-fe6/",
+    "https://www.hikvision.com/en/products/Video-Intercom-Products/IP-Series/ultra-series/ds-kd9203-fte6/",
+    "https://www.hikvision.com/en/products/Video-Intercom-Products/IP-Series/ultra-series/ds-kd9203-mfe6/",
+    "https://www.hikvision.com/en/products/Video-Intercom-Products/IP-Series/ultra-series/ds-kd9203-mfte6/",
+    "https://www.hikvision.com/en/products/Video-Intercom-Products/IP-Series/ultra-series/ds-kd9203-mte6/"
+  ],
+  "last_verified": "2026-12-05",
+  "release_notes": "Specs per the official Hikvision product pages (datasheet not downloaded). The -FE6, -FTE6, -MFE6, -MFTE6 and -MTE6 pages list the same dual 2 MP camera (2 x 2 MP HD camera, 107 x 58 degrees, diagonal 126), streams and dimensions; they differ in fingerprint reader (none on -MTE6) and user/face/card capacity. Main stream 1080p/720p at 30 fps; sub stream VGA at 25 or 30 fps. Net weight differs by version (1.05 kg on -FE6/-FTE6, 1.23 kg on -MFE6/-MFTE6, 1.186 kg on -MTE6), so weight is omitted. Power consumption is listed as up to 13 W (not recorded). Flush mounting. The single-camera -E6/-ME6 are a separate record.",
+  "configs": {
+    "frigate": {
+      "rtsp_url_template": "rtsp://{user}:{pass}@{ip}:554/Streaming/Channels/101",
+      "best_substream": "rtsp://{user}:{pass}@{ip}:554/Streaming/Channels/102",
+      "onvif_port": 80,
+      "two_way_audio": true,
+      "verified": false,
+      "notes": "Standard Hikvision RTSP channel layout (101 main, 102 sub); not yet verified on this door station."
+    },
+    "home_assistant": {
+      "integration": "onvif",
+      "notes": "Hikvision ONVIF (default port 80)."
+    },
+    "blue_iris": {
+      "profile": "Hikvision",
+      "notes": "Select the 'Hikvision' profile."
+    }
+  },
+  "ndaa_compliant": false
+}

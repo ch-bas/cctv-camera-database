@@ -1,6 +1,6 @@
 # Avigilon H6A PTZ 2MP In-Ceiling (2.0C-H6A-PTZ-DC30-B)
 
-*Also known as: 2.0C-H6A-PTZ-DC30-B*
+*Also known as: 2.0C-H6A-PTZ-DC30-B, 2.0C-H6A-PTZ-DC30-30, 2.0C-H6A-PTZ-DC30-60, 2.0C-H6A-PTZ-DC30-120, 2.0C-H6A-PTZ-DC30-365*
 
 | Field | Spec |
 |-------|------|
@@ -47,6 +47,7 @@
 ## Sources
 
 - https://docs.avigilon.com/bundle/h6-a-ptz-camera-datasheet/resource/h6-a-ptz-camera-datasheet.pdf
+- https://docs.avigilon.com/bundle/alta-h6a-ptz-camera/resource/alta-h6a-ptz-camera.pdf
 
 ---
 *Auto-generated from avigilon-h6a-ptz-dc30-b-2mp.json — do not edit by hand.*

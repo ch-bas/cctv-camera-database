@@ -1,0 +1,114 @@
+{
+  "id": "hikvision-ds-kv8413-wme1-c",
+  "brand": "Hikvision",
+  "model": "DS-KV8413-WME1(C)",
+  "aliases": [
+    "DS-KV8413-WME1(C)/Flush"
+  ],
+  "type": "doorbell",
+  "connectivity": [
+    "ethernet",
+    "wifi"
+  ],
+  "markets": [
+    "global"
+  ],
+  "resolution": {
+    "megapixels": 2,
+    "max_width": 1920,
+    "max_height": 1080,
+    "label": "2MP"
+  },
+  "lens": {
+    "count": 1
+  },
+  "field_of_view_deg": "124 horizontal, 75 vertical",
+  "night_vision": {
+    "type": "ir",
+    "range_m": 3
+  },
+  "video": {
+    "codecs": [
+      "H.265",
+      "H.264",
+      "MJPEG"
+    ],
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "1920x1080"
+      },
+      {
+        "name": "sub",
+        "resolution": "640x480"
+      }
+    ]
+  },
+  "power": {
+    "method": "PoE (standard PoE); power consumption < 10 W"
+  },
+  "power_source": [
+    "poe"
+  ],
+  "protocols": [
+    "onvif",
+    "rtsp"
+  ],
+  "ip_rating": "IP65",
+  "ik_rating": "IK08",
+  "audio": {
+    "microphone": true,
+    "speaker": true,
+    "two_way": true
+  },
+  "features": [
+    "4 physical nametag call buttons",
+    "Built-in 13.56 MHz card reader (up to 10,000 cards, 2,000 users)",
+    "Hik-Connect app mobile control",
+    "Digital WDR 76.9 dB",
+    "IR supplement light up to 3 m",
+    "Noise suppression and echo cancellation",
+    "Wi-Fi 2.4 GHz (802.11b/g/n)",
+    "2 lock relays (max 30 VDC 2 A), 4 alarm inputs, 2 exit-button and 2 door-contact inputs, RS-485, tamper",
+    "Aluminium alloy housing",
+    "Surface mounting (Flush variant: flush mounting)"
+  ],
+  "operating_temp_c": "-40 to 53",
+  "dimensions_mm": "174 x 91 x 29",
+  "weight_g": 400,
+  "environment": [
+    "outdoor"
+  ],
+  "network": {
+    "ethernet_speed_mbps": 100,
+    "ethernet_ports": 1
+  },
+  "sources": [
+    "https://www.hikvision.com/en/products/Video-Intercom-Products/IP-Series/Pro-Series/ds-kv8413-wme1-c-/",
+    "https://www.hikvision.com/en/products/Video-Intercom-Products/IP-Series/Pro-Series/ds-kv8413-wme1-c--flush/"
+  ],
+  "last_verified": "2026-12-05",
+  "release_notes": "Villa door station (KV8 Pro series), specs per the official Hikvision product page specification table. TF card slot is listed as reserved, so no onboard storage is recorded. Max fps is not stated. The DS-KV8413-WME1(C)/Flush flush-mount version has identical camera specs (net weight 350 g).",
+  "configs": {
+    "frigate": {
+      "detect": {
+        "width": 640,
+        "height": 480,
+        "fps": 5
+      },
+      "rtsp_url_template": "rtsp://{user}:{pass}@{ip}:554/Streaming/Channels/101",
+      "best_substream": "rtsp://{user}:{pass}@{ip}:554/Streaming/Channels/102",
+      "onvif_port": 80,
+      "two_way_audio": true
+    },
+    "home_assistant": {
+      "integration": "onvif",
+      "notes": "Use ONVIF integration. Default ONVIF port 80. Enable in Configuration > Network > Integration Protocol."
+    },
+    "blue_iris": {
+      "profile": "Hikvision",
+      "notes": "Select 'Hikvision' profile. Use main stream for recording, sub stream for live view."
+    }
+  },
+  "ndaa_compliant": false
+}

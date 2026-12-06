@@ -1,0 +1,117 @@
+{
+  "id": "synology-fc600",
+  "brand": "Synology",
+  "model": "FC600",
+  "ndaa_compliant": true,
+  "aliases": [
+    "Synology 6MP Fisheye Camera"
+  ],
+  "type": "fisheye",
+  "connectivity": [
+    "ethernet"
+  ],
+  "resolution": {
+    "megapixels": 6,
+    "max_width": 2560,
+    "max_height": 2560,
+    "label": "6MP"
+  },
+  "sensor": "1/2.5\"",
+  "lens": {
+    "count": 1,
+    "focal_length_mm": "1.53 (fixed)",
+    "aperture": "F2.0",
+    "varifocal": false
+  },
+  "field_of_view_deg": "187 horizontal, 187 vertical, 187 diagonal (LDC on)",
+  "night_vision": {
+    "type": "ir",
+    "range_m": 10
+  },
+  "video": {
+    "codecs": [
+      "H.264",
+      "H.265"
+    ],
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "2560x2560",
+        "fps": 30
+      },
+      {
+        "name": "sub",
+        "resolution": "1600x1600",
+        "fps": 30
+      }
+    ]
+  },
+  "audio": {
+    "microphone": true,
+    "speaker": false,
+    "two_way": true
+  },
+  "power": {
+    "method": "PoE (IEEE 802.3af Type 1 Class 3) or 12V DC; 11.5W",
+    "voltage": "12V DC / PoE",
+    "poe_class": 3
+  },
+  "power_source": [
+    "poe",
+    "dc"
+  ],
+  "storage": {
+    "onboard": true,
+    "nvr_compatible": true,
+    "cloud": true
+  },
+  "protocols": [
+    "rtsp",
+    "onvif"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "operating_temp_c": "-10 to 45",
+  "dimensions_mm": "130 (diameter) x 64.7",
+  "weight_g": 430,
+  "features": [
+    "AI-powered 360 panoramic fisheye camera",
+    "6MP (2560x2560) at 30 FPS",
+    "dewarped views (1O, 2P, 1P, 1P180, 1R, 4R)",
+    "850 nm IR LEDs, up to 10 m night vision",
+    "multi-exposure HDR, 3DNR/2DNR",
+    "DORI: detect 30 m, observe 12 m, recognize 6 m, identify 3 m",
+    "Edge AI detection",
+    "built-in microphone, audio line in/out (G.711)",
+    "two configurable DI/DO ports",
+    "microSD edge recording (exFAT)",
+    "Surveillance Station, Surveillance365 (cloud VSaaS) or third-party VMS via ONVIF",
+    "NDAA and TAA compliant"
+  ],
+  "sources": [
+    "https://www.synology.com/en-global/products/FC600",
+    "https://global.synologydownload.com/download/Document/Hardware/DataSheet/Camera/26-year/FC600/enu/Datasheet_FC600_enu.pdf"
+  ],
+  "configs": {
+    "frigate": {
+      "detect": {
+        "width": 1280,
+        "height": 1280,
+        "fps": 5
+      },
+      "rtsp_url_template": "rtsp://{user}:{pass}@{ip}:554/Sms/Streaming/Channels/101",
+      "onvif_port": 80
+    },
+    "home_assistant": {
+      "integration": "synology_dsm",
+      "notes": "Native Synology DSM integration for Surveillance Station cameras."
+    },
+    "blue_iris": {
+      "profile": "Generic/ONVIF",
+      "notes": "Use Generic/ONVIF profile via Surveillance Station RTSP output."
+    }
+  },
+  "last_verified": "2026-12-06",
+  "cloud_dependency": "local"
+}

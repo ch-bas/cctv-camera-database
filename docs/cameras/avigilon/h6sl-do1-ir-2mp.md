@@ -1,6 +1,6 @@
 # Avigilon H6SL 2MP Dome (2.0C-H6SL-DO1-IR)
 
-*Also known as: 2.0C-H6SL-DO1-IR, H6SL 1080p Outdoor Dome*
+*Also known as: 2.0C-H6SL-DO1-IR, H6SL 1080p Outdoor Dome, 2.0C-H6SL-DO1-IR-30, 2.0C-H6SL-DO1-IR-60, 2.0C-H6SL-DO1-IR-120, 2.0C-H6SL-DO1-IR-365*
 
 | Field | Spec |
 |-------|------|
@@ -35,6 +35,7 @@
 
 - https://www.avigilon.com/security-cameras/h6sl-dome
 - https://d8eqw8u9b6kgn.cloudfront.net/documents/avigilon-h6sl-datasheet-en.pdf
+- https://docs.avigilon.com/bundle/alta-h6SL-camera/resource/alta-h6SL-camera.pdf
 
 ---
 *Auto-generated from avigilon-h6sl-do1-ir-2mp.json — do not edit by hand.*

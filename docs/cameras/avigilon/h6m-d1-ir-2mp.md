@@ -1,6 +1,6 @@
 # Avigilon H6M 2MP Mini Dome (2.0C-H6M-D1-IR)
 
-*Also known as: 2.0C-H6M-D1-IR, H6M Mini Dome*
+*Also known as: 2.0C-H6M-D1-IR, H6M Mini Dome, 2.0C-H6M-D1-IR-30, 2.0C-H6M-D1-IR-60, 2.0C-H6M-D1-IR-120, 2.0C-H6M-D1-IR-365*
 
 | Field | Spec |
 |-------|------|
@@ -33,6 +33,7 @@
 
 - https://www.avigilon.com/security-cameras/h6m-indoor-dome
 - https://www.avigilon.com/fs/documents/avigilon-h6m-dome-datasheet-en.pdf
+- https://docs.avigilon.com/bundle/alta-h6m-camera/resource/alta-h6m-camera.pdf
 
 ---
 *Auto-generated from avigilon-h6m-d1-ir-2mp.json — do not edit by hand.*

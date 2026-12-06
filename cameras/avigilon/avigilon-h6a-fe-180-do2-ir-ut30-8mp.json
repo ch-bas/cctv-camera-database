@@ -1,0 +1,142 @@
+{
+  "id": "avigilon-h6a-fe-180-do2-ir-ut30-8mp",
+  "brand": "Avigilon",
+  "model": "Universal H6A Fisheye 8MP 180 Dome IR (8.0C-H6A-FE-180-DO2-IR-UT30)",
+  "aliases": [
+    "8.0C-H6A-FE-180-DO2-IR-UT30"
+  ],
+  "type": "fisheye",
+  "connectivity": [
+    "ethernet"
+  ],
+  "resolution": {
+    "megapixels": 8,
+    "max_width": 3840,
+    "max_height": 2160,
+    "label": "8MP"
+  },
+  "sensor": "1/1.6\" progressive scan CMOS",
+  "lens": {
+    "count": 1,
+    "varifocal": false,
+    "aperture": "F2.0",
+    "focal_length_mm": "1.74"
+  },
+  "field_of_view_deg": "188 horizontal, 104 vertical",
+  "night_vision": {
+    "type": "ir",
+    "range_m": 17,
+    "min_lux": 0.1,
+    "min_lux_color": 0.2
+  },
+  "video": {
+    "codecs": [
+      "H.264"
+    ],
+    "max_fps": 15,
+    "streams": [
+      {
+        "name": "maximum",
+        "resolution": "3840x2160",
+        "fps": 15,
+        "codec": "H.264"
+      },
+      {
+        "name": "medium",
+        "resolution": "1920x1080",
+        "fps": 15,
+        "codec": "H.264"
+      },
+      {
+        "name": "low",
+        "resolution": "1280x720",
+        "fps": 10,
+        "codec": "H.264"
+      }
+    ]
+  },
+  "power": {
+    "method": "PoE (IEEE 802.3af Class 3) / PoE+ (IEEE 802.3at Class 4) / 12 VDC",
+    "consumption_w": 26,
+    "voltage": "12 VDC ±10%",
+    "poe_class": 4
+  },
+  "power_source": [
+    "poe",
+    "dc"
+  ],
+  "protocols": [
+    "onvif",
+    "rtsp",
+    "http"
+  ],
+  "storage": {
+    "onboard": true,
+    "nvr_compatible": true,
+    "cloud": true,
+    "notes": "2x microSD/microSDHC/microSDXC slots; microSD card(s) supplied to match the purchased retention period"
+  },
+  "audio": {
+    "microphone": true,
+    "speaker": false,
+    "two_way": false
+  },
+  "environment": [
+    "outdoor",
+    "indoor"
+  ],
+  "operating_temp_c": "-40 to 60",
+  "dimensions_mm": "145.5 x 145.5 x 71.3",
+  "weight_g": 832,
+  "network": {
+    "ethernet_speed_mbps": 100,
+    "ethernet_ports": 1
+  },
+  "features": [
+    "180 deg fisheye optimized for wall mounting with the 30 deg tilt wedge mount (180-FE-WG-MT)",
+    "Uses the full rectangular sensor for 180 deg views",
+    "High-power 850 nm IR LEDs, adjustable, up to 17 m",
+    "NEMA 4X, IK10 (outdoor modes)",
+    "Universal model: deploys on-premise (Avigilon Unity) or connects directly to Avigilon Alta cloud",
+    "Built-in microphone with hardware disable switch; sound-based risk detection (e.g. screaming, breaking glass)",
+    "AI-powered people and vehicle detection (Alta); LPR and vehicle analytics disabled on this model",
+    "WDR up to 120 dB; 3D noise reduction",
+    "Onboard FIPS-compliant TPM, Secure Boot, signed and encrypted firmware",
+    "ONVIF Profile S, T, G and M (Unity mode)",
+    "Line-level audio I/O (Opus, G.711); alarm in/out",
+    "Up to 64 privacy zones",
+    "Up to 10-year warranty with an active Avigilon Alta subscription from day one"
+  ],
+  "ndaa_compliant": true,
+  "status": "available",
+  "sources": [
+    "https://www.avigilon.com/security-cameras/h6a-fisheye",
+    "https://docs.avigilon.com/bundle/avigilon-universal-h6a-fisheye-camera",
+    "https://docs-be.avigilon.com/bundle/avigilon-universal-h6a-fisheye-camera/raw/resource/enus/avigilon-universal-h6a-fisheye-camera.pdf"
+  ],
+  "last_verified": "2026-12-05",
+  "markets": [
+    "global"
+  ],
+  "cloud_dependency": "cloud-optional",
+  "configs": {
+    "frigate": {
+      "rtsp_url_template": "rtsp://{user}:{pass}@{ip}:554/defaultPrimary?streamType=u",
+      "onvif_port": 80,
+      "verified": false,
+      "notes": "RTSP/ONVIF access requires the camera to run in Unity (on-premise) mode; the datasheet notes ONVIF features need Unity mode."
+    },
+    "home_assistant": {
+      "integration": "onvif",
+      "notes": "Use the ONVIF integration (Profile S); camera must be in Unity mode."
+    },
+    "blue_iris": {
+      "profile": "Generic/ONVIF",
+      "notes": "ONVIF Profile S supported in Unity mode."
+    }
+  },
+  "release_year": 2026,
+  "release_notes": "Specifications in the Universal H6A Fisheye datasheet (Oct 2026) are for Alta Video cloud deployments (H.264, 15 fps streams); see the Unity H6A Fisheye datasheet for Unity VMS specs. Power 26 W with IR, 12 W without IR. The intro text says IP66/68 but the certifications table says IP66 & IP67; the table value is recorded.",
+  "ip_rating": "IP66/IP67",
+  "ik_rating": "IK10"
+}

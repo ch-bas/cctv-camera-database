@@ -1,0 +1,115 @@
+{
+  "id": "grandstream-gxv3610-hd",
+  "brand": "Grandstream",
+  "model": "GXV3610_HD",
+  "aliases": [
+    "GXV3610_HD v2"
+  ],
+  "type": "dome",
+  "resolution": {
+    "megapixels": 1.2,
+    "max_width": 1280,
+    "max_height": 960,
+    "label": "960p"
+  },
+  "sensor": "1/3\" Progressive Scan CMOS, 1.2 Megapixel",
+  "lens": {
+    "count": 1,
+    "focal_length_mm": "3.6 (fixed)",
+    "aperture": "F1.8",
+    "varifocal": false
+  },
+  "field_of_view_deg": "77 horizontal, 54 vertical, 100.2 diagonal",
+  "night_vision": {
+    "type": "ir",
+    "range_m": 10,
+    "min_lux": 0.05
+  },
+  "video": {
+    "codecs": [
+      "H.264",
+      "MJPEG"
+    ],
+    "max_fps": 30,
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "1280x960",
+        "fps": 25
+      }
+    ]
+  },
+  "audio": {
+    "microphone": true,
+    "speaker": false,
+    "two_way": false
+  },
+  "connectivity": [
+    "ethernet"
+  ],
+  "power_source": [
+    "poe",
+    "dc"
+  ],
+  "power": {
+    "method": "PoE (IEEE 802.3af, Class 0) / DC 12V 1A",
+    "voltage": "12V DC / PoE",
+    "poe_class": 0
+  },
+  "protocols": [
+    "onvif",
+    "rtsp",
+    "http"
+  ],
+  "environment": [
+    "indoor",
+    "outdoor"
+  ],
+  "ip_rating": "IP66",
+  "operating_temp_c": "-20 to 50",
+  "dimensions_mm": "120 x 100",
+  "weight_g": 700,
+  "features": [
+    "Supported maximum video resolution/frame rate: 1280x960 @ 25fps; 1280x720 @ 30fps",
+    "Mechanical IR-cut filter; IR LEDs up to 10m with full software control",
+    "Built-in microphone; 3.5mm Line-Out (600 ohm, 0.707 Vrms); G.711u/a audio",
+    "Motion detection (up to 16 target areas)",
+    "Pre-/post-alarm recording buffer (8MB)",
+    "SIP/VoIP support for video and audio streaming to phones and videophones",
+    "Privacy masks (4 zones), time-lapse photography, event snapshots via email/FTP",
+    "ONVIF certified; manageable via GSurf Pro and the GVR3550 NVR",
+    "IP66 weather-proof metal case; 2KV lightning surge protection"
+  ],
+  "status": "discontinued",
+  "release_notes": "Specifications from the GXV3610_HD/FHD v2 User Manual (firmware 1.0.3.23, last updated 01/2019). Listed in Grandstream's product archive.",
+  "configs": {
+    "frigate": {
+      "detect": {
+        "width": 640,
+        "height": 480,
+        "fps": 5
+      },
+      "best_substream": "rtsp://{user}:{pass}@{ip}:554/4",
+      "notes": "RTSP port is 554 when the HTTP port is the default 80 (otherwise HTTP port + 2000). The user manual documents rtsp://IP:Port/4 as the 2nd stream; the 1st-stream path is not written out in the manual, so use ONVIF discovery for it.",
+      "onvif_port": 80
+    },
+    "home_assistant": {
+      "integration": "onvif",
+      "notes": "Use ONVIF integration."
+    },
+    "blue_iris": {
+      "profile": "Generic/ONVIF",
+      "notes": "Select 'ONVIF' profile; Grandstream states the camera is ONVIF certified."
+    }
+  },
+  "sources": [
+    "https://www.grandstream.com/hubfs/Product_Documentation/GXV3610hd_fhd_usermanual_v2_english.pdf",
+    "https://www.grandstream.com/support/product-archive"
+  ],
+  "last_verified": "2026-12-05",
+  "network": {
+    "ethernet_speed_mbps": 100,
+    "ethernet_ports": 1
+  },
+  "cloud_dependency": "local"
+}

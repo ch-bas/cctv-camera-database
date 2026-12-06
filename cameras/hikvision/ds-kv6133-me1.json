@@ -1,0 +1,104 @@
+{
+  "id": "hikvision-ds-kv6133-me1",
+  "brand": "Hikvision",
+  "model": "DS-KV6133-ME1",
+  "type": "doorbell",
+  "connectivity": [
+    "ethernet"
+  ],
+  "power_source": [
+    "poe",
+    "dc"
+  ],
+  "resolution": {
+    "megapixels": 2,
+    "max_width": 1920,
+    "max_height": 1080,
+    "label": "2MP"
+  },
+  "video": {
+    "codecs": [
+      "H.264",
+      "H.265",
+      "MJPEG"
+    ],
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "1920x1080"
+      },
+      {
+        "name": "sub",
+        "resolution": "1280x720"
+      }
+    ]
+  },
+  "lens": {
+    "count": 1
+  },
+  "field_of_view_deg": "129 horizontal / 75 vertical",
+  "night_vision": {
+    "type": "ir",
+    "range_m": 2
+  },
+  "power": {
+    "method": "12 VDC 1.5 A / IEEE 802.3af PoE"
+  },
+  "protocols": [
+    "onvif",
+    "rtsp"
+  ],
+  "ip_rating": "IP65",
+  "audio": {
+    "microphone": true,
+    "speaker": true,
+    "two_way": true
+  },
+  "features": [
+    "villa door station (video intercom)",
+    "one physical call button",
+    "built-in card reader, 10,000 cards, 2,000 users",
+    "120 dB WDR",
+    "IR supplement light up to 2.5 m",
+    "4 alarm inputs, 1 lock relay (max 30 VDC 2 A), tamper",
+    "aluminium alloy casing",
+    "calls the Hik-Connect app directly without an indoor station"
+  ],
+  "operating_temp_c": "-40 to 53",
+  "dimensions_mm": "181.6 x 103.6 x 29.5",
+  "weight_g": 190,
+  "environment": [
+    "outdoor"
+  ],
+  "cloud_dependency": "cloud-optional",
+  "markets": [
+    "global"
+  ],
+  "network": {
+    "ethernet_speed_mbps": 100,
+    "ethernet_ports": 1
+  },
+  "sources": [
+    "https://www.hikvision.com/en/products/Video-Intercom-Products/IP-Series/Pro-Series/ds-kv6133-me1/"
+  ],
+  "last_verified": "2026-12-05",
+  "release_notes": "Specs per the official Hikvision product page specification table (datasheet not downloaded). Frame rates are not stated, so max_fps and stream fps are omitted. The page lists power consumption as under 10 W. Main stream 1080p/720p, sub stream 720p/480p. TF card slot listed as reserved, so no onboard storage is recorded. Surface and flush mounting; 1 alarm output. The IR range is 2.5 m on the page, recorded as 2 (range_m is an integer).",
+  "configs": {
+    "frigate": {
+      "rtsp_url_template": "rtsp://{user}:{pass}@{ip}:554/Streaming/Channels/101",
+      "best_substream": "rtsp://{user}:{pass}@{ip}:554/Streaming/Channels/102",
+      "two_way_audio": true,
+      "verified": false,
+      "notes": "Standard Hikvision channel paths (101 = main, 102 = sub); not yet verified on this door station."
+    },
+    "home_assistant": {
+      "integration": "onvif",
+      "notes": "Use the ONVIF integration (enable ONVIF on the device first)."
+    },
+    "blue_iris": {
+      "profile": "Hikvision",
+      "notes": "Select the Hikvision profile."
+    }
+  },
+  "ndaa_compliant": false
+}

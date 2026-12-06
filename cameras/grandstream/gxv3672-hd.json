@@ -1,0 +1,110 @@
+{
+  "id": "grandstream-gxv3672-hd",
+  "brand": "Grandstream",
+  "model": "GXV3672_HD",
+  "aliases": [
+    "GXV3672_HD v2"
+  ],
+  "type": "bullet",
+  "resolution": {
+    "megapixels": 1.2,
+    "max_width": 1280,
+    "max_height": 960,
+    "label": "960p"
+  },
+  "sensor": "1/3\" Progressive Scan CMOS, 1.2 Megapixel",
+  "lens": {
+    "count": 1,
+    "focal_length_mm": "8 (fixed)",
+    "aperture": "F1.8",
+    "varifocal": false
+  },
+  "field_of_view_deg": "36 horizontal, 26.5 vertical, 46 diagonal",
+  "night_vision": {
+    "type": "ir",
+    "range_m": 30,
+    "min_lux": 0.05
+  },
+  "video": {
+    "codecs": [
+      "H.264",
+      "MJPEG"
+    ],
+    "max_fps": 30,
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "1280x960",
+        "fps": 25
+      }
+    ]
+  },
+  "connectivity": [
+    "ethernet"
+  ],
+  "power_source": [
+    "poe",
+    "dc"
+  ],
+  "power": {
+    "method": "PoE (IEEE 802.3af, Class 0) / DC 12V 1A",
+    "voltage": "12V DC / PoE",
+    "poe_class": 0
+  },
+  "protocols": [
+    "onvif",
+    "rtsp",
+    "http"
+  ],
+  "environment": [
+    "indoor",
+    "outdoor"
+  ],
+  "ip_rating": "IP66",
+  "operating_temp_c": "-20 to 45",
+  "dimensions_mm": "94 x 230",
+  "weight_g": 520,
+  "features": [
+    "Supported maximum video resolution/frame rate: 1280x960 @ 25fps; 1280x720 @ 30fps",
+    "Mechanical IR-cut filter; Smart IR, IR LEDs up to 30m (can be turned off)",
+    "Motion detection (up to 16 target areas)",
+    "Pre-/post-alarm recording buffer (8MB)",
+    "SIP/VoIP support for 2-way audio and video streaming",
+    "Privacy masks (4 zones), time-lapse photography, event snapshots via email/FTP",
+    "ONVIF certified; manageable via GSurf Pro and the GVR3550 NVR",
+    "IP66 weather-proof metal case"
+  ],
+  "status": "discontinued",
+  "release_notes": "Specifications from the GXV3672 series datasheet and the GXV3672_HD/FHD v2 User Manual (firmware 1.0.3.14, last updated 11/2015). Listed in Grandstream's product archive.",
+  "configs": {
+    "frigate": {
+      "detect": {
+        "width": 640,
+        "height": 480,
+        "fps": 5
+      },
+      "best_substream": "rtsp://{user}:{pass}@{ip}:554/4",
+      "notes": "RTSP port is 554 when the HTTP port is the default 80 (otherwise HTTP port + 2000). The user manual documents rtsp://IP:Port/4 as the 2nd stream; the 1st-stream path is not written out in the manual, so use ONVIF discovery for it.",
+      "onvif_port": 80
+    },
+    "home_assistant": {
+      "integration": "onvif",
+      "notes": "Use ONVIF integration."
+    },
+    "blue_iris": {
+      "profile": "Generic/ONVIF",
+      "notes": "Select 'ONVIF' profile; Grandstream states the camera is ONVIF certified."
+    }
+  },
+  "sources": [
+    "https://www.grandstream.com/hubfs/Product_Documentation/gxv3672_english_datasheet.pdf",
+    "https://www.grandstream.com/hubfs/Product_Documentation/GXV3672hd_fhd_v2_usermanual_english.pdf",
+    "https://www.grandstream.com/support/product-archive"
+  ],
+  "last_verified": "2026-12-05",
+  "network": {
+    "ethernet_speed_mbps": 100,
+    "ethernet_ports": 1
+  },
+  "cloud_dependency": "local"
+}

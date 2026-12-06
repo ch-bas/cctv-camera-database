@@ -1,0 +1,112 @@
+{
+  "id": "flexwatch-fw7601-ftm",
+  "brand": "FlexWatch",
+  "model": "FW7601-FTM",
+  "type": "dome",
+  "connectivity": [
+    "ethernet"
+  ],
+  "power_source": [
+    "poe",
+    "dc"
+  ],
+  "resolution": {
+    "megapixels": 2,
+    "max_width": 1920,
+    "max_height": 1080,
+    "label": "1080p"
+  },
+  "video": {
+    "codecs": [
+      "H.265",
+      "H.264",
+      "MJPEG",
+      "JPEG"
+    ],
+    "max_fps": 30,
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "1920x1080",
+        "fps": 30
+      }
+    ]
+  },
+  "sensor": "1/2.8\" 2.13MP Sony Starvis PS CMOS",
+  "lens": {
+    "count": 1,
+    "focal_length_mm": "2.8-12",
+    "varifocal": true
+  },
+  "night_vision": {
+    "type": "ir",
+    "range_m": 30,
+    "min_lux": 0.0005,
+    "min_lux_color": 0.05
+  },
+  "power": {
+    "method": "PoE IEEE 802.3af or 12VDC",
+    "consumption_w": 5.3,
+    "voltage": "12VDC"
+  },
+  "storage": {
+    "onboard": true,
+    "nvr_compatible": true
+  },
+  "protocols": [
+    "onvif",
+    "rtsp",
+    "http"
+  ],
+  "features": [
+    "Ambarella platform, backdoor-issue free (per vendor)",
+    "motorized auto-focus lens",
+    "H.265/H.264/MJPEG/JPEG quadruple streaming",
+    "DOL WDR (>120 dB)",
+    "ROI",
+    "night color level adjustment",
+    "motion detection",
+    "audio detection",
+    "privacy masking (8 areas)",
+    "optional face detection, tampering and tripwire analytics",
+    "1 alarm input / 1 alarm output",
+    "RS485",
+    "plastic housing",
+    "ONVIF Profile S"
+  ],
+  "operating_temp_c": "-10 to 50",
+  "dimensions_mm": "120 (diameter) x 100 (H)",
+  "weight_g": 500,
+  "environment": [
+    "indoor"
+  ],
+  "soc": "Ambarella",
+  "network": {
+    "ethernet_speed_mbps": 100,
+    "ethernet_ports": 1
+  },
+  "sources": [
+    "https://flexwatch.co.kr/uploads/En_FW_7601_FTM_03ed253ef6.pdf",
+    "https://flexwatch.com/product/FW7601-FTM"
+  ],
+  "last_verified": "2026-12-05",
+  "configs": {
+    "frigate": {
+      "detect": {
+        "width": 640,
+        "height": 352,
+        "fps": 5
+      },
+      "onvif_port": 80,
+      "notes": "FlexWatch states ONVIF Profile S and RTSP but publishes no fixed RTSP path; use ONVIF auto-discovery or the camera web UI to obtain the stream URL."
+    },
+    "home_assistant": {
+      "integration": "onvif",
+      "notes": "Add via the generic ONVIF integration (port 80)."
+    },
+    "blue_iris": {
+      "profile": "Generic/ONVIF",
+      "notes": "Use 'Generic/ONVIF' — find/inspect to auto-fill RTSP."
+    }
+  }
+}

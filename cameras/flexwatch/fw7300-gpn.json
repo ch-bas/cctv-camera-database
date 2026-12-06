@@ -1,0 +1,125 @@
+{
+  "id": "flexwatch-fw7300-gpn",
+  "brand": "FlexWatch",
+  "model": "FW7300-GPN",
+  "type": "box",
+  "connectivity": [
+    "ethernet"
+  ],
+  "power_source": [
+    "poe",
+    "dc"
+  ],
+  "resolution": {
+    "megapixels": 5,
+    "max_width": 2448,
+    "max_height": 2048,
+    "label": "5MP"
+  },
+  "video": {
+    "codecs": [
+      "H.265",
+      "H.264",
+      "MJPEG",
+      "JPEG"
+    ],
+    "max_fps": 30,
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "2448x2048",
+        "fps": 30
+      }
+    ]
+  },
+  "sensor": "1/1.8\" 5.10MP Sony IMX567 global shutter CMOS",
+  "lens": {
+    "count": 1
+  },
+  "night_vision": {
+    "min_lux_color": 0.04
+  },
+  "power": {
+    "method": "PoE (IEEE 802.3at) / DC 12V",
+    "voltage": "12V DC",
+    "consumption_w": 4.8
+  },
+  "storage": {
+    "onboard": true,
+    "nvr_compatible": true
+  },
+  "protocols": [
+    "onvif",
+    "rtsp",
+    "http"
+  ],
+  "audio": {
+    "two_way": true
+  },
+  "features": [
+    "global shutter",
+    "ANPR/LPR",
+    "CS mount (optional 11-50 mm lens)",
+    "P-Iris (option)",
+    "60 fps @ 2048x1536",
+    "electronic shutter 1/30-1/30,000 s",
+    "general detection",
+    "abnormal detection",
+    "ONVIF Profile S, T",
+    "1.2 TOPS NPU",
+    "AI object detection (human/vehicle/bicycle)",
+    "face detection",
+    "intrusion detection",
+    "line crossing",
+    "object counting",
+    "object tracking",
+    "tampering detection",
+    "HLC back light mode",
+    "defog",
+    "2D/3D noise reduction",
+    "ROI (8 areas)",
+    "motion detection (4 areas)",
+    "audio detection",
+    "privacy masking (8 areas)",
+    "CVBS video output",
+    "quadruple streaming",
+    "alarm I/O: 1 DI / 1 DO",
+    "audio in / audio out"
+  ],
+  "operating_temp_c": "-20 to 60",
+  "dimensions_mm": "52 (W) x 74 (D) x 58 (H)",
+  "weight_g": 420,
+  "soc": "Eyenix",
+  "ndaa_compliant": true,
+  "network": {
+    "ethernet_speed_mbps": 100,
+    "ethernet_ports": 1
+  },
+  "cloud_dependency": "local",
+  "sources": [
+    "https://flexwatch.co.kr/uploads/En_FW_7300_GPN_f82d5130cc.pdf",
+    "https://flexwatch.com/product/FW7300-GPN"
+  ],
+  "last_verified": "2026-12-05",
+  "release_notes": "Lens sold as an option (CS mount, 11-50 mm); weight is with the 11-50 mm lens. No built-in illuminator.",
+  "configs": {
+    "frigate": {
+      "detect": {
+        "width": 640,
+        "height": 480,
+        "fps": 5
+      },
+      "notes": "FlexWatch states ONVIF Profile S and RTSP (uni/multicast) but publishes no fixed RTSP path; use ONVIF auto-discovery or the camera web UI to obtain the stream URL.",
+      "verified": false,
+      "two_way_audio": true
+    },
+    "home_assistant": {
+      "integration": "onvif",
+      "notes": "Add via the generic ONVIF integration."
+    },
+    "blue_iris": {
+      "profile": "Generic/ONVIF",
+      "notes": "Use 'Generic/ONVIF' — find/inspect to auto-fill RTSP."
+    }
+  }
+}

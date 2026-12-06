@@ -1,0 +1,137 @@
+{
+  "id": "avigilon-h6a-fe-dc1-ut30-12mp",
+  "brand": "Avigilon",
+  "model": "Universal H6A Fisheye 12MP In-Ceiling (12.0C-H6A-FE-DC1-UT30)",
+  "aliases": [
+    "12.0C-H6A-FE-DC1-UT30"
+  ],
+  "type": "fisheye",
+  "connectivity": [
+    "ethernet"
+  ],
+  "resolution": {
+    "megapixels": 12,
+    "max_width": 3520,
+    "max_height": 3520,
+    "label": "12MP"
+  },
+  "sensor": "1/1.6\" progressive scan CMOS",
+  "lens": {
+    "count": 1,
+    "varifocal": false,
+    "aperture": "F2.0"
+  },
+  "field_of_view_deg": "182 horizontal, 182 vertical",
+  "night_vision": {
+    "type": "none",
+    "min_lux": 0.19,
+    "min_lux_color": 0.38
+  },
+  "video": {
+    "codecs": [
+      "H.264"
+    ],
+    "max_fps": 15,
+    "streams": [
+      {
+        "name": "maximum",
+        "resolution": "3520x3520",
+        "fps": 15,
+        "codec": "H.264"
+      },
+      {
+        "name": "medium",
+        "resolution": "1536x1536",
+        "fps": 15,
+        "codec": "H.264"
+      },
+      {
+        "name": "low",
+        "resolution": "720x720",
+        "fps": 10,
+        "codec": "H.264"
+      }
+    ]
+  },
+  "power": {
+    "method": "PoE (IEEE 802.3af Class 3) / 12 VDC",
+    "consumption_w": 12,
+    "voltage": "12 VDC ±10%",
+    "poe_class": 3
+  },
+  "power_source": [
+    "poe",
+    "dc"
+  ],
+  "protocols": [
+    "onvif",
+    "rtsp",
+    "http"
+  ],
+  "storage": {
+    "onboard": true,
+    "nvr_compatible": true,
+    "cloud": true,
+    "notes": "2x microSD/microSDHC/microSDXC slots; microSD card(s) supplied to match the purchased retention period"
+  },
+  "audio": {
+    "microphone": true,
+    "speaker": false,
+    "two_way": false
+  },
+  "environment": [
+    "indoor"
+  ],
+  "operating_temp_c": "-10 to 60",
+  "dimensions_mm": "200.6 x 200.6 x 18.4",
+  "weight_g": 907,
+  "network": {
+    "ethernet_speed_mbps": 100,
+    "ethernet_ports": 1
+  },
+  "features": [
+    "Flush in-ceiling mount, max ceiling thickness 31.75 mm",
+    "360 deg fisheye; 360 or 180 deg view selectable in Alta Video",
+    "No IR illumination",
+    "Universal model: deploys on-premise (Avigilon Unity) or connects directly to Avigilon Alta cloud",
+    "Built-in microphone with hardware disable switch; sound-based risk detection (e.g. screaming, breaking glass)",
+    "AI-powered people and vehicle detection (Alta); LPR and vehicle analytics disabled on this model",
+    "WDR up to 120 dB; 3D noise reduction",
+    "Onboard FIPS-compliant TPM, Secure Boot, signed and encrypted firmware",
+    "ONVIF Profile S, T, G and M (Unity mode)",
+    "Line-level audio I/O (Opus, G.711); alarm in/out",
+    "Up to 64 privacy zones",
+    "Up to 10-year warranty with an active Avigilon Alta subscription from day one"
+  ],
+  "ndaa_compliant": true,
+  "status": "available",
+  "sources": [
+    "https://www.avigilon.com/security-cameras/h6a-fisheye",
+    "https://docs.avigilon.com/bundle/avigilon-universal-h6a-fisheye-camera",
+    "https://docs-be.avigilon.com/bundle/avigilon-universal-h6a-fisheye-camera/raw/resource/enus/avigilon-universal-h6a-fisheye-camera.pdf"
+  ],
+  "last_verified": "2026-12-05",
+  "markets": [
+    "global"
+  ],
+  "cloud_dependency": "cloud-optional",
+  "configs": {
+    "frigate": {
+      "rtsp_url_template": "rtsp://{user}:{pass}@{ip}:554/defaultPrimary?streamType=u",
+      "onvif_port": 80,
+      "verified": false,
+      "notes": "RTSP/ONVIF access requires the camera to run in Unity (on-premise) mode; the datasheet notes ONVIF features need Unity mode."
+    },
+    "home_assistant": {
+      "integration": "onvif",
+      "notes": "Use the ONVIF integration (Profile S); camera must be in Unity mode."
+    },
+    "blue_iris": {
+      "profile": "Generic/ONVIF",
+      "notes": "ONVIF Profile S supported in Unity mode."
+    }
+  },
+  "release_year": 2026,
+  "release_notes": "Specifications in the Universal H6A Fisheye datasheet (Oct 2026) are for Alta Video cloud deployments (H.264, 15 fps streams); see the Unity H6A Fisheye datasheet for Unity VMS specs. Lens focal length omitted: the ordering table lists 1.4 mm for this part while the 12 MP spec table lists 1.74 mm. The ordering table ticks IP66/IP67 but the certifications table rates the in-ceiling mount IP54; IP54 is recorded.",
+  "ip_rating": "IP54"
+}

@@ -1,0 +1,111 @@
+{
+  "id": "flexwatch-fw7902-pvf",
+  "brand": "FlexWatch",
+  "model": "FW7902-PVF",
+  "type": "bullet",
+  "connectivity": [
+    "ethernet"
+  ],
+  "power_source": [
+    "poe",
+    "dc"
+  ],
+  "resolution": {
+    "megapixels": 5,
+    "max_width": 2592,
+    "max_height": 1944,
+    "label": "5MP"
+  },
+  "video": {
+    "codecs": [
+      "H.265",
+      "H.264",
+      "MJPEG",
+      "JPEG"
+    ],
+    "max_fps": 15,
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "2592x1944",
+        "fps": 15
+      }
+    ]
+  },
+  "sensor": "1/2.9\" 6.82MP Sony STARVIS progressive scan CMOS",
+  "lens": {
+    "count": 1,
+    "focal_length_mm": "3.6",
+    "varifocal": false
+  },
+  "night_vision": {
+    "type": "ir",
+    "range_m": 25,
+    "min_lux_color": 0.06
+  },
+  "power": {
+    "method": "PoE (IEEE 802.3af) / DC 12V",
+    "voltage": "12V DC",
+    "consumption_w": 4.5
+  },
+  "storage": {
+    "onboard": true,
+    "nvr_compatible": true
+  },
+  "protocols": [
+    "onvif",
+    "rtsp",
+    "http"
+  ],
+  "ip_rating": "IP66",
+  "features": [
+    "30 fps @ 2688x1520",
+    "DOL WDR (>120dB)",
+    "D-WDR",
+    "3D noise reduction",
+    "ROI",
+    "motion detection (4 areas)",
+    "audio detection",
+    "privacy masking (8 areas)",
+    "optional analytics: face detection, tampering, tripwire",
+    "night color level adjustment",
+    "CVBS video output",
+    "quadruple streaming"
+  ],
+  "operating_temp_c": "-20 to 60",
+  "dimensions_mm": "50 (diameter) x 235 (L) x 76 (H)",
+  "weight_g": 596,
+  "environment": [
+    "outdoor"
+  ],
+  "soc": "Ambarella",
+  "network": {
+    "ethernet_speed_mbps": 100,
+    "ethernet_ports": 1
+  },
+  "cloud_dependency": "local",
+  "sources": [
+    "https://flexwatch.co.kr/uploads/En_FW_7902_PVF_49e3b58cbf.pdf",
+    "https://flexwatch.com/product/FW7902-PVF"
+  ],
+  "last_verified": "2026-12-05",
+  "configs": {
+    "frigate": {
+      "detect": {
+        "width": 640,
+        "height": 480,
+        "fps": 5
+      },
+      "notes": "FlexWatch states ONVIF Profile S and RTSP (uni/multicast) but publishes no fixed RTSP path; use ONVIF auto-discovery or the camera web UI to obtain the stream URL.",
+      "verified": false
+    },
+    "home_assistant": {
+      "integration": "onvif",
+      "notes": "Add via the generic ONVIF integration."
+    },
+    "blue_iris": {
+      "profile": "Generic/ONVIF",
+      "notes": "Use 'Generic/ONVIF' — find/inspect to auto-fill RTSP."
+    }
+  }
+}
