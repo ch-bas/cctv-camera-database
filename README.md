@@ -109,7 +109,14 @@ For bulk use, grab the whole dataset from [`data/cameras.json`](data/cameras.jso
 
 **[Browse the database → cctv-database.com](https://cctv-database.com)**  
 
-Prefer to self-host or browse offline? A [standalone demo](docs/demo.html) (just `demo.html` + `cameras.json`, no build step) is included — serve the `docs/` folder locally with any static server, e.g. `python3 -m http.server` inside `docs/`, then open it.  
+Prefer to self-host or browse offline? An [offline viewer](docs/demo.html) is included: plain HTML/CSS/JS with no dependencies or build step, reading `cameras.json`, `nvrs.json` and `rtsp-patterns.json` from the same folder. Serve the `docs/` folder with any static server (e.g. `python3 -m http.server` inside `docs/`) and open `demo.html`. It covers what the hosted site does without a server:
+- camera finder with search, facets, filter chips, sort, quick look, compare picks and CSV/JSON export
+- camera spec pages: summary, streams table, RTSP URL builder, Frigate / Home Assistant / Blue Iris configs, community notes, NDAA, SoC, matching recorders
+- brands and brand pages, recently added, collections, side-by-side compare with differences highlighted
+- per-brand RTSP guide with URL builder, Frigate config list and multi-camera YAML generator, bandwidth & storage calculator with recorder suggestions
+- recorder (NVR/DVR) finder, recorder pages and recorder compare
+
+Every view has its own link (`#/camera/<id>`, `#/brand/<slug>`, `#/rtsp/<brand>`, `#/nvrs` …), so back/forward and sharing work.  
 
 
 
@@ -533,7 +540,10 @@ cctv-camera-database/
 ├── tools/                # local QA tool (qa.html) + browser schema validator
 ├── docs/
 │   ├── glossary.md       # field reference (source — edit when adding fields)
+│   ├── demo.html         # offline viewer (+ demo/*.js, demo/demo.css) — no build step
 │   ├── cameras.json      # GENERATED — aggregate copy for the demo/Pages API
+│   ├── nvrs.json         # GENERATED — recorders copy for the offline viewer
+│   ├── rtsp-patterns.json # GENERATED — RTSP guide copy for the offline viewer
 │   └── cameras/          # GENERATED — one browsable .md spec sheet per camera
 ├── CONTRIBUTING.md
 └── LICENSE

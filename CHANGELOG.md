@@ -6,6 +6,22 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 
 ---
 
+## [2.38.0] — 2026-12-06
+
+Dataset unchanged: **30,218 cameras / 239 brands** and **4,544 recorders**. The offline viewer in `docs/` now has most features of cctv-database.com.
+
+### Added
+- **Offline viewer (`docs/demo.html`)**, still with no dependencies and no network calls beyond the local JSON files. Serve `docs/` with any static server (`python3 -m http.server`). New linkable views:
+  - camera pages with streams, configs, community notes, NDAA, chipset, an RTSP URL builder, Frigate YAML and matching recorders;
+  - brand directory and brand pages, recently added cameras and the five collections;
+  - side-by-side compare (up to 4 cameras, differences highlighted);
+  - RTSP URL guide per brand with a URL builder, a multi-camera Frigate config generator and a bandwidth and storage calculator;
+  - recorder finder, recorder pages with compatible cameras, and recorder compare.
+- The finder adds punctuation-tolerant search, video type, PTZ autotracking and community-notes facets, a "hide discontinued" switch, filter chips and a compare tray.
+- `npm run build` copies `data/rtsp-patterns.json` to `docs/` for the viewer.
+
+---
+
 ## [2.37.0] — 2026-12-05
 
 Dataset: **30,218 cameras / 239 brands** (+199 net: 200 new models, 1 duplicate merged) and **4,544 recorders**. A new brand, FlexWatch; the first Hikvision video intercom door stations; and new Canon, Grandstream, CohuHD, ACTi, Pelco, Rhombus, Avigilon, JVC, 360 Vision, Eagle Eye, March Networks, Vicon, Videotec, Oncam, Ubiquiti and Synology models.

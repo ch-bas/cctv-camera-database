@@ -331,7 +331,10 @@ function updateReadme(cameras) {
     "├── tools/                # local QA tool (qa.html) + browser schema validator",
     "├── docs/",
     "│   ├── glossary.md       # field reference (source — edit when adding fields)",
+    "│   ├── demo.html         # offline viewer (+ demo/*.js, demo/demo.css) — no build step",
     "│   ├── cameras.json      # GENERATED — aggregate copy for the demo/Pages API",
+    "│   ├── nvrs.json         # GENERATED — recorders copy for the offline viewer",
+    "│   ├── rtsp-patterns.json # GENERATED — RTSP guide copy for the offline viewer",
     "│   └── cameras/          # GENERATED — one browsable .md spec sheet per camera",
     "├── CONTRIBUTING.md",
     "└── LICENSE",
@@ -494,6 +497,12 @@ function main() {
   if (fs.existsSync(DOCS_DIR)) {
     fs.writeFileSync(path.join(DOCS_DIR, "cameras.json"), jsonData);
     outputs.push("docs/cameras.json");
+    // The offline viewer (docs/demo.html) reads the brand RTSP guide layer too.
+    const rtspLayer = path.join(DATA_DIR, "rtsp-patterns.json");
+    if (fs.existsSync(rtspLayer)) {
+      fs.copyFileSync(rtspLayer, path.join(DOCS_DIR, "rtsp-patterns.json"));
+      outputs.push("docs/rtsp-patterns.json");
+    }
   }
 
   // Optional: mirror cameras.json into a downstream consumer's directory.
