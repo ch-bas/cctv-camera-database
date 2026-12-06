@@ -6,21 +6,26 @@ Based on feedback in discussion #207 (fvdpol). Three tracks, in priority order.
 
 Split the current demo.html into two things with different jobs:
 
-1. **demo.html stays a demo.** Zero-dependency showcase of the dataset. Filterable list plus a datasheet-style detail view. Nothing more.
+1. **demo.html is the offline viewer.** Zero-dependency, works from local files. (Originally "stays a demo, nothing more"; superseded in 2.38.0, see Track 1.)
 2. **A new local QA tool** (`tools/qa.html`) for contributors and for me. This is the thing the hosted site can't be: a fast local preview and inconsistency-spotter before data gets published.
 
-The hosted site keeps the rich features (compare pages, config generator, SEO). No duplication between the three surfaces.
+The hosted site keeps what needs a server (SEO, articles, forms, analytics). The offline viewer mirrors the rest; see Track 1.
 
-## Track 1: demo.html cleanup (small, do first)
+## Track 1: demo.html becomes a full offline viewer (done in 2.38.0)
 
-Goal: make it a clean demo again, not a feature dump.
+**Decision changed (2.38.0):** the owner reversed the "keep demo.html minimal" call below. The offline viewer should carry every feature of cctv-database.com that can work without a server, so people who self-host or work offline get the same tools.
 
-- Keep: search, brand/type/power filters, sort.
-- Add to detail view: the streams table (main/sub, resolution, fps, codec) and a copy button for the RTSP URL and Frigate snippet. This is the one addition worth doing because it shows off the newest data.
-- Remove or skip: compare, CSV export, shareable filter URLs. That belongs on cctv-database.com.
-- Add one line in the header linking to the hosted site for the full experience.
+What `docs/demo.html` (+ `docs/demo/*.js`, `docs/demo/demo.css`) now does, all from local JSON (`cameras.json`, `nvrs.json`, `rtsp-patterns.json`), no dependencies or network calls:
 
-Effort: one evening. No new dependencies.
+- Camera finder with search, facets, active-filter chips, sort, pagination, quick-look drawer, CSV/JSON export and shareable URL state.
+- Camera spec pages (`#/camera/<id>`): generated summary, streams table, RTSP URL builder, Frigate YAML, Home Assistant / Blue Iris, community notes, NDAA, SoC, verification, matching recorders.
+- Brands directory and brand pages, recently added, collections, side-by-side compare with differences highlighted.
+- RTSP guide per brand with a URL builder, Frigate config list plus a multi-camera YAML generator, bandwidth/storage calculator with recorder suggestions.
+- Recorder finder, recorder pages, recorder compare, camera/recorder compatibility.
+
+Left out on purpose: anything that needs a server or is specific to the hosted site (articles, contact/contribute forms, analytics, cookie banner, translations, SEO/sitemaps).
+
+`npm run build` copies `data/rtsp-patterns.json` into `docs/` next to `cameras.json` and `nvrs.json`; without it the RTSP views fall back to the URL templates in camera records.
 
 ## Track 2: local QA tool (the real work)
 
@@ -51,11 +56,11 @@ Effort: schema change plus issue template is an hour. The rest is community time
 
 - No HTTP API for now. fvdpol queries the JSON directly with Python; the flat file plus CSV already serves that persona. Revisit only if someone asks with a concrete use case.
 - No auto-discovery / in-Frigate integration. Right idea, wrong owner. That is a Frigate feature that could consume this dataset, and the verified-config base (Track 3) is the prerequisite either way.
-- No feature growth in demo.html beyond the streams table.
+- ~~No feature growth in demo.html beyond the streams table.~~ Superseded in 2.38.0: the offline viewer now mirrors the hosted site's offline-capable features (Track 1).
 
 ## Sequence
 
-1. Track 1 (one evening)
+1. Track 1 (done in 2.38.0)
 2. Track 3 schema field + issue template (one hour, unblocks community input immediately)
 3. Track 2 features 1–2, then iterate
 4. Reply in #207 with this plan and tag fvdpol for a sanity check before building Track 2
