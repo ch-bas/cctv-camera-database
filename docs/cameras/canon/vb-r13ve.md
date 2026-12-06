@@ -1,6 +1,6 @@
 # Canon VB-R13VE
 
-*Also known as: Canon 2MP Outdoor Remote PTZ Dome Japan*
+*Also known as: VB-R13VE (H2)*
 
 | Field | Spec |
 |-------|------|
@@ -8,36 +8,45 @@
 | Model | VB-R13VE |
 | Type | ptz |
 | Connectivity | ethernet |
-| Resolution | 1080p HD (2MP, 1920×1080) |
-| Sensor | 1/2.3" CMOS |
-| Lens | 1× 4.3-129 (30x optical zoom)mm F1.6 |
-| Field of view | 64.5-2.2 horizontal° |
-| Night vision | none |
-| Power | PoE (802.3at) / AC 24V |
-| Storage | microSD ≤ 256GB, NVR |
-| Protocols | onvif, rtsp |
+| Resolution | 1080p/2MP (2.1MP, 1920×1080) |
+| Sensor | 1/3" CMOS |
+| Lens | 1× 4.4-132mm F1.4-4.6 |
+| Field of view | 62.6-2.2° |
+| Night vision | none, 0.002 lux, 0.05 lux color |
+| Power | PoE+ (IEEE 802.3at Type2, class 4) / PoE (802.3at Type1, class 0) / DC 12V / AC 24V / AC adapter PA-V18 (optional) |
+| Storage | NVR |
+| Protocols | onvif, rtsp, http |
 | IP rating | IP66 |
 | IK rating | IK10 |
-| Two-way audio | No |
-| Released | 2022 |
+| Two-way audio | Yes |
+| Operating temp | -50 to 55°C |
+
+## Streams
+
+| Stream | Resolution | FPS | Codec |
+|--------|-----------|-----|-------|
+| main | 1920x1080 | 30 | H.264 |
 
 ## Features
 
-- Canon 30x optical zoom outdoor PTZ
-- 360deg continuous pan
-- DIGIC image processing
-- 1080p 60fps
-- optical zoom preset positions
-- PTZ trace replay
-- IP66
-- IK10
-- Canon Camera Management Tool
-- popular Japan transport/education/enterprise outdoor PTZ
+- Full HD outdoor PTZ dome (ceiling or surface mount)
+- 30x optical zoom with autofocus (4.4-132mm F1.4-4.6) + up to 20x extended digital zoom
+- 360 endless pan, 180 tilt, up to 450 deg/s
+- day/night with IR-cut filter (no IR illuminator); colour 0.05 lux, mono 0.002 lux (1/30s, 50 IRE)
+- electronic image stabiliser (2 levels)
+- Smart Shade Control and haze compensation
+- up to 256 presets + 5 tour routes
+- onboard auto-tracking
+- video analytics: moving/abandoned/removed object, tampering, passing, intrusion
+- audio volume and scream detection
+- full-duplex audio via external line/mic in and line out, echo canceller
+- 2 alarm inputs / 2 outputs
+- IP66, IK10 (20J), NEMA 250 Type 4X
 
 ## Sources
 
-- https://www.usa.canon.com/cameras/network-cameras
-- https://objects.icecat.biz/objects/mmo_74340182_1575970974_8684_7763.pdf
+- https://www.axis.com/files/datasheet/ds_canon_vb_r12ve_r13ve_a4_en_1806.pdf
+- https://canon.jp/biz/product/camera/nvs/networkcamera/canon/vbr13-h2/spec
 
 ---
 *Auto-generated from canon-vb-r13ve.json — do not edit by hand.*
