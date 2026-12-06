@@ -8,7 +8,7 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 
 ## [2.37.0] — 2026-12-05
 
-Dataset: **30,207 cameras / 239 brands** (+188 net: 189 new models, 1 duplicate merged) and **4,544 recorders**. A new brand, FlexWatch; the first Hikvision video intercom door stations; and new Canon, Grandstream, CohuHD, ACTi, Pelco, Rhombus, Avigilon, JVC, 360 Vision, Eagle Eye, March Networks, Vicon, Videotec, Ubiquiti and Synology models.
+Dataset: **30,218 cameras / 239 brands** (+199 net: 200 new models, 1 duplicate merged) and **4,544 recorders**. A new brand, FlexWatch; the first Hikvision video intercom door stations; and new Canon, Grandstream, CohuHD, ACTi, Pelco, Rhombus, Avigilon, JVC, 360 Vision, Eagle Eye, March Networks, Vicon, Videotec, Oncam, Ubiquiti and Synology models.
 
 ### Added
 - **FlexWatch (Seyeon Tech): 39 cameras, new brand.** Bullets, domes, PTZs, a pan-tilt bullet, a miniature camera, global-shutter LPR box cameras and all-in-one LPR units from 2 MP to 8 MP, from FlexWatch's official spec sheets. Where FlexWatch states the chip, the record carries it in `soc` (17 Ambarella, 11 Eyenix).
@@ -20,6 +20,7 @@ Dataset: **30,207 cameras / 239 brands** (+188 net: 189 new models, 1 duplicate 
 - **Rhombus: 5 cameras** (R650 PTZ, R400, R510, R360 fisheye, R170).
 - **Avigilon: 6 cameras.** The Universal H6A Fisheye (8 MP 360° and 180°, 12 MP 360° and in-ceiling) and the H5A Dual Head Indoor in 6 MP and 10 MP.
 - **JVC: 18 legacy VN-series cameras** (VN-V685U PTZ, VN-V225U, VN-H657U and VN-H657WPU, VN-C215V4U and VN-C215VP4U, VN-C655U, VN-C625U, VN-C205U, VN-C10U, VN-C11U, VN-C20U, VN-C30U, and the VN-C1U, C2U, C3U, C2WU and C3WU web cameras), from archived JVC Professional brochures.
+- **Oncam: 11 fisheye cameras** (Evolution 12 EVO-12-NID, NCD, NMD, NRD and SS2; Evolution 05 EVO-05-NCD, NMD, NRD, SS2 and LID; Evolution 180 EVO-180-WED), from archived Oncam datasheets.
 - **360 Vision Technology: 8 cameras.** Affiniti 2 and Affiniti HD, Eclipse TC Stainless 640 and 336, Eclipse HD Stainless, Predator Dualview, Predator Ultra HDA and Predator Ultra Hybrid.
 - **Eagle Eye Networks: 4 cameras** (DB15 varifocal bullet, DX03 dual-sensor panoramic, DP01 pinhole, CC02 Wi-Fi cube) and **March Networks: 3** (EL2 and EL5 NanoDome, EL2 Bullet).
 - **Vicon: 3 cameras** (CE202D-WN, V921D-39D-IP, V1020-WIR-180-1-G), **Videotec: 2** ULISSE PTZs (28x and 36x camera modules), **Ubiquiti: 2** (UVC-G3-Dome, UVC-G3-Micro) and **Synology: 1** (FC600 fisheye).
