@@ -17,6 +17,7 @@
 | Storage | microSD ≤ 256GB, NVR |
 | Protocols | onvif, rtsp, http, p2p |
 | IP rating | IP67 |
+| IK rating | IK10 |
 | Two-way audio | No |
 | Operating temp | -40 °C to +60 °C°C |
 

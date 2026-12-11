@@ -16,6 +16,7 @@
 | Storage | NVR |
 | Protocols | onvif, rtsp |
 | IP rating | IP67 |
+| IK rating | IK10 |
 | Operating temp | -30 to 60°C |
 
 ## Features

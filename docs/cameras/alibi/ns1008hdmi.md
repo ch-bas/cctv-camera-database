@@ -16,6 +16,7 @@
 | Power | DC 12V, PoE |
 | Storage | NVR |
 | Protocols | onvif, rtsp |
+| IK rating | IK10 |
 | Two-way audio | No |
 | Operating temp | -10 to 40°C |
 

@@ -13,6 +13,7 @@
 | Night vision | ir (35m) |
 | Protocols | hdcvi |
 | IP rating | IP66 |
+| IK rating | IK10 |
 | Operating temp | -30 to 55°C |
 
 ## Features
