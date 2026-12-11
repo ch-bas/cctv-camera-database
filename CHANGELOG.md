@@ -6,6 +6,15 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 
 ---
 
+## [2.39.0] — 2026-12-11
+
+Dataset unchanged in size: **30,218 cameras / 239 brands** and **4,544 recorders**. A community backfill of impact ratings.
+
+### Changed
+- **`ik_rating` on 61 more cameras** (52 Alibi, 4 Avtron, 2 Speco, and one each for Dahua, Cisco Meraki and GW Security): 58 IK10, 2 IK08 and 1 IK07. Each value was already stated in the record's features and is now in the field. Contributed by @rev2ret in #442 (part of #162).
+
+---
+
 ## [2.38.0] — 2026-12-06
 
 Dataset unchanged: **30,218 cameras / 239 brands** and **4,544 recorders**. The offline viewer in `docs/` now has most features of cctv-database.com.
