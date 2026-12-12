@@ -15,6 +15,7 @@
 | Power | 12 VDC / 24 VAC / PoE+ (802.3at) |
 | Storage | microSD ≤ 256GB |
 | Protocols | onvif, rtsp |
+| IK rating | IK10 |
 | Two-way audio | No |
 | Operating temp | -30 to 60°C |
 

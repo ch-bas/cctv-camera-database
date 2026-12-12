@@ -14,6 +14,7 @@
 | Power | 12 VDC / 24 VAC / PoE+ (802.3at) / ePoE |
 | Storage | microSD ≤ 1024GB, NVR |
 | Protocols | onvif, rtsp |
+| IK rating | IK10 |
 | Two-way audio | No |
 | Operating temp | -40 to 60°C |
 | Released | 2026 |

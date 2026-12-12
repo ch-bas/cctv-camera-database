@@ -15,6 +15,7 @@
 | Power | DC12V / AC24V / PoE (802.3af) |
 | Storage | microSD ≤ 128GB, NVR |
 | Protocols | onvif, rtsp |
+| IK rating | IK10 |
 | Two-way audio | Yes |
 | Operating temp | -30 to 60°C |
 

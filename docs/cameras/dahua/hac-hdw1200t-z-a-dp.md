@@ -15,6 +15,7 @@
 | Night vision | ir (60m), 0.001 lux, 0.01 lux color |
 | Power | 12 VDC / 24 VAC |
 | IP rating | IP67 |
+| IK rating | IK10 |
 | Two-way audio | No |
 | Operating temp | -30 to +60°C |
 
