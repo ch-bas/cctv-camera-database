@@ -41,7 +41,7 @@
 - digital image stabilization
 - optical defog
 - G.711 audio
-- built-in microphone
+- audio line in/out
 - IK10 vandal resistance
 - NDAA compliant
 

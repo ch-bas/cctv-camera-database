@@ -9,7 +9,7 @@
 | Resolution | 5MP (5MP, 2880×1620) |
 | Sensor | 1/3" Progressive Scan CMOS |
 | Lens | 2.8mm |
-| Night vision | color (30m) |
+| Night vision | color (20m) |
 | Power | PoE |
 | Storage | NVR |
 | Protocols | onvif, rtsp |

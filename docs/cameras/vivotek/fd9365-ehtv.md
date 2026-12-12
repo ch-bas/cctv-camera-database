@@ -45,6 +45,7 @@
 ## Sources
 
 - https://web.archive.org/web/2id_/http://download.vivotek.com/downloadfile/downloads/datasheets/fd9365-ehtvdatasheet_en.pdf
+- https://download.vivotek.com/downloadfile/downloads/datasheets/fd9365-ehtvdatasheet_en.pdf
 
 ---
 *Auto-generated from vivotek-fd9365-ehtv.json — do not edit by hand.*

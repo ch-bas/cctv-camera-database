@@ -49,6 +49,7 @@
 
 - https://web.archive.org/web/2id_/http://download.vivotek.com/downloadfile/downloads/datasheets/fd816b-htdatasheet_en.pdf
 - https://web.archive.org/web/2id_/http://download.vivotek.com/downloadfile/downloads/datasheets/fd816bdatasheet_en.pdf
+- https://download.vivotek.com/downloadfile/downloads/datasheets/fd816b-htdatasheet_en.pdf
 
 ---
 *Auto-generated from vivotek-fd816b-ht.json — do not edit by hand.*

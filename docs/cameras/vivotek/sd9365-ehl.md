@@ -45,6 +45,7 @@
 ## Sources
 
 - https://web.archive.org/web/2id_/http://download.vivotek.com/downloadfile/downloads/datasheets/sd9365-ehldatasheet_en.pdf
+- https://download.vivotek.com/downloadfile/downloads/datasheets/sd9365-ehldatasheet_en.pdf
 
 ---
 *Auto-generated from vivotek-sd9365-ehl.json — do not edit by hand.*

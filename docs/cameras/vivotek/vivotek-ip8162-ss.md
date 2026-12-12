@@ -24,6 +24,7 @@
 ## Sources
 
 - https://web.archive.org/web/2id_/https://download.vivotek.com/downloadfile/downloads/datasheets/ip8162-ssdatasheet_en.pdf
+- https://download.vivotek.com/downloadfile/downloads/datasheets/ip8162-ssdatasheet_en.pdf
 
 ---
 *Auto-generated from vivotek-ip8162-ss.json — do not edit by hand.*

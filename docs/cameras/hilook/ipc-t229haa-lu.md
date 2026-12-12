@@ -14,7 +14,7 @@
 | Field of view | 106 horizontal (2.8 mm) / 88 horizontal (4 mm)° |
 | Night vision | hybrid (30m), 0.0005 lux color |
 | Power | PoE (802.3af, Class 3) / DC 12V |
-| Storage | microSD ≤ 512GB, NVR |
+| Storage | NVR |
 | Protocols | onvif, rtsp, http |
 | IP rating | IP67 |
 | Two-way audio | No |

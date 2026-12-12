@@ -35,6 +35,7 @@
 ## Sources
 
 - https://web.archive.org/web/2id_/https://download.vivotek.com/downloadfile/downloads/datasheets/ib8377-hdatasheet_en.pdf
+- https://download.vivotek.com/downloadfile/downloads/datasheets/ib8377-hdatasheet_en.pdf
 
 ---
 *Auto-generated from vivotek-ib8377-h.json — do not edit by hand.*

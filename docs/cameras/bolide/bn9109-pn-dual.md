@@ -10,7 +10,7 @@
 | Sensor | 2x 1/2.8" progressive scan CMOS |
 | Lens | 2× 2.8mm F1.0 |
 | Field of view | 180° |
-| Night vision | ir (30m), 0.001 lux color |
+| Night vision | hybrid (30m), 0.001 lux color |
 | Power | PoE (802.3af) |
 | Storage | microSD ≤ 256GB |
 | Protocols | rtsp, onvif |

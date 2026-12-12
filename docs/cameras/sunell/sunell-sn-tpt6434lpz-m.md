@@ -26,6 +26,7 @@
 ## Sources
 
 - https://www.sunellsecurity.com/
+- https://www.sunellsecurity.com/resources/file/SN-TPT6434LPZ-M_Datasheet_202607.pdf
 
 ---
 *Auto-generated from sunell-sn-tpt6434lpz-m.json — do not edit by hand.*

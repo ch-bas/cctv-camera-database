@@ -32,6 +32,7 @@
 ## Sources
 
 - https://www.sunellsecurity.com/products/anpr-cameras/sn-ipr8047akan-st1-pz-anpr-cameras.shtml
+- https://www.sunellsecurity.com/resources/file/SN-IPR8047AKAN-ST-PZ_Datasheet_202607.pdf
 
 ---
 *Auto-generated from sunell-sn-ipr8047akan-st-pz.json — do not edit by hand.*

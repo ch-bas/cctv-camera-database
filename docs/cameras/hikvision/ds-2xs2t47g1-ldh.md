@@ -5,7 +5,7 @@
 | Brand | Hikvision |
 | Model | DS-2XS2T47G1-LDH |
 | Type | bullet |
-| Connectivity | ethernet, 4g |
+| Connectivity | 4g |
 | Resolution | 4 MP (4MP, 2560×1440) |
 | Sensor | 1/3" Progressive Scan CMOS |
 | Lens | 1× F1.0 |

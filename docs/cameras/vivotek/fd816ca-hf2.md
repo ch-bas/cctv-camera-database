@@ -39,6 +39,7 @@
 ## Sources
 
 - https://web.archive.org/web/2id_/http://download.vivotek.com/downloadfile/downloads/datasheets/fd816ca-hf2datasheet_en.pdf
+- https://download.vivotek.com/downloadfile/downloads/datasheets/fd816ca-hf2datasheet_en.pdf
 
 ---
 *Auto-generated from vivotek-fd816ca-hf2.json — do not edit by hand.*

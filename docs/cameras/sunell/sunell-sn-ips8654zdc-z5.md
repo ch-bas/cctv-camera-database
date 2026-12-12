@@ -31,6 +31,7 @@
 
 - https://www.sunellsecurity.com/
 - https://www.sunellitalia.net/images/schede_tecniche/serie_ip/speed_dome/SN-IPS8654ZDC-Z5.pdf
+- https://www.sunellsecurity.com/resources/file/SN-IPS8654ZDC-Z5_Datasheet_202607.pdf
 
 ---
 *Auto-generated from sunell-sn-ips8654zdc-z5.json — do not edit by hand.*

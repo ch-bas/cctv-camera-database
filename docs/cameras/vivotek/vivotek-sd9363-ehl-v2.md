@@ -36,6 +36,7 @@
 ## Sources
 
 - https://web.archive.org/web/2id_/https://download.vivotek.com/downloadfile/downloads/datasheets/sd9363-ehl-v2datasheet_en.pdf
+- https://download.vivotek.com/downloadfile/downloads/datasheets/sd9363-ehl-v2datasheet_en.pdf
 
 ---
 *Auto-generated from vivotek-sd9363-ehl-v2.json — do not edit by hand.*

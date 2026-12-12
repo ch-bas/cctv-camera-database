@@ -40,6 +40,7 @@
 ## Sources
 
 - https://web.archive.org/web/20170329073901/http://resource.boschsecurity.com/documents/EXTEGRA_IP_9000_Data_sheet_enUS_16666657035.pdf
+- https://resources.keenfinity.tech/public/documents/EXTEGRA_IP_9000_Data_sheet_enUS_16666657035.pdf
 
 ---
 *Auto-generated from bosch-nxf-9130-a4.json — do not edit by hand.*

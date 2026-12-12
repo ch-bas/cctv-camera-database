@@ -14,7 +14,7 @@
 | Power | PoE++ (IEEE 802.3bt) / AC 24V |
 | Storage | microSD ≤ 256GB, NVR |
 | Protocols | onvif, rtsp |
-| IP rating | IP66 |
+| IP rating | IP67 |
 | IK rating | IK10 |
 | Two-way audio | No |
 | Operating temp | -40 to 70°C |

@@ -32,6 +32,7 @@
 ## Sources
 
 - https://web.archive.org/web/2id_/http://download.vivotek.com/downloadfile/downloads/datasheets/ib836ba-ehtdatasheet_en.pdf
+- https://download.vivotek.com/downloadfile/downloads/datasheets/ib836ba-ehtdatasheet_en.pdf
 
 ---
 *Auto-generated from vivotek-ib836ba-eht.json — do not edit by hand.*

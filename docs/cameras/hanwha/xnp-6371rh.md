@@ -47,6 +47,7 @@
 
 - https://www.hanwhavision.com/global/products/product-details/XNP-6371RH
 - https://hvsgmpprdstorage.blob.core.windows.net/pim/XNP-6371RH/DataSheet_XNP-6371RH_20260806_EN_192035.pdf
+- https://hvsgmpprdstorage.blob.core.windows.net/pim/XNP-6371RH/DataSheet_XNP-6371RH_20261208_EN_174304.pdf
 
 ---
 *Auto-generated from hanwha-xnp-6371rh.json — do not edit by hand.*

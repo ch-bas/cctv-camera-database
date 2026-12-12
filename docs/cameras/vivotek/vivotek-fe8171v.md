@@ -22,6 +22,7 @@
 ## Sources
 
 - https://web.archive.org/web/2id_/https://download.vivotek.com/downloadfile/downloads/datasheets/fe8171vdatasheet_en.pdf
+- https://download.vivotek.com/downloadfile/downloads/datasheets/fe8171vdatasheet_en.pdf
 
 ---
 *Auto-generated from vivotek-fe8171v.json — do not edit by hand.*

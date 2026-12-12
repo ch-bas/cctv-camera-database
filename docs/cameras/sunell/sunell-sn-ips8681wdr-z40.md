@@ -31,6 +31,7 @@
 ## Sources
 
 - https://www.proficomms.eu/files/datasheets/Sunell/sn-ips8681wdr-z40-8mp-40x-starlight-ir-network-ptz-camera-datasheet.pdf
+- https://www.sunellsecurity.com/resources/file/SN-IPS8681WDR-Z40_Datasheet_202607.pdf
 
 ---
 *Auto-generated from sunell-sn-ips8681wdr-z40.json — do not edit by hand.*

@@ -47,6 +47,7 @@
 - https://image.makewebeasy.net/makeweb/0/upnyp4ixT/Document/FLEXIDOME_multi_7000_Data_sheet_enUS_84181074955.pdf
 - https://cdn.commerce.boschsecurity.com/public/documents/NDM_7702_AL_Fixed_do_Data_sheet_zhCN_84181079819.pdf
 - https://www.a1securitycameras.com/bosch-ndm-7702-al.html
+- https://resources.keenfinity.tech/public/documents/NDM_7702_AL_Fixed_do_Data_sheet_zhCN_84181079819.pdf
 
 ---
 *Auto-generated from bosch-ndm-7702-al.json — do not edit by hand.*

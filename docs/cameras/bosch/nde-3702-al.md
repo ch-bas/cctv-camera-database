@@ -39,6 +39,7 @@
 - https://www.digital-key-world.com/en/Bosch-NDE-3702-AL/239992
 - https://cdn.commerce.boschsecurity.com/public/documents/NDE_3702_AL_Data_sheet_enUS_121019036811.pdf
 - https://www.networkwebcams.co.uk/content/pdf/bosch/bosch-NDE-3702-AL-datasheet.pdf
+- https://resources.keenfinity.tech/public/documents/NDE_3702_AL_Data_sheet_enUS_121019036811.pdf
 
 ---
 *Auto-generated from bosch-nde-3702-al.json — do not edit by hand.*

@@ -34,6 +34,7 @@
 ## Sources
 
 - https://web.archive.org/web/2id_/http://download.vivotek.com/downloadfile/downloads/datasheets/fd836ba-htvdatasheet_en.pdf
+- https://download.vivotek.com/downloadfile/downloads/datasheets/fd836ba-htvdatasheet_en.pdf
 
 ---
 *Auto-generated from vivotek-fd836ba-htv.json — do not edit by hand.*

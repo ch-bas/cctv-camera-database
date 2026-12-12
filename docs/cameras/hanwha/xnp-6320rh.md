@@ -40,6 +40,7 @@
 ## Sources
 
 - https://www.hanwhavision.com/global/products/product-details/XNP-6320RH
+- https://hvsgmpprdstorage.blob.core.windows.net/pim/CDB/XNP-6250RH/Manuals_XNP-6320RH,XNP-6250RH_230605_EN.pdf
 
 ---
 *Auto-generated from hanwha-xnp-6320rh.json — do not edit by hand.*

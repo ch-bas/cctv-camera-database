@@ -34,6 +34,7 @@
 ## Sources
 
 - https://web.archive.org/web/2id_/https://download.vivotek.com/downloadfile/downloads/datasheets/fd8154datasheet_en.pdf
+- https://download.vivotek.com/downloadfile/downloads/datasheets/fd8154datasheet_en.pdf
 
 ---
 *Auto-generated from vivotek-fd8154.json — do not edit by hand.*

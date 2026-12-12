@@ -41,6 +41,7 @@
 ## Sources
 
 - https://web.archive.org/web/2id_/http://download.vivotek.com/downloadfile/downloads/datasheets/fe9381-ehvdatasheet_en.pdf
+- https://download.vivotek.com/downloadfile/downloads/datasheets/fe9381-ehvdatasheet_en.pdf
 
 ---
 *Auto-generated from vivotek-fe9381-ehv.json — do not edit by hand.*

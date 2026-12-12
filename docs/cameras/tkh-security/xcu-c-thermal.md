@@ -8,7 +8,7 @@
 | Model | XCU-C-THERMAL |
 | Type | bullet |
 | Connectivity | ethernet |
-| Resolution | thermal (uncooled microbolometer) (0.4MP, 640×480) |
+| Resolution | thermal (uncooled microbolometer) (0.33MP, 640×512) |
 | Sensor | uncooled microbolometer thermal imager |
 | Lens | 1× choice of lensesmm |
 | Power | PoE / 24 VDC |
@@ -24,7 +24,7 @@
 - on-board video analytics for perimeter protection
 - choice of thermal lenses
 - IP66 / IP67
-- ONVIF Profile S/G/T + Siqura
+- ONVIF Profile S + Siqura
 - NEMA TS-2 rated (-34 to 74 C)
 
 ## Sources

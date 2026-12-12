@@ -41,6 +41,7 @@
 ## Sources
 
 - https://web.archive.org/web/2id_/http://download.vivotek.com/downloadfile/downloads/datasheets/ib836ba-hf3datasheet_en.pdf
+- https://download.vivotek.com/downloadfile/downloads/datasheets/ib836ba-hf3datasheet_en.pdf
 
 ---
 *Auto-generated from vivotek-ib836ba-hf3.json — do not edit by hand.*

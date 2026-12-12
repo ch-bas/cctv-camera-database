@@ -34,6 +34,7 @@
 
 - https://www.amazon.com/Bosch-NDV-5702-AL-Flexidome-3-2-10-5mm-Varifocal/dp/B0C628FL3D
 - https://cdn.commerce.boschsecurity.com/public/documents/NDV_5703_AL_GOV_Data_sheet_enUS_101276195339.pdf
+- https://resources.keenfinity.tech/public/documents/NDV_5703_AL_GOV_Data_sheet_enUS_101276195339.pdf
 
 ---
 *Auto-generated from bosch-ndv-5703-al.json — do not edit by hand.*

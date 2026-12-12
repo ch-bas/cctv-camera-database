@@ -38,6 +38,7 @@
 ## Sources
 
 - https://web.archive.org/web/2id_/https://download.vivotek.com/downloadfile/downloads/datasheets/fd836ba-hvf2datasheet_en.pdf
+- https://download.vivotek.com/downloadfile/downloads/datasheets/fd836ba-hvf2datasheet_en.pdf
 
 ---
 *Auto-generated from vivotek-fd836ba-hvf2.json — do not edit by hand.*

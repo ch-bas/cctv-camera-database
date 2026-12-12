@@ -40,6 +40,7 @@
 ## Sources
 
 - https://web.archive.org/web/2id_/http://download.vivotek.com/downloadfile/downloads/datasheets/sd8362e-ssdatasheet_en.pdf
+- https://download.vivotek.com/downloadfile/downloads/datasheets/sd8362e-ssdatasheet_en.pdf
 
 ---
 *Auto-generated from vivotek-sd8362e-ss.json — do not edit by hand.*

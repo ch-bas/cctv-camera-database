@@ -10,7 +10,7 @@
 | Sensor | 1/2.3" Progressive CMOS |
 | Lens | 1.6mm F2.0 |
 | Field of view | 360° |
-| Night vision | ir (10m), 0.01 lux color |
+| Night vision | ir (10m), 0.1 lux color |
 | Storage | microSD ≤ 256GB, NVR |
 | Protocols | onvif, rtsp |
 | IP rating | IP67 |

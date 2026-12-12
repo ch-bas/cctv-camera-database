@@ -36,6 +36,7 @@
 
 - https://www.sunellsecurity.com/
 - https://www.sunellsecurity.com/resources/file/SN-IPV8060ECAR-B_Datasheet_202607.pdf
+- https://www.sunellsecurity.com/resources/file/SN-IPV8060ECAR-B-C_Datasheet_202607.pdf
 
 ---
 *Auto-generated from sunell-sn-ipv8060ecar-b-c.json — do not edit by hand.*

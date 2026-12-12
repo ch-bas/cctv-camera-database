@@ -47,6 +47,7 @@
 ## Sources
 
 - https://cdn.commerce.boschsecurity.com/public/documents/NDE_8703_RXT_Data_sheet_zhTW_125843041291.pdf
+- https://resources.keenfinity.tech/public/documents/NDE_8703_RXT_Data_sheet_zhTW_125843041291.pdf
 
 ---
 *Auto-generated from bosch-nde-8703-rxt.json — do not edit by hand.*

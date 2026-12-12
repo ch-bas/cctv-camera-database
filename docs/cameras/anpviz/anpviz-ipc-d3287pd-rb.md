@@ -1,0 +1,44 @@
+# Anpviz IPC-D3287PD-RB
+
+| Field | Spec |
+|-------|------|
+| Brand | Anpviz |
+| Model | IPC-D3287PD-RB |
+| Type | panoramic |
+| Connectivity | ethernet |
+| Resolution | 8MP (8MP, 4256×1888) |
+| Sensor | 2x 1/2.5" Progressive Scan CMOS |
+| Lens | 2× 2.8mm |
+| Field of view | 183° |
+| Night vision | hybrid (30m) |
+| Power | PoE (802.3af) / 12V DC |
+| Storage | microSD ≤ 512GB |
+| IP rating | IP67 |
+| Two-way audio | Yes |
+
+## Streams
+
+| Stream | Resolution | FPS | Codec |
+|--------|-----------|-----|-------|
+| main | 4256x1888 | 20 | — |
+
+## Features
+
+- Dual-lens 183° horizontal / 75° vertical panoramic view (turret)
+- 24/7 full colour
+- 130 dB WDR
+- Intrusion, line crossing, region entrance/exiting
+- Human/vehicle classification based on deep learning
+- Active strobe light and audio alarm
+- Built-in arrayed dual mic and speaker, two-way audio; audio I/O 1/1 (line), alarm I/O 1/1
+- NAS storage (NFS, SMB/CIFS)
+- Smart dual light (white light / IR) up to 30 m
+- NEMA 4X metal housing
+
+## Sources
+
+- https://anpviz.com/pages/catalog-download
+- https://drive.google.com/file/d/12F_sURqd7dt5L_oFIsoCIF-L9fSQyWM7/view
+
+---
+*Auto-generated from anpviz-ipc-d3287pd-rb.json — do not edit by hand.*

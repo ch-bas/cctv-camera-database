@@ -25,6 +25,7 @@
 ## Sources
 
 - https://www.sunellsecurity.com/resources/file/2025/06/14/SN-IPS8652ELDN-Z15_Datasheet_202504.pdf
+- https://www.sunellsecurity.com/resources/file/SN-IPS8652ELDN-Z15_Datasheet_202607.pdf
 
 ---
 *Auto-generated from sunell-sn-ips8652eldn-z15.json — do not edit by hand.*

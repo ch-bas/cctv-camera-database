@@ -22,7 +22,7 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 1920x1440 | 30 | H.264 |
+| main | 1920x1440 | 20 | H.264 |
 
 ## Features
 

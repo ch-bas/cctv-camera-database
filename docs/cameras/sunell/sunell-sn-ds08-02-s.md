@@ -27,6 +27,7 @@
 ## Sources
 
 - https://www.sunellsecurity.com/products/video-intercoms/door-station/sn-ds08-02-s.shtml
+- https://www.sunellsecurity.com/resources/file/SN-DS08-02-S_Datasheet_202604.pdf
 
 ---
 *Auto-generated from sunell-sn-ds08-02-s.json — do not edit by hand.*

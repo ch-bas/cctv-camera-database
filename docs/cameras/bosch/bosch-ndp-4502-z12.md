@@ -41,6 +41,7 @@
 ## Sources
 
 - https://web.archive.org/web/20171215035713/http://resource.boschsecurity.com/documents/AUTODOME_IP_4000i_Data_sheet_enUS_30276508939.pdf
+- https://resources.keenfinity.tech/public/documents/AUTODOME_IP_4000i_Data_sheet_enUS_30276508939.pdf
 
 ---
 *Auto-generated from bosch-ndp-4502-z12.json — do not edit by hand.*

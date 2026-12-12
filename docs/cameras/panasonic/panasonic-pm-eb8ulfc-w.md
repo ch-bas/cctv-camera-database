@@ -12,7 +12,7 @@
 | Sensor | 1/2.7" CMOS |
 | Lens | 1× 2.8mm F1.6 |
 | Field of view | 106.5° |
-| Night vision | color (30m), 0.01 lux color |
+| Night vision | hybrid (30m), 0.01 lux color |
 | Power | DC 12V / PoE |
 | Storage | microSD ≤ 256GB |
 | Protocols | rtsp, onvif |
@@ -30,7 +30,7 @@
 ## Features
 
 - 24/7 full-colour night vision
-- white light illumination
+- hybrid illumination (IR and white light up to 30 m)
 - Digital WDR
 - G.711 audio
 - built-in microphone

@@ -29,6 +29,7 @@
 ## Sources
 
 - https://www.proficomms.eu/files/datasheets/Sunell/8mp-sn-ipv8080edar-z-ir-cable-free-dome-network-camera-datasheet.pdf
+- https://www.sunellsecurity.com/products/pro-ip-camera/sn-ipv8080edar-z.shtml
 
 ---
 *Auto-generated from sunell-sn-ipv8080edar-z.json — do not edit by hand.*

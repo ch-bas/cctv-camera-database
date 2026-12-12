@@ -37,6 +37,7 @@
 
 - https://documentation.meraki.com/IoT/MV_-_Smart_Cameras/Product_Information/MV_Overviews_and_Datasheets/Second_Generation_MV_Cameras%3A_Datasheet
 - https://www.cisco.com/c/en/us/products/collateral/security/physical-security/meraki-cameras/mv-cloud-managed-smart-cameras-ds.pdf
+- https://www.cisco.com/c/dam/en/us/products/collateral/about/mv12-datasheet.pdf
 
 ---
 *Auto-generated from cisco-meraki-mv12we.json — do not edit by hand.*

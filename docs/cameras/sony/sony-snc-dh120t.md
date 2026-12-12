@@ -23,12 +23,12 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 1280x1024 | 30 | H.264 |
+| main | 1280x1024 | 20 | H.264 |
 
 ## Features
 
 - Vandal-resistant 720p HD minidome, IK10-rated
-- 1.3 Megapixel (1280x1024), H.264 at 30 fps
+- 1.3 Megapixel (1280x1024), H.264 at 20 fps (30 fps at 1280x720)
 - Optical 2.9x vari-focal lens with Easy Focus / Easy Zoom
 - Three codecs (H.264/MPEG-4/JPEG) with dual streaming
 - Stream Squared function and DEPA intelligent analytics

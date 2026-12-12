@@ -44,6 +44,7 @@
 
 - https://www.hanwhavision.com/latam-es/products/product-details/TNM-X6320A1WT1-M
 - https://hvsgmpprdstorage.blob.core.windows.net/pim/TNM-X6320A1WT1-M/DataSheet_TNM-X6320A1WT1-M_20251001_EN_112639.pdf
+- https://hvsgmpprdstorage.blob.core.windows.net/pim/TNM-X6320A1WT1-M/DataSheet_TNM-X6320A1WT1-M_20261105_EN_175755.pdf
 
 ---
 *Auto-generated from hanwha-tnm-x6320a1wt1-m.json — do not edit by hand.*

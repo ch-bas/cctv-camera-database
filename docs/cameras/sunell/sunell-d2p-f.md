@@ -27,6 +27,7 @@
 ## Sources
 
 - https://www.sunellsecurity.com/
+- https://www.sunellsecurity.com/products/fixed-thermal-camera/sn-d2p-f-thermal-imaging-camera-for-condition-and-safety-monitoring.shtml
 
 ---
 *Auto-generated from sunell-d2p-f.json — do not edit by hand.*

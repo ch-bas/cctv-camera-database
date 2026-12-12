@@ -35,6 +35,7 @@
 ## Sources
 
 - https://web.archive.org/web/2id_/https://download.vivotek.com/downloadfile/downloads/datasheets/md8531hdatasheet_en.pdf
+- https://download.vivotek.com/downloadfile/downloads/datasheets/md8531hdatasheet_en.pdf
 
 ---
 *Auto-generated from vivotek-md8531h.json — do not edit by hand.*

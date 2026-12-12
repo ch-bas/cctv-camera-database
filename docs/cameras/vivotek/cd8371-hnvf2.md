@@ -39,6 +39,7 @@
 ## Sources
 
 - https://web.archive.org/web/2id_/http://download.vivotek.com/downloadfile/downloads/datasheets/cd8371-hnvf2datasheet_en.pdf
+- https://download.vivotek.com/downloadfile/downloads/datasheets/cd8371-hnvf2datasheet_en.pdf
 
 ---
 *Auto-generated from vivotek-cd8371-hnvf2.json — do not edit by hand.*

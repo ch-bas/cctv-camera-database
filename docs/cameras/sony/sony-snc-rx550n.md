@@ -22,7 +22,7 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 640x480 | 30 | H.264 |
+| main | 640x480 | 10 | H.264 |
 
 ## Features
 

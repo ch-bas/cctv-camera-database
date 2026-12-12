@@ -39,6 +39,7 @@
 ## Sources
 
 - https://web.archive.org/web/2id_/http://download.vivotek.com/downloadfile/downloads/datasheets/cd8371-hntvdatasheet_en.pdf
+- https://download.vivotek.com/downloadfile/downloads/datasheets/cd8371-hntvdatasheet_en.pdf
 
 ---
 *Auto-generated from vivotek-cd8371-hntv.json — do not edit by hand.*

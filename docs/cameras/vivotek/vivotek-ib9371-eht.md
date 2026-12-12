@@ -35,6 +35,7 @@
 ## Sources
 
 - https://web.archive.org/web/2id_/https://download.vivotek.com/downloadfile/downloads/datasheets/ib9371-ehtdatasheet_en.pdf
+- https://download.vivotek.com/downloadfile/downloads/datasheets/ib9371-ehtdatasheet_en.pdf
 
 ---
 *Auto-generated from vivotek-ib9371-eht.json — do not edit by hand.*

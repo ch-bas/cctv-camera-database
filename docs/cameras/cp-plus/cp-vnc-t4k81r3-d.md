@@ -16,7 +16,6 @@
 | Power | DC 12V / PoE (IEEE 802.3af) |
 | Protocols | onvif, rtsp, http |
 | IP rating | IP67 |
-| IK rating | IK10 |
 | Operating temp | -30 to 60°C |
 
 ## Streams

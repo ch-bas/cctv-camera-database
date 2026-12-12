@@ -25,7 +25,7 @@
 - rugged dual-imager fusion camera: Full-HD 2MP 10x-zoom visible + uncooled thermal
 - thermal sensitivity <50 mK
 - IP66 / IP67
-- ONVIF Profile S/G/T + Siqura
+- ONVIF Profile S + Siqura
 - NEMA TS-2 rated (-34 to 74 C)
 
 ## Sources

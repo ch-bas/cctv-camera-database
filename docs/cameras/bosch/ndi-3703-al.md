@@ -38,6 +38,7 @@
 - https://www.networkwebcams.co.uk/content/pdf/bosch/bosch-NDI-3703-AL-datasheet.pdf
 - https://www.a1securitycameras.com/bosch-ndi-3703-al.html
 - https://cdn.commerce.boschsecurity.com/public/documents/NDI_3703_AL_Data_sheet_enUS_121023012491.pdf
+- https://resources.keenfinity.tech/public/documents/NDI_3703_AL_Data_sheet_enUS_121023012491.pdf
 
 ---
 *Auto-generated from bosch-ndi-3703-al.json — do not edit by hand.*

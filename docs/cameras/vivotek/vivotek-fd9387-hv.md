@@ -38,6 +38,7 @@
 ## Sources
 
 - https://web.archive.org/web/2id_/https://download.vivotek.com/downloadfile/downloads/datasheets/fd9387-hvdatasheet_en.pdf
+- https://download.vivotek.com/downloadfile/downloads/datasheets/fd9387-hvdatasheet_en.pdf
 
 ---
 *Auto-generated from vivotek-fd9387-hv.json — do not edit by hand.*
