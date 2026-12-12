@@ -12,7 +12,7 @@
 | Sensor | Exmor R CMOS |
 | Lens | 1× 3.0-9.0mm F1.2-F2.1 |
 | Field of view | 35.6 to 105.3° |
-| Night vision | none, 0.01 lux color |
+| Night vision | none, 0.007 lux, 0.01 lux color |
 | Power | PoE (802.3af) |
 | Storage | microSD ≤ 256GB |
 | Protocols | onvif, rtsp |

@@ -8,7 +8,7 @@
 | Connectivity | ethernet |
 | Resolution | 4K (8MP, 3840×2160) |
 | Sensor | 1/2.7" progressive scan super low lux CMOS |
-| Lens | 1× 4mm |
+| Lens | 1× 4mm F2.0 |
 | Field of view | 86 horizontal° |
 | Night vision | hybrid (30m), 0.01 lux color |
 | Power | PoE (IEEE 802.3af) / DC 12V |

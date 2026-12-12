@@ -27,6 +27,7 @@
 ## Sources
 
 - https://www.sunellsecurity.com/products/video-intercoms/door-station/sn-ds10-01-s.shtml
+- https://www.sunellsecurity.com/resources/file/SN-DS10-01-S_Datasheet_202604.pdf
 
 ---
 *Auto-generated from sunell-sn-ds10-01-s.json — do not edit by hand.*

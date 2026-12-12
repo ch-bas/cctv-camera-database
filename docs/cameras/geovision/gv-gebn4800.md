@@ -24,6 +24,7 @@
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
 | main | 2688x1520 | 30 | — |
+| sub | 1280x720 | 30 | — |
 
 ## Features
 

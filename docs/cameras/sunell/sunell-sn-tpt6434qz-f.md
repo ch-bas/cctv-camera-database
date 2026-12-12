@@ -27,6 +27,7 @@
 ## Sources
 
 - https://www.sunellsecurity.com/
+- https://www.sunellsecurity.com/resources/file/SN-TPT6434QZ-F_Datasheet_202607.pdf
 
 ---
 *Auto-generated from sunell-sn-tpt6434qz-f.json — do not edit by hand.*

@@ -19,6 +19,13 @@
 | Two-way audio | No |
 | Operating temp | -20 to 55°C |
 
+## Streams
+
+| Stream | Resolution | FPS | Codec |
+|--------|-----------|-----|-------|
+| main | 1920x1080 | 30 | H.265 |
+| sub | 704x480 | 30 | H.265 |
+
 ## Features
 
 - IR and white light illumination

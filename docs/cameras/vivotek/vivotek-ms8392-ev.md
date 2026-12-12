@@ -35,6 +35,7 @@
 ## Sources
 
 - https://web.archive.org/web/2id_/https://download.vivotek.com/downloadfile/downloads/datasheets/ms8392-evdatasheet_en.pdf
+- https://download.vivotek.com/downloadfile/downloads/datasheets/ms8392-evdatasheet_en.pdf
 
 ---
 *Auto-generated from vivotek-ms8392-ev.json — do not edit by hand.*

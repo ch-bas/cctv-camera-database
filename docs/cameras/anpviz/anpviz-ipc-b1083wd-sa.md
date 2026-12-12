@@ -9,6 +9,7 @@
 | Type | bullet |
 | Connectivity | ethernet |
 | Resolution | 8MP (8MP) |
+| Sensor | 1/3" HD CMOS |
 | Night vision | hybrid (30m) |
 | Power | PoE |
 | Storage | microSD ≤ 512GB, NVR |

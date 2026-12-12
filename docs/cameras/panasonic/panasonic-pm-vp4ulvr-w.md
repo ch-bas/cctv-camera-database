@@ -12,7 +12,7 @@
 | Sensor | 1/2.7" CMOS |
 | Lens | 1× 4.8-120mm F1.65-F3.8 |
 | Field of view | 55-2.4° |
-| Night vision | ir (160m), 0.01 lux color |
+| Night vision | ir (160m), 0.002 lux, 0.01 lux color |
 | Power | DC 12V / PoE+ |
 | Storage | microSD ≤ 256GB |
 | Protocols | rtsp, onvif |
@@ -20,6 +20,14 @@
 | IK rating | IK10 |
 | Two-way audio | No |
 | Operating temp | -40 to 60°C |
+
+## Streams
+
+| Stream | Resolution | FPS | Codec |
+|--------|-----------|-----|-------|
+| main | 2560x1440 | 30 | H.265 |
+| sub | 704x480 | 30 | H.265 |
+| third | 1920x1080 | 30 | H.265 |
 
 ## Features
 

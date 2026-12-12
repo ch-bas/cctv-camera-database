@@ -7,8 +7,8 @@
 | Type | ptz |
 | Connectivity | ethernet |
 | Resolution | (8MP) |
+| Sensor | 1/2.8" Progressive Scan CMOS |
 | Power | PoE |
-| Storage | microSD ≤ 512GB |
 | Protocols | onvif |
 | IP rating | IP66 |
 | Two-way audio | Yes |

@@ -43,6 +43,7 @@
 ## Sources
 
 - https://web.archive.org/web/2id_/http://download.vivotek.com/downloadfile/downloads/datasheets/fd9381-htvdatasheet_en.pdf
+- https://download.vivotek.com/downloadfile/downloads/datasheets/fd9381-htvdatasheet_en.pdf
 
 ---
 *Auto-generated from vivotek-fd9381-htv.json — do not edit by hand.*

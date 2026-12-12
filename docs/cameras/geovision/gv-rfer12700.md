@@ -8,7 +8,7 @@
 | Connectivity | ethernet |
 | Resolution | 12MP (12MP, 3840×3000) |
 | Sensor | 1/2.3" progressive scan CMOS |
-| Lens | 1× 1.6mm |
+| Lens | 1× 1.6mm F2.0 |
 | Field of view | 180 horizontal° |
 | Night vision | ir (10m), 0.01 lux color |
 | Power | PoE (IEEE 802.3af) / DC 12V |

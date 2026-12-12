@@ -39,6 +39,7 @@
 ## Sources
 
 - https://www.hanwhavision.com/
+- https://hvsgmpprdstorage.blob.core.windows.net/pim/SNP-3371TH/10/SNP-3371TH_3371-ENG-1p-Datasheet-20140402.pdf
 
 ---
 *Auto-generated from hanwha-snp-3371th.json — do not edit by hand.*

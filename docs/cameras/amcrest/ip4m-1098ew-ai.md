@@ -12,13 +12,21 @@
 | Sensor | 1/2.8" Starvis CMOS |
 | Lens | 1× 2.7-13.5mm F1.6 |
 | Field of view | 34.6-112.3° |
-| Night vision | hybrid (50m), 0.005 lux color |
+| Night vision | hybrid (50m), 0.0005 lux, 0.005 lux color |
 | Power | PoE+ (802.3at) / DC 24V |
-| Storage | microSD ≤ 512GB, NVR |
+| Storage | microSD ≤ 256GB, NVR |
 | Protocols | rtsp, onvif |
 | IP rating | IP66 |
 | Two-way audio | Yes |
 | Operating temp | -30 to 60°C |
+
+## Streams
+
+| Stream | Resolution | FPS | Codec |
+|--------|-----------|-----|-------|
+| main | 2560x1440 | 30 | — |
+| sub1 | 704x576 | 30 | — |
+| sub2 | 1280x720 | 30 | — |
 
 ## Features
 

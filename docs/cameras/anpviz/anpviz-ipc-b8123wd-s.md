@@ -7,7 +7,8 @@
 | Type | bullet |
 | Connectivity | ethernet |
 | Resolution | 12MP (12MP) |
-| Night vision | hybrid |
+| Sensor | 1/2.5" Progressive Scan CMOS |
+| Night vision | hybrid (30m) |
 | Power | PoE |
 | Protocols | onvif, rtsp |
 | IP rating | IP66 |

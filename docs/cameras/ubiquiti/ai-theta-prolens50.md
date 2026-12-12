@@ -7,7 +7,6 @@
 | Brand | Ubiquiti |
 | Model | UniFi Protect AI Theta Pro Long-Distance Lens |
 | Type | bullet |
-| Connectivity | ethernet |
 | Resolution | 4K (16:9) (8MP, 3840×2160) |
 | Sensor | 1/1.8" 8MP CMOS |
 | Lens | 1× |

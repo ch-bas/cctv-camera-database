@@ -10,7 +10,7 @@
 | Sensor | 1/2.66" low-illumination CMOS |
 | Lens | 3.6mm F1.6 |
 | Night vision | hybrid (30m), 0.005 lux color |
-| Protocols | rtsp, onvif |
+| Protocols | rtsp, onvif, http, rtmp |
 | IP rating | IP65 |
 | Two-way audio | Yes |
 | Operating temp | -20 to 50°C |
@@ -39,6 +39,7 @@
 ## Sources
 
 - https://www.mapesen.com/active-deterrence/m6j-lite-series.html
+- https://www.mapesen.com/web/userfiles/productfile/p2pchange/M6JQ80XSFA2-Pspecification-mapesenV.I03.pdf
 
 ---
 *Auto-generated from mapesen-m6jq80xsfa2-p.json — do not edit by hand.*

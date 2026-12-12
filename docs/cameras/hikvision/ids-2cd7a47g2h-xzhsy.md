@@ -15,7 +15,7 @@
 | Night vision | hybrid (100m), 0.0001 lux, 0.0003 lux color |
 | Power | PoE (802.3at, Type 2, Class 4) max. 23.1W, 12 VDC max. 21.6W, or 24 VAC max. 20.8W |
 | Storage | microSD ≤ 1024GB, NVR |
-| Protocols | onvif, rtsp |
+| Protocols | onvif, rtsp, http, rtmp |
 | IP rating | IP67 |
 | IK rating | IK10 |
 | Two-way audio | Yes |

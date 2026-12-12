@@ -7,7 +7,6 @@
 | Brand | Hikvision |
 | Model | DS-2CFP38/EU |
 | Type | turret |
-| Connectivity | ethernet |
 | Resolution | 8MP (8MP, 3840×2160) |
 | Sensor | 1/2.7" Progressive Scan CMOS |
 | Lens | 1× 2.8 or 4 (fixed, optional)mm F2.0 |

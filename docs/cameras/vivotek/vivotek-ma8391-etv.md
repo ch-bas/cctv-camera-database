@@ -34,6 +34,7 @@
 ## Sources
 
 - https://web.archive.org/web/2id_/https://download.vivotek.com/downloadfile/downloads/datasheets/ma8391-etvdatasheet_en.pdf
+- https://download.vivotek.com/downloadfile/downloads/datasheets/ma8391-etvdatasheet_en.pdf
 
 ---
 *Auto-generated from vivotek-ma8391-etv.json — do not edit by hand.*

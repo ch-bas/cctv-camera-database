@@ -15,7 +15,7 @@
 | Night vision | color (3m), 1 lux color |
 | Power | DC 5V (AC adapter) |
 | Protocols | onvif, rtsp |
-| Two-way audio | No |
+| Two-way audio | Yes |
 | Operating temp | 0 to 50°C |
 
 ## Streams

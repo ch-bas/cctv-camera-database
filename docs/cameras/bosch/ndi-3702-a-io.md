@@ -46,6 +46,7 @@
 - https://cdn.commerce.boschsecurity.com/public/documents/NDI_3702_A_Data_sheet_enUS_121021008523.pdf
 - https://commerce.boschsecurity.com/xf/en/FLEXIDOME-indoor-3100i/p/F.01U.427.709/
 - https://blog.midches.com/blog/flexidome-3100i-io-models-versatility-everyday-surveillance
+- https://resources.keenfinity.tech/public/documents/NDI_3702_A_IO_Data_sheet_enUS_125014593547.pdf
 
 ---
 *Auto-generated from bosch-ndi-3702-a-io.json — do not edit by hand.*

@@ -39,6 +39,7 @@
 ## Sources
 
 - https://www.hanwhavision.com/global/products/product-details/QNE-7080RVW
+- https://hvsgmpprdstorage.blob.core.windows.net/pim/CDB/QNE-6080RV/Manuals_QNE-6080RV,QNE-7080RV,QNE-6080RVW,QNE-7080RVW_230602_EN.pdf
 
 ---
 *Auto-generated from hanwha-qne-7080rvw.json — do not edit by hand.*

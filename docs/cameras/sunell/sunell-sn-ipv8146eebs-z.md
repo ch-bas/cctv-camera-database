@@ -27,6 +27,7 @@
 ## Sources
 
 - https://www.sunellsecurity.com/
+- https://www.sunellsecurity.com/resources/file/SN-IPV8146EEBS-Z_Datasheet_202604.pdf
 
 ---
 *Auto-generated from sunell-sn-ipv8146eebs-z.json — do not edit by hand.*

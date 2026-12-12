@@ -15,6 +15,7 @@
 | Night vision | ir (40m), 0.01 lux color |
 | Power | 12 VDC / PoC (power over coax) |
 | IP rating | IP67 |
+| IK rating | IK10 |
 | Operating temp | -40 to 60°C |
 
 ## Features

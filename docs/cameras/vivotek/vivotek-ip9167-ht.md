@@ -36,6 +36,7 @@
 ## Sources
 
 - https://web.archive.org/web/2id_/https://download.vivotek.com/downloadfile/downloads/datasheets/ip9167-htdatasheet_en.pdf
+- https://download.vivotek.com/downloadfile/downloads/datasheets/ip9167-htdatasheet_en.pdf
 
 ---
 *Auto-generated from vivotek-ip9167-ht.json — do not edit by hand.*

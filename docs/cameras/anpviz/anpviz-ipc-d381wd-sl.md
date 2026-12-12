@@ -7,6 +7,7 @@
 | Type | turret |
 | Connectivity | ethernet |
 | Resolution | 8MP (8MP, 3840×2160) |
+| Sensor | 1/3" Progressive Scan CMOS |
 | Lens | 1× 2.8mm F1.6 |
 | Night vision | hybrid (30m) |
 | Power | PoE |

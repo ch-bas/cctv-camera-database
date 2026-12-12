@@ -8,7 +8,7 @@
 | Connectivity | ethernet |
 | Resolution | 1080p (2MP, 1920×1080) |
 | Sensor | 1/2.7" progressive scan low lux CMOS |
-| Lens | 1× 2.8-12mm |
+| Lens | 1× 2.8-12mm F1.6 |
 | Field of view | 33.4-103.6 horizontal° |
 | Night vision | ir (40m), 0.003 lux color |
 | Power | PoE (IEEE 802.3af) / DC 12V |

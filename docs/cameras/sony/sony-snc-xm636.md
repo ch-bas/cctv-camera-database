@@ -12,7 +12,7 @@
 | Sensor | Exmor CMOS |
 | Lens | 1× 3.8mm F2.2 |
 | Field of view | 83° |
-| Night vision | none, 0.3 lux color |
+| Night vision | none, 0.3 lux, 0.3 lux color |
 | Power | PoE (802.3af) |
 | Protocols | onvif, rtsp |
 | IP rating | IP66 |

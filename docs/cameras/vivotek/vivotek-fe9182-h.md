@@ -36,6 +36,7 @@
 ## Sources
 
 - https://web.archive.org/web/2id_/https://download.vivotek.com/downloadfile/downloads/datasheets/fe9182-hdatasheet_en.pdf
+- https://download.vivotek.com/downloadfile/downloads/datasheets/fe9182-hdatasheet_en.pdf
 
 ---
 *Auto-generated from vivotek-fe9182-h.json — do not edit by hand.*

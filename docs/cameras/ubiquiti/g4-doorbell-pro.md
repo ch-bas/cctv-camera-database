@@ -7,7 +7,7 @@
 | Brand | Ubiquiti |
 | Model | UniFi Protect G4 Doorbell Pro |
 | Type | doorbell |
-| Connectivity | wifi, ethernet |
+| Connectivity | wifi |
 | Resolution | 2MP (main camera; separate 2MP package camera) (2MP, 1600×1200) |
 | Sensor | 5MP CMOS (main camera); 8MP CMOS (package camera) |
 | Lens | 2× |

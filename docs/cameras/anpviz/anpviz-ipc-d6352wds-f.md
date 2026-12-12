@@ -7,10 +7,12 @@
 | Type | fisheye |
 | Connectivity | ethernet |
 | Resolution | (5MP) |
+| Sensor | 1/2.7" Progressive Scan CMOS |
 | Field of view | 360° |
-| Night vision | ir |
+| Night vision | ir (8m) |
 | Storage | microSD ≤ 512GB, NVR |
 | Protocols | onvif, rtsp |
+| Two-way audio | No |
 
 ## Features
 

@@ -10,10 +10,17 @@
 | Sensor | 1/2.8" CMOS |
 | Lens | 3.6mm F1.6 |
 | Night vision | hybrid (30m), 0.005 lux color |
-| Protocols | rtsp, onvif |
+| Protocols | rtsp, onvif, http |
 | IP rating | IP65 |
 | Two-way audio | Yes |
 | Operating temp | -10 to 50°C |
+
+## Streams
+
+| Stream | Resolution | FPS | Codec |
+|--------|-----------|-----|-------|
+| main | 2592x1904 | 20 | — |
+| sub | 720x576 | — | — |
 
 ## Features
 

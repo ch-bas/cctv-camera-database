@@ -34,6 +34,7 @@
 ## Sources
 
 - https://web.archive.org/web/2id_/https://download.vivotek.com/downloadfile/downloads/datasheets/ip816a-lpckitdatasheet_en.pdf
+- https://download.vivotek.com/downloadfile/downloads/datasheets/ip816a-lpckitdatasheet_en.pdf
 
 ---
 *Auto-generated from vivotek-ip816a-lpckit.json — do not edit by hand.*

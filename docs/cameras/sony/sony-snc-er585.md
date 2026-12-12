@@ -12,8 +12,9 @@
 | Sensor | 1/2.8-type Exmor CMOS |
 | Lens | 1× 4.3-129.0mm F1.6-F4.7 |
 | Field of view | 59.5 to 2.1° |
-| Night vision | none, 1.7 lux color |
+| Night vision | none, 0.3 lux, 1.7 lux color |
 | Power | 24V AC (built-in heater) |
+| Storage | microSD ≤ 32GB |
 | Protocols | onvif, rtsp |
 | IP rating | IP66 |
 | IK rating | IK10 |

@@ -12,16 +12,24 @@
 | Sensor | 1/2.7" CMOS |
 | Lens | 1× 3.6mm F1.6 |
 | Field of view | 91.5° |
-| Night vision | color (20m), 0.007 lux color |
+| Night vision | hybrid (30m), 0.007 lux color |
 | Power | DC 12V / PoE |
 | Protocols | rtsp, onvif |
 | IP rating | IP67 |
 | Two-way audio | No |
+| Operating temp | -30 to 60°C |
+
+## Streams
+
+| Stream | Resolution | FPS | Codec |
+|--------|-----------|-----|-------|
+| main | 3200x1800 | 20 | H.265 |
+| sub | 1280x720 | 30 | H.265 |
 
 ## Features
 
 - 24/7 full-colour night vision
-- white light illumination
+- hybrid illumination (IR up to 30 m, white light up to 20 m)
 - Digital WDR
 - G.711 audio
 - built-in microphone

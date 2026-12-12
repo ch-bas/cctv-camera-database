@@ -7,6 +7,7 @@
 | Type | turret |
 | Connectivity | ethernet |
 | Resolution | 5MP (5MP, 2590×1944) |
+| Sensor | 1/2.7" Progressive Scan CMOS |
 | Lens | 1× 2.7-13.5mm |
 | Night vision | ir (30m) |
 | Power | PoE |

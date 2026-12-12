@@ -33,6 +33,7 @@
 
 - https://techspecs.ui.com/unifi/cameras-nvrs/uvc-ai-bullet
 - https://store.ui.com/us/en/products/uvc-ai-bullet
+- https://dl.ui.com/ds/uvc-ai-bullet_ds.pdf
 
 ---
 *Auto-generated from ubiquiti-ai-bullet.json — do not edit by hand.*

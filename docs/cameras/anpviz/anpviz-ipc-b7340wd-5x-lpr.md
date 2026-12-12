@@ -7,6 +7,7 @@
 | Type | bullet |
 | Connectivity | ethernet |
 | Resolution | 4MP (4MP, 2688×1520) |
+| Sensor | 1/3" Progressive Scan CMOS |
 | Lens | 1× 2.7-13.5mm |
 | Night vision | ir (40m) |
 | Power | PoE |

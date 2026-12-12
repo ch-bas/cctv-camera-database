@@ -12,8 +12,9 @@
 | Sensor | 1/4-type EXview HAD CCD |
 | Lens | 1× 3.4-122.4mm F1.6-F4.5 |
 | Field of view | 57.8 to 1.7° |
-| Night vision | none, 1.4 lux color |
+| Night vision | none, 0.15 lux, 1.4 lux color |
 | Power | PoE+ (802.3at) / 24V AC |
+| Storage | microSD ≤ 32GB |
 | Protocols | onvif, rtsp |
 | Operating temp | -5 to 50°C |
 

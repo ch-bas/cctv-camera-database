@@ -23,7 +23,7 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 2048x1536 | 30 | H.264 |
+| main | 2048x1536 | 12 | MJPEG |
 
 ## Features
 
@@ -33,6 +33,7 @@
 - Stream Squared function to replace two SD cameras
 - IK10 vandal-resistant, powered by PoE
 - ONVIF v1.01 conformance for multi-vendor systems
+- H.264/MPEG-4 up to 15 fps at 1920x1080 (JPEG 12 fps at 2048x1536)
 
 ## Sources
 

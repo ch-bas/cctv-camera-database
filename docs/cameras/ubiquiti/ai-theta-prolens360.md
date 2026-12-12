@@ -7,7 +7,6 @@
 | Brand | Ubiquiti |
 | Model | UniFi Protect AI Theta Pro 360 Lens |
 | Type | panoramic |
-| Connectivity | ethernet |
 | Resolution | 4MP (1:1) (4MP, 2160×2160) |
 | Sensor | 1/1.8" 8MP CMOS |
 | Lens | 1× |

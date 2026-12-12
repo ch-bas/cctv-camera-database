@@ -26,6 +26,7 @@
 
 - https://www.hanwhavision.com/us/products/product-details/TNO-X6074EPT1-Z
 - https://hvsgmpprdstorage.blob.core.windows.net/pim/TNO-X6074EPT1-Z/DataSheet_TNO-X6074EPT1-Z_20260920_US_130424.pdf
+- https://hvsgmpprdstorage.blob.core.windows.net/pim/TNO-X6074EPT1-Z/DataSheet_TNO-X6074EPT1-Z_20260817_EN.pdf
 
 ---
 *Auto-generated from hanwha-tno-x6074ept1-z.json — do not edit by hand.*

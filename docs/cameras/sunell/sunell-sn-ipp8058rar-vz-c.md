@@ -32,6 +32,7 @@
 ## Sources
 
 - https://www.sunellsecurity.com/products/fips-compliant/sn-ipp8058rar-vz-c-4x5mp-multi-sensor-camera.shtml
+- https://www.sunellsecurity.com/products/panoramic-ip-camera/sn-ipp8058rar-vz-c-4x5mp-multi-sensor-camera.shtml
 
 ---
 *Auto-generated from sunell-sn-ipp8058rar-vz-c.json — do not edit by hand.*

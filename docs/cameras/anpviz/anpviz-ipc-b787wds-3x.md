@@ -7,9 +7,11 @@
 | Type | bullet |
 | Connectivity | ethernet |
 | Resolution | 8MP (8MP, 3840×2160) |
+| Sensor | 1/3" Progressive Scan CMOS |
 | Lens | 1× 3.6-10mm |
 | Night vision | ir (30m) |
 | Power | PoE |
+| Storage | microSD ≤ 512GB |
 | Protocols | onvif, rtsp |
 | IP rating | IP66 |
 | Two-way audio | No |

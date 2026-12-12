@@ -36,6 +36,7 @@
 ## Sources
 
 - https://web.archive.org/web/2id_/https://download.vivotek.com/downloadfile/downloads/datasheets/fe9382-ehvdatasheet_en.pdf
+- https://download.vivotek.com/downloadfile/downloads/datasheets/fe9382-ehvdatasheet_en.pdf
 
 ---
 *Auto-generated from vivotek-fe9382-ehv.json — do not edit by hand.*

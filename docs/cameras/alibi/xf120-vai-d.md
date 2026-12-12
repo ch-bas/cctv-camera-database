@@ -17,6 +17,7 @@
 | Storage | NVR |
 | Protocols | hdcvi |
 | IP rating | IP67 |
+| IK rating | IK10 |
 | Two-way audio | Yes |
 
 ## Features

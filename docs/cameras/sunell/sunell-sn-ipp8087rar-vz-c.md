@@ -32,6 +32,7 @@
 ## Sources
 
 - https://www.sunellsecurity.com/products/fips-compliant/sn-ipp8087rar-vz-c-4x8mp-multi-sensor-camera.shtml
+- https://www.sunellsecurity.com/products/panoramic-ip-camera/sn-ipp8087rar-vz-c-4x8mp-multi-sensor-camera.shtml
 
 ---
 *Auto-generated from sunell-sn-ipp8087rar-vz-c.json — do not edit by hand.*

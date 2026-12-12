@@ -7,12 +7,14 @@
 | Type | ptz |
 | Connectivity | ethernet |
 | Resolution | (4MP) |
+| Sensor | 1/2.8" Progressive Scan CMOS |
 | Lens | 2× 4.8-120mmmm |
 | Field of view | 180° |
 | Night vision | hybrid (100m) |
 | Power | PoE |
-| Storage | NVR |
+| Storage | microSD ≤ 512GB, NVR |
 | Protocols | onvif, rtsp |
+| IP rating | IP66 |
 | Two-way audio | No |
 
 ## Features

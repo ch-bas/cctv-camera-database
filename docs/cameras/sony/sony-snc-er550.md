@@ -12,8 +12,9 @@
 | Sensor | 1/4-type Exmor CMOS |
 | Lens | 1× 3.5-98mm F1.35-F3.7 |
 | Field of view | 55.9 to 2.1° |
-| Night vision | none, 1 lux color |
+| Night vision | none, 0.1 lux, 1 lux color |
 | Power | PoE+ (802.3at) / 24V AC |
+| Storage | microSD ≤ 32GB |
 | Protocols | onvif, rtsp |
 | Operating temp | -5 to 50°C |
 

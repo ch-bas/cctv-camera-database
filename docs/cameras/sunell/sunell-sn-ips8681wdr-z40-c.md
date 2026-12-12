@@ -31,6 +31,7 @@
 ## Sources
 
 - https://www.sunellsecurity.com/resources/file/2025/06/16/SN-IPS8681WDR-Z40_Datasheet_202607.pdf
+- https://www.sunellsecurity.com/products/network-ptz-camera/sn-ips8681wdr-z40-c-8mp-40x-ultra-starlight-ptz-camera.shtml
 
 ---
 *Auto-generated from sunell-sn-ips8681wdr-z40-c.json — do not edit by hand.*

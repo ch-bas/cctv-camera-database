@@ -41,6 +41,7 @@
 ## Sources
 
 - https://web.archive.org/web/2id_/http://download.vivotek.com/downloadfile/downloads/datasheets/fe9582-ehnvdatasheet_en.pdf
+- https://download.vivotek.com/downloadfile/downloads/datasheets/fe9582-ehnvdatasheet_en.pdf
 
 ---
 *Auto-generated from vivotek-fe9582-ehnv.json — do not edit by hand.*

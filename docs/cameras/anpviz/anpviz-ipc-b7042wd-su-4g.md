@@ -7,6 +7,7 @@
 | Type | bullet |
 | Connectivity | ethernet, 4g |
 | Resolution | (4MP) |
+| Sensor | 1/3" Progressive Scan CMOS |
 | Storage | microSD ≤ 256GB |
 | Protocols | onvif, rtsp |
 | IP rating | IP67 |

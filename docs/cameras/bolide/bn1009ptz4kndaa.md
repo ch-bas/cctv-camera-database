@@ -10,13 +10,21 @@
 | Sensor | 1/1.8" progressive scan CMOS |
 | Lens | 1× 5.5-202mm F1.6 |
 | Field of view | 60 to 2.31 horizontal° |
-| Night vision | ir (200m), 0.0005 lux color |
+| Night vision | hybrid (200m), 0.0005 lux color |
 | Storage | microSD ≤ 256GB |
 | Protocols | rtsp, onvif |
 | IP rating | IP67 |
 | IK rating | IK10 |
 | Two-way audio | Yes |
 | Operating temp | -30 to 60°C |
+
+## Streams
+
+| Stream | Resolution | FPS | Codec |
+|--------|-----------|-----|-------|
+| main | 3840x2160 | 30 | — |
+| sub | 1920x1080 | 30 | — |
+| third | 640x480 | 30 | — |
 
 ## Features
 

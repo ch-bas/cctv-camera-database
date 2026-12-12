@@ -42,6 +42,7 @@
 ## Sources
 
 - https://www.hanwhavision.com/global/products/product-details/XNV-6080RS
+- https://hvsgmpprdstorage.blob.core.windows.net/pim/XNV-6120RS/09/Manuals_XNV-6080RSXNV-8080RSXNV-6120RS_190716_EN.pdf
 
 ---
 *Auto-generated from hanwha-xnv-6080rs.json — do not edit by hand.*

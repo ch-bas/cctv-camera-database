@@ -11,7 +11,7 @@
 | Lens | 3.6mmmm F1.6 |
 | Night vision | hybrid (30m), 0.005 lux color |
 | Storage | microSD ≤ 512GB |
-| Protocols | rtsp, onvif |
+| Protocols | rtsp, onvif, http, rtmp |
 | IP rating | IP65 |
 | Two-way audio | Yes |
 | Operating temp | -20 to 50°C |

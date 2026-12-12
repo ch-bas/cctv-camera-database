@@ -12,8 +12,8 @@
 | Field of view | 180 horizontal, 100 vertical, 180 diagonal° |
 | Night vision | ir (20m), 0.01 lux color |
 | Power | PoE (IEEE 802.3af) / DC 12V |
-| Storage | microSD ≤ 512GB, NVR |
-| Protocols | onvif, rtsp |
+| Storage | microSD ≤ 256GB, NVR |
+| Protocols | onvif, rtsp, http, rtmp |
 | IP rating | IP67 |
 | Two-way audio | No |
 | Operating temp | -30 to 60°C |
@@ -24,6 +24,7 @@
 |--------|-----------|-----|-------|
 | main | 2880x1620 | 30 | H.265 |
 | sub | 1920x1080 | 30 | H.265 |
+| third | 720x576 | 30 | — |
 
 ## Features
 

@@ -34,6 +34,7 @@
 ## Sources
 
 - https://web.archive.org/web/2id_/https://download.vivotek.com/downloadfile/downloads/datasheets/fe8181datasheet_en.pdf
+- https://download.vivotek.com/downloadfile/downloads/datasheets/fe8181datasheet_en.pdf
 
 ---
 *Auto-generated from vivotek-fe8181.json — do not edit by hand.*

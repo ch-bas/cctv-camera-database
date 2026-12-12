@@ -12,9 +12,9 @@
 | Sensor | 1/3" CMOS |
 | Lens | 1× 2.8mm F1.6 |
 | Field of view | 114° |
-| Night vision | hybrid, 0.005 lux color |
+| Night vision | hybrid (30m), 0.005 lux color |
 | Power | PoE |
-| Storage | NVR |
+| Storage | microSD ≤ 512GB, NVR |
 | Protocols | onvif, rtsp |
 | IP rating | IP67 |
 | Two-way audio | No |

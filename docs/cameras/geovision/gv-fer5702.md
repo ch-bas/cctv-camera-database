@@ -8,7 +8,7 @@
 | Connectivity | ethernet |
 | Resolution | 5MP (5MP, 2592×1944) |
 | Sensor | 1/2.8" progressive scan CMOS |
-| Lens | 1× 1.4mm |
+| Lens | 1× 1.4mm F2.0 |
 | Field of view | 180 horizontal° |
 | Night vision | ir (20m), 0.01 lux color |
 | Power | PoE (IEEE 802.3af) / DC 12V |

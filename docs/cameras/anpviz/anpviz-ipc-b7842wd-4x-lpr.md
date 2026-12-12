@@ -13,6 +13,7 @@
 | Lens | 1× 8-32mm F1.0 |
 | Night vision | ir (100m), 0.0005 lux color |
 | Power | PoE |
+| Storage | microSD ≤ 512GB |
 | Protocols | onvif |
 | IP rating | IP67 |
 | IK rating | IK10 |

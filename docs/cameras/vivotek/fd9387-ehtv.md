@@ -42,6 +42,7 @@
 ## Sources
 
 - https://web.archive.org/web/2id_/http://download.vivotek.com/downloadfile/downloads/datasheets/fd9387-ehtvdatasheet_en.pdf
+- https://download.vivotek.com/downloadfile/downloads/datasheets/fd9387-ehtvdatasheet_en.pdf
 
 ---
 *Auto-generated from vivotek-fd9387-ehtv.json — do not edit by hand.*

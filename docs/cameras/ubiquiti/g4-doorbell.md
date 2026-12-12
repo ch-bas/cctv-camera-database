@@ -7,7 +7,7 @@
 | Brand | Ubiquiti |
 | Model | UniFi Protect G4 Doorbell |
 | Type | doorbell |
-| Connectivity | wifi, ethernet |
+| Connectivity | wifi |
 | Resolution | 2MP (2MP, 1600×1200) |
 | Sensor | 5MP CMOS |
 | Lens | 1× |

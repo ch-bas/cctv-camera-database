@@ -8,7 +8,7 @@
 | Connectivity | ethernet |
 | Resolution | 4MP (4MP, 2880×1620) |
 | Sensor | 1/2.7" progressive scan super low lux CMOS |
-| Lens | 1× 1.68mm |
+| Lens | 1× 1.68mm F2.0 |
 | Field of view | 180 horizontal° |
 | Night vision | hybrid (20m), 0.01 lux color |
 | Power | 12V DC / PoE (IEEE802.3af) |

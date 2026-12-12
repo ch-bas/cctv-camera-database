@@ -37,6 +37,7 @@
 ## Sources
 
 - https://web.archive.org/web/2id_/https://download.vivotek.com/downloadfile/downloads/datasheets/ib8367adatasheet_en.pdf
+- https://download.vivotek.com/downloadfile/downloads/datasheets/ib8367adatasheet_en.pdf
 
 ---
 *Auto-generated from vivotek-ib8367a.json — do not edit by hand.*

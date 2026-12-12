@@ -28,6 +28,7 @@
 ## Sources
 
 - https://web.archive.org/web/2id_/https://download.vivotek.com/downloadfile/downloads/datasheets/sf8172datasheet_en.pdf
+- https://download.vivotek.com/downloadfile/downloads/datasheets/sf8172datasheet_en.pdf
 
 ---
 *Auto-generated from vivotek-sf8172.json — do not edit by hand.*

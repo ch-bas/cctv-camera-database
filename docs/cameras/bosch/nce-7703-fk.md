@@ -46,6 +46,7 @@
 - https://www.networkwebcams.co.uk/content/pdf/bosch/bosch-NCE-7703-FK-datasheet.pdf
 - https://www.use-ip.co.uk/bosch-nce-7703-fk.html
 - https://madison.tech/products/bosch-flexidome-corner-7100i-ir-nce-7703-fk/
+- https://resources.keenfinity.tech/public/documents/NCE_7703_FK_Data_sheet_enUS_104889400459.pdf
 
 ---
 *Auto-generated from bosch-nce-7703-fk.json — do not edit by hand.*

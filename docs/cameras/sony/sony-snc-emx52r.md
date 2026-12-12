@@ -12,8 +12,9 @@
 | Sensor | Exmor R CMOS |
 | Lens | 1× 3-10mm F1.3 |
 | Field of view | 29 to 92° |
-| Night vision | ir (30m), 0.24 lux color |
+| Night vision | ir (30m), 0.03 lux, 0.24 lux color |
 | Power | PoE (802.3af) / 12V DC / 24V AC |
+| Storage | microSD ≤ 2048GB |
 | Protocols | onvif, rtsp |
 | IP rating | IP66 |
 | IK rating | IK10 |

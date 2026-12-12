@@ -9,8 +9,10 @@
 | Type | turret |
 | Connectivity | ethernet |
 | Resolution | 8MP (8MP) |
+| Sensor | 1/1.8" Progressive Scan CMOS |
 | Night vision | color (30m) |
 | Power | PoE |
+| Storage | microSD ≤ 512GB |
 | Protocols | onvif |
 | IP rating | IP67 |
 | Two-way audio | Yes |

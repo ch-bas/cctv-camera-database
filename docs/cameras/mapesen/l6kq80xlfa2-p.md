@@ -10,7 +10,7 @@
 | Sensor | 1/2.66" 8MP low illumination CMOS |
 | Lens | 3.6mmmm F1.6 |
 | Night vision | hybrid (40m), 0.005 lux color |
-| Protocols | rtsp, onvif |
+| Protocols | rtsp, onvif, http, rtmp |
 | IP rating | IP67 |
 | Two-way audio | Yes |
 | Operating temp | -20 to 50°C |

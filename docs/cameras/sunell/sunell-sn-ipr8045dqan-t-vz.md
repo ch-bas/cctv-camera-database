@@ -31,6 +31,7 @@
 ## Sources
 
 - https://www.sunellsecurity.com/products/anpr-cameras/sn-ipr8045dqan-t-vz-4mp-lpr-outdoor-camera.shtml
+- https://www.sunellsecurity.com/resources/file/SN-IPR8045DQAN-T-VZ_Datasheet_202607.pdf
 
 ---
 *Auto-generated from sunell-sn-ipr8045dqan-t-vz.json — do not edit by hand.*

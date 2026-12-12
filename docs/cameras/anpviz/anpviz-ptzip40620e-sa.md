@@ -7,6 +7,7 @@
 | Type | ptz |
 | Connectivity | ethernet |
 | Resolution | (6MP) |
+| Sensor | 1/2.8" Progressive Scan CMOS |
 | Lens | 1× |
 | Power | PoE |
 | Storage | microSD ≤ 512GB |

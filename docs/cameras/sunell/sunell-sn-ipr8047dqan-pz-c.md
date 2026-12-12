@@ -32,6 +32,7 @@
 ## Sources
 
 - https://www.sunellsecurity.com/products/fips-compliant/sn-ipr8047dqan-pz-c-4mp-starlight-varifocal-bullet-camera.shtml
+- https://www.sunellsecurity.com/products/ultra-low-light-ip-camera/sn-ipr8047dqan-pz-c-4mp-starlight-varifocal-bullet-camera.shtml
 
 ---
 *Auto-generated from sunell-sn-ipr8047dqan-pz-c.json — do not edit by hand.*

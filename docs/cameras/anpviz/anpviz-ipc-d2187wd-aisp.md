@@ -7,8 +7,10 @@
 | Type | dome |
 | Connectivity | ethernet |
 | Resolution | 8MP (8MP) |
-| Night vision | hybrid |
+| Sensor | 1/1.8" Progressive Scan CMOS |
+| Night vision | hybrid (30m) |
 | Power | PoE |
+| Storage | microSD ≤ 512GB |
 | Protocols | onvif |
 | IP rating | IP67 |
 | IK rating | IK10 |

@@ -7,6 +7,7 @@
 | Type | dome |
 | Connectivity | ethernet |
 | Resolution | 8MP (8MP, 3840×2160) |
+| Sensor | 1/2.8" Progressive Scan CMOS |
 | Night vision | hybrid (30m) |
 | Power | PoE |
 | Storage | microSD ≤ 512GB |

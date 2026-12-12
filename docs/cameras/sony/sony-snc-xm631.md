@@ -12,8 +12,9 @@
 | Sensor | Exmor CMOS |
 | Lens | 1× 2.8mm F2.0 |
 | Field of view | 113° |
-| Night vision | none, 0.3 lux color |
+| Night vision | none, 0.3 lux, 0.3 lux color |
 | Power | PoE (802.3af) |
+| Storage | microSD ≤ 64GB |
 | Protocols | onvif, rtsp |
 | IK rating | IK10 |
 | Operating temp | -10 to 50°C |

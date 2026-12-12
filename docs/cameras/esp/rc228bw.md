@@ -11,6 +11,7 @@
 | Lens | 1× 2.8mm F1.6 |
 | Field of view | 106° |
 | Night vision | hybrid (30m), 0.003 lux color |
+| Power | DC 12V / PoE (802.3af) |
 | Storage | microSD ≤ 512GB |
 | Protocols | rtsp, onvif |
 | IP rating | IP67 |

@@ -15,7 +15,7 @@
 | Night vision | hybrid (30m), 0.001 lux color |
 | Power | PoE (802.3af, Class 3) / DC 12V |
 | Storage | NVR |
-| Protocols | onvif, rtsp |
+| Protocols | onvif, rtsp, http |
 | IP rating | IP67 |
 | Two-way audio | No |
 | Operating temp | -30 to 60°C |

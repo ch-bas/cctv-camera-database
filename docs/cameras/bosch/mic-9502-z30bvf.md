@@ -52,6 +52,7 @@
 
 - https://commerce.boschsecurity.com/gb/en/MIC-IP-fusion-9000i/p/F.01U.368.927/
 - https://cdn.commerce.boschsecurity.com/public/documents/MIC_IP_fusion_9000i_Data_sheet_enUS_75058032907.pdf
+- https://resources.keenfinity.tech/public/documents/MIC_IP_fusion_9000i_Data_sheet_enUS_75058032907.pdf
 
 ---
 *Auto-generated from bosch-mic-9502-z30bvf.json — do not edit by hand.*
