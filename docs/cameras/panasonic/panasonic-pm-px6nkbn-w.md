@@ -10,12 +10,20 @@
 | Connectivity | ethernet |
 | Resolution | 6MP (6MP, 3296×1856) |
 | Sensor | 1/2.5" CMOS |
-| Night vision | none, 0.008 lux color |
+| Night vision | none, 0.002 lux, 0.008 lux color |
 | Power | AC 24V / DC 12V / PoE |
 | Storage | microSD ≤ 256GB |
 | Protocols | rtsp, onvif |
 | Two-way audio | No |
 | Operating temp | -30 to 60°C |
+
+## Streams
+
+| Stream | Resolution | FPS | Codec |
+|--------|-----------|-----|-------|
+| main | 3296x1856 | 30 | H.265 |
+| sub | 1280x720 | 30 | H.265 |
+| third | 704x480 | 30 | H.265 |
 
 ## Features
 

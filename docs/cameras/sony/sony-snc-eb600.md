@@ -12,7 +12,7 @@
 | Sensor | Exmor CMOS |
 | Lens | 1× 3.0-8.0mm F1.0-F1.65 |
 | Field of view | 35.7 to 92.5° |
-| Night vision | none, 0.05 lux color |
+| Night vision | none, 0.04 lux, 0.05 lux color |
 | Power | PoE (802.3af) |
 | Protocols | onvif, rtsp |
 | Operating temp | -10 to 60°C |

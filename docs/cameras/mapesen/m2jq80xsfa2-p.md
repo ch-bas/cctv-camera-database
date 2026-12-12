@@ -11,7 +11,7 @@
 | Lens | 3.6mm F1.6 |
 | Night vision | hybrid (30m), 0.005 lux color |
 | Storage | NVR |
-| Protocols | rtsp, onvif |
+| Protocols | rtsp, onvif, http, rtmp |
 | IP rating | IP65 |
 | Two-way audio | Yes |
 | Operating temp | -20 to 50°C |
@@ -40,6 +40,7 @@
 ## Sources
 
 - https://www.mapesen.com/active-deterrence/m2j-lite-series.html
+- https://www.mapesen.com/web/userfiles/productfile/p2pchange/M2JQ80XSFA2-Pspecification-mapesenV.I01.pdf
 
 ---
 *Auto-generated from mapesen-m2jq80xsfa2-p.json — do not edit by hand.*

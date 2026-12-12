@@ -15,7 +15,7 @@
 | Night vision | color (3m), 1 lux color |
 | Power | PoE (802.3af) |
 | Protocols | onvif, rtsp |
-| Two-way audio | No |
+| Two-way audio | Yes |
 | Operating temp | 0 to 50°C |
 
 ## Streams

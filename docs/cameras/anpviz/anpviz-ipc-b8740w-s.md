@@ -7,6 +7,7 @@
 | Type | bullet |
 | Connectivity | ethernet |
 | Resolution | 4MP (4MP, 2560×1440) |
+| Sensor | 1/3" HD CMOS |
 | Lens | 1× 2.8mm |
 | Field of view | 110° |
 | Night vision | ir (20m) |

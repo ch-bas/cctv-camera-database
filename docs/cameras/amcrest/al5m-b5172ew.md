@@ -12,7 +12,7 @@
 | Sensor | 1/2.7" CMOS |
 | Lens | 1× 2.8 (fixed)mm F1.6 |
 | Field of view | 111 horizontal / 58 vertical / 132 diagonal° |
-| Night vision | hybrid (30m), 0.007 lux color |
+| Night vision | hybrid (30m), 0.0007 lux, 0.007 lux color |
 | Power | 12 VDC / PoE (802.3af) |
 | Storage | microSD ≤ 256GB, NVR |
 | Protocols | rtsp, onvif |

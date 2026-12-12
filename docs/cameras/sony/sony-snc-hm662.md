@@ -12,7 +12,7 @@
 | Sensor | 1/2.5-type CMOS |
 | Lens | 1× 0.98-1.12mm F2.0 |
 | Field of view | 182° |
-| Night vision | none, 0.7 lux color |
+| Night vision | none, 0.3 lux, 0.7 lux color |
 | Power | PoE (802.3af) / 12V DC |
 | Storage | microSD ≤ 32GB |
 | Protocols | onvif, rtsp |

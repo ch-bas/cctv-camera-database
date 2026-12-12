@@ -9,11 +9,14 @@
 | Type | dual-lens |
 | Connectivity | ethernet |
 | Resolution | 4K (8MP, 3840×2160) |
+| Sensor | 2x 1/1.8" Progressive Scan CMOS |
 | Lens | 2× |
 | Field of view | 180° |
-| Night vision | color |
+| Night vision | color (30m) |
 | Power | PoE |
+| Storage | microSD ≤ 512GB |
 | Protocols | onvif, rtsp |
+| IP rating | IP67 |
 | Two-way audio | Yes |
 
 ## Features

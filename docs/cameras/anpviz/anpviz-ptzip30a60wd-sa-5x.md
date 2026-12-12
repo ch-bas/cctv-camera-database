@@ -7,6 +7,7 @@
 | Type | ptz |
 | Connectivity | ethernet |
 | Resolution | 6MP (6MP, 3072×2048) |
+| Sensor | 1/2.8" Progressive Scan CMOS |
 | Lens | 1× 2.7-13.5mm |
 | Night vision | hybrid (40m) |
 | Power | PoE |

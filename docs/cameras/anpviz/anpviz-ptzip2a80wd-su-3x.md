@@ -14,6 +14,8 @@
 | Night vision | ir (30m) |
 | Power | PoE |
 | Protocols | onvif |
+| IP rating | IP66 |
+| IK rating | IK10 |
 | Two-way audio | Yes |
 
 ## Features

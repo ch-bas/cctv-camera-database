@@ -7,8 +7,10 @@
 | Type | bullet |
 | Connectivity | ethernet, 4g, wifi |
 | Resolution | (4MP) |
+| Sensor | 1/1.8" Progressive Scan CMOS |
 | Lens | 1× |
-| Night vision | ir |
+| Night vision | ir (30m) |
+| Storage | microSD ≤ 256GB |
 | Protocols | onvif, rtsp |
 | IP rating | IP66 |
 

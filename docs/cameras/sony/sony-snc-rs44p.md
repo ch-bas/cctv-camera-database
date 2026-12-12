@@ -9,9 +9,10 @@
 | Type | ptz |
 | Connectivity | ethernet |
 | Resolution | PAL SD (752x582) (0.44MP, 752×582) |
+| Sensor | 1/4-type Exwave HAD CCD |
 | Lens | 1× 4.1-73.8mm F1.4-F3.0 |
 | Field of view | 2.8 to 48.0° |
-| Night vision | none |
+| Night vision | none, 0.08 lux, 0.4 lux color |
 | Power | hPoE / 24V AC / 12V DC |
 | Protocols | onvif, rtsp |
 | Operating temp | 0 to 50°C |

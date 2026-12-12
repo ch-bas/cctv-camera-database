@@ -7,6 +7,7 @@
 | Type | ptz |
 | Connectivity | ethernet |
 | Resolution | (4MP) |
+| Sensor | 1/2.8" Progressive Scan CMOS |
 | Field of view | 115° |
 | Night vision | hybrid (40m) |
 | Power | PoE/DC |

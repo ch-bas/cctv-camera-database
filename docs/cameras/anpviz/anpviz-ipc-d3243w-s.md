@@ -7,6 +7,7 @@
 | Type | turret |
 | Connectivity | ethernet |
 | Resolution | 4MP (4MP, 2560×1440) |
+| Sensor | 1/3" Progressive Scan CMOS |
 | Lens | 2.8mm |
 | Field of view | 108° |
 | Night vision | hybrid (30m) |

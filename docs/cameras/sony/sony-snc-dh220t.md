@@ -12,7 +12,7 @@
 | Sensor | Exmor CMOS |
 | Lens | 1× 3.1-8.9mm F1.2-F2.1 |
 | Field of view | 32.3 to 88.5° |
-| Night vision | none, 0.7 lux color |
+| Night vision | none, 0.45 lux, 0.7 lux color |
 | Power | PoE (802.3af) |
 | Protocols | onvif, rtsp |
 | IK rating | IK10 |

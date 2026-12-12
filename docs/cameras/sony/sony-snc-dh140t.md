@@ -12,7 +12,7 @@
 | Sensor | 1/3-type progressive scan Exmor CMOS |
 | Lens | 1× 3.1-8.9mm F1.2-F2.1 |
 | Field of view | 31.2 to 85.4° |
-| Night vision | none, 0.2 lux color |
+| Night vision | none, 0.1 lux, 0.2 lux color |
 | Power | PoE, AC 24V, DC 12V |
 | Protocols | onvif, rtsp |
 | IK rating | IK10 |

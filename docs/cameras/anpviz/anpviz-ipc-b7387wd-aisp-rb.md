@@ -9,8 +9,10 @@
 | Type | bullet |
 | Connectivity | ethernet |
 | Resolution | 4K (8MP) |
+| Sensor | 1/1.8" Progressive Scan CMOS |
 | Night vision | hybrid (60m) |
 | Power | PoE |
+| Storage | microSD ≤ 512GB |
 | Protocols | onvif |
 | IP rating | IP67 |
 | Two-way audio | Yes |

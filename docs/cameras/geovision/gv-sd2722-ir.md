@@ -8,7 +8,7 @@
 | Connectivity | ethernet |
 | Resolution | 2MP (2MP, 1920×1080) |
 | Sensor | 1/1.8" progressive scan super low lux CMOS |
-| Lens | 1× 6.5-143mm |
+| Lens | 1× 6.5-143mm F1.5 |
 | Field of view | 57.2-3.3 horizontal° |
 | Night vision | ir (200m), 0.0005 lux color |
 | Power | DC 24V / AC 24V |

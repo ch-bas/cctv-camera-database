@@ -12,7 +12,7 @@
 | Sensor | 1/4-type Exwave HAD CCD |
 | Lens | 1× 3.4-122.4mm F1.6-F4.5 |
 | Field of view | 1.7 to 57.8° |
-| Night vision | none, 0.7 lux color |
+| Night vision | none, 0.08 lux, 0.7 lux color |
 | Power | HPoE (802.3at), AC 24V, DC 12V |
 | Protocols | onvif, rtsp |
 | Operating temp | 0 to 50°C |

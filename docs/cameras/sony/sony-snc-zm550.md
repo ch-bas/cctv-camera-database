@@ -12,11 +12,17 @@
 | Sensor | 1/3-type Exmor CMOS |
 | Lens | 1× 3.1-8.9mm F1.2-F2.1 |
 | Field of view | 31.2 to 85.4° |
-| Night vision | none, 0.5 lux color |
+| Night vision | none, 0.3 lux, 0.5 lux color |
 | Power | AC 24V, DC 12V |
 | Protocols | onvif, rtsp |
 | Operating temp | -10 to 50°C |
 | Released | 2012 |
+
+## Streams
+
+| Stream | Resolution | FPS | Codec |
+|--------|-----------|-----|-------|
+| main | 1280x720 | 30 | H.264 |
 
 ## Features
 

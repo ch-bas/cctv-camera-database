@@ -10,7 +10,8 @@
 | Sensor | 1/2.66" CMOS |
 | Lens | 3.6mm F1.6 |
 | Night vision | hybrid (40m), 0.005 lux color |
-| Protocols | rtsp, onvif |
+| Storage | microSD ≤ 512GB |
+| Protocols | rtsp, onvif, http, rtmp |
 | IP rating | IP67 |
 | Two-way audio | Yes |
 | Operating temp | -20 to 50°C |
@@ -40,6 +41,7 @@
 ## Sources
 
 - https://www.mapesen.com/active-deterrence/l2k-lite-series.html
+- https://www.mapesen.com/web/userfiles/productfile/p2pchange/L2KQ80XSFA2-PTspecification-mapesenV.I03.pdf
 
 ---
 *Auto-generated from mapesen-l2kq80xsfa2-pt.json — do not edit by hand.*

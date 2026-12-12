@@ -7,6 +7,7 @@
 | Type | panoramic |
 | Connectivity | ethernet |
 | Resolution | (16MP) |
+| Sensor | 1/3" Progressive Scan CMOS |
 | Lens | 4× |
 | Field of view | 360° |
 | Night vision | ir (30m) |

@@ -11,7 +11,7 @@
 | Lens | 3.6mm F1.6 |
 | Night vision | hybrid (30m), 0.005 lux color |
 | Storage | NVR |
-| Protocols | rtsp, onvif |
+| Protocols | rtsp, onvif, http |
 | Two-way audio | Yes |
 | Operating temp | -10 to 50°C |
 

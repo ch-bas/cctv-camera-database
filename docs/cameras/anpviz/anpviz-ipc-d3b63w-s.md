@@ -7,6 +7,7 @@
 | Type | turret |
 | Connectivity | ethernet |
 | Resolution | 6MP (6MP, 3072×2048) |
+| Sensor | 1/2.7" Progressive Scan CMOS |
 | Field of view | 110° |
 | Night vision | hybrid (20m) |
 | Power | PoE |

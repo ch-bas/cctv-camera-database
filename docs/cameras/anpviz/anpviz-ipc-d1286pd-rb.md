@@ -9,6 +9,7 @@
 | Type | panoramic |
 | Connectivity | ethernet |
 | Resolution | 8MP (8MP, 4256×1888) |
+| Sensor | 2x 1/2.4" Progressive Scan CMOS |
 | Lens | 2× |
 | Field of view | 180° |
 | Night vision | hybrid (30m) |

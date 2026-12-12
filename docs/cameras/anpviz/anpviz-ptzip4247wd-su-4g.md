@@ -7,9 +7,12 @@
 | Type | ptz |
 | Connectivity | ethernet, 4g |
 | Resolution | (4MP) |
+| Sensor | 1/3" Progressive Scan CMOS |
 | Lens | 1× 4mm |
-| Night vision | color |
+| Night vision | color (30m) |
+| Storage | microSD ≤ 256GB |
 | Protocols | onvif, rtsp |
+| IP rating | IP65 |
 | Two-way audio | Yes |
 
 ## Features

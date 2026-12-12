@@ -10,7 +10,7 @@
 | Sensor | 1/2.5" Progressive Scan CMOS |
 | Lens | 1× 4.8-120mm F1.5 |
 | Field of view | 58-2.6 horizontal° |
-| Night vision | ir (150m) |
+| Night vision | ir (150m), 0.003 lux color |
 | Power | PoE++ (IEEE 802.3bt) / AC 24V |
 | Storage | microSD ≤ 256GB, NVR |
 | Protocols | onvif, rtsp |

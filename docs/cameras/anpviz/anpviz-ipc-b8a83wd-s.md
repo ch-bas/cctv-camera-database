@@ -7,8 +7,9 @@
 | Type | bullet |
 | Connectivity | ethernet |
 | Resolution | 8MP (8MP) |
+| Sensor | 1/2.7" HD CMOS |
 | Field of view | 110° |
-| Night vision | hybrid |
+| Night vision | hybrid (30m) |
 | Power | PoE |
 | Storage | NVR |
 | Protocols | onvif |

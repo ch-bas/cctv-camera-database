@@ -12,7 +12,7 @@
 | Sensor | 1/2.8" CMOS |
 | Lens | 1× 4.3 (fixed)mm F1.6 |
 | Field of view | 195.3-197 horizontal / 63.6 vertical° |
-| Night vision | ir (20m), 0.1 lux color |
+| Night vision | ir (20m), 0.01 lux, 0.1 lux color |
 | Power | PoE+ (IEEE 802.3at, Class 4) / 12VDC |
 | Storage | microSD ≤ 256GB, NVR |
 | Protocols | onvif, rtsp, http |

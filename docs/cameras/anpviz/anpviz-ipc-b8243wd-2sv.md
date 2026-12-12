@@ -8,7 +8,7 @@
 | Connectivity | ethernet |
 | Resolution | 4MP (4MP) |
 | Sensor | 1/2.5"/1/2.8" Progressive Scan CMOS |
-| Night vision | ir |
+| Night vision | ir (40m) |
 | Power | PoE |
 | Storage | microSD ≤ 512GB |
 | Protocols | onvif |

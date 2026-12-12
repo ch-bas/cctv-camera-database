@@ -12,7 +12,7 @@
 | Sensor | 1/2.7" CMOS |
 | Lens | 1× 3.6mm F2.4 |
 | Field of view | 79 (H), 44 (V), 94 (D); pan 355, tilt -5 to 80° |
-| Night vision | ir (10m), 0.169 lux color |
+| Night vision | ir (10m), 0.121 lux, 0.169 lux color |
 | Power | DC 5V, 1.0A, USB |
 | Storage | microSD ≤ 256GB |
 | Protocols | rtsp |

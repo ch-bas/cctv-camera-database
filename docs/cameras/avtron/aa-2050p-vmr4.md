@@ -11,6 +11,7 @@
 | Lens | 2.8-12mm F1.2 |
 | Night vision | ir (40m), 0.01 lux color |
 | Power | DC 12V |
+| IP rating | IP66 |
 | Operating temp | -10 to 55°C |
 
 ## Features

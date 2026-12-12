@@ -12,8 +12,9 @@
 | Sensor | 1/2.8-type Progressive CMOS x4 |
 | Lens | 4× 3.7-7.7mm F1.9-F2.9 |
 | Field of view | 40.2 to 88.8° |
-| Night vision | none, 0.095 lux color |
+| Night vision | none, 0.005 lux, 0.095 lux color |
 | Power | PoE+ (802.3at) |
+| Storage | microSD ≤ 256GB |
 | Protocols | onvif, rtsp |
 | IP rating | IP66 |
 | IK rating | IK10 |

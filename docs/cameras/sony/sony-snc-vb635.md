@@ -10,7 +10,7 @@
 | Connectivity | ethernet |
 | Resolution | 1080p (1920x1080) (2.38MP, 1920×1080) |
 | Sensor | Exmor CMOS |
-| Night vision | none, 0.02 lux color |
+| Night vision | none, 0.01 lux, 0.02 lux color |
 | Power | PoE (802.3af) |
 | Storage | microSD ≤ 32GB |
 | Protocols | onvif, rtsp |

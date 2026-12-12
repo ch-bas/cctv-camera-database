@@ -7,9 +7,12 @@
 | Type | ptz |
 | Connectivity | ethernet |
 | Resolution | (6MP) |
-| Night vision | hybrid |
+| Sensor | 1/2.8" Progressive Scan CMOS |
+| Night vision | hybrid (100m) |
 | Power | PoE |
+| Storage | microSD ≤ 512GB |
 | Protocols | onvif, rtsp |
+| IP rating | IP66 |
 | Two-way audio | Yes |
 
 ## Features

@@ -19,6 +19,13 @@
 | Two-way audio | No |
 | Operating temp | -40 to 60°C |
 
+## Streams
+
+| Stream | Resolution | FPS | Codec |
+|--------|-----------|-----|-------|
+| main | 5120x1440 | 15 | — |
+| sub | 2048x576 | 15 | — |
+
 ## Features
 
 - 180 degree panoramic

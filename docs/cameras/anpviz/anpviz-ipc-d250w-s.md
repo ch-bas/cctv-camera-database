@@ -7,6 +7,7 @@
 | Type | dome |
 | Connectivity | ethernet |
 | Resolution | 5MP (5MP, 2592×1944) |
+| Sensor | 1/3" HD CMOS |
 | Lens | 1× 2.8mm |
 | Field of view | 110° |
 | Night vision | ir (20m) |
@@ -14,6 +15,7 @@
 | Storage | NVR |
 | Protocols | onvif |
 | IP rating | IP66 |
+| IK rating | IK10 |
 | Two-way audio | No |
 
 ## Streams

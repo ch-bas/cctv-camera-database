@@ -7,6 +7,7 @@
 | Type | ptz |
 | Connectivity | ethernet |
 | Resolution | 4K (8MP, 3840×2160) |
+| Sensor | 1/2.8" Progressive Scan CMOS |
 | Lens | 4.7-94mmmm |
 | Night vision | hybrid (90m) |
 | Power | PoE (802.3at)/DC |

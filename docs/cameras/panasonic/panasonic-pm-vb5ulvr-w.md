@@ -20,6 +20,14 @@
 | Two-way audio | No |
 | Operating temp | -30 to 60°C |
 
+## Streams
+
+| Stream | Resolution | FPS | Codec |
+|--------|-----------|-----|-------|
+| main | 2880x1624 | 30 | H.265 |
+| sub | 1920x1080 | 30 | H.265 |
+| third | 704x480 | 30 | H.265 |
+
 ## Features
 
 - 4.3x motorized zoom

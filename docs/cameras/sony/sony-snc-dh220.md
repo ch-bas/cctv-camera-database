@@ -11,7 +11,7 @@
 | Resolution | 3MP (1920x1440) (3.27MP, 1920×1440) |
 | Sensor | Exmor CMOS |
 | Lens | 1× 3.1-8.9mm |
-| Night vision | none, 0.7 lux color |
+| Night vision | none, 0.45 lux, 0.7 lux color |
 | Power | PoE |
 | Protocols | onvif, rtsp |
 

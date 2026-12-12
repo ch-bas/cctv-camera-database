@@ -9,7 +9,8 @@
 | Type | turret |
 | Connectivity | ethernet |
 | Resolution | 6MP (6MP, 3072×2048) |
-| Night vision | hybrid |
+| Sensor | 1/2.7" Progressive Scan CMOS |
+| Night vision | hybrid (20m) |
 | Power | PoE |
 | Storage | microSD ≤ 256GB |
 | Protocols | onvif, rtsp |

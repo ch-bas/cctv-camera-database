@@ -10,7 +10,7 @@
 | Sensor | 1/2.9" CMOS |
 | Lens | 3.6mm F1.6 |
 | Night vision | hybrid (25m), 0.005 lux color |
-| Protocols | rtsp, onvif |
+| Protocols | rtsp, onvif, http |
 | Two-way audio | Yes |
 | Operating temp | -10 to 50°C |
 

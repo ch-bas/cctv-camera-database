@@ -7,9 +7,10 @@
 | Type | dual-lens |
 | Connectivity | ethernet |
 | Resolution | 8MP (8MP, 4096×1944) |
+| Sensor | 2x 1/2.7" Progressive Scan CMOS |
 | Lens | 2× |
 | Field of view | 180° |
-| Night vision | hybrid |
+| Night vision | hybrid (30m) |
 | Power | PoE |
 | Storage | microSD ≤ 512GB, NVR |
 | Protocols | onvif, rtsp |

@@ -15,7 +15,7 @@
 | Night vision | ir (500m), 0.0001 lux, 0.0005 lux color |
 | Power | 36 VDC |
 | Storage | microSD ≤ 1024GB, NVR |
-| Protocols | onvif, rtsp |
+| Protocols | onvif, rtsp, http |
 | IP rating | IP67 |
 | IK rating | IK10 |
 | Two-way audio | No |
