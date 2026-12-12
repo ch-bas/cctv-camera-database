@@ -8,11 +8,12 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 
 ## [2.39.0] — 2026-12-11
 
-Dataset unchanged in size: **30,218 cameras / 239 brands** and **4,544 recorders**. A backfill of impact (IK) ratings on 106 cameras, 61 of them from a community contribution.
+Dataset unchanged in size: **30,218 cameras / 239 brands** and **4,544 recorders**. Impact (IK) ratings on 106 more cameras (61 from a community contribution), and 381 records enriched from official spec sheets.
 
 ### Changed
 - **`ik_rating` on 61 more cameras** (52 Alibi, 4 Avtron, 2 Speco, and one each for Dahua, Cisco Meraki and GW Security): 58 IK10, 2 IK08 and 1 IK07. Each value was already stated in the record's features and is now in the field. Contributed by @rev2ret in #442 (part of #162).
 - **`ik_rating` on 45 more cameras from their official datasheets** (32 Dahua, 12 Hikvision and 1 CP Plus turrets, bullets, box cameras, domes and PTZs; 44 IK10, 1 IK08). Only unconditional statements were used; sheets marking IK as optional, model-dependent or excluding the window were left out (part of #162).
+- **381 records enriched from official spec sheets and catalogues**, add-only (no existing value was changed). Fields filled where the sheet states them for that exact model: black-and-white min lux, power voltage and draw, PoE class, microSD capacity, lens aperture, sensor, IR range, codecs and per-stream breakdowns, protocols, field of view, IP/IK ratings, operating temperature, size and weight, and NDAA where the manufacturer states it. Brands: GeoVision 78, Anpviz 63, Sony 60, ACTi and Alibi 37, Mapesen 34, Panasonic 15, Avycon 15, Hanwha 13, Amcrest 13, HiLook 11, EverFocus 10, Bolide 8, ABUS 6, TKH Security 5, Bosch 4, Hikvision 3, and a few others. 10 EverFocus records that had no sources now cite their product pages.
 
 ---
 
