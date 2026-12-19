@@ -18,23 +18,42 @@
     "varifocal": true
   },
   "night_vision": {
-    "type": "ir",
-    "min_lux_color": 0.002
+    "type": "hybrid",
+    "min_lux_color": 0.002,
+    "range_m": 30
   },
   "video": {
     "max_fps": 30,
     "codecs": [
+      "H.265+",
       "H.265",
-      "H.264"
+      "H.264+",
+      "H.264",
+      "MJPEG"
+    ],
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "2880x1620",
+        "fps": 30
+      },
+      {
+        "name": "sub",
+        "resolution": "1280x720",
+        "fps": 30
+      },
+      {
+        "name": "third",
+        "resolution": "640x480",
+        "fps": 30
+      }
     ]
-  },
-  "audio": {
-    "microphone": true,
-    "speaker": true
   },
   "protocols": [
     "rtsp",
-    "onvif"
+    "onvif",
+    "http",
+    "rtmp"
   ],
   "connectivity": [
     "ethernet"
@@ -52,23 +71,28 @@
     "Full AI",
     "Human & vehicle detection",
     "Face detection",
-    "License plate recognition",
-    "Motorized zoom"
+    "License plate detection",
+    "Motorized zoom",
+    "Intrusion detection",
+    "Line crossing",
+    "Heat map",
+    "alarm I/O (1 in / 1 out)",
+    "audio line in/out (RCA)"
   ],
   "sources": [
-    "https://www.avycon.com/",
-    "https://www.alarmax.com/customer/docs/skudocs/datasheet-avc-nce51m-en.pdf"
+    "https://www.avycon.com/products/network_camera/turret-series/avc-nce51m"
   ],
-  "last_verified": "2026-09-01",
+  "last_verified": "2026-12-14",
   "markets": [
-    "us",
-    "kr"
+    "us"
   ],
   "network": {
     "ethernet_speed_mbps": 100
   },
   "power": {
-    "consumption_w": 6
+    "consumption_w": 6,
+    "voltage": "DC 12V",
+    "method": "PoE (802.3at)"
   },
   "storage": {
     "onboard": true,
@@ -77,5 +101,6 @@
   "operating_temp_c": "-35 to 60",
   "dimensions_mm": "Ø126 x 80",
   "weight_g": 731,
-  "cloud_dependency": "local"
+  "cloud_dependency": "local",
+  "field_of_view_deg": "H: 113-35, V: 59-20, D: 138-41"
 }
