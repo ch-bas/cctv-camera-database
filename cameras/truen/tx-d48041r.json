@@ -1,0 +1,102 @@
+{
+  "id": "truen-tx-d48041r",
+  "brand": "TRUEN",
+  "model": "TX-D48041R",
+  "aliases": [
+    "TRUEN TX-D48041R",
+    "Truen TX-D48041R"
+  ],
+  "type": "dome",
+  "connectivity": [
+    "ethernet"
+  ],
+  "power_source": [
+    "dc",
+    "poe"
+  ],
+  "resolution": {
+    "megapixels": 8.29,
+    "max_width": 3840,
+    "max_height": 2160,
+    "label": "4K"
+  },
+  "sensor": "1/2.8\" CMOS",
+  "lens": {
+    "focal_length_mm": "3.3 to 9.9 (3x optical zoom)",
+    "aperture": "F1.62 ~ F3.1",
+    "varifocal": true
+  },
+  "night_vision": {
+    "type": "ir"
+  },
+  "video": {
+    "codecs": [
+      "H.265",
+      "H.264",
+      "MJPEG"
+    ],
+    "max_fps": 30
+  },
+  "power": {
+    "method": "DC12V, PoE",
+    "voltage": "DC12V"
+  },
+  "network": {
+    "ethernet_speed_mbps": 100
+  },
+  "protocols": [
+    "rtsp",
+    "onvif"
+  ],
+  "audio": {
+    "two_way": true
+  },
+  "storage": {
+    "onboard": true,
+    "max_microsd_gb": 512
+  },
+  "ip_rating": "IP67",
+  "features": [
+    "AI dome camera, 3x optical zoom, one-shot AF, P-iris",
+    "4 IR LEDs",
+    "WDR / BLC / HLC, defog",
+    "Quad streaming (Pri H.265/H.264, Sec x3 H.265/H.264/MJPEG)",
+    "Video analytics: object detection, intrusion, line counting, ANPR, vehicle speed",
+    "Sensor in / alarm out"
+  ],
+  "operating_temp_c": "-20 to 60",
+  "dimensions_mm": "148 (diameter) x 123",
+  "environment": [
+    "outdoor"
+  ],
+  "markets": [
+    "global"
+  ],
+  "status": "available",
+  "release_notes": "Official English and Korean pages disagree on field of view, colour min illumination (0.01 vs 0.03 lux), IR range (30m vs 50m), PoE class (802.3af vs 802.3at), power draw (15W vs 11W), IK10 and weight; those fields are omitted.",
+  "sources": [
+    "https://www.truen.co.kr/reneweng/product/product01.php?ptype=view&prdcode=2307050001&catcode=14121100",
+    "https://www.truen.co.kr/product/product01.php?ptype=view&prdcode=2303280001&catcode=10121000"
+  ],
+  "last_verified": "2026-12-14",
+  "configs": {
+    "home_assistant": {
+      "integration": "onvif",
+      "notes": "Use the ONVIF integration (Profile S/T). Set the camera's ONVIF port and credentials."
+    },
+    "blue_iris": {
+      "profile": "Generic/ONVIF",
+      "notes": "Add as a Generic/ONVIF camera; Blue Iris auto-discovers the RTSP stream via ONVIF."
+    },
+    "frigate": {
+      "rtsp_url_template": "rtsp://{user}:{pass}@{ip}:554/video1+audio1",
+      "best_substream": "rtsp://{user}:{pass}@{ip}:554/video1s1+audio1",
+      "detect": {
+        "width": 1280,
+        "height": 720,
+        "fps": 5
+      }
+    }
+  },
+  "cloud_dependency": "local"
+}

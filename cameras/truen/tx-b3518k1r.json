@@ -1,0 +1,108 @@
+{
+  "id": "truen-tx-b3518k1r",
+  "brand": "TRUEN",
+  "model": "TX-B3518K1R",
+  "aliases": [
+    "TRUEN TX-B3518K1R",
+    "Truen TX-B3518K1R"
+  ],
+  "type": "bullet",
+  "connectivity": [
+    "ethernet"
+  ],
+  "power_source": [
+    "dc",
+    "poe"
+  ],
+  "resolution": {
+    "megapixels": 5.31,
+    "max_width": 3072,
+    "max_height": 1728,
+    "label": "5MP (3072x1728)"
+  },
+  "sensor": "1/1.8\" CMOS",
+  "lens": {
+    "focal_length_mm": "6.8 to 122.4 (18x optical zoom, 10x digital)",
+    "aperture": "F1.61 ~ F4.13",
+    "varifocal": true
+  },
+  "field_of_view_deg": "45.7 (wide) ~ 2.5 (tele) horizontal / 35.1 (wide) ~ 1.9 (tele) vertical / 55.4 (wide) ~ 3.1 (tele) diagonal",
+  "night_vision": {
+    "type": "ir",
+    "range_m": 70,
+    "min_lux_color": 0.01
+  },
+  "video": {
+    "codecs": [
+      "H.265",
+      "H.264",
+      "MJPEG"
+    ],
+    "max_fps": 30
+  },
+  "power": {
+    "method": "DC12V, PoE (IEEE 802.3at)",
+    "consumption_w": 30,
+    "voltage": "DC12V"
+  },
+  "network": {
+    "ethernet_speed_mbps": 1000
+  },
+  "protocols": [
+    "rtsp",
+    "onvif"
+  ],
+  "audio": {
+    "two_way": true
+  },
+  "storage": {
+    "onboard": true,
+    "max_microsd_gb": 512
+  },
+  "ip_rating": "IP67",
+  "ik_rating": "IK10",
+  "features": [
+    "AI bullet camera, 18x optical zoom, one-shot AF",
+    "8 IR LEDs, 70m",
+    "EIS (gyro sensor), 120dB WDR, BLC / HLC, defog",
+    "Quad streaming (Pri H.265/H.264, Sec x3 H.265/H.264/MJPEG)",
+    "ONVIF Profile M attribute data",
+    "Video analytics: object detection, smart shot, line counting, area monitoring, ANPR, vehicle speed, crowd counting",
+    "Sensor in / alarm out, RS-485",
+    "Certifications: IP67, IK10, KC"
+  ],
+  "operating_temp_c": "-20 to 60",
+  "dimensions_mm": "108 (diameter) x 391.5",
+  "weight_g": 1740,
+  "environment": [
+    "outdoor"
+  ],
+  "markets": [
+    "kr"
+  ],
+  "sources": [
+    "https://www.truen.co.kr/product/product01.php?ptype=view&prdcode=2202160016&catcode=10111100"
+  ],
+  "status": "available",
+  "last_verified": "2026-12-14",
+  "configs": {
+    "home_assistant": {
+      "integration": "onvif",
+      "notes": "Use the ONVIF integration (Profile S/T). Set the camera's ONVIF port and credentials."
+    },
+    "blue_iris": {
+      "profile": "Generic/ONVIF",
+      "notes": "Add as a Generic/ONVIF camera; Blue Iris auto-discovers the RTSP stream via ONVIF."
+    },
+    "frigate": {
+      "rtsp_url_template": "rtsp://{user}:{pass}@{ip}:554/video1+audio1",
+      "best_substream": "rtsp://{user}:{pass}@{ip}:554/video1s1+audio1",
+      "detect": {
+        "width": 1280,
+        "height": 720,
+        "fps": 5
+      }
+    }
+  },
+  "cloud_dependency": "local"
+}
