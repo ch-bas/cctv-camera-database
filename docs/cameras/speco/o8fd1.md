@@ -8,15 +8,16 @@
 | Connectivity | ethernet |
 | Resolution | 4K (8MP, 3840×2160) |
 | Sensor | 1/1.8" progressive scan CMOS |
-| Lens | 1× 2.8mm F1.4 |
-| Field of view | 110 H° |
+| Lens | 1× 2.8mm |
+| Field of view | 110 H, 57.5 V, 133.5 D° |
 | Night vision | hybrid (30m), 0.008 lux, 0.008 lux color |
-| Power | PoE (IEEE 802.3af) |
+| Power | PoE (IEEE 802.3af) or 12VDC |
 | Storage | microSD ≤ 256GB, NVR |
 | Protocols | onvif, rtsp |
 | IP rating | IP67 |
-| IK rating | IK07 |
+| IK rating | IK10 |
 | Two-way audio | No |
+| Operating temp | -40 to 60°C |
 
 ## Streams
 
@@ -28,19 +29,20 @@
 ## Features
 
 - Flexible Intensifier low-light color
-- IK07 impact rating
 - True WDR
 - line crossing with counting
 - intrusion detection
 - face/person/vehicle detection
 - junction box included
 - NDAA compliant
+- built-in mic + 3.5mm audio input (G.711A / G.711U), no audio output
+- 1 alarm input / 1 alarm output
+- 3 simultaneous streams
+- ONVIF Profile G/M/S/T
 
 ## Sources
 
 - https://specotech.com/product/o8fd1/
-- https://www.specotech.com/wp-content/uploads/2023/07/O8FD1_specsheet.pdf
-- https://www.a1securitycameras.com/speco-o8fd1.html
 - https://specotech.com/wp-content/uploads/2023/07/O8FD1_specsheet.pdf
 
 ---

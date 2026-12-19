@@ -36,6 +36,9 @@
 - Smart IR with supplemental white LED (Dual LED)
 - junction box included
 - NDAA compliant, 5-year warranty
+- 1 alarm input / 1 alarm output
+- built-in mic and speaker, 3.5mm audio in/out (G.711A / G.711U)
+- 3 streams
 
 ## Sources
 
