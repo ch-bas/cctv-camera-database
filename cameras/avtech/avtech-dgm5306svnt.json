@@ -1,0 +1,119 @@
+{
+  "id": "avtech-dgm5306svnt",
+  "brand": "AVTech",
+  "model": "DGM5306SVNT",
+  "type": "dome",
+  "connectivity": [
+    "ethernet"
+  ],
+  "power_source": [
+    "poe",
+    "dc"
+  ],
+  "resolution": {
+    "megapixels": 5,
+    "max_width": 2592,
+    "max_height": 1944,
+    "label": "5MP (2592x1944)"
+  },
+  "video": {
+    "codecs": [
+      "H.265",
+      "H.264"
+    ],
+    "max_fps": 30,
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "2592x1944",
+        "fps": 30,
+        "codec": "H.265"
+      },
+      {
+        "name": "sub",
+        "resolution": "1280x720",
+        "codec": "H.265"
+      },
+      {
+        "name": "sub2",
+        "resolution": "320x240",
+        "codec": "H.265"
+      }
+    ]
+  },
+  "sensor": "1/2.8\" SONY CMOS",
+  "lens": {
+    "count": 1,
+    "focal_length_mm": "2.8",
+    "aperture": "F1.6",
+    "varifocal": false
+  },
+  "field_of_view_deg": "94 H / 50 V / 109 D",
+  "night_vision": {
+    "type": "ir",
+    "range_m": 30,
+    "min_lux": 0.001
+  },
+  "power": {
+    "method": "PoE (802.3af)",
+    "consumption_w": 8,
+    "voltage": "DC12V"
+  },
+  "protocols": [
+    "onvif",
+    "rtsp",
+    "http",
+    "rtmp"
+  ],
+  "ip_rating": "IP67",
+  "ik_rating": "IK10",
+  "audio": {
+    "microphone": true
+  },
+  "storage": {
+    "onboard": true,
+    "max_microsd_gb": 512,
+    "nvr_compatible": true
+  },
+  "network": {
+    "ethernet_speed_mbps": 100
+  },
+  "environment": [
+    "outdoor"
+  ],
+  "weight_g": 600,
+  "operating_temp_c": "-30 to 60",
+  "features": [
+    "AVShield Analytics: human / vehicle detection, perimeter intrusion, virtual fence, flow counting",
+    "Starlight",
+    "IR LEDs (18 units), up to 30 m",
+    "120 dB WDR, 2D/3D DNR, AWB",
+    "Built-in microphone (G.711-u / G.711-a / AAC), Alarm Server, HTTP Push",
+    "microSD slot (optional, up to 512 GB), edge and time-lapse recording",
+    "EaZy Networking (P2P), ONVIF Profile G / M / S / T",
+    "PoE (IEEE 802.3af) or DC12V, under 8 W, IP67 / IK10"
+  ],
+  "status": "available",
+  "last_verified": "2026-12-14",
+  "cloud_dependency": "local",
+  "sources": [
+    "http://www.surveillance-download.com/user/datasheets/IPCAM/DGM/DGM5306SVNT_Spec.pdf"
+  ],
+  "configs": {
+    "frigate": {
+      "rtsp_url_template": "rtsp://{user}:{pass}@{ip}:554/live/ch01_0",
+      "best_substream": "rtsp://{user}:{pass}@{ip}:554/live/ch01_1",
+      "onvif_port": 80,
+      "verified": false,
+      "notes": "AVTech IP camera — ONVIF Profile G/M/S/T. If the RTSP path differs, use go2rtc ONVIF autodiscovery (onvif://{user}:{pass}@{ip})."
+    },
+    "home_assistant": {
+      "integration": "onvif",
+      "notes": "ONVIF (AVTech)."
+    },
+    "blue_iris": {
+      "profile": "Generic/ONVIF",
+      "notes": "AVTech ONVIF/RTSP."
+    }
+  }
+}

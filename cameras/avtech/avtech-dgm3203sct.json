@@ -1,0 +1,105 @@
+{
+  "id": "avtech-dgm3203sct",
+  "brand": "AVTech",
+  "model": "DGM3203SCT",
+  "type": "turret",
+  "connectivity": [
+    "ethernet"
+  ],
+  "power_source": [
+    "poe",
+    "dc"
+  ],
+  "resolution": {
+    "megapixels": 3,
+    "max_width": 2304,
+    "max_height": 1296,
+    "label": "3MP (2304x1296)"
+  },
+  "video": {
+    "codecs": [
+      "H.265",
+      "H.264"
+    ],
+    "max_fps": 30,
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "2304x1296",
+        "fps": 25,
+        "codec": "H.265"
+      }
+    ]
+  },
+  "sensor": "1/2.7\" CMOS",
+  "lens": {
+    "count": 1,
+    "focal_length_mm": "2.8 / 3.6 (lens options)",
+    "aperture": "F1.6",
+    "varifocal": false
+  },
+  "field_of_view_deg": "112 / 99 diagonal (2.8mm / 3.6mm)",
+  "night_vision": {
+    "type": "ir",
+    "range_m": 30,
+    "min_lux": 0.01
+  },
+  "power": {
+    "method": "PoE (802.3af)",
+    "consumption_w": 8,
+    "voltage": "DC12V"
+  },
+  "protocols": [
+    "onvif",
+    "rtsp",
+    "http",
+    "rtmp"
+  ],
+  "ip_rating": "IP66",
+  "audio": {
+    "microphone": true
+  },
+  "storage": {
+    "nvr_compatible": true
+  },
+  "network": {
+    "ethernet_speed_mbps": 100
+  },
+  "environment": [
+    "outdoor"
+  ],
+  "weight_g": 275,
+  "operating_temp_c": "-30 to 60",
+  "features": [
+    "AI-based human detection",
+    "3MP @ 25 fps / 2MP @ 30 fps",
+    "DWDR, HLC, 2D/3D DNR",
+    "IR LEDs (18 units), up to 30 m",
+    "Built-in microphone (G.711-u / G.711-a)",
+    "ONVIF 17.06 compatible",
+    "PoE (IEEE 802.3af) or DC12V, under 8 W, IP66"
+  ],
+  "status": "available",
+  "last_verified": "2026-12-14",
+  "cloud_dependency": "local",
+  "sources": [
+    "http://www.surveillance-download.com/user/datasheets/IPCAM/DGM/DGM3203SCT_Spec.pdf"
+  ],
+  "configs": {
+    "frigate": {
+      "rtsp_url_template": "rtsp://{user}:{pass}@{ip}:554/live/ch01_0",
+      "best_substream": "rtsp://{user}:{pass}@{ip}:554/live/ch01_1",
+      "onvif_port": 80,
+      "verified": false,
+      "notes": "AVTech IP camera — ONVIF. If the RTSP path differs, use go2rtc ONVIF autodiscovery (onvif://{user}:{pass}@{ip})."
+    },
+    "home_assistant": {
+      "integration": "onvif",
+      "notes": "ONVIF (AVTech)."
+    },
+    "blue_iris": {
+      "profile": "Generic/ONVIF",
+      "notes": "AVTech ONVIF/RTSP."
+    }
+  }
+}
