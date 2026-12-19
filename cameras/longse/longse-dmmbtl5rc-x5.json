@@ -1,0 +1,114 @@
+{
+  "id": "longse-dmmbtl5rc-x5",
+  "brand": "Longse",
+  "model": "DMMBTL5RC-X5",
+  "type": "dome",
+  "connectivity": [
+    "ethernet"
+  ],
+  "resolution": {
+    "megapixels": 5,
+    "max_width": 2592,
+    "max_height": 1944,
+    "label": "5MP"
+  },
+  "sensor": "1/2.8\" SONY Starvis2 Back-illuminated CMOS sensor",
+  "video": {
+    "codecs": [
+      "H.265+",
+      "H.265",
+      "H.264+",
+      "H.264",
+      "MJPEG"
+    ],
+    "max_fps": 30,
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "2592x1944",
+        "fps": 30
+      },
+      {
+        "name": "sub",
+        "resolution": "1280x720",
+        "fps": 30
+      }
+    ]
+  },
+  "lens": {
+    "focal_length_mm": "2.7-13.5",
+    "varifocal": true,
+    "aperture": "F1.6-F3.3"
+  },
+  "field_of_view_deg": "29-95 H / 22-69 V / 37-126 D",
+  "night_vision": {
+    "type": "hybrid",
+    "range_m": 50,
+    "min_lux_color": 0.003
+  },
+  "power": {
+    "method": "DC12V±10%, 660mA"
+  },
+  "power_source": [
+    "poe",
+    "dc"
+  ],
+  "protocols": [
+    "onvif",
+    "rtsp",
+    "rtmp",
+    "http",
+    "p2p"
+  ],
+  "ip_rating": "IP67",
+  "ik_rating": "IK10",
+  "audio": {
+    "microphone": true
+  },
+  "storage": {
+    "onboard": true,
+    "max_microsd_gb": 512,
+    "nvr_compatible": true
+  },
+  "network": {
+    "ethernet_speed_mbps": 100
+  },
+  "environment": [
+    "outdoor"
+  ],
+  "operating_temp_c": "-30℃ ~ +60℃ RH95% Max",
+  "dimensions_mm": "Ø 128 × 100.5 mm",
+  "weight_g": 750,
+  "features": [
+    "Built-in Mic",
+    "External SD Card Slot",
+    "Line Crossing Count",
+    "Illegal Parking(based on vehicle shape and license plates)",
+    "Heat Map"
+  ],
+  "cloud_dependency": "local",
+  "sources": [
+    "https://www.longse.com/Products/NetworkProducts/NetworkCameras/Value/5MP/2026/1109/10141.html",
+    "https://www.longse.com/uploadfile/longse/pdf/IPC/Longse%20Value/AI%20ISP%28TL%29/DMMBTL5RC-X5.pdf"
+  ],
+  "status": "available",
+  "configs": {
+    "frigate": {
+      "rtsp_url_template": "rtsp://{user}:{pass}@{ip}:554/0",
+      "best_substream": "rtsp://{user}:{pass}@{ip}:554/1",
+      "onvif_port": 80,
+      "verified": false,
+      "notes": "Longse official RTSP format (support FAQ): /0 = main stream, /1 = sub stream, /2 = third stream, port 554. Not independently verified for this exact model."
+    },
+    "home_assistant": {
+      "integration": "onvif",
+      "notes": "ONVIF supported per manufacturer datasheet.",
+      "connection_type": "local"
+    },
+    "blue_iris": {
+      "profile": "Generic/ONVIF",
+      "notes": "ONVIF/RTSP per datasheet; not independently verified for this exact model."
+    }
+  },
+  "last_verified": "2026-12-14"
+}

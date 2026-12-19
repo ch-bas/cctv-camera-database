@@ -1,0 +1,113 @@
+{
+  "id": "longse-bmmbfgv5rc",
+  "brand": "Longse",
+  "model": "BMMBFGV5RC",
+  "type": "bullet",
+  "connectivity": [
+    "ethernet"
+  ],
+  "resolution": {
+    "megapixels": 5,
+    "max_width": 2880,
+    "max_height": 1620,
+    "label": "5MP"
+  },
+  "sensor": "1/2.7\" Progressive Scan CMOS Sensor",
+  "video": {
+    "codecs": [
+      "H.265+",
+      "H.265",
+      "H.264+",
+      "H.264",
+      "MJPEG"
+    ],
+    "max_fps": 30,
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "2880x1620",
+        "fps": 30
+      },
+      {
+        "name": "sub",
+        "resolution": "1280x720",
+        "fps": 30
+      }
+    ]
+  },
+  "lens": {
+    "focal_length_mm": "2.8 or 4 (options)",
+    "varifocal": false,
+    "aperture": "F1.6"
+  },
+  "field_of_view_deg": "109 H / 58 V / 129 D (2.8mm); 91 H / 47 V / 109 D (4mm)",
+  "night_vision": {
+    "type": "hybrid",
+    "range_m": 50,
+    "min_lux_color": 0.01
+  },
+  "power": {
+    "method": "DC12V±10%,688mA"
+  },
+  "power_source": [
+    "poe",
+    "dc"
+  ],
+  "protocols": [
+    "onvif",
+    "rtsp",
+    "rtmp",
+    "http",
+    "p2p"
+  ],
+  "ip_rating": "IP67",
+  "audio": {
+    "microphone": true
+  },
+  "storage": {
+    "onboard": true,
+    "max_microsd_gb": 512,
+    "nvr_compatible": true
+  },
+  "network": {
+    "ethernet_speed_mbps": 100
+  },
+  "environment": [
+    "outdoor"
+  ],
+  "dimensions_mm": "95 x 88.1 x 268 mm",
+  "weight_g": 1150,
+  "features": [
+    "With Internal POE",
+    "Built in Mic",
+    "Smart Hybrid light: IR mode, Warm Light Mode and Smart Mode.",
+    "Support Intrusion Detection (Based on human shape&vehicle detection)"
+  ],
+  "ndaa_compliant": true,
+  "release_notes": "NDAA: 'NDAA COMPLIANT' (and TAA) badge printed on the manufacturer datasheet.",
+  "cloud_dependency": "local",
+  "sources": [
+    "https://www.longse.com/Products/NetworkProducts/NetworkCameras/Value/5MP/2026/1125/10177.html",
+    "https://www.longse.com/uploadfile/longse/pdf/IPC/Longse%20Value/Longse%20Fixed%20Bullet/BMMBFGV5RC.pdf"
+  ],
+  "status": "available",
+  "configs": {
+    "frigate": {
+      "rtsp_url_template": "rtsp://{user}:{pass}@{ip}:554/0",
+      "best_substream": "rtsp://{user}:{pass}@{ip}:554/1",
+      "onvif_port": 80,
+      "verified": false,
+      "notes": "Longse official RTSP format (support FAQ): /0 = main stream, /1 = sub stream, /2 = third stream, port 554. Not independently verified for this exact model."
+    },
+    "home_assistant": {
+      "integration": "onvif",
+      "notes": "ONVIF supported per manufacturer datasheet.",
+      "connection_type": "local"
+    },
+    "blue_iris": {
+      "profile": "Generic/ONVIF",
+      "notes": "ONVIF/RTSP per datasheet; not independently verified for this exact model."
+    }
+  },
+  "last_verified": "2026-12-14"
+}
