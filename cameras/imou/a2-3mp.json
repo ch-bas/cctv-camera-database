@@ -1,0 +1,101 @@
+{
+  "id": "imou-a2-3mp",
+  "brand": "IMOU",
+  "model": "A2 3MP",
+  "aliases": [
+    "Imou A2"
+  ],
+  "type": "ptz",
+  "connectivity": [
+    "wifi"
+  ],
+  "power_source": [
+    "dc"
+  ],
+  "resolution": {
+    "megapixels": 3,
+    "max_width": 2304,
+    "max_height": 1296,
+    "label": "3MP"
+  },
+  "video": {
+    "codecs": [
+      "H.265",
+      "H.264"
+    ],
+    "max_fps": 20
+  },
+  "sensor": "1/3\" Progressive CMOS",
+  "lens": {
+    "count": 1,
+    "focal_length_mm": "3.6",
+    "varifocal": false
+  },
+  "field_of_view_deg": "91 H / 47 V / 107 D; pan 355 / tilt -5 to 80",
+  "night_vision": {
+    "type": "ir",
+    "range_m": 10
+  },
+  "power": {
+    "method": "DC 5V/1A, <5W",
+    "consumption_w": 5,
+    "voltage": "DC 5V"
+  },
+  "storage": {
+    "onboard": true,
+    "max_microsd_gb": 512,
+    "cloud": true
+  },
+  "protocols": [
+    "onvif"
+  ],
+  "operating_temp_c": "-10 to 45",
+  "dimensions_mm": "77.4 x 77.4 x 106.1",
+  "weight_g": 180,
+  "audio": {
+    "microphone": true,
+    "speaker": true,
+    "two_way": true
+  },
+  "features": [
+    "indoor pan/tilt (355 pan / -5 to 80 tilt)",
+    "Wi-Fi 6 (802.11ax)",
+    "8x digital zoom",
+    "human / pet detection",
+    "abnormal sound alarm",
+    "IR night vision 10 m",
+    "ONVIF certified"
+  ],
+  "release_notes": "A2: indoor Wi-Fi 6 pan/tilt camera listed by Imou as 'A2 3MP/5MP' (productReportedModel 'A2'); the official spec table only publishes the 3MP configuration, so only the 3MP variant is recorded. The page is on Imou's Vietnam regional site. No IPC code published.",
+  "sources": [
+    "https://www.imou.com/vn/product/specs/a2-3mp-5mp"
+  ],
+  "last_verified": "2026-12-14",
+  "status": "available",
+  "configs": {
+    "frigate": {
+      "rtsp_url_template": "rtsp://{user}:{pass}@{ip}:554/cam/realmonitor?channel=1&subtype=0",
+      "best_substream": "rtsp://{user}:{pass}@{ip}:554/cam/realmonitor?channel=1&subtype=1",
+      "verified": false,
+      "notes": "IMOU uses the Dahua protocol; the RTSP path follows the Dahua realmonitor convention. ONVIF is listed for this model but the exact path is not independently verified on this SKU.",
+      "onvif_port": 80,
+      "two_way_audio": true
+    },
+    "home_assistant": {
+      "integration": "onvif",
+      "notes": "IMOU uses the Dahua protocol; the ONVIF integration works."
+    },
+    "blue_iris": {
+      "profile": "Dahua",
+      "notes": "Select the 'Dahua' profile — IMOU uses the Dahua protocol."
+    }
+  },
+  "environment": [
+    "indoor"
+  ],
+  "markets": [
+    "VN"
+  ],
+  "ndaa_compliant": false,
+  "cloud_dependency": "cloud-optional"
+}
