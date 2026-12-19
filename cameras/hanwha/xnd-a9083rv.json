@@ -1,0 +1,132 @@
+{
+  "id": "hanwha-xnd-a9083rv",
+  "brand": "Hanwha",
+  "model": "XND-A9083RV",
+  "markets": [
+    "global"
+  ],
+  "aliases": [
+    "Wisenet X 8MP AI IR Dome Camera"
+  ],
+  "type": "dome",
+  "connectivity": [
+    "ethernet"
+  ],
+  "ndaa_compliant": true,
+  "resolution": {
+    "megapixels": 8,
+    "max_width": 3840,
+    "max_height": 2160,
+    "label": "8MP (3840x2160)"
+  },
+  "sensor": "1/1.8\" CMOS",
+  "lens": {
+    "count": 1,
+    "focal_length_mm": "4.4-9.3 (2.1x optical zoom)",
+    "aperture": "F1.3-2.15",
+    "varifocal": true
+  },
+  "field_of_view_deg": "113-47 horizontal / 58-26 vertical / 138-54 diagonal",
+  "night_vision": {
+    "type": "ir",
+    "range_m": 50,
+    "min_lux": 0.004,
+    "min_lux_color": 0.04
+  },
+  "video": {
+    "codecs": [
+      "H.265",
+      "H.264",
+      "MJPEG"
+    ],
+    "max_fps": 30,
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "3840x2160",
+        "fps": 30,
+        "codec": "H.265"
+      }
+    ]
+  },
+  "power": {
+    "method": "PoE (IEEE 802.3af, Class 3)",
+    "consumption_w": 10.2,
+    "poe_class": 3
+  },
+  "power_source": [
+    "poe"
+  ],
+  "storage": {
+    "onboard": true,
+    "max_microsd_gb": 1024,
+    "nvr_compatible": true,
+    "notes": "1 microSD/SDHC/SDXC slot (max 1TB); NAS recording supported."
+  },
+  "protocols": [
+    "onvif",
+    "rtsp",
+    "http"
+  ],
+  "ip_rating": "IP52",
+  "ik_rating": "IK10",
+  "audio": {
+    "microphone": false,
+    "speaker": false,
+    "two_way": false
+  },
+  "features": [
+    "8MP AI IR dome camera",
+    "WiseIR 50m (850nm)",
+    "120 dB WDR, WiseNR II (AI-based), SSNR V",
+    "AI object classification: person / face / vehicle / license plate + BestShot",
+    "AI analytics: line crossing, loitering, intrusion, slip & fall, tailgating, face mask, social distancing",
+    "business intelligence: people/vehicle/crowd counting, queue management, heatmap",
+    "WiseStream (AI-based)",
+    "digital image stabilization, defog, LDC, hallway view",
+    "audio mic/line in + line out (no built-in mic)",
+    "USB Type-C for installation preview (requires WiFi dongle)",
+    "Wisenet 9 SoC with dual NPU",
+    "secure element FIPS 140-3 level 3, IEC 62443-4-1, ETSI EN 303 645",
+    "built-in heater"
+  ],
+  "operating_temp_c": "-10 to 50",
+  "dimensions_mm": "Ø160 x 118",
+  "weight_g": 1020,
+  "environment": [
+    "indoor"
+  ],
+  "network": {
+    "ethernet_speed_mbps": 100,
+    "ethernet_ports": 1
+  },
+  "cloud_dependency": "local",
+  "release_notes": "Specs per the official Hanwha Vision datasheet DataSheet_XND-A9083RV (English content, LATAM-ES download). NDAA mark shown on the product page.",
+  "sources": [
+    "https://www.hanwhavision.com/latam-es/products/product-details/XND-A9083RV",
+    "https://hvsgmpprdstorage.blob.core.windows.net/pim/XND-A9083RV/DataSheet_XND-A9083RV_20261214_LATAM-ES_140302.pdf"
+  ],
+  "last_verified": "2026-12-14",
+  "configs": {
+    "frigate": {
+      "detect": {
+        "width": 1280,
+        "height": 720,
+        "fps": 5
+      },
+      "rtsp_url_template": "rtsp://{user}:{pass}@{ip}:554/profile2/media.smp",
+      "best_substream": "rtsp://{user}:{pass}@{ip}:554/profile3/media.smp",
+      "onvif_port": 80,
+      "verified": false,
+      "notes": "Hanwha profiles: profile1=MJPEG, profile2=main, profile3=sub (default Wisenet profile layout); not yet verified on this model."
+    },
+    "home_assistant": {
+      "integration": "onvif",
+      "notes": "Use the ONVIF integration (default port 80)."
+    },
+    "blue_iris": {
+      "profile": "Samsung/Hanwha",
+      "notes": "Select the Samsung/Hanwha profile."
+    }
+  }
+}
