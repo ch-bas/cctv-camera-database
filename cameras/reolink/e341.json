@@ -1,0 +1,122 @@
+{
+  "id": "reolink-e341",
+  "brand": "Reolink",
+  "ndaa_compliant": true,
+  "model": "E341",
+  "type": "ptz",
+  "connectivity": [
+    "wifi"
+  ],
+  "resolution": {
+    "megapixels": 5,
+    "max_width": 2880,
+    "max_height": 1616,
+    "label": "3K"
+  },
+  "sensor": "1/2.7\" CMOS",
+  "lens": {
+    "count": 1,
+    "focal_length_mm": "4 (fixed)",
+    "aperture": "F1.6",
+    "varifocal": false
+  },
+  "field_of_view_deg": "87.5 horizontal / 45.4 vertical",
+  "night_vision": {
+    "type": "ir",
+    "range_m": 12
+  },
+  "ptz": {
+    "autotracking": true
+  },
+  "power": {
+    "method": "USB Type-C"
+  },
+  "storage": {
+    "onboard": true,
+    "max_microsd_gb": 512,
+    "nvr_compatible": true,
+    "cloud": false
+  },
+  "protocols": [
+    "onvif",
+    "rtsp",
+    "rtmp",
+    "p2p"
+  ],
+  "audio": {
+    "microphone": true,
+    "speaker": true,
+    "two_way": true
+  },
+  "features": [
+    "355° pan / 50° tilt",
+    "auto-tracking",
+    "person/pet detection",
+    "baby crying detection",
+    "dual-band WiFi 6",
+    "Bluetooth setup",
+    "privacy mode",
+    "time lapse",
+    "Alexa / Google Assistant"
+  ],
+  "sources": [
+    "https://reolink.com/us/product/e341/",
+    "https://reolink.com/product/e341/"
+  ],
+  "power_source": [
+    "usb"
+  ],
+  "configs": {
+    "frigate": {
+      "detect": {
+        "width": 1280,
+        "height": 720,
+        "fps": 5
+      },
+      "rtsp_url_template": "rtsp://{user}:{pass}@{ip}:554/Preview_01_main",
+      "best_substream": "rtsp://{user}:{pass}@{ip}:554/Preview_01_sub",
+      "notes": "Use the official /Preview_01_main path (Reolink RTSP KB); it serves the stream at the codec configured in the camera. The legacy /h264Preview_01_main path forces an H.264 re-encode and delivers noticeably lower quality on current firmware (community report, GitHub #280).",
+      "onvif_port": 8000,
+      "two_way_audio": true
+    },
+    "home_assistant": {
+      "integration": "reolink",
+      "notes": "Native Reolink integration auto-discovers via ONVIF on port 8000."
+    },
+    "blue_iris": {
+      "profile": "Reolink",
+      "notes": "Select 'Reolink' profile. If not listed, use Generic/ONVIF with RTSP path /Preview_01_main."
+    }
+  },
+  "video": {
+    "codecs": [
+      "H.264"
+    ],
+    "max_fps": 20,
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "2880x1616",
+        "fps": 20,
+        "codec": "H.264"
+      },
+      {
+        "name": "sub",
+        "resolution": "unknown",
+        "fps": 20,
+        "codec": "H.264"
+      }
+    ]
+  },
+  "dimensions_mm": "Φ73 x 114",
+  "weight_g": 171,
+  "operating_temp_c": "-10 to 55",
+  "environment": [
+    "indoor"
+  ],
+  "last_verified": "2026-12-14",
+  "markets": [
+    "global"
+  ],
+  "cloud_dependency": "cloud-optional"
+}
