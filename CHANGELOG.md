@@ -24,6 +24,8 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 - **Dallmeier Stadium: 14 records** re-sourced to the MK2 sheets, with codecs, 48 V DC power and field of view corrected.
 - **Verkada: 13 records** marked as working locally, and corrections to Digital Watchdog, EZVIZ (CS- part numbers as aliases), Milesight, IDIS, i-PRO, Foscam, Google Nest, SimpliSafe, Ring, FLIR, YI/Kami, March Networks and D-Link records from their official pages.
 
+- **NDAA claims removed from 19 feature lists** where the manufacturer's page and datasheet don't state it for that model: 12 older Costar/Arecont ConteraIP models (the newer model in each pair carries the claim), 6 Kenik analog HD cameras and Homaxi IPC8TF4R8-AD2 (found while reviewing #444). Bosch NBI-7803-AX now cites its own datasheet.
+
 ### Removed
 - **American Dynamics**: its 41 records duplicated Illustra part numbers and were removed; the one model Illustra didn't have (IFS16-M10-BT03) moved to Illustra.
 - **8 records for products that don't exist as listed**: Nest Cam Outdoor (Wired), SimpliSafe Indoor Camera Gen 2, Foscam V4EC-WB (Foscam sells the V4EC-W and V4EC-B, now aliases of V4EC) and five LILIN K/PK variants with no product source.

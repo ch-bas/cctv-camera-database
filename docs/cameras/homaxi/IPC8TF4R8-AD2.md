@@ -23,7 +23,6 @@
 - Smart Dual Light (IR + white), 3 supplemental lighting modes
 - active strobe (red/blue) light and audio alarm deterrence
 - built-in dual-microphone two-way audio and RS-485
-- NDAA compliant
 
 ## Sources
 

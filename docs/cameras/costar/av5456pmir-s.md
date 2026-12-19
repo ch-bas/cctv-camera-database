@@ -34,7 +34,6 @@
 - On-camera video analytics (intrusion), CorridorView 90 deg rotation
 - Integrated heater, tri-encoder H.265/H.264/MJPEG
 - ONVIF S/G/T, PoE 802.3af + 12-48V DC / 24V AC aux
-- NDAA compliant
 
 ## Sources
 

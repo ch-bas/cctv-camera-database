@@ -20,7 +20,6 @@
 
 - 4-in-1 AHD/TVI/CVI/CVBS switchable
 - Full-colour white-light LED illuminator
-- NDAA compliant
 - Coax transmission up to 500m
 
 ## Sources

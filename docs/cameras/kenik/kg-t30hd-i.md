@@ -20,7 +20,6 @@
 
 - 4-in-1 AHD/TVI/CVI/CVBS switchable
 - Smart IR
-- NDAA compliant
 - Coax transmission up to 500m
 
 ## Sources
