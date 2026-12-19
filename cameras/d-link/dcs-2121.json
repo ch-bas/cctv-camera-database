@@ -1,0 +1,104 @@
+{
+  "id": "d-link-dcs-2121",
+  "brand": "D-Link",
+  "model": "DCS-2121",
+  "type": "box",
+  "connectivity": [
+    "wifi",
+    "ethernet"
+  ],
+  "power_source": [
+    "dc"
+  ],
+  "resolution": {
+    "megapixels": 1.3,
+    "max_width": 1280,
+    "max_height": 1024,
+    "label": "SXGA"
+  },
+  "sensor": "1/4\" color 1.3MP CMOS",
+  "lens": {
+    "count": 1,
+    "focal_length_mm": "5.01",
+    "aperture": "F2.8",
+    "varifocal": false
+  },
+  "video": {
+    "codecs": [
+      "MPEG-4",
+      "MJPEG"
+    ],
+    "max_fps": 10,
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "1280x1024",
+        "fps": 10
+      }
+    ]
+  },
+  "audio": {
+    "microphone": true,
+    "two_way": true
+  },
+  "storage": {
+    "onboard": true,
+    "max_microsd_gb": 16
+  },
+  "power": {
+    "method": "External 5V 2.5A switching power adapter",
+    "consumption_w": 6,
+    "voltage": "5V DC"
+  },
+  "network": {
+    "ethernet_speed_mbps": 100
+  },
+  "protocols": [
+    "rtsp",
+    "http"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "dimensions_mm": "71.9 x 110.0 x 37",
+  "weight_g": 281.4,
+  "operating_temp_c": "0 to 40",
+  "status": "discontinued",
+  "cloud_dependency": "local",
+  "features": [
+    "Simultaneous MPEG-4/MJPEG dual-format compression",
+    "SXGA 1280x1024 at 10fps, VGA 640x480 at 30fps",
+    "Minimum illumination 0.5 lux at F2.8",
+    "Full duplex 2-way audio (audio out to an external speaker)",
+    "SD card slot (up to 16GB)",
+    "1 digital input, 1 output",
+    "3GPP mobile streaming",
+    "802.11b/g Wi-Fi with WPS",
+    "Record to NAS (Samba)"
+  ],
+  "sources": [
+    "https://www.dlink.com/uk/en/products/dcs-2121-megapixel-wireless-internet-camera",
+    "https://www.dlink.com/uk/en/-/media/consumer_products/dcs/dcs-2121/datasheets/dcs_2121_datasheet_en_uk.pdf"
+  ],
+  "last_verified": "2026-12-14",
+  "release_notes": "Specs per D-Link DCS-2102/2121 datasheet, Release 01 (May 2008); only DCS-2121-attributed values used (weight 281.4 g, Wi-Fi). No IR illuminator listed. Two-way audio needs an external speaker on the audio out. Dimensions are without bracket and stand. Datasheet says \"SD-card slot\" (not microSD), up to 16GB.",
+  "configs": {
+    "frigate": {
+      "detect": {
+        "width": 640,
+        "height": 480,
+        "fps": 5
+      },
+      "two_way_audio": true,
+      "notes": "RTSP is listed in the datasheet's protocol support; the stream path is not published there — check the camera web UI."
+    },
+    "home_assistant": {
+      "integration": "generic",
+      "notes": "Generic camera via the MJPEG/RTSP URL (no ONVIF documented)."
+    },
+    "blue_iris": {
+      "profile": "Generic/ONVIF",
+      "notes": "Use 'Generic/ONVIF' or the D-Link RTSP URL."
+    }
+  }
+}

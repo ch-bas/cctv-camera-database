@@ -1,0 +1,105 @@
+{
+  "id": "d-link-dcs-5605",
+  "brand": "D-Link",
+  "model": "DCS-5605",
+  "aliases": [
+    "Wireless N H.264 PTZ Network Camera"
+  ],
+  "type": "ptz",
+  "connectivity": [
+    "ethernet"
+  ],
+  "power_source": [
+    "dc"
+  ],
+  "resolution": {
+    "megapixels": 0.4,
+    "max_width": 704,
+    "max_height": 576,
+    "label": "D1"
+  },
+  "sensor": "1/4\" colour CCD",
+  "lens": {
+    "count": 1
+  },
+  "field_of_view_deg": "51h, 40v, 63d (wide) to 6h, 4v, 7d (tele)",
+  "video": {
+    "codecs": [
+      "H.264",
+      "MPEG-4",
+      "MJPEG"
+    ],
+    "max_fps": 30,
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "704x576",
+        "fps": 25
+      },
+      {
+        "name": "main (NTSC)",
+        "resolution": "704x480",
+        "fps": 30
+      }
+    ]
+  },
+  "audio": {
+    "microphone": true,
+    "two_way": true
+  },
+  "storage": {
+    "onboard": true
+  },
+  "power": {
+    "method": "DC (12V/2A external adapter)",
+    "voltage": "12V DC 2A"
+  },
+  "protocols": [
+    "rtsp",
+    "http"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "operating_temp_c": "0 to 40",
+  "dimensions_mm": "140.3 x 136.1 x 140.1",
+  "features": [
+    "10x optical zoom with auto focus",
+    "16x digital zoom",
+    "Pan +/-165, tilt -87 to +34",
+    "ICR day/night filter",
+    "Two-way audio (external audio in/out)",
+    "Digital I/O",
+    "Line/video out (A/V)",
+    "Privacy mask (3 zones)",
+    "3GPP mobile streaming",
+    "micro SD card slot"
+  ],
+  "status": "discontinued",
+  "cloud_dependency": "local",
+  "sources": [
+    "https://www.dlink.com/uk/en/products/dcs-5605-securicam-h-264-ptz-network-camera",
+    "https://www.dlink.com/uk/en/-/media/business_products/dcs/dcs-5605/datasheet/dcs_5605_datasheet_en_uk.pdf"
+  ],
+  "release_notes": "Built from D-Link datasheet dcs_5605_datasheet_en_uk.pdf (Release 03, July 2010), shared with the wireless DCS-5635; Wi-Fi and WPS are marked DCS-5635-only, so this record is Ethernet only. Analog-era D1 resolution: PAL 704x576 at 25 fps, NTSC 704x480 at 30 fps. Minimum illumination colour 0.7 lux / B&W 0.02 lux at F1.8, with ICR. No IR illuminator listed. Focal length and lens aperture not published (10x optical zoom only; F1.8 appears only as the min-illumination test condition). Weight omitted: the table lists 'DCS-5650: 810 g' and 'DCS-5635: 855 g', with no value clearly for the DCS-5605. Power consumption is given only as adapter input (100-240 VAC 0.4 A). Ethernet speed not stated. No ONVIF documented; RTSP listed but no stream path published.",
+  "last_verified": "2026-12-14",
+  "configs": {
+    "frigate": {
+      "detect": {
+        "width": 640,
+        "height": 480,
+        "fps": 5
+      },
+      "two_way_audio": true,
+      "notes": "RTSP is listed in the datasheet but no stream path is published; find the path in the camera web UI. No ONVIF documented."
+    },
+    "home_assistant": {
+      "integration": "generic",
+      "notes": "Generic camera via the MJPEG/RTSP URL (no ONVIF documented)."
+    },
+    "blue_iris": {
+      "profile": "Generic/ONVIF",
+      "notes": "Use 'Generic/ONVIF' or the D-Link RTSP URL."
+    }
+  }
+}

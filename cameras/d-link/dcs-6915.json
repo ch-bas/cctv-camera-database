@@ -1,0 +1,109 @@
+{
+  "id": "d-link-dcs-6915",
+  "brand": "D-Link",
+  "model": "DCS-6915",
+  "type": "ptz",
+  "connectivity": [
+    "ethernet"
+  ],
+  "power_source": [
+    "poe"
+  ],
+  "resolution": {
+    "megapixels": 2,
+    "max_width": 1920,
+    "max_height": 1080,
+    "label": "1080p"
+  },
+  "sensor": "Sony Exmor 1/2.8\" progressive 3MP CMOS",
+  "lens": {
+    "count": 1,
+    "focal_length_mm": "4.7-94",
+    "aperture": "F1.6-F3.5",
+    "varifocal": true
+  },
+  "field_of_view_deg": "52.27-4.07 horizontal, 33.4-2.33 vertical, 64.42-4.65 diagonal",
+  "video": {
+    "codecs": [
+      "H.264",
+      "MJPEG"
+    ],
+    "max_fps": 30,
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "1920x1080",
+        "fps": 30
+      }
+    ]
+  },
+  "audio": {
+    "two_way": true
+  },
+  "storage": {
+    "onboard": true,
+    "max_microsd_gb": 64
+  },
+  "power": {
+    "method": "AC 24 V 3 A, or 802.3at PoE+ (hardware revision Bx only)",
+    "consumption_w": 65
+  },
+  "protocols": [
+    "onvif",
+    "rtsp",
+    "http"
+  ],
+  "network": {
+    "ethernet_speed_mbps": 100
+  },
+  "ip_rating": "IP66",
+  "ik_rating": "IK10",
+  "environment": [
+    "outdoor"
+  ],
+  "operating_temp_c": "-40 to 50",
+  "weight_g": 2320,
+  "status": "discontinued",
+  "features": [
+    "20x optical zoom, 10x digital zoom",
+    "Pan 360 endless, tilt -10 to 190",
+    "256 presets, 8 sequence paths, 4 auto pan paths, 8 cruise paths",
+    "Proportional pan/tilt speed",
+    "Wide Dynamic Range",
+    "IR-cut removable filter",
+    "Minimum illumination 0.1 lux colour, 0.01 lux B/W",
+    "16 privacy masks",
+    "4 alarm inputs / 2 alarm outputs",
+    "Built-in heater and fan",
+    "NEMA 4X",
+    "Two-way audio"
+  ],
+  "sources": [
+    "https://www.dlink.com/uk/en/products/dcs-6915-outdoor-20x-full-hd-wdr-day-night-speed-dome-camera",
+    "https://www.dlink.com/uk/en/-/media/business_products/dcs/dcs-6915/datasheet/dcs_6915_datasheet_en_eu.pdf"
+  ],
+  "last_verified": "2026-12-14",
+  "cloud_dependency": "local",
+  "release_notes": "From D-Link DCS-6915 datasheet, updated February 2016. 3MP sensor but the maximum listed video resolution is 1920x1080, so resolution is recorded as 1080p. No IR illuminator listed, so night_vision is omitted. PoE+ power applies only to hardware revision Bx; earlier units use AC 24 V. Power consumption is the maximum with the heater on. Weight includes the sunshield. Autotracking and ONVIF PTZ mode not stated.",
+  "configs": {
+    "frigate": {
+      "detect": {
+        "width": 640,
+        "height": 480,
+        "fps": 5
+      },
+      "onvif_port": 80,
+      "notes": "ONVIF/RTSP supported; generic config, not yet community-verified.",
+      "verified": false,
+      "two_way_audio": true
+    },
+    "home_assistant": {
+      "integration": "onvif",
+      "notes": "Use the ONVIF integration."
+    },
+    "blue_iris": {
+      "profile": "Generic/ONVIF",
+      "notes": "Select the ONVIF profile."
+    }
+  }
+}

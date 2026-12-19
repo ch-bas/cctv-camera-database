@@ -1,0 +1,108 @@
+{
+  "id": "d-link-dcs-7510",
+  "brand": "D-Link",
+  "model": "DCS-7510",
+  "type": "bullet",
+  "connectivity": [
+    "ethernet"
+  ],
+  "power_source": [
+    "poe",
+    "dc"
+  ],
+  "resolution": {
+    "megapixels": 0.4,
+    "max_width": 720,
+    "max_height": 576,
+    "label": "D1"
+  },
+  "sensor": "1/3\" Sony interlaced CCD, 520 TV lines",
+  "lens": {
+    "count": 1,
+    "focal_length_mm": "9-22",
+    "aperture": "F1.4-360 (auto-iris)",
+    "varifocal": true
+  },
+  "field_of_view_deg": "31.2-12.8 horizontal, 22.8-9.6 vertical",
+  "night_vision": {
+    "type": "ir",
+    "range_m": 50,
+    "min_lux": 1.5
+  },
+  "video": {
+    "codecs": [
+      "MPEG-4",
+      "MJPEG"
+    ],
+    "max_fps": 25,
+    "streams": [
+      {
+        "name": "main (PAL)",
+        "resolution": "720x576",
+        "fps": 25
+      },
+      {
+        "name": "main (NTSC)",
+        "resolution": "704x480",
+        "fps": 30
+      }
+    ]
+  },
+  "audio": {
+    "two_way": true
+  },
+  "power": {
+    "method": "PoE (802.3af) or DC 12 V 1.25 A",
+    "consumption_w": 12
+  },
+  "protocols": [
+    "rtsp",
+    "http"
+  ],
+  "ip_rating": "IP66",
+  "environment": [
+    "outdoor"
+  ],
+  "operating_temp_c": "-20 to 45",
+  "weight_g": 1720,
+  "status": "discontinued",
+  "features": [
+    "Varifocal 9-22 mm lens with auto-iris",
+    "IR-cut removable filter",
+    "Wire-in bracket",
+    "1-16x digital zoom",
+    "Up to 4 simultaneous video profiles",
+    "3GPP mobile streaming",
+    "2 alarm inputs / 1 alarm output",
+    "RS-485 for external PT devices",
+    "Analog video output",
+    "Full-duplex audio (audio in/out)",
+    "Adjustable sun shield"
+  ],
+  "sources": [
+    "https://www.dlink.com/uk/en/products/dcs-7510-day-and--night-outdoor-poe-network-camera-with-icr",
+    "https://www.dlink.com/uk/en/-/media/business_products/dcs/dcs-7510/datasheet/dcs_7510_datasheet_es.pdf"
+  ],
+  "last_verified": "2026-12-14",
+  "cloud_dependency": "local",
+  "release_notes": "From the combined D-Link DCS-7410/7510 datasheet, Release 01 (June 2011); values taken from the DCS-7510 column (the file is in English despite the _es file name). Minimum illumination 1.5 lux @ F1.4 (0 lux with IR LEDs). Ethernet speed not stated.",
+  "configs": {
+    "frigate": {
+      "detect": {
+        "width": 640,
+        "height": 480,
+        "fps": 5
+      },
+      "two_way_audio": true,
+      "notes": "RTSP is listed in the datasheet but the stream path is not published there — look it up in the camera web UI."
+    },
+    "home_assistant": {
+      "integration": "generic",
+      "notes": "Generic camera via the MJPEG/RTSP URL (no ONVIF documented)."
+    },
+    "blue_iris": {
+      "profile": "Generic/ONVIF",
+      "notes": "Use 'Generic/ONVIF' or the D-Link RTSP URL."
+    }
+  }
+}

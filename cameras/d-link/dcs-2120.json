@@ -1,0 +1,97 @@
+{
+  "id": "d-link-dcs-2120",
+  "brand": "D-Link",
+  "model": "DCS-2120",
+  "type": "box",
+  "connectivity": [
+    "wifi",
+    "ethernet"
+  ],
+  "power_source": [
+    "dc"
+  ],
+  "resolution": {
+    "megapixels": 0.3,
+    "max_width": 640,
+    "max_height": 480,
+    "label": "VGA"
+  },
+  "sensor": "1/4\" CMOS",
+  "lens": {
+    "count": 1,
+    "focal_length_mm": "4",
+    "aperture": "F2.0",
+    "varifocal": false
+  },
+  "video": {
+    "codecs": [
+      "MPEG-4"
+    ],
+    "max_fps": 30,
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "640x480",
+        "fps": 30,
+        "codec": "MPEG-4"
+      }
+    ]
+  },
+  "audio": {
+    "microphone": true
+  },
+  "power": {
+    "method": "External 5V DC 2.0A power adapter",
+    "consumption_w": 3.5,
+    "voltage": "5V DC"
+  },
+  "network": {
+    "ethernet_speed_mbps": 100
+  },
+  "protocols": [
+    "rtsp",
+    "http"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "dimensions_mm": "26.8 (L) x 72.8 (W) x 115.2 (H)",
+  "weight_g": 185,
+  "operating_temp_c": "0 to 50",
+  "status": "discontinued",
+  "cloud_dependency": "local",
+  "features": [
+    "MPEG-4 Simple Profile compression, JPEG still images",
+    "62 degree field of view (axis not stated)",
+    "4x digital zoom",
+    "Minimum illumination 0.5 lux at f1.4",
+    "3 configurable motion detection windows",
+    "3GPP mobile streaming",
+    "802.11g wireless",
+    "Built-in microphone"
+  ],
+  "sources": [
+    "https://www.dlink.com/uk/en/products/dcs-2120-wireless-internet-camera-with-3g-mobile-video-support",
+    "https://www.dlink.com/uk/en/-/media/consumer_products/dcs/dcs-2120/datasheet/dcs_2120_datasheet_en_uk.pdf"
+  ],
+  "last_verified": "2026-12-14",
+  "release_notes": "Specs per D-Link DCS-2120 datasheet, Rev. 01 (Apr. 2006). Datasheet gives a 62 degree field of view without saying which axis, so field_of_view_deg is omitted. It lists \"full duplex audio communication\" but no speaker or audio out, so speaker/two-way are omitted. No IR illuminator listed. Dimensions exclude antenna; weight includes antenna.",
+  "configs": {
+    "frigate": {
+      "detect": {
+        "width": 640,
+        "height": 480,
+        "fps": 5
+      },
+      "notes": "RTSP is listed in the datasheet's protocol support; the stream path is not published there — check the camera web UI."
+    },
+    "home_assistant": {
+      "integration": "generic",
+      "notes": "Generic camera via the MJPEG/RTSP URL (no ONVIF documented)."
+    },
+    "blue_iris": {
+      "profile": "Generic/ONVIF",
+      "notes": "Use 'Generic/ONVIF' or the D-Link RTSP URL."
+    }
+  }
+}
