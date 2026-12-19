@@ -17,7 +17,27 @@
     "max_fps": 30,
     "codecs": [
       "H.265",
-      "H.264"
+      "H.264",
+      "H.265+",
+      "H.264+",
+      "MJPEG"
+    ],
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "3840x2160",
+        "fps": 30
+      },
+      {
+        "name": "sub",
+        "resolution": "1920x1080",
+        "fps": 30
+      },
+      {
+        "name": "third",
+        "resolution": "640x480",
+        "fps": 30
+      }
     ]
   },
   "sensor": "1/2.8\" Progressive CMOS",
@@ -29,14 +49,15 @@
   },
   "night_vision": {
     "type": "ir",
-    "min_lux_color": 0.009
+    "range_m": 30
   },
   "environment": [
     "indoor"
   ],
   "protocols": [
     "rtsp",
-    "onvif"
+    "onvif",
+    "rtmp"
   ],
   "features": [
     "InfiniteStar",
@@ -46,26 +67,28 @@
     "intrusion detection",
     "line crossing",
     "license plate detection",
-    "motorized zoom"
+    "motorized zoom",
+    "alarm I/O (1 in / 1 out)",
+    "audio line in/out (RCA)"
   ],
   "power_source": [
     "poe",
     "dc"
   ],
   "sources": [
-    "https://www.avycon.com/",
-    "https://www.alarmax.com/customer/docs/skudocs/datasheet-avc-nkd81m-en.pdf"
+    "https://www.avycon.com/"
   ],
-  "last_verified": "2026-09-01",
+  "last_verified": "2026-12-14",
   "markets": [
-    "us",
-    "kr"
+    "us"
   ],
   "network": {
     "ethernet_speed_mbps": 100
   },
   "power": {
-    "consumption_w": 8
+    "consumption_w": 8,
+    "voltage": "DC 12V",
+    "method": "PoE (802.3at)"
   },
   "storage": {
     "onboard": true,
@@ -74,5 +97,6 @@
   "operating_temp_c": "-35 to 60",
   "dimensions_mm": "Ø150 x 109",
   "weight_g": 451,
-  "cloud_dependency": "local"
+  "cloud_dependency": "local",
+  "release_notes": "Colour min. illumination omitted: the datasheet quotes 0.009 lux @ F1.6, but the same datasheet gives the lens aperture as F1.8 (wide) to F3.3 (tele)."
 }
