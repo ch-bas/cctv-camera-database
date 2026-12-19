@@ -22,7 +22,7 @@
 
 ## Sources
 
-- https://en.tiandy.com/pro-2023800/68824454.html
+- https://en.tiandy.com/product/detail/b96a6cd2fc4911f0a7e100163e0d61a3?type=normal&current=0
 - https://www.delta.ps/writable/uploads/products/1706350100_832507699d74abb933db.pdf
 
 ---

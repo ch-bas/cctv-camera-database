@@ -34,7 +34,7 @@
 
 ## Sources
 
-- https://en.tiandy.com/spark/68785389.html
+- https://en.tiandy.com/product/detail/b9684bb4fc4911f0a7e100163e0d61a3?type=normal&current=0
 
 ---
 *Auto-generated from tiandy-tc-c385n-2ana-28.json — do not edit by hand.*

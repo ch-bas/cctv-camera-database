@@ -1,0 +1,117 @@
+{
+  "id": "longse-bmmgts8dp",
+  "brand": "Longse",
+  "model": "BMMGTS8DP",
+  "type": "dual-lens",
+  "connectivity": [
+    "ethernet"
+  ],
+  "resolution": {
+    "megapixels": 8,
+    "max_width": 4608,
+    "max_height": 1728,
+    "label": "8MP"
+  },
+  "sensor": "1/2.8\" SONY Starvis2 Back-illuminated CMOS sensor",
+  "video": {
+    "codecs": [
+      "H.265+",
+      "H.265",
+      "H.264+",
+      "H.264",
+      "MJPEG"
+    ],
+    "max_fps": 20,
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "4608x1728",
+        "fps": 20
+      },
+      {
+        "name": "sub",
+        "resolution": "1536x576",
+        "fps": 20
+      }
+    ]
+  },
+  "lens": {
+    "count": 2,
+    "focal_length_mm": "2.8",
+    "varifocal": false,
+    "aperture": "F1.6"
+  },
+  "field_of_view_deg": "96.8 H / 72 V / 124.1 D",
+  "night_vision": {
+    "type": "hybrid",
+    "range_m": 40,
+    "min_lux_color": 0.005
+  },
+  "power": {
+    "method": "DC12V±10%"
+  },
+  "power_source": [
+    "poe",
+    "dc"
+  ],
+  "protocols": [
+    "onvif",
+    "rtsp",
+    "rtmp",
+    "http",
+    "p2p"
+  ],
+  "ip_rating": "IP67",
+  "audio": {
+    "microphone": true,
+    "speaker": true
+  },
+  "storage": {
+    "onboard": true,
+    "max_microsd_gb": 512,
+    "nvr_compatible": true
+  },
+  "network": {
+    "ethernet_speed_mbps": 100
+  },
+  "environment": [
+    "outdoor"
+  ],
+  "operating_temp_c": "-30℃ ~ +60℃ RH95% Max",
+  "dimensions_mm": "126.5 × 58 × 162.5 mm",
+  "weight_g": 600,
+  "features": [
+    "180°wide angle, dynamic splicing and seamless connection",
+    "Built-in MIC & Speaker",
+    "Smart Hybrid Light (IR+Warm lights)",
+    "Red & Blue Flashing Light and Sound Alarm",
+    "External SD Card Slot"
+  ],
+  "ndaa_compliant": true,
+  "release_notes": "NDAA: 'NDAA COMPLIANT' (and TAA) badge printed on the manufacturer datasheet.",
+  "cloud_dependency": "local",
+  "sources": [
+    "https://www.longse.com/Products/NetworkProducts/SpecialCameras/Dual-LensCamera/2026/1019/10136.html",
+    "https://www.longse.com/uploadfile/longse/pdf/IPC/Longse%20PTZ%20Special/Longse%20Special/BMMGTS8DP.pdf"
+  ],
+  "status": "available",
+  "configs": {
+    "frigate": {
+      "rtsp_url_template": "rtsp://{user}:{pass}@{ip}:554/0",
+      "best_substream": "rtsp://{user}:{pass}@{ip}:554/1",
+      "onvif_port": 80,
+      "verified": false,
+      "notes": "Longse official RTSP format (support FAQ): /0 = main stream, /1 = sub stream, /2 = third stream, port 554. Not independently verified for this exact model."
+    },
+    "home_assistant": {
+      "integration": "onvif",
+      "notes": "ONVIF supported per manufacturer datasheet.",
+      "connection_type": "local"
+    },
+    "blue_iris": {
+      "profile": "Generic/ONVIF",
+      "notes": "ONVIF/RTSP per datasheet; not independently verified for this exact model."
+    }
+  },
+  "last_verified": "2026-12-14"
+}

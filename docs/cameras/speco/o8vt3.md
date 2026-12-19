@@ -1,7 +1,5 @@
 # Speco Technologies O8VT3
 
-*Also known as: replacement for O8VT2, O8VT1, O8VT3G*
-
 | Field | Spec |
 |-------|------|
 | Brand | Speco Technologies |
@@ -24,24 +22,25 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 3840x2160 | 30 | H.265 |
+| main | 3840x2160 | 20 | H.265 |
+| sub | 1280x720 | 30 | — |
 
 ## Features
 
-- ONVIF Profile G, S, and T conformant (confirmed consistently across multiple retailer datasheets)
-- line crossing, region intrusion, and scene change detection (full analytics suite requires a Speco Blue Series NVR)
-- triple streaming, CBR/VBR
-- digital WDR, backlight compensation, highlight compensation, 3D-DNR
+- ONVIF Profile G/S/T conformant
+- line crossing, region intrusion, people/vehicle detection and scene change detection (with compatible Speco Blue recorder)
+- 3 streams, CBR/VBR
+- True WDR, BLC, HLC, 3D DNR, corridor mode
 - up to 10 simultaneous users
-- NDAA compliant
-- 5-year manufacturer warranty
-- 3.5mm audio input jack in addition to built-in mic
+- NDAA Section 889 Part B compliant
+- 5-year warranty
+- built-in mic + 3.5mm audio input (G.711A / G.711U)
+- no alarm I/O
+- junction box included
 
 ## Sources
 
-- https://www.bhphotovideo.com/c/product/1776453-REG/speco_technologies_o8vt3_8mp_outdoor_network.html
-- https://www.a1securitycameras.com/speco-o8vt3-8mp-4k-night-vision-outdoor-turret-ip-security-camera-with-2-8mm-fixed-lens-and-built-in-mic.html
-- https://www.networkhardwares.com/products/speco-o8vt3-speco-o8vt3-surveillance-network-cameras
+- https://specotech.com/product/o8vt3/
 - https://specotech.com/wp-content/uploads/2023/07/O8VT3-specsheet.pdf
 
 ---

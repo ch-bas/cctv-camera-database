@@ -1,6 +1,6 @@
 # Tapo D235
 
-*Also known as: TP-Link Tapo D235 3K Wired Doorbell, D235L, Tapo D235L, TD25L*
+*Also known as: TP-Link Tapo D235 3K Wired Doorbell, D235L, Tapo D235L, TD25L, TD25*
 
 | Field | Spec |
 |-------|------|

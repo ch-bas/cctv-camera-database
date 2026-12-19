@@ -25,8 +25,7 @@
 
 ## Sources
 
-- https://www.yitechnology.com/yi-dome-x-y30
-- https://store.yitechnology.com/collections/home-camera/products/yi-dome-camera-x
+- https://www.yitechnology.com/yi-dome-x-y30/
 
 ---
 *Auto-generated from yi-dome-camera-x.json — do not edit by hand.*

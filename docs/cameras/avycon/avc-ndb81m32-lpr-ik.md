@@ -8,21 +8,24 @@
 | Connectivity | ethernet |
 | Resolution | 8MP (4K) (8MP, 3840×2160) |
 | Sensor | 1/1.8" Progressive CMOS |
-| Lens | 1× 8-32mm F1.7 |
+| Lens | 1× 8-32mm F1.7-1.76 |
 | Field of view | H: 40-14, V: 27-10, D: 49-17° |
-| Night vision | ir (100m), 0.0008 lux color |
+| Night vision | hybrid (100m), 0.0008 lux color |
 | Power | PoE / DC12V |
 | Storage | microSD ≤ 512GB |
 | Protocols | rtsp, onvif, http |
 | IP rating | IP67 |
 | IK rating | IK10 |
 | Two-way audio | No |
+| Operating temp | -35 to 60°C |
 
 ## Streams
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
 | main | 3840x2160 | 30 | H.265 |
+| sub | 1920x1080 | — | — |
+| third | 640x480 | — | — |
 
 ## Features
 
@@ -30,11 +33,12 @@
 - license plate recognition
 - vehicle speed up to 120 km/h
 - human & vehicle detection
+- alarm I/O (2 in / 2 out)
+- NEMA 4X
 
 ## Sources
 
 - https://www.avycon.com/products/network_camera/bullet-series/avc-ndb81m32-lpr-ik
-- https://avyconaivo.com/data/item/AVC-NDB81M32-LPR-IK/DataSheet_AVC-NDB81M32-LPR-IK_EN_.pdf
 
 ---
 *Auto-generated from avycon-avc-ndb81m32-lpr-ik.json — do not edit by hand.*

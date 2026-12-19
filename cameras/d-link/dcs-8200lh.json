@@ -1,0 +1,110 @@
+{
+  "id": "d-link-dcs-8200lh",
+  "brand": "D-Link",
+  "model": "DCS-8200LH",
+  "aliases": [
+    "Panoramic HD Camera"
+  ],
+  "type": "panoramic",
+  "connectivity": [
+    "wifi"
+  ],
+  "power_source": [
+    "dc"
+  ],
+  "resolution": {
+    "megapixels": 1,
+    "max_width": 1280,
+    "max_height": 720,
+    "label": "720p"
+  },
+  "sensor": "1/2.7\" megapixel progressive CMOS",
+  "lens": {
+    "count": 1,
+    "focal_length_mm": "1.72",
+    "aperture": "F2.0",
+    "varifocal": false
+  },
+  "field_of_view_deg": "180h, 120v, 180d",
+  "night_vision": {
+    "type": "ir",
+    "range_m": 5,
+    "min_lux": 0.1,
+    "min_lux_color": 0.5
+  },
+  "video": {
+    "codecs": [
+      "H.264",
+      "MJPEG"
+    ],
+    "max_fps": 30,
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "1280x720",
+        "fps": 30,
+        "codec": "H.264"
+      }
+    ]
+  },
+  "audio": {
+    "microphone": true
+  },
+  "storage": {
+    "onboard": true,
+    "max_microsd_gb": 128,
+    "cloud": true
+  },
+  "power": {
+    "method": "DC",
+    "voltage": "5V DC 2.0A",
+    "consumption_w": 4.8
+  },
+  "protocols": [
+    "rtsp",
+    "http"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "operating_temp_c": "0 to 40",
+  "dimensions_mm": "137.5 x 95.8 x 95.8",
+  "weight_g": 165,
+  "features": [
+    "180 panoramic lens with image de-warping",
+    "5 m IR night vision",
+    "ICR filter",
+    "8x digital zoom",
+    "Motion and sound detection",
+    "microSD recording (up to 128 GB)",
+    "Dual-band 802.11ac Wi-Fi (2.4/5 GHz)",
+    "Wi-Fi Protected Setup (WPS)",
+    "mydlink Home app"
+  ],
+  "status": "discontinued",
+  "cloud_dependency": "cloud-optional",
+  "sources": [
+    "https://www.dlink.com/uk/en/products/dcs-8200lh-mydlink-home-panoramic-hd-camera",
+    "https://www.dlink.com/uk/en/-/media/consumer_products/dcs/dcs-8200lh/datasheet/dcs8200lh-datasheet.pdf"
+  ],
+  "release_notes": "Built from D-Link datasheet dcs8200lh-datasheet.pdf (updated March 2016). min_lux is the B/W figure with IR LEDs off (0.1 lux); colour 0.5 lux. No speaker or two-way audio listed (built-in microphone only). No ONVIF documented; RTSP appears only as 'HTTP and RTSP digest encryption' and no stream path is published. Local microSD recording is stated alongside the mydlink Home app, hence cloud-optional.",
+  "last_verified": "2026-12-14",
+  "configs": {
+    "frigate": {
+      "detect": {
+        "width": 640,
+        "height": 480,
+        "fps": 5
+      },
+      "notes": "RTSP is listed in the datasheet but no stream path is published; find the path in the camera web UI. No ONVIF documented."
+    },
+    "home_assistant": {
+      "integration": "generic",
+      "notes": "Generic camera via the MJPEG/RTSP URL (no ONVIF documented)."
+    },
+    "blue_iris": {
+      "profile": "Generic/ONVIF",
+      "notes": "Use 'Generic/ONVIF' or the D-Link RTSP URL."
+    }
+  }
+}

@@ -35,8 +35,7 @@
 
 ## Sources
 
-- https://en.tiandy.com/spark/68343231.html
-- https://en.tiandy.com/jordan-project/68651466.html
+- https://en.tiandy.com/product/detail/b9790a65fc4911f0a7e100163e0d61a3?type=normal&current=0
 
 ---
 *Auto-generated from tiandy-tc-c34qn-2gna-28.json — do not edit by hand.*

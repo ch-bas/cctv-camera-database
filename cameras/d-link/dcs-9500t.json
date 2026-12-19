@@ -1,0 +1,110 @@
+{
+  "id": "d-link-dcs-9500t",
+  "brand": "D-Link",
+  "model": "DCS-9500T",
+  "type": "dual-lens",
+  "connectivity": [
+    "ethernet"
+  ],
+  "power_source": [
+    "poe"
+  ],
+  "resolution": {
+    "megapixels": 2,
+    "max_width": 1920,
+    "max_height": 1080,
+    "label": "1080p visible + 400x300 thermal"
+  },
+  "sensor": "Visible: 1/2.8\" Sony progressive CMOS; thermal: uncooled IRFPA microbolometer, 400x300, 17 um pixel, NETD <= 40 mK @ F1.0, spectral 8-14 um",
+  "lens": {
+    "count": 2,
+    "focal_length_mm": "8 (thermal); 2.7-12 motorised (visible)",
+    "aperture": "F1.0 (thermal); F1.6-F2.9 (visible)",
+    "varifocal": true
+  },
+  "field_of_view_deg": "46 horizontal, 35 vertical (thermal); 105-32 horizontal (visible)",
+  "video": {
+    "codecs": [
+      "H.265",
+      "H.264",
+      "MJPEG"
+    ],
+    "max_fps": 30,
+    "streams": [
+      {
+        "name": "visible",
+        "resolution": "1920x1080",
+        "fps": 30
+      },
+      {
+        "name": "thermal",
+        "resolution": "D1",
+        "fps": 30
+      }
+    ]
+  },
+  "storage": {
+    "nvr_compatible": true,
+    "compatible_recorders": [
+      "d-link-dnr-2020-04p"
+    ]
+  },
+  "power": {
+    "method": "PoE (802.3af, Class 3)",
+    "consumption_w": 10,
+    "poe_class": 3
+  },
+  "protocols": [
+    "onvif",
+    "rtsp",
+    "http"
+  ],
+  "network": {
+    "ethernet_speed_mbps": 100
+  },
+  "ip_rating": "IP66",
+  "operating_temp_c": "-30 to 60",
+  "status": "discontinued",
+  "features": [
+    "Thermal + visible dual-lens (bi-spectrum) with image overlay",
+    "Skin-surface temperature screening, up to 45 people at once",
+    "Temperature accuracy 0.3 C, response under 30 ms",
+    "Detection distance 3-5 m (4 m recommended)",
+    "Blackbody calibrator included",
+    "Face mask/covering detection",
+    "Facial recognition (preloaded database)",
+    "17 colour palettes",
+    "WDR / HLC / BLC",
+    "Defog, 2DNR/3DNR, anti-shake",
+    "Visible minimum illumination 0.15 lux @ F2.0 (colour)",
+    "I/O alarm",
+    "CMS software included"
+  ],
+  "sources": [
+    "https://www.dlink.com/en/products/dcs-9500t-group-temperature-screening-camera",
+    "https://www.dlink.com/en/-/media/business_products/dcs/dcs-9500t/datasheet/dcs_9500t_datasheet_eu_en.pdf"
+  ],
+  "last_verified": "2026-12-14",
+  "cloud_dependency": "local",
+  "release_notes": "From D-Link DCS-9500T datasheet, updated May 2020. Resolution is the visible camera (1920x1080); the thermal sensor is 400x300 and streams at D1. The visible sensor's megapixel count is not stated. No IR illuminator listed, so night_vision is omitted. Weight (9.5 kg) covers camera, blackbody and mounts, so it is not recorded. No audio listed. Environment omitted: IP66 housing, but the datasheet strongly recommends indoor installation for accurate temperature readings.",
+  "configs": {
+    "frigate": {
+      "detect": {
+        "width": 640,
+        "height": 480,
+        "fps": 5
+      },
+      "onvif_port": 80,
+      "notes": "ONVIF/RTSP supported; generic config, not yet community-verified.",
+      "verified": false
+    },
+    "home_assistant": {
+      "integration": "onvif",
+      "notes": "Use the ONVIF integration."
+    },
+    "blue_iris": {
+      "profile": "Generic/ONVIF",
+      "notes": "Select the ONVIF profile."
+    }
+  }
+}

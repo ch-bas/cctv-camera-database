@@ -26,8 +26,7 @@
 
 ## Sources
 
-- https://www.yitechnology.com/yi-outdoor-h30
-- https://store.yitechnology.com/collections/home-camera/products/yi-outdoor-security-camera
+- https://www.yitechnology.com/yi-outdoor-h30/
 
 ---
 *Auto-generated from yi-outdoor-camera.json — do not edit by hand.*

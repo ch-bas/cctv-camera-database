@@ -31,6 +31,14 @@
         "resolution": "3840x2160",
         "fps": 30,
         "codec": "H.265"
+      },
+      {
+        "name": "sub",
+        "resolution": "1280x720"
+      },
+      {
+        "name": "third",
+        "resolution": "640x480"
       }
     ]
   },
@@ -43,9 +51,8 @@
   },
   "field_of_view_deg": "H: 113-35, V: 59-20, D: 138-41",
   "night_vision": {
-    "type": "ir",
-    "range_m": 40,
-    "min_lux_color": 0.007
+    "type": "hybrid",
+    "range_m": 40
   },
   "power": {
     "method": "PoE (802.3at) / DC12V",
@@ -73,7 +80,10 @@
     "intrusion detection",
     "line crossing",
     "license plate detection",
-    "heat map"
+    "heat map",
+    "active deterrence",
+    "alarm I/O (1 in / 1 out)",
+    "NEMA 4X"
   ],
   "operating_temp_c": "-35 to 60",
   "dimensions_mm": "Ø134.34 x 351.92",
@@ -87,15 +97,14 @@
     "ethernet_speed_mbps": 100
   },
   "sources": [
-    "https://www.avycon.com/products/network_camera/bullet-series/avc-ncb81m-ik",
-    "https://avyconaivo.com/data/item/AVC-NCB81M-IK/DataSheet_AVC-NCB81M-IK-EN.pdf"
+    "https://www.avycon.com/products/network_camera/bullet-series/avc-ncb81m-ik"
   ],
-  "last_verified": "2026-09-22",
+  "last_verified": "2026-12-14",
   "configs": {
     "frigate": {
       "onvif_port": 80,
       "verified": false,
-      "notes": "AVYCON IP camera — ONVIF Profile S/T. Add via ONVIF; RTSP service on port 554."
+      "notes": "AVYCON IP camera — ONVIF Profile S/G/T. Add via ONVIF; RTSP service on port 554."
     },
     "home_assistant": {
       "integration": "onvif",
@@ -106,5 +115,6 @@
       "notes": "AVYCON ONVIF/RTSP."
     }
   },
-  "status": "available"
+  "status": "available",
+  "release_notes": "Colour min. illumination omitted: the datasheet quotes 0.007 lux @ F1.0, but the same datasheet gives the lens max aperture as F1.2."
 }

@@ -17,7 +17,6 @@
 | IP rating | IP67 |
 | IK rating | IK10 |
 | Two-way audio | No |
-| Operating temp | -40 to 60°C |
 
 ## Streams
 
@@ -38,6 +37,9 @@
 - junction box included
 - NDAA Section 889 Part B compliant
 - 5-year warranty
+- 1 alarm input / 1 alarm output
+- CVBS analog video output
+- built-in mic
 
 ## Sources
 

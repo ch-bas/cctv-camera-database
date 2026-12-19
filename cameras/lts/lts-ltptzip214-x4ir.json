@@ -1,0 +1,119 @@
+{
+  "id": "lts-ltptzip214-x4ir",
+  "brand": "LTS",
+  "model": "LTPTZIP214-X4IR",
+  "aliases": [
+    "PTZIP214-X4IR"
+  ],
+  "type": "ptz",
+  "connectivity": [
+    "ethernet"
+  ],
+  "power_source": [
+    "poe",
+    "dc"
+  ],
+  "resolution": {
+    "megapixels": 4,
+    "max_width": 2560,
+    "max_height": 1440,
+    "label": "4MP"
+  },
+  "sensor": "1/2.8\" Progressive Scan CMOS",
+  "lens": {
+    "count": 1,
+    "focal_length_mm": "2.8-12",
+    "aperture": "F1.8",
+    "varifocal": true
+  },
+  "field_of_view_deg": "99.4-32.8 H / 51.7-18.4 V / 119.9-37.5 D",
+  "night_vision": {
+    "type": "ir",
+    "range_m": 20,
+    "min_lux": 0.001,
+    "min_lux_color": 0.005
+  },
+  "video": {
+    "codecs": [
+      "H.265+",
+      "H.265",
+      "H.264+",
+      "H.264"
+    ],
+    "max_fps": 30,
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "2560x1440",
+        "fps": 30,
+        "codec": "H.265"
+      },
+      {
+        "name": "sub",
+        "resolution": "704x480",
+        "fps": 30,
+        "codec": "H.265"
+      }
+    ]
+  },
+  "power": {
+    "method": "PoE (802.3af) / 12 VDC",
+    "consumption_w": 9.2,
+    "voltage": "12 VDC"
+  },
+  "network": {
+    "ethernet_speed_mbps": 100,
+    "ethernet_ports": 1
+  },
+  "storage": {
+    "onboard": true,
+    "max_microsd_gb": 512
+  },
+  "protocols": [
+    "onvif",
+    "rtsp",
+    "http"
+  ],
+  "ip_rating": "IP66",
+  "ik_rating": "IK10",
+  "audio": {
+    "microphone": true,
+    "speaker": true
+  },
+  "features": [
+    "4x optical zoom, 16x digital zoom",
+    "Pan 0-355, tilt 0-90, 300 presets",
+    "Human and vehicle classification (deep learning)",
+    "Line crossing, intrusion, region entrance/exiting detection",
+    "Built-in microphone and speaker",
+    "IR up to 20 m",
+    "120 dB WDR"
+  ],
+  "operating_temp_c": "-20 to 60",
+  "dimensions_mm": "Ø130.7 x 103.6",
+  "weight_g": 560,
+  "release_notes": "environment omitted: the datasheet intro says the camera is for indoor scenes while the product title says 'Outdoor' (rated IP66).",
+  "sources": [
+    "https://www.ltsmall.com/ipc-4mp/3464.html",
+    "https://pic.ltsmall.com/software/b0a952ccdf51e05f8e6cbe1daa1baa4e/PTZIP214-X4IR_Spec%20Sheet_7.29.pdf"
+  ],
+  "last_verified": "2026-12-14",
+  "configs": {
+    "frigate": {
+      "rtsp_url_template": "rtsp://{user}:{pass}@{ip}:554/Streaming/Channels/101",
+      "best_substream": "rtsp://{user}:{pass}@{ip}:554/Streaming/Channels/102",
+      "onvif_port": 80,
+      "verified": false,
+      "notes": "LTS Platinum/LX line = Hikvision-OEM. The Hikvision /Streaming/Channels/101 (main) & 102 (sub) RTSP convention typically applies; ONVIF must be manually enabled (off by default on Hikvision firmware v5.5.0+). Not independently confirmed for this exact model."
+    },
+    "home_assistant": {
+      "integration": "onvif",
+      "connection_type": "local",
+      "notes": "Hikvision-OEM; enable ONVIF first, then add via the ONVIF integration."
+    },
+    "blue_iris": {
+      "profile": "Hikvision",
+      "notes": "Hikvision-OEM RTSP/ONVIF; not independently confirmed for this specific model."
+    }
+  }
+}

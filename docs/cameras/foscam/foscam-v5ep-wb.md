@@ -4,7 +4,7 @@
 |-------|------|
 | Brand | Foscam |
 | Model | V5EP-WB |
-| Type | turret |
+| Type | bullet |
 | Connectivity | ethernet |
 | Resolution | 3K (5MP, 3072×1728) |
 | Sensor | 1/2.7" CMOS |

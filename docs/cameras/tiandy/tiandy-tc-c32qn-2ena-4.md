@@ -34,7 +34,7 @@
 
 ## Sources
 
-- https://en.tiandy.com/spark/68343225.html
+- https://en.tiandy.com/product/detail/b97900e8fc4911f0a7e100163e0d61a3?type=normal&current=0
 
 ---
 *Auto-generated from tiandy-tc-c32qn-2ena-4.json — do not edit by hand.*

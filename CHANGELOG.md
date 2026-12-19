@@ -6,6 +6,32 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 
 ---
 
+## [2.40.0] — 2026-12-19
+
+**31,153 cameras / 238 brands** (+834 net: 883 new models, 49 duplicate or non-existent records removed) and **4,544 recorders**. New models across 57 brands, each from the manufacturer's own product page or datasheet for that exact model; values a source doesn't state, or contradicts itself on, were left out.
+
+### Added
+- **IDIS: 127 cameras** and **Tiandy: 106**, from their official product pages and datasheets.
+- **Avigilon: 49** (H5A bullets, domes and corner models, DC1 domes), **LILIN: 37**, **AVTECH: 34**, **D-Link: 27**, **Arecont Vision: 26**, **Costar: 25**, **Zavio: 23** (from archived Zavio datasheets), **LTS: 20**, **HikMicro: 20** thermal cameras, **Luminys: 19**, **Digital Watchdog: 19** and **Pelco: 18** (Sarix Enhanced 4/4P).
+- **Longse: 40** and **KBVision: 40**; **Hi-Focus: 15**, **Hanwha: 15**, **Kenik: 14**, **EZVIZ: 13**, **Ring: 13**, **Turing: 12**, **i-PRO: 12**, **Night Owl: 11** and **Milesight: 11**.
+- Smaller additions: Swann 9; ZOSI, TRENDnet, IMOU, Foscam and FLIR 8 each; TRUEN, OpenEye, NOVUS and JideTech 7 each; Vicon and eneo 6; Vikylin and Axis 5; Verkada, Reolink, Eufy and Blink 4; Safire, Brickcom and Arlo 3; Bolin and AVYCON 2; and one each for Netatmo, March Networks, Lorex, Grundig, Ganz, Comelit, Cohu, Annke and Ajax.
+- RTSP paths are only included where the manufacturer publishes them for that model; templates copied from other models or brands were left out.
+
+### Changed
+- **AVYCON: 27 records checked against their official datasheets.** Lighting corrected to hybrid (IR plus white light), with codecs, video streams, field of view, IR range, PoE class, SoC and microSD added. Several audio claims were removed where the datasheet lists only a microphone or a line in/out, as were IK10 and siren claims the datasheets don't support. Dimensions, colour min lux and microSD limits were removed where a datasheet contradicts itself. The black-housing NCE51F28-B and NCE81F28-B are new records, because their housing, weight and microSD limit differ.
+- **LILIN: 36 Z-series records** retyped from PTZ to dome or bullet to match their product pages, and TVI/AHD-only analog models no longer list HDCVI (34 IDIS and LILIN records).
+- **Tiandy: 64 records** re-sourced to current product pages, with net weights; all Tiandy product-page links now include the parameters the page needs to load.
+- **Dallmeier Stadium: 14 records** re-sourced to the MK2 sheets, with codecs, 48 V DC power and field of view corrected.
+- **Verkada: 13 records** marked as working locally, and corrections to Digital Watchdog, EZVIZ (CS- part numbers as aliases), Milesight, IDIS, i-PRO, Foscam, Google Nest, SimpliSafe, Ring, FLIR, YI/Kami, March Networks and D-Link records from their official pages.
+- **Speco: 33 records checked against their official spec sheets.** All 33 carry Speco's NDAA Section 889 Part B statement and are now marked NDAA compliant. Sub streams, Ethernet speed, alarm I/O, power, field of view and dimensions were added or corrected, and retailer sources were replaced with the specotech.com sheets. Notable corrections: O8FD1 is IK10 (was IK07), O8VT3 runs 8MP at 20 fps (was 30), O4P25X2 has a 122 m IR range and MJPEG, and O8FB1M has audio in/out jacks rather than a built-in microphone. Claims the sheets don't support were removed (IK10 on O6B1 and O6T1, CHeKT integration on O4VT2G and O8VD3, placeholder aliases on O8VD3 and O8VT3), and values a sheet contradicts were left out: O4VT2G IR range, O8P32X IP rating, O8VD3M operating temperature and O8KT1 sensor size.
+- **NDAA compliance (#348):** set on 72 cameras across 8 brands (Bosch, Costar, Eagle Eye Networks, Ganz, Homaxi, Kenik, Luma, TKH Security) whose official pages state Section 889 compliance, contributed by rev2ret in #444. NDAA claims were removed from 19 feature lists where the manufacturer's page and datasheet don't state it for that model: 12 older Costar/Arecont ConteraIP models, 6 Kenik analog HD cameras and Homaxi IPC8TF4R8-AD2. Bosch NBI-7803-AX now cites its own datasheet.
+
+### Removed
+- **American Dynamics**: its 41 records duplicated Illustra part numbers and were removed; the one model Illustra didn't have (IFS16-M10-BT03) moved to Illustra.
+- **8 records for products that don't exist as listed**: Nest Cam Outdoor (Wired), SimpliSafe Indoor Camera Gen 2, Foscam V4EC-WB (Foscam sells the V4EC-W and V4EC-B, now aliases of V4EC) and five LILIN K/PK variants with no product source.
+
+---
+
 ## [2.39.0] — 2026-12-11
 
 **30,319 cameras / 239 brands** (+101) and **4,544 recorders**. Ethernet port speed on 2,379 more cameras, 101 new Anpviz cameras, impact (IK) ratings on 77 more cameras (61 from a community contribution), 381 records enriched and about 40 corrected from official spec sheets.

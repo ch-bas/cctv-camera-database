@@ -1,0 +1,134 @@
+{
+  "id": "annke-ncd1600-i91we",
+  "brand": "Annke",
+  "model": "NCD1600 I91WE",
+  "aliases": [
+    "NCD1600",
+    "I91WE",
+    "NightChroma NCD1600"
+  ],
+  "type": "dual-lens",
+  "connectivity": [
+    "ethernet"
+  ],
+  "power_source": [
+    "poe",
+    "dc"
+  ],
+  "resolution": {
+    "megapixels": 16,
+    "max_width": 5968,
+    "max_height": 2688,
+    "label": "16MP (5968x2688)"
+  },
+  "video": {
+    "codecs": [
+      "H.265+",
+      "H.265",
+      "H.264+",
+      "H.264",
+      "MJPEG"
+    ],
+    "max_fps": 15,
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "5968x2688",
+        "fps": 15,
+        "codec": "H.265+"
+      },
+      {
+        "name": "sub",
+        "resolution": "1200x536",
+        "fps": 15,
+        "codec": "H.265"
+      }
+    ]
+  },
+  "sensor": "1/1.8\" Progressive Scan CMOS",
+  "lens": {
+    "count": 2,
+    "focal_length_mm": "2.8",
+    "aperture": "F1.0"
+  },
+  "field_of_view_deg": "182.2 H / 71.2 V",
+  "night_vision": {
+    "type": "hybrid",
+    "range_m": 30,
+    "min_lux_color": 0.0008
+  },
+  "power": {
+    "method": "PoE (802.3at, Class 4) / DC 12V",
+    "consumption_w": 24
+  },
+  "network": {
+    "ethernet_speed_mbps": 100
+  },
+  "storage": {
+    "onboard": true,
+    "max_microsd_gb": 512,
+    "nvr_compatible": true
+  },
+  "protocols": [
+    "onvif",
+    "rtsp",
+    "http"
+  ],
+  "ip_rating": "IP67",
+  "audio": {
+    "microphone": true,
+    "speaker": true,
+    "two_way": true
+  },
+  "features": [
+    "Dual-lens 180-degree seamless panoramic (single NVR channel)",
+    "NightChroma 3.0 full-color night vision",
+    "Smart light (white + IR) up to 30 m",
+    "130 dB WDR",
+    "Motion Detection 2.0 (human & vehicle)",
+    "Line crossing, intrusion, region entrance/exiting detection",
+    "Active deterrence (white strobe light + audible alarm)",
+    "Arrayed dual microphones",
+    "ONVIF Profile S/G/T",
+    "NEMA 4X anti-corrosion metal housing",
+    "1 alarm input / 1 alarm output, 1 audio in / 1 audio out"
+  ],
+  "operating_temp_c": "-30 to 60",
+  "dimensions_mm": "138.6 (dia) x 125",
+  "weight_g": 840,
+  "environment": [
+    "indoor",
+    "outdoor"
+  ],
+  "configs": {
+    "frigate": {
+      "detect": {
+        "width": 1200,
+        "height": 536,
+        "fps": 5
+      },
+      "rtsp_url_template": "rtsp://{user}:{pass}@{ip}:554/Streaming/Channels/101",
+      "best_substream": "rtsp://{user}:{pass}@{ip}:554/Streaming/Channels/102",
+      "onvif_port": 80,
+      "verified": false,
+      "notes": "ANNKE PoE camera (Hikvision-OEM, ISAPI). Enable ONVIF and use a dedicated user; Hikvision /Streaming/Channels RTSP path. 16MP main stream needs a compatible NVR (ANNKE lists N98PBH, N96PBH, N48PBJ)."
+    },
+    "home_assistant": {
+      "integration": "onvif",
+      "notes": "Uses Hikvision protocol. ONVIF integration works."
+    },
+    "blue_iris": {
+      "profile": "Hikvision",
+      "notes": "Select 'Hikvision' profile. Most ANNKE PoE cameras use Hikvision protocol."
+    }
+  },
+  "sources": [
+    "https://www.annke.com/products/ncd1600",
+    "https://cdn.shopify.com/s/files/1/0110/6385/3156/files/NCD1600.pdf"
+  ],
+  "last_verified": "2026-12-14",
+  "cloud_dependency": "cloud-optional",
+  "markets": [
+    "global"
+  ]
+}

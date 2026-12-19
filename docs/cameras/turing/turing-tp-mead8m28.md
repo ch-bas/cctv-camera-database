@@ -1,0 +1,45 @@
+# Turing SMART TP-MEAD8M28 8MP Active Deterrence Dual-Light Turret
+
+*Also known as: TP-MEAD8M28*
+
+| Field | Spec |
+|-------|------|
+| Brand | Turing |
+| Model | SMART TP-MEAD8M28 8MP Active Deterrence Dual-Light Turret |
+| Type | turret |
+| Connectivity | ethernet |
+| Resolution | 8MP (8MP, 3840×2160) |
+| Sensor | 1/2.8" 8MP 16:9 Progressive Scan CMOS |
+| Lens | 1× 2.8mm F1.6 |
+| Field of view | H: 106.7; V: 57.1; D: 115.7° |
+| Night vision | hybrid (30m), 0.0025 lux color |
+| Power | DC 12V±25% / PoE (IEEE 802.3af) |
+| Storage | microSD ≤ 256GB |
+| Protocols | onvif |
+| IP rating | IP67 |
+| Two-way audio | No |
+| Operating temp | -30 to 55°C |
+
+## Streams
+
+| Stream | Resolution | FPS | Codec |
+|--------|-----------|-----|-------|
+| main | 3840x2160 | 20 | — |
+| sub | 1920x1080 | 30 | — |
+| third | 720x576 | 30 | — |
+
+## Features
+
+- Turing SMART Series active-deterrence dual-light turret; CORE AI cloud VSaaS-ready with SMART Series NVR & bridge
+- IR up to 30 m plus visible white light up to 10 m
+- On-board microphone and speaker for active audible deterrence (G.711)
+- 120 dB WDR, 2D & 3D DNR, defog
+- Onboard people, vehicle and non-motor vehicle classification; cross line, intrusion, enter area
+- ONVIF Profiles S/G/T; IP67; 4KV surge protection; NDAA compliant
+
+## Sources
+
+- https://turing-marketing-assets.s3.us-west-2.amazonaws.com/book/TP-MEAD4M28.pdf
+
+---
+*Auto-generated from turing-tp-mead8m28.json — do not edit by hand.*

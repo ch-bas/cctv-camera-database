@@ -23,6 +23,7 @@
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
 | main | 2560x1440 | 30 | H.265 |
+| sub | 1280x720 | 30 | — |
 
 ## Features
 
@@ -35,10 +36,12 @@
 - 3.5mm audio input, G.711A / G.711U audio compression
 - ONVIF Profile G/S/T conformant
 - NDAA Section 889 Part B compliant
+- Wi-Fi range up to 262 ft line of sight
 
 ## Sources
 
 - https://specotech.com/product/o4vbw2/
+- https://specotech.com/wp-content/uploads/2024/05/O4VBW2-specsheet.pdf
 
 ---
 *Auto-generated from speco-o4vbw2.json — do not edit by hand.*

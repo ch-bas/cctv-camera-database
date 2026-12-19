@@ -23,6 +23,7 @@
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
 | main | 3840x2160 | 20 | H.265 |
+| sub | 1280x720 | 12 | — |
 
 ## Features
 
@@ -37,6 +38,8 @@
 - junction box included
 - NDAA Section 889 Part B compliant
 - 5-year warranty
+- built-in mic
+- no alarm I/O
 
 ## Sources
 

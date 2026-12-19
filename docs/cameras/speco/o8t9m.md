@@ -9,7 +9,7 @@
 | Resolution | 4K (8MP, 3840×2160) |
 | Sensor | 1/2.8" progressive scan CMOS |
 | Lens | 1× 2.8-12mm |
-| Field of view | 96-32 H° |
+| Field of view | 96-32 H / 64-18.4 V / 103.8-36.5 D° |
 | Night vision | ir (50m), 0.015 lux color |
 | Power | PoE (IEEE 802.3af) or 12VDC |
 | Storage | microSD ≤ 256GB, NVR |
@@ -39,6 +39,10 @@
 - 3D DNR
 - junction box included
 - NDAA compliant
+- built-in mic + 3.5mm audio input, no audio output
+- no alarm I/O
+- 3 streams
+- ONVIF Profile G/S/T
 
 ## Sources
 

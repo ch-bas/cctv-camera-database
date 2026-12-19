@@ -11,36 +11,56 @@
   "connectivity": [
     "ethernet"
   ],
+  "network": {
+    "ethernet_speed_mbps": 100
+  },
   "resolution": {
     "megapixels": 24,
     "label": "24MP (16MP panoramic + 8MP PTZ)"
   },
-  "sensor": "3x CMOS: 2x 8MP (panoramic, 16MP combined) + 1x 8MP (PTZ, 4K, 16x optical zoom)",
+  "sensor": "1/2.8\" CMOS (upper dual-lens panoramic cam 7680x2160 16MP + lower 4K 8MP PTZ cam)",
+  "video": {
+    "codecs": [
+      "H.265",
+      "H.264"
+    ],
+    "max_fps": 20
+  },
   "lens": {
     "count": 3,
-    "focal_length_mm": "Fixed panoramic + 16x optical zoom PTZ",
+    "focal_length_mm": "2.8 (upper panoramic) / 5.3-86 (lower PTZ, 16x optical)",
+    "aperture": "F1.6",
     "varifocal": true
   },
-  "field_of_view_deg": "180 H panoramic (0-22deg motorized tilt, upper lenses) + 360deg endless pan / 95deg tilt (PTZ lens)",
+  "field_of_view_deg": "Upper cam: 180 H x 53 V (0-22 motorized tilt); lower PTZ cam: 54.2-3.6 H x 41.7-2.1 V, 360 endless pan, -5 to 90 tilt",
   "night_vision": {
     "type": "hybrid",
     "range_m": 75
   },
   "ptz": {
-    "autotracking": true,
-    "onvif_ptz": "absolute"
+    "autotracking": true
   },
   "power": {
-    "method": "PoE / DC 12V (exact PoE standard/class not yet published by Reolink)"
+    "method": "PoE (IEEE 802.3at, 48V active; 60W PoE injector included, a third-party PoE switch must supply at least 60W per port) / DC 12V 3A",
+    "voltage": "DC 12V"
   },
   "storage": {
     "onboard": true,
     "max_microsd_gb": 512,
     "nvr_compatible": true,
-    "cloud": false
+    "cloud": true,
+    "notes": "Up to 512GB microSD, Reolink NVR (RLN8-410/RLN16-410/RLN12W/RLN36 on firmware v3.6.5+), FTP/NAS; optional Reolink Cloud in selected countries."
   },
-  "release_notes": "Flagship OMVI X16 PoE was shown at CES 2026 (Jan 2026) and won a CES 2026 Innovation Award Honoree + iF Design Award 2026, but has not yet launched — Reolink's own OMVI series landing page (reolink.com/lp/reolink-omvi-series/) states it is 'expected in Q3 2026'. As of last_verified date, reolink.com/product/omvi-x16-poe/ returns 404 (no dedicated product/spec page live yet). Fields not confirmable from an official Reolink source as of this audit (protocols, audio, exact PoE class, dimensions, weight) have been left unconfirmed/absent rather than guessed; re-verify once the official product page goes live.",
+  "audio": {
+    "microphone": true,
+    "speaker": true,
+    "two_way": true
+  },
+  "release_notes": "Triple-lens flagship shown at CES 2026 (CES 2026 Innovation Award Honoree, iF Design Award 2026). The official product page reolink.com/product/omvi-x16-poe/ is now live with a full spec sheet and the camera listed in stock. ONVIF is not listed in the page's Protocols & Standards and the camera is absent from Reolink's CGI/RTSP/ONVIF support article, so ONVIF is not claimed.",
   "ip_rating": "IP66",
+  "operating_temp_c": "-10 to 55",
+  "dimensions_mm": "257 x 167 x 136",
+  "weight_g": 2850,
   "features": [
     "24MP triple-lens flagship",
     "16MP 180deg panoramic dual-lens + 4K PTZ with 16x optical zoom",
@@ -49,17 +69,24 @@
     "360deg endless panning + 95deg PTZ tilt",
     "Synchronized Smart Tracking",
     "local AI video search",
-    "no subscription",
     "iF DESIGN AWARD 2026",
-    "CES 2026 Innovation Award Honoree"
+    "CES 2026 Innovation Award Honoree",
+    "two-way audio (built-in mic + speaker)",
+    "9 spotlights (6W, 6500K) for color night vision + IR",
+    "1 guard position, 64 presets, 1 patrol of up to 16 presets",
+    "Pinpoint click-to-view",
+    "60W PoE injector included",
+    "Google Assistant",
+    "no subscription required (local storage primary, cloud optional)"
   ],
   "sources": [
     "https://reolink.com/blog/reolink-introduces-triple-lens-omvi-series-and-reolink-x-qualcomm-power-efficient-series-cameras/",
     "https://reolink.com/lp/reolink-omvi-series/",
+    "https://reolink.com/product/omvi-x16-poe/",
     "https://support.reolink.com/articles/900000617826-Which-Reolink-Products-Support-CGI-RTSP-ONVIF/"
   ],
-  "last_verified": "2026-07-04",
-  "status": "announced",
+  "last_verified": "2026-12-14",
+  "status": "available",
   "power_source": [
     "poe",
     "dc"
@@ -74,12 +101,10 @@
       "rtsp_url_template": "rtsp://{user}:{pass}@{ip}:554/Preview_01_main",
       "best_substream": "rtsp://{user}:{pass}@{ip}:554/Preview_01_sub",
       "autotracking": false,
-      "notes": "Use the official /Preview_01_main path (Reolink RTSP KB); it serves the stream at the codec configured in the camera. The legacy /h264Preview_01_main path forces an H.264 re-encode and delivers noticeably lower quality on current firmware (community report, GitHub #280).",
-      "onvif_port": 8000
+      "notes": "Use the official /Preview_01_main path (Reolink RTSP KB); it serves the stream at the codec configured in the camera. The legacy /h264Preview_01_main path forces an H.264 re-encode and delivers noticeably lower quality on current firmware (community report, GitHub #280)."
     },
     "home_assistant": {
-      "integration": "reolink",
-      "notes": "Native Reolink integration auto-discovers via ONVIF on port 8000."
+      "integration": "reolink"
     },
     "blue_iris": {
       "profile": "Reolink",
@@ -92,9 +117,11 @@
   "markets": [
     "global"
   ],
-  "cloud_dependency": "cloud-required",
+  "cloud_dependency": "cloud-optional",
   "protocols": [
     "rtsp",
-    "onvif"
+    "rtmp",
+    "http",
+    "p2p"
   ]
 }

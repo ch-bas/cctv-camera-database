@@ -1,0 +1,105 @@
+{
+  "id": "truen-ta-b4803t1r",
+  "brand": "TRUEN",
+  "model": "TA-B4803T1R",
+  "aliases": [
+    "TRUEN TA-B4803T1R",
+    "Truen TA-B4803T1R"
+  ],
+  "type": "bullet",
+  "connectivity": [
+    "ethernet"
+  ],
+  "power_source": [
+    "poe"
+  ],
+  "resolution": {
+    "megapixels": 8.29,
+    "max_width": 3840,
+    "max_height": 2160,
+    "label": "4K"
+  },
+  "sensor": "1/1.8\" CMOS",
+  "lens": {
+    "focal_length_mm": "4.3 to 15 (10x digital zoom)",
+    "aperture": "F1.6 ~ F3.6",
+    "varifocal": true
+  },
+  "field_of_view_deg": "106.9 (wide) horizontal / 57.3 (wide) ~ 16.8 (tele) vertical",
+  "night_vision": {
+    "type": "ir",
+    "range_m": 30,
+    "min_lux_color": 0.01
+  },
+  "video": {
+    "codecs": [
+      "H.265",
+      "H.264",
+      "MJPEG"
+    ],
+    "max_fps": 30
+  },
+  "power": {
+    "method": "PoE",
+    "consumption_w": 30
+  },
+  "network": {
+    "ethernet_speed_mbps": 1000
+  },
+  "protocols": [
+    "rtsp",
+    "onvif"
+  ],
+  "audio": {
+    "two_way": true
+  },
+  "storage": {
+    "onboard": true,
+    "max_microsd_gb": 512
+  },
+  "ip_rating": "IP67",
+  "ik_rating": "IK10",
+  "features": [
+    "AI bullet camera, zoom lens, one-shot AF",
+    "4 IR LEDs, 30m",
+    "EIS (gyro sensor), 120dB WDR, BLC / HLC, defog, AI-ISP de-noising",
+    "Quad streaming (Pri H.265/H.264, Sec x3 H.265/H.264/MJPEG)",
+    "Video analytics: object/face detection, intrusion, line counting, ANPR, fighting, fall-down, vehicle speed",
+    "Certifications: IP67, IK10, KC, FCC, CE"
+  ],
+  "operating_temp_c": "-20 to 60",
+  "dimensions_mm": "149.7 (diameter) x 271",
+  "weight_g": 1900,
+  "environment": [
+    "outdoor"
+  ],
+  "markets": [
+    "global"
+  ],
+  "status": "available",
+  "release_notes": "Official page is inconsistent on optical zoom (heading 'x4', key features 'x3'), on the tele horizontal angle ('29.6.0'), and lists the power supply as 'PoE++ : IEEE 802.3at'; those values are omitted.",
+  "sources": [
+    "https://www.truen.co.kr/reneweng/product/product01.php?ptype=view&prdcode=2506110001&catcode=14111100"
+  ],
+  "last_verified": "2026-12-14",
+  "configs": {
+    "home_assistant": {
+      "integration": "onvif",
+      "notes": "Use the ONVIF integration (Profile S/T). Set the camera's ONVIF port and credentials."
+    },
+    "blue_iris": {
+      "profile": "Generic/ONVIF",
+      "notes": "Add as a Generic/ONVIF camera; Blue Iris auto-discovers the RTSP stream via ONVIF."
+    },
+    "frigate": {
+      "rtsp_url_template": "rtsp://{user}:{pass}@{ip}:554/video1+audio1",
+      "best_substream": "rtsp://{user}:{pass}@{ip}:554/video1s1+audio1",
+      "detect": {
+        "width": 1280,
+        "height": 720,
+        "fps": 5
+      }
+    }
+  },
+  "cloud_dependency": "local"
+}

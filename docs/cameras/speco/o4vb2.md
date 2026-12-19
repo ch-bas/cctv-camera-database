@@ -23,6 +23,7 @@
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
 | main | 2560x1440 | 30 | H.265 |
+| sub | 1280x720 | 15 | — |
 
 ## Features
 

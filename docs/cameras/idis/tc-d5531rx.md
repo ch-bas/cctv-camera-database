@@ -13,7 +13,6 @@
 | Night vision | ir (30m), 0.13 lux color |
 | Power | DC 12V |
 | Storage | NVR |
-| Protocols | hdcvi |
 | Operating temp | -10°C ~ +50°C°C |
 
 ## Features

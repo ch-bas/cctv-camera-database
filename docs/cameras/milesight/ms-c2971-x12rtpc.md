@@ -1,9 +1,9 @@
-# Milesight MS-C2971-X12RTPC
+# Milesight MS-C2971-X12TPC
 
 | Field | Spec |
 |-------|------|
 | Brand | Milesight |
-| Model | MS-C2971-X12RTPC |
+| Model | MS-C2971-X12TPC |
 | Type | ptz |
 | Connectivity | ethernet |
 | Resolution | 2MP (2MP, 1920×1080) |

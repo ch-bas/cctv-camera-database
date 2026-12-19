@@ -1,9 +1,9 @@
-# Milesight MS-C2966-X12RTPE
+# Milesight MS-C2966-X12TPE
 
 | Field | Spec |
 |-------|------|
 | Brand | Milesight |
-| Model | MS-C2966-X12RTPE |
+| Model | MS-C2966-X12TPE |
 | Type | ptz |
 | Connectivity | ethernet |
 | Resolution | 1080p (2MP, 1920×1080) |

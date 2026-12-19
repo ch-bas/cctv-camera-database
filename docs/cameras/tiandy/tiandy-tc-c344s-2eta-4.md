@@ -36,7 +36,7 @@
 
 ## Sources
 
-- https://en.tiandy.com/spark/68641397.html
+- https://en.tiandy.com/product/detail/b96802d0fc4911f0a7e100163e0d61a3?type=normal&current=0
 
 ---
 *Auto-generated from tiandy-tc-c344s-2eta-4.json — do not edit by hand.*

@@ -1,0 +1,105 @@
+{
+  "id": "d-link-dcs-3411",
+  "brand": "D-Link",
+  "model": "DCS-3411",
+  "type": "box",
+  "connectivity": [
+    "ethernet"
+  ],
+  "power_source": [
+    "poe",
+    "dc"
+  ],
+  "resolution": {
+    "megapixels": 0.3,
+    "max_width": 640,
+    "max_height": 480,
+    "label": "VGA"
+  },
+  "sensor": "1/4\" CMOS",
+  "lens": {
+    "count": 1,
+    "focal_length_mm": "6",
+    "aperture": "F1.8",
+    "varifocal": false
+  },
+  "field_of_view_deg": "41h, 31v, 51d",
+  "video": {
+    "codecs": [
+      "H.264",
+      "MPEG-4",
+      "MJPEG"
+    ],
+    "max_fps": 30,
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "640x480",
+        "fps": 30
+      }
+    ]
+  },
+  "audio": {
+    "microphone": true
+  },
+  "storage": {
+    "onboard": true
+  },
+  "power": {
+    "method": "PoE (802.3af) or external 12V DC 1.25A adapter",
+    "consumption_w": 5.484,
+    "voltage": "12V DC"
+  },
+  "network": {
+    "ethernet_speed_mbps": 100
+  },
+  "protocols": [
+    "rtsp",
+    "http"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "dimensions_mm": "177 x 78 x 60",
+  "weight_g": 577.8,
+  "operating_temp_c": "0 to 40",
+  "status": "discontinued",
+  "cloud_dependency": "local",
+  "features": [
+    "Removable IR-cut filter (day/night)",
+    "CS-mount lens; supports optional auto-iris or IR lens",
+    "Minimum illumination 0.5 lux at F1.8",
+    "H.264/MPEG-4/MJPEG, up to 4 simultaneous profiles",
+    "16x digital zoom",
+    "BNC analog video out",
+    "RS-485 for external pan/tilt devices",
+    "2 digital inputs, 1 digital output, 12V DC 200mA power output for LED illuminator",
+    "SD card / NAS recording",
+    "3GPP mobile streaming",
+    "Aluminium housing"
+  ],
+  "sources": [
+    "https://www.dlink.com/uk/en/products/dcs-3411-poe-day-night-fixed-camera",
+    "https://www.dlink.com/uk/en/-/media/business_products/dcs/dcs-3411/datasheet/dcs_3411_datasheet_en_se.pdf"
+  ],
+  "last_verified": "2026-12-14",
+  "release_notes": "Specs per D-Link DCS-3411 datasheet, Release 03 (July 2010). No built-in IR illuminator; the \"0 lux (10 meter range)\" figure applies only with an optional IR lens, so night_vision is omitted. Lists full-duplex audio but only optional external speakers, so speaker/two-way are omitted. Outdoor use needs an optional enclosure. SD card capacity not stated.",
+  "configs": {
+    "frigate": {
+      "detect": {
+        "width": 640,
+        "height": 480,
+        "fps": 5
+      },
+      "notes": "RTSP is listed in the datasheet's protocol support; the stream path is not published there — check the camera web UI."
+    },
+    "home_assistant": {
+      "integration": "generic",
+      "notes": "Generic camera via the MJPEG/RTSP URL (no ONVIF documented)."
+    },
+    "blue_iris": {
+      "profile": "Generic/ONVIF",
+      "notes": "Use 'Generic/ONVIF' or the D-Link RTSP URL."
+    }
+  }
+}

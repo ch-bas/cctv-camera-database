@@ -1,0 +1,86 @@
+{
+  "id": "eufy-eufycam-original",
+  "brand": "Eufy",
+  "model": "eufyCam",
+  "aliases": [
+    "eufyCam Original",
+    "T8801"
+  ],
+  "type": "bullet",
+  "connectivity": [
+    "wifi"
+  ],
+  "power_source": [
+    "battery"
+  ],
+  "resolution": {
+    "megapixels": 2,
+    "max_width": 1920,
+    "max_height": 1080,
+    "label": "1080p"
+  },
+  "field_of_view_deg": "140",
+  "night_vision": {
+    "type": "ir",
+    "range_m": 12
+  },
+  "power": {
+    "method": "13,400mAh rechargeable lithium-ion battery (up to 1 year per charge)"
+  },
+  "storage": {
+    "onboard": false,
+    "notes": "HomeBase required: records to microSD in the HomeBase (16GB card included, expandable to 128GB). Camera links to the HomeBase over a proprietary sub-1GHz wireless signal. Sensor not published."
+  },
+  "protocols": [
+    "rtsp"
+  ],
+  "ip_rating": "IP67",
+  "audio": {
+    "microphone": true,
+    "speaker": true,
+    "two_way": true
+  },
+  "features": [
+    "first-generation eufyCam (HomeBase required)",
+    "human detection and facial recognition",
+    "PIR motion detection",
+    "8x digital zoom",
+    "100dB anti-theft alarm",
+    "activity zones",
+    "Alexa / Google Assistant",
+    "NAS (Synology) via HomeBase"
+  ],
+  "operating_temp_c": "-20 to 50",
+  "video": {
+    "max_fps": 15
+  },
+  "environment": [
+    "outdoor"
+  ],
+  "markets": [
+    "global"
+  ],
+  "sources": [
+    "https://service.eufy.com/article-description/Introducing-eufyCam-Original",
+    "https://service.eufy.com/article-description/Differences-Between-All-eufyCams"
+  ],
+  "last_verified": "2026-12-14",
+  "configs": {
+    "frigate": {
+      "rtsp_url_template": "rtsp://{user}:{pass}@{homebase_ip}:554/live0",
+      "notes": "RTSP is served by the eufy HomeBase (port 554), not the camera itself. Enable RTSP per-camera in the eufy Security app first. eufy is not ONVIF/Hikvision.",
+      "recommended_stream_type": "rtsp",
+      "verified": false,
+      "two_way_audio": true
+    },
+    "home_assistant": {
+      "integration": "eufy_security",
+      "notes": "Use the eufy_security HACS integration; RTSP available via HomeBase when enabled per-camera."
+    },
+    "blue_iris": {
+      "profile": "Generic/ONVIF",
+      "notes": "Use the HomeBase-served RTSP URL on port 554; eufy is not ONVIF."
+    }
+  },
+  "cloud_dependency": "cloud-optional"
+}

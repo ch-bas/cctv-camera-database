@@ -1,6 +1,6 @@
 # EZVIZ H8c Pro 4K
 
-*Also known as: EZVIZ H8c Pro 4K Outdoor Pan/Tilt*
+*Also known as: EZVIZ H8c Pro 4K Outdoor Pan/Tilt, CS-H8c-R200-8H8WKFL*
 
 | Field | Spec |
 |-------|------|

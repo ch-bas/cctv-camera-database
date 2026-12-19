@@ -1,0 +1,107 @@
+{
+  "id": "tiandy-tc-h383e-9da-284",
+  "brand": "Tiandy",
+  "model": "TC-H383E 9DA-284",
+  "type": "ptz",
+  "connectivity": [
+    "wifi"
+  ],
+  "resolution": {
+    "megapixels": 4,
+    "max_width": 2560,
+    "max_height": 1440,
+    "label": "4MP"
+  },
+  "sensor": "1/3\" CMOS",
+  "lens": {
+    "count": 2,
+    "focal_length_mm": "2.8 + 4",
+    "aperture": "F1.6",
+    "varifocal": false
+  },
+  "field_of_view_deg": "Fixed 2.8mm: H 92.3, V 52.0, D 104.3; Moving 4mm: H 78.0, V 41.7, D 90.0",
+  "night_vision": {
+    "type": "hybrid",
+    "range_m": 20,
+    "min_lux": 0.01,
+    "min_lux_color": 0.02
+  },
+  "video": {
+    "codecs": [
+      "H.265+",
+      "H.265"
+    ],
+    "max_fps": 12,
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "2560x1440",
+        "fps": 12,
+        "codec": "H.265"
+      },
+      {
+        "name": "sub",
+        "resolution": "1280x720",
+        "fps": 12,
+        "codec": "H.265"
+      }
+    ]
+  },
+  "power": {
+    "method": "DC 5V USB Type-C, Max. 10W",
+    "consumption_w": 10
+  },
+  "power_source": [
+    "usb"
+  ],
+  "protocols": [
+    "onvif",
+    "rtsp"
+  ],
+  "storage": {
+    "onboard": true,
+    "max_microsd_gb": 256
+  },
+  "audio": {
+    "microphone": true,
+    "speaker": true
+  },
+  "operating_temp_c": "-10 to 45",
+  "dimensions_mm": "88(L) x 89(W) x 138(H)",
+  "weight_g": 300,
+  "features": [
+    "4MP dual-lens indoor Wi-Fi pan-tilt camera",
+    "Fixed 2.8mm lens + 4mm lens on the pan-tilt head",
+    "Pan 0-345 at 45/s, tilt -8 to 50 at 30/s, 64 presets",
+    "Wi-Fi 802.11b/g/n/ac (2.4GHz)",
+    "IR up to 20m + white light 10m",
+    "ONVIF Profile S/T",
+    "2 built-in microphones and loudspeaker",
+    "microSD up to 256GB"
+  ],
+  "sources": [
+    "https://en.tiandy.com/product/detail/b5773d2b04b74603821db3c5e6072223?type=normal&current=0"
+  ],
+  "last_verified": "2026-12-14",
+  "markets": [
+    "global"
+  ],
+  "cloud_dependency": "local",
+  "configs": {
+    "frigate": {
+      "rtsp_url_template": "rtsp://{user}:{pass}@{ip}:554/Streaming/Channels/101",
+      "best_substream": "rtsp://{user}:{pass}@{ip}:554/Streaming/Channels/102",
+      "onvif_port": 80,
+      "verified": false,
+      "notes": "Tiandy; /Streaming/Channels path, ONVIF."
+    },
+    "home_assistant": {
+      "integration": "onvif",
+      "notes": "Use the ONVIF integration (Profile S)."
+    },
+    "blue_iris": {
+      "profile": "Generic/ONVIF",
+      "notes": "ONVIF Profile S supported."
+    }
+  }
+}

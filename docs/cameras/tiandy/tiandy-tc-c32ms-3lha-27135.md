@@ -37,7 +37,7 @@
 
 ## Sources
 
-- https://en.tiandy.com/pro-2023790/68144811.html
+- https://en.tiandy.com/product/detail/b9774ed5fc4911f0a7e100163e0d61a3?type=normal&current=0
 
 ---
 *Auto-generated from tiandy-tc-c32ms-3lha-27135.json — do not edit by hand.*

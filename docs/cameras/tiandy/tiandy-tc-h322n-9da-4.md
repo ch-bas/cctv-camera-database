@@ -10,7 +10,7 @@
 | Sensor | 1/3" CMOS |
 | Lens | 1× 4mm F2.0 |
 | Field of view | H: 75.1, V: 41.1, D: 87.3° |
-| Night vision | hybrid (15m), 0.05 lux color |
+| Night vision | hybrid (15m), 0.02 lux color |
 | Power | DC5V±5% USB type-C,Max.5W |
 | Storage | microSD ≤ 256GB |
 | Protocols | onvif, rtsp, http |
@@ -33,7 +33,7 @@
 
 ## Sources
 
-- https://en.tiandy.com/index.php?s=/Home/Product/detail/id/1545.html
+- https://en.tiandy.com/product/detail/b97073affc4911f0a7e100163e0d61a3?type=normal&current=0
 - https://web.archive.org/web/20250420133332/https://en.tiandy.com/index.php?s=/Home/Product/detail/id/1545.html
 
 ---

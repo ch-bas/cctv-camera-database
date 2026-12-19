@@ -39,6 +39,7 @@
 
 ## Sources
 
+- https://a.storyblok.com/f/292130204896374/d6eb7e5d3a/nbi_7803_ax_data_sheet_enus_172775702411.pdf
 - https://www.keenfinity-group.com/media/en/pb/images/news/online_tools/video-systems-product-overview.pdf
 - https://keenfinity.blob.core.windows.net/public/documents/NBI_7802_AX_Data_sheet_enUS_172743006091.pdf
 - https://resources.keenfinity.tech/public/documents/NBI_7803S_AX_Data_sheet_enUS_172775820171.pdf

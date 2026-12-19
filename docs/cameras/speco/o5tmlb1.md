@@ -15,7 +15,7 @@
 | Storage | microSD ≤ 256GB, NVR |
 | Protocols | rtsp, onvif |
 | IP rating | IP67 |
-| Two-way audio | Yes |
+| Two-way audio | No |
 | Operating temp | -30 to 60°C |
 | Released | 2024 |
 
@@ -24,7 +24,7 @@
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
 | main | 2592x1944 | 30 | H.265 |
-| sub | 720x480 | 25 | H.265 |
+| sub | 1280x720 | 30 | H.265 |
 
 ## Features
 
@@ -39,6 +39,8 @@
 - True WDR (120dB)
 - Digital Deterrent (white flashing LED + audio alarm)
 - NDAA compliant
+- alarm in/out terminal
+- external microphone via mono 3.5mm MIC/LINE input, built-in speaker
 
 ## Sources
 

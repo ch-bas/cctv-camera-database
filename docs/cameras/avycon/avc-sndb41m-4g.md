@@ -9,13 +9,21 @@
 | Resolution | 4MP (4MP, 2688×1520) |
 | Sensor | 1/1.8" Progressive CMOS |
 | Lens | 1× 2.8-12mm F1.2 |
-| Field of view | 110-40 horizontal, 57-22 vertical, 137-46 diagonal° |
-| Night vision | ir (30m), 0.0005 lux color |
+| Field of view | H: 110-40, V: 57-22, D: 137-46° |
+| Night vision | hybrid (30m) |
 | Storage | microSD ≤ 512GB |
 | Protocols | rtsp, onvif |
 | IP rating | IP67 |
 | Two-way audio | Yes |
 | Operating temp | -20 to 60°C |
+
+## Streams
+
+| Stream | Resolution | FPS | Codec |
+|--------|-----------|-----|-------|
+| main | 2688x1520 | — | — |
+| sub | 1280x720 | — | — |
+| third | 640x480 | — | — |
 
 ## Features
 
@@ -30,6 +38,7 @@
 - Intelligent analytics: pedestrian & vehicle, line crossing, intrusion, region entrance/exiting, crossing counting, heat map, crowd density, queue length, license plate
 - WDR, 3D DNR, HLC, BLC, ROI
 - AVYCON ONE mobile app / CMSONE remote monitoring
+- alarm I/O (1 in / 1 out)
 
 ## Sources
 

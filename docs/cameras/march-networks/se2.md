@@ -15,13 +15,12 @@
 | IP rating | IP66 |
 | IK rating | IK10 |
 | Two-way audio | No |
-| Released | 2021 |
+| Released | 2018 |
 
 ## Features
 
 - retail and banking surveillance
 - WDR
-- compact bullet form factor
 - IK10 vandal-resistant
 
 ## Sources

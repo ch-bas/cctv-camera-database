@@ -9,7 +9,7 @@
 | Resolution | 2MP (2MP, 1920×1080) |
 | Sensor | 1/2" CMOS |
 | Lens | 1× |
-| Night vision | ir, 0.02 lux color |
+| Night vision | none, 0.02 lux color |
 | Power | 12VDC, PoE IEEE 802.3af (Class 2) |
 | Storage | microSD ≤ 512GB, NVR |
 | Protocols | onvif, rtsp |

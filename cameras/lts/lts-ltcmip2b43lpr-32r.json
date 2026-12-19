@@ -1,0 +1,119 @@
+{
+  "id": "lts-ltcmip2b43lpr-32r",
+  "brand": "LTS",
+  "model": "LTCMIP2B43LPR-32R",
+  "aliases": [
+    "CMIP2B43LPR-32R"
+  ],
+  "type": "bullet",
+  "connectivity": [
+    "ethernet"
+  ],
+  "power_source": [
+    "poe",
+    "dc"
+  ],
+  "resolution": {
+    "megapixels": 4,
+    "max_width": 2688,
+    "max_height": 1520,
+    "label": "4MP"
+  },
+  "sensor": "1/1.8\" Progressive Scan CMOS",
+  "lens": {
+    "count": 1,
+    "focal_length_mm": "8-32",
+    "aperture": "F1.7-F1.73",
+    "varifocal": true
+  },
+  "field_of_view_deg": "42.5-15.2 H / 23.4-8.7 V / 49.7-17.3 D",
+  "night_vision": {
+    "type": "ir",
+    "range_m": 100,
+    "min_lux": 0.0001,
+    "min_lux_color": 0.0005
+  },
+  "video": {
+    "codecs": [
+      "H.265+",
+      "H.265",
+      "H.264+",
+      "H.264",
+      "MJPEG"
+    ],
+    "max_fps": 60,
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "2688x1520",
+        "fps": 60,
+        "codec": "H.265"
+      }
+    ]
+  },
+  "power": {
+    "method": "PoE (IEEE 802.3at, Type 2, Class 4) / 12 VDC / 24 VAC",
+    "consumption_w": 22.6,
+    "voltage": "12 VDC ± 20% / 24 VAC ± 20%",
+    "poe_class": 4
+  },
+  "network": {
+    "ethernet_speed_mbps": 1000,
+    "ethernet_ports": 1
+  },
+  "storage": {
+    "onboard": true,
+    "max_microsd_gb": 1024
+  },
+  "protocols": [
+    "onvif",
+    "rtsp",
+    "rtmp",
+    "http"
+  ],
+  "ip_rating": "IP67",
+  "ik_rating": "IK10",
+  "features": [
+    "License plate recognition (vehicles and motorcycles) and vehicle attribute recognition",
+    "Blocklist/allowlist up to 50,000 records",
+    "Up to 4MP@60fps and 2MP@120fps (monitoring mode)",
+    "150 dB WDR",
+    "5 streams",
+    "Built-in heater",
+    "Built-in G-sensor for vibration detection",
+    "Perimeter protection with human/vehicle classification",
+    "Audio event detection: glass break, scream, gunshot/explosion, crying",
+    "2 alarm in / 2 alarm out, audio line in / line out",
+    "Demist"
+  ],
+  "operating_temp_c": "-40 to 65",
+  "dimensions_mm": "Ø144.1 x 374.7",
+  "weight_g": 2330,
+  "environment": [
+    "outdoor"
+  ],
+  "release_notes": "max_fps 60 is the main-stream rate at 2688x1520 in monitoring mode (60 Hz); smart mode is 30 fps. Power is also 24 VAC (kept in power.method).",
+  "sources": [
+    "https://www.ltsmall.com/ipc-4mp/3466.html",
+    "https://pic.ltsmall.com/software/442e6ac0e0571c03e23ee25fa4e21e36/CMIP2B43LPR-32R_Spec%20Sheet_11.2.pdf"
+  ],
+  "last_verified": "2026-12-14",
+  "configs": {
+    "frigate": {
+      "rtsp_url_template": "rtsp://{user}:{pass}@{ip}:554/Streaming/Channels/101",
+      "best_substream": "rtsp://{user}:{pass}@{ip}:554/Streaming/Channels/102",
+      "onvif_port": 80,
+      "verified": false,
+      "notes": "LTS Platinum/LX line = Hikvision-OEM. The Hikvision /Streaming/Channels/101 (main) & 102 (sub) RTSP convention typically applies; ONVIF must be manually enabled (off by default on Hikvision firmware v5.5.0+). Not independently confirmed for this exact model."
+    },
+    "home_assistant": {
+      "integration": "onvif",
+      "connection_type": "local",
+      "notes": "Hikvision-OEM; enable ONVIF first, then add via the ONVIF integration."
+    },
+    "blue_iris": {
+      "profile": "Hikvision",
+      "notes": "Hikvision-OEM RTSP/ONVIF; not independently confirmed for this specific model."
+    }
+  }
+}

@@ -16,17 +16,32 @@
     "aperture": "F1.2",
     "varifocal": true
   },
-  "field_of_view_deg": "110-40 horizontal, 57-22 vertical, 137-46 diagonal",
+  "field_of_view_deg": "H: 110-40, V: 57-22, D: 137-46",
   "night_vision": {
-    "type": "ir",
-    "range_m": 30,
-    "min_lux_color": 0.0005
+    "type": "hybrid",
+    "range_m": 30
   },
   "video": {
-    "max_fps": 30,
     "codecs": [
       "H.265",
-      "H.264"
+      "H.264",
+      "H.265+",
+      "H.264+",
+      "MJPEG"
+    ],
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "2688x1520"
+      },
+      {
+        "name": "sub",
+        "resolution": "1280x720"
+      },
+      {
+        "name": "third",
+        "resolution": "640x480"
+      }
     ]
   },
   "audio": {
@@ -67,15 +82,23 @@
     "Wi-Fi 802.11b/g/n 2.4GHz",
     "Intelligent analytics: pedestrian & vehicle, line crossing, intrusion, region entrance/exiting, crossing counting, heat map, crowd density, queue length, license plate",
     "WDR, 3D DNR, HLC, BLC, ROI",
-    "AVYCON ONE mobile app / CMSONE remote monitoring"
+    "AVYCON ONE mobile app / CMSONE remote monitoring",
+    "alarm I/O (1 in / 1 out)"
   ],
   "sources": [
     "https://www.avycon.com/products/network_camera/solar-series/avc-sndb41m-4g"
   ],
-  "last_verified": "2026-09-01",
+  "last_verified": "2026-12-14",
   "markets": [
-    "us",
-    "kr"
+    "us"
   ],
-  "cloud_dependency": "local"
+  "cloud_dependency": "local",
+  "ndaa_compliant": true,
+  "power": {
+    "consumption_w": 8.7
+  },
+  "network": {
+    "ethernet_speed_mbps": 100
+  },
+  "release_notes": "Colour min. illumination omitted: the datasheet quotes 0.0005 lux @ F1.0, but the same datasheet gives the lens max aperture as F1.2. The datasheet states no frame rate; max_fps 30 is carried over from the earlier record and is not confirmed by it."
 }

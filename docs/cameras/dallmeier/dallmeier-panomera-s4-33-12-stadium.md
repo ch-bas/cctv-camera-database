@@ -9,9 +9,8 @@
 | Type | panoramic |
 | Connectivity | ethernet |
 | Resolution | 33MP (33MP) |
-| Field of view | 12° |
 | Night vision | none |
-| Power | 48 V DC (Mountera PSU) / PoE |
+| Power | 48 V DC (Mountera PSU) |
 | Protocols | rtsp, onvif |
 | IP rating | IP69 |
 
@@ -26,13 +25,12 @@
 - Domera OS (hardened Linux)
 - ONVIF Profile M/S/T
 - 33MP multifocal
-- 12° hFOV
 - 125 px/m up to 325 m
-- article 008812
+- article 009655
 
 ## Sources
 
-- https://www.dallmeier.com/api/1617455215/cloud?action=show&path=/Download_Centre_2.0/Product_Documents/01_Panomera/Panomera_S4_Stadium_Series_MK2/01_Specification/ds_Panomera_S4_Stadium_Series_MK2_en.pdf
+- https://www.dallmeier.com/api/1617455215/cloud?action=show&path=/Download_Centre_2.0/Product_Documents/01_Panomera/Panomera_S4_Stadium_Series_MK2_S/01_Specification/ds_Panomera_S4_Stadium_Series_MK2_S_en.pdf
 - https://www.dallmeier.com/
 
 ---

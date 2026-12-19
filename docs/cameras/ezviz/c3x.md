@@ -1,6 +1,6 @@
 # EZVIZ C3X
 
-*Also known as: EZVIZ C3X 2MP Dual-Lens Color Night Outdoor*
+*Also known as: EZVIZ C3X 2MP Dual-Lens Color Night Outdoor, CS-CV310-C0-6B22WFR*
 
 | Field | Spec |
 |-------|------|

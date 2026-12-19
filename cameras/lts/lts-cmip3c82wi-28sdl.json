@@ -1,0 +1,112 @@
+{
+  "id": "lts-cmip3c82wi-28sdl",
+  "brand": "LTS",
+  "model": "CMIP3C82WI-28SDL",
+  "type": "turret",
+  "connectivity": [
+    "ethernet"
+  ],
+  "power_source": [
+    "poe",
+    "dc"
+  ],
+  "resolution": {
+    "megapixels": 8,
+    "max_width": 3840,
+    "max_height": 2160,
+    "label": "8MP"
+  },
+  "sensor": "1/1.8\" Progressive Scan CMOS",
+  "lens": {
+    "count": 1,
+    "focal_length_mm": "2.8",
+    "aperture": "F1.0",
+    "varifocal": false
+  },
+  "field_of_view_deg": "108.8 H / 56.4 V / 134.3 D",
+  "night_vision": {
+    "range_m": 30,
+    "min_lux_color": 0.0008
+  },
+  "video": {
+    "codecs": [
+      "H.265+",
+      "H.265",
+      "H.264+",
+      "H.264"
+    ],
+    "max_fps": 24,
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "3840x2160",
+        "fps": 24,
+        "codec": "H.265"
+      }
+    ]
+  },
+  "power": {
+    "method": "PoE (IEEE 802.3af, Class 3) / 12 VDC",
+    "consumption_w": 10.5,
+    "voltage": "12 VDC ± 25%",
+    "poe_class": 3
+  },
+  "network": {
+    "ethernet_speed_mbps": 100,
+    "ethernet_ports": 1
+  },
+  "storage": {
+    "onboard": true,
+    "max_microsd_gb": 512
+  },
+  "protocols": [
+    "onvif",
+    "rtsp",
+    "http"
+  ],
+  "ip_rating": "IP67",
+  "audio": {
+    "microphone": true,
+    "speaker": true,
+    "two_way": true
+  },
+  "features": [
+    "Color 24/7 imaging with F1.0 aperture",
+    "Active deterrence: red and blue strobe light and audio alarm",
+    "Human and vehicle classification: line crossing, intrusion, region entrance, region exiting",
+    "Face capture",
+    "Built-in microphone and speaker (two-way audio)",
+    "130 dB WDR",
+    "1 alarm in / 1 alarm out, audio line in / line out"
+  ],
+  "operating_temp_c": "-30 to 60",
+  "dimensions_mm": "Ø137.2 x 114.3",
+  "weight_g": 816,
+  "environment": [
+    "outdoor"
+  ],
+  "release_notes": "night_vision.type omitted: the datasheet's spec table lists the supplement light as 'IR, Blue and Red Light' while its feature list and the product title say 'Smart Hybrid Illumination'. Supplement range 'Up to 100ft' converted to 30 m. Dimensions/weight converted from the datasheet's imperial values (Ø5.4\" x 4.5\", 1.8 lb); operating temp from -22 °F to 140 °F.",
+  "sources": [
+    "https://www.ltsmall.com/ipc-8mp/3203.html",
+    "https://pic.ltsmall.com/software/417d29889a587745e65993791126b9cd/CMIP3C82WI-28SDL_Datasheet_20240603.pdf"
+  ],
+  "last_verified": "2026-12-14",
+  "configs": {
+    "frigate": {
+      "rtsp_url_template": "rtsp://{user}:{pass}@{ip}:554/Streaming/Channels/101",
+      "best_substream": "rtsp://{user}:{pass}@{ip}:554/Streaming/Channels/102",
+      "onvif_port": 80,
+      "verified": false,
+      "notes": "LTS Platinum/LX line = Hikvision-OEM. The Hikvision /Streaming/Channels/101 (main) & 102 (sub) RTSP convention typically applies; ONVIF must be manually enabled (off by default on Hikvision firmware v5.5.0+). Not independently confirmed for this exact model."
+    },
+    "home_assistant": {
+      "integration": "onvif",
+      "connection_type": "local",
+      "notes": "Hikvision-OEM; enable ONVIF first, then add via the ONVIF integration."
+    },
+    "blue_iris": {
+      "profile": "Hikvision",
+      "notes": "Hikvision-OEM RTSP/ONVIF; not independently confirmed for this specific model."
+    }
+  }
+}

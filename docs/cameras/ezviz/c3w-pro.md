@@ -1,6 +1,6 @@
 # EZVIZ C3W Pro
 
-*Also known as: EZVIZ C3W Pro 4MP Color Night Outdoor Wifi Bullet*
+*Also known as: EZVIZ C3W Pro 4MP Color Night Outdoor Wifi Bullet, CS-C3W-A0-3H4WFRL*
 
 | Field | Spec |
 |-------|------|

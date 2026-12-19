@@ -18,14 +18,29 @@
   ],
   "protocols": [
     "rtsp",
-    "onvif"
+    "onvif",
+    "http"
   ],
   "video": {
     "codecs": [
       "H.265",
-      "H.264"
+      "H.264",
+      "H.265+",
+      "H.264+",
+      "MJPEG"
     ],
-    "max_fps": 30
+    "max_fps": 30,
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "3536x3536",
+        "fps": 30
+      },
+      {
+        "name": "sub",
+        "resolution": "1080x1080"
+      }
+    ]
   },
   "sensor": "1/1.6\" Progressive CMOS",
   "lens": {
@@ -37,12 +52,11 @@
   "field_of_view_deg": "Horizontal: 180 (Wall Mount) / 360 (Ceiling Mount)",
   "night_vision": {
     "type": "ir",
-    "min_lux_color": 0.009
+    "range_m": 10
   },
   "audio": {
     "microphone": true,
-    "speaker": true,
-    "two_way": true
+    "speaker": true
   },
   "ip_rating": "IP66",
   "environment": [
@@ -50,21 +64,28 @@
   ],
   "features": [
     "360-degree fisheye view",
-    "hardware fisheye dewarp",
-    "InfiniteStar",
-    "2-way audio",
-    "siren"
+    "panoramic view",
+    "e-PTZ",
+    "WDR 120dB",
+    "alarm I/O (1 in / 1 out)",
+    "tripwire detection and counting",
+    "heat map",
+    "crowd density detection",
+    "queue length detection",
+    "loitering detection",
+    "region entrance/exit detection",
+    "rare sound detection",
+    "ONVIF Profile S/G/T/M"
   ],
   "sources": [
-    "https://www.avycon.com/",
-    "https://www.surveillance-video.com/media/lanot/attachments/customimport/AVC-NF121F-HD.pdf"
+    "https://www.avycon.com/products/network_camera/fisheye-%26-panoramic-series/avc-nf121f-hd"
   ],
-  "last_verified": "2026-09-01",
+  "last_verified": "2026-12-14",
   "markets": [
-    "us",
-    "kr"
+    "us"
   ],
   "power": {
+    "method": "PoE (IEEE 802.3af) / 12VDC",
     "consumption_w": 9.6
   },
   "storage": {
@@ -77,5 +98,7 @@
   "network": {
     "ethernet_speed_mbps": 100
   },
-  "cloud_dependency": "local"
+  "cloud_dependency": "local",
+  "ndaa_compliant": true,
+  "release_notes": "Verified against the official AVC-NF121F-HD datasheet. Colour minimum illumination omitted: the sheet quotes 0.009 lux @ F1.6 while the same sheet gives the lens max aperture as F2.8. Removed unsupported claims: two-way audio (sheet states built-in mic/speaker only), InfiniteStar and siren (sheet lists active deterrence and red/blue LED as N/A; siren appears only as an alarm-event action with the optional AVA-MICSPKSRN device), hardware dewarp (sheet says hardware decoding)."
 }

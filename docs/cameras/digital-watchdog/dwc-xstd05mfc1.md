@@ -10,7 +10,7 @@
 | Sensor | 1/2.8" 5.17MP Star-Light Plus CMOS |
 | Lens | 1× 2.7-12mm F1.3 |
 | Field of view | 31.5-89.9 H / 23.6-64.5 V° |
-| Night vision | hybrid (27m), 0.03 lux color |
+| Night vision | color (27m), 0.03 lux color |
 | Power | PoE (IEEE 802.3at Class 4) or DC12V |
 | Storage | NVR |
 | Protocols | onvif, rtsp, http |

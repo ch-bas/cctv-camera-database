@@ -7,13 +7,15 @@
 | Type | ptz |
 | Connectivity | wifi |
 | Resolution | 4K/8MP (8MP, 3840×2160) |
-| Sensor | CMOS |
-| Lens | 1× |
+| Sensor | High Definition Color CMOS |
+| Lens | 1× 2.8mm F1.6 |
 | Field of view | 124.5 diagonal; Pan 350 / Tilt 150° |
 | Night vision | ir (8m) |
-| Power | DC 5V/2A |
+| Power | USB-C 5V/2A |
+| Storage | microSD ≤ 512GB |
 | Protocols | rtsp |
 | Two-way audio | Yes |
+| Operating temp | -20 to 40°C |
 
 ## Features
 
@@ -29,8 +31,6 @@
 ## Sources
 
 - https://us.foscam.com/R8M.html
-- https://www.manualslib.com/manual/4024462/Foscam-R8m.html
-- https://manuals.plus/foscam/r8m-wireless-ip-camera-manual
 
 ---
 *Auto-generated from foscam-r8m.json — do not edit by hand.*

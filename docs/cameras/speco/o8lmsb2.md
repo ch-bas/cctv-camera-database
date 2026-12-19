@@ -23,6 +23,7 @@
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
 | main | 4640x1760 | 30 | H.265 |
+| sub | 2048x768 | 30 | — |
 
 ## Features
 
@@ -36,6 +37,9 @@
 - NDAA compliant (Section 889 Part B)
 - DWDR, BLC/HLC, defog
 - 5-year warranty
+- 1 alarm input / 1 alarm output
+- built-in mic and speaker, 3.5mm audio in/out
+- 3 streams
 
 ## Sources
 

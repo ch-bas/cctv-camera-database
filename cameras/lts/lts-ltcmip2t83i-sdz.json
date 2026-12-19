@@ -1,0 +1,127 @@
+{
+  "id": "lts-ltcmip2t83i-sdz",
+  "brand": "LTS",
+  "model": "LTCMIP2T83I-SDZ",
+  "aliases": [
+    "CMIP2T83I-SDZ"
+  ],
+  "type": "turret",
+  "connectivity": [
+    "ethernet"
+  ],
+  "power_source": [
+    "poe",
+    "dc"
+  ],
+  "resolution": {
+    "megapixels": 8,
+    "max_width": 3840,
+    "max_height": 2160,
+    "label": "8MP"
+  },
+  "sensor": "1/2.8\" Progressive Scan CMOS",
+  "lens": {
+    "count": 1,
+    "focal_length_mm": "2.8-12",
+    "aperture": "F1.6",
+    "varifocal": true
+  },
+  "field_of_view_deg": "106.5-30.2 H / 55.7-17 V / 128.5-34.7 D",
+  "night_vision": {
+    "type": "hybrid",
+    "range_m": 40,
+    "min_lux_color": 0.005
+  },
+  "video": {
+    "codecs": [
+      "H.265+",
+      "H.265",
+      "H.264+",
+      "H.264",
+      "MJPEG"
+    ],
+    "max_fps": 20,
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "3840x2160",
+        "fps": 20,
+        "codec": "H.265"
+      },
+      {
+        "name": "sub",
+        "resolution": "1280x720",
+        "fps": 30,
+        "codec": "H.265"
+      },
+      {
+        "name": "third",
+        "resolution": "1920x1080",
+        "fps": 10,
+        "codec": "H.265"
+      }
+    ]
+  },
+  "power": {
+    "method": "PoE (IEEE 802.3af, Class 3) / 12 VDC",
+    "consumption_w": 12.5,
+    "voltage": "12 VDC ± 25%",
+    "poe_class": 3
+  },
+  "network": {
+    "ethernet_speed_mbps": 100,
+    "ethernet_ports": 1
+  },
+  "storage": {
+    "onboard": true,
+    "max_microsd_gb": 512
+  },
+  "protocols": [
+    "onvif",
+    "rtsp",
+    "http"
+  ],
+  "ip_rating": "IP67",
+  "ik_rating": "IK10",
+  "audio": {
+    "microphone": true
+  },
+  "features": [
+    "Smart Hybrid Light: IR and white light, 3 supplemental lighting modes",
+    "Motorized varifocal 2.8-12 mm lens",
+    "Human and vehicle classification (deep learning): line crossing, intrusion",
+    "Face detection",
+    "Built-in arrayed dual microphone",
+    "120 dB true WDR",
+    "1 alarm in / 1 alarm out, audio line in / line out"
+  ],
+  "operating_temp_c": "-30 to 60",
+  "dimensions_mm": "Ø138.6 x 123",
+  "weight_g": 860,
+  "environment": [
+    "outdoor"
+  ],
+  "sources": [
+    "https://www.ltsmall.com/ipc-8mp/3475.html",
+    "https://pic.ltsmall.com/software/17470d66753607da4eb54d1a6b123069/CMIP2T83I-SDZ_Spec%20Sheet_7.29.pdf"
+  ],
+  "last_verified": "2026-12-14",
+  "configs": {
+    "frigate": {
+      "rtsp_url_template": "rtsp://{user}:{pass}@{ip}:554/Streaming/Channels/101",
+      "best_substream": "rtsp://{user}:{pass}@{ip}:554/Streaming/Channels/102",
+      "onvif_port": 80,
+      "verified": false,
+      "notes": "LTS Platinum/LX line = Hikvision-OEM. The Hikvision /Streaming/Channels/101 (main) & 102 (sub) RTSP convention typically applies; ONVIF must be manually enabled (off by default on Hikvision firmware v5.5.0+). Not independently confirmed for this exact model."
+    },
+    "home_assistant": {
+      "integration": "onvif",
+      "connection_type": "local",
+      "notes": "Hikvision-OEM; enable ONVIF first, then add via the ONVIF integration."
+    },
+    "blue_iris": {
+      "profile": "Hikvision",
+      "notes": "Hikvision-OEM RTSP/ONVIF; not independently confirmed for this specific model."
+    }
+  }
+}

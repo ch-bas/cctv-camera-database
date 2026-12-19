@@ -34,7 +34,6 @@
 - NightView low-light, Smart IR to 15m (3x 850nm LEDs)
 - Tri-encoder H.265/H.264/MJPEG, ONVIF S/G/T
 - Two-way audio (G.711), PoE-only 802.3af
-- NDAA compliant
 - Surface mount, die-cast aluminum, IP66 weatherproof
 
 ## Sources

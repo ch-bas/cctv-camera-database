@@ -23,6 +23,7 @@
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
 | main | 3840x2160 | 30 | H.265 |
+| sub | 1920x1080 | 30 | — |
 
 ## Features
 
@@ -35,6 +36,10 @@
 - True WDR (120dB), BLC, HLC
 - junction box included (works with NPT/BSP specifications)
 - NDAA compliant, 5-year warranty
+- 1 alarm input / 1 alarm output
+- built-in mic and speaker, 3.5mm audio in/out (G.711A / G.711U)
+- 3 streams
+- White LED and IR range up to 164 ft
 
 ## Sources
 

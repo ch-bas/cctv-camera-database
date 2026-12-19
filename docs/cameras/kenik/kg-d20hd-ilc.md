@@ -24,7 +24,6 @@
 - HD-over-coax up to 500m (Cat-5e up to 300m)
 - 3DNR
 - DWDR
-- NDAA compliant
 
 ## Sources
 

@@ -37,8 +37,7 @@
 
 ## Sources
 
-- https://en.tiandy.com/pro-2023790/68145045.html
-- https://en.tiandy.com/jordan-project/68419495.html
+- https://en.tiandy.com/product/detail/b9774899fc4911f0a7e100163e0d61a3?type=normal&current=0
 
 ---
 *Auto-generated from tiandy-tc-c38xs-3lra-28.json — do not edit by hand.*

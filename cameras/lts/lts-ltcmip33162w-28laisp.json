@@ -1,0 +1,128 @@
+{
+  "id": "lts-ltcmip33162w-28laisp",
+  "brand": "LTS",
+  "model": "LTCMIP33162W-28LAISP",
+  "aliases": [
+    "CMIP33162W-28LAISP"
+  ],
+  "type": "turret",
+  "connectivity": [
+    "ethernet"
+  ],
+  "power_source": [
+    "poe",
+    "dc"
+  ],
+  "resolution": {
+    "megapixels": 16,
+    "max_width": 4608,
+    "max_height": 3456,
+    "label": "16MP"
+  },
+  "sensor": "1/1.8\" Progressive Scan CMOS",
+  "lens": {
+    "count": 1,
+    "focal_length_mm": "2.8",
+    "aperture": "F1.6",
+    "varifocal": false
+  },
+  "field_of_view_deg": "94.5 H / 69.9 V / 123.2 D",
+  "night_vision": {
+    "type": "ir",
+    "range_m": 30,
+    "min_lux_color": 0.0008
+  },
+  "video": {
+    "codecs": [
+      "H.265+",
+      "H.265",
+      "H.264+",
+      "H.264",
+      "MJPEG"
+    ],
+    "max_fps": 15,
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "4608x3456",
+        "fps": 15,
+        "codec": "H.265"
+      },
+      {
+        "name": "sub",
+        "resolution": "1280x720",
+        "fps": 30,
+        "codec": "H.265"
+      },
+      {
+        "name": "third",
+        "resolution": "1920x1080",
+        "fps": 10,
+        "codec": "H.265"
+      }
+    ]
+  },
+  "power": {
+    "method": "PoE (IEEE 802.3at, Class 4) / 12 VDC",
+    "consumption_w": 18,
+    "voltage": "12 VDC ± 25%",
+    "poe_class": 4
+  },
+  "network": {
+    "ethernet_speed_mbps": 100,
+    "ethernet_ports": 1
+  },
+  "storage": {
+    "onboard": true,
+    "max_microsd_gb": 512
+  },
+  "protocols": [
+    "onvif",
+    "rtsp",
+    "http"
+  ],
+  "ip_rating": "IP67",
+  "audio": {
+    "microphone": true,
+    "speaker": true
+  },
+  "features": [
+    "Active deterrence: red and blue strobe light and audible warning",
+    "Human and vehicle classification (deep learning): line crossing, intrusion, region entrance, region exiting",
+    "Face capture",
+    "Built-in arrayed dual microphone and speaker",
+    "130 dB WDR",
+    "EIS image stabilization",
+    "NEMA 4X anti-corrosion",
+    "1 alarm in / 1 alarm out, audio line in / line out"
+  ],
+  "operating_temp_c": "-30 to 60",
+  "dimensions_mm": "Ø138.3 x 115.4",
+  "weight_g": 820,
+  "environment": [
+    "outdoor"
+  ],
+  "sources": [
+    "https://www.ltsmall.com/ipc-others/3478.html",
+    "https://pic.ltsmall.com/software/7f9bb35c757a4e6acfe95d6fafa3edeb/CMIP33162W-28LAISP_Spec%20Sheet_7.29.pdf"
+  ],
+  "last_verified": "2026-12-14",
+  "configs": {
+    "frigate": {
+      "rtsp_url_template": "rtsp://{user}:{pass}@{ip}:554/Streaming/Channels/101",
+      "best_substream": "rtsp://{user}:{pass}@{ip}:554/Streaming/Channels/102",
+      "onvif_port": 80,
+      "verified": false,
+      "notes": "LTS Platinum/LX line = Hikvision-OEM. The Hikvision /Streaming/Channels/101 (main) & 102 (sub) RTSP convention typically applies; ONVIF must be manually enabled (off by default on Hikvision firmware v5.5.0+). Not independently confirmed for this exact model."
+    },
+    "home_assistant": {
+      "integration": "onvif",
+      "connection_type": "local",
+      "notes": "Hikvision-OEM; enable ONVIF first, then add via the ONVIF integration."
+    },
+    "blue_iris": {
+      "profile": "Hikvision",
+      "notes": "Hikvision-OEM RTSP/ONVIF; not independently confirmed for this specific model."
+    }
+  }
+}

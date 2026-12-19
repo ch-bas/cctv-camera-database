@@ -1,6 +1,6 @@
 # IMOU Cue 2E 3MP
 
-*Also known as: Cue 2 3MP*
+*Also known as: Cue 2 3MP, IPC-C32SP-R0, IPC-C32SN-R0*
 
 | Field | Spec |
 |-------|------|

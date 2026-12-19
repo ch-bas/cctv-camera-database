@@ -1,0 +1,118 @@
+{
+  "id": "eneo-inc-b02h05f2cc0a",
+  "brand": "eneo",
+  "model": "INC-B02H05F2CC0A",
+  "aliases": [
+    "eneo INC-B02H05F2CC0A",
+    "eneo 244038"
+  ],
+  "type": "bullet",
+  "connectivity": [
+    "ethernet"
+  ],
+  "power_source": [
+    "poe",
+    "dc"
+  ],
+  "resolution": {
+    "megapixels": 0.05,
+    "max_width": 256,
+    "max_height": 192,
+    "label": "256x192 (thermal)"
+  },
+  "video": {
+    "codecs": [
+      "H.264",
+      "H.264+",
+      "H.265",
+      "H.265+",
+      "MJPEG"
+    ],
+    "max_fps": 25,
+    "streams": [
+      {
+        "name": "optical",
+        "resolution": "2592x1944",
+        "fps": 25
+      },
+      {
+        "name": "thermal",
+        "resolution": "256x192",
+        "fps": 25
+      }
+    ]
+  },
+  "sensor": "Thermal: vanadium oxide uncooled focal plane array, 256x192, 8-14 um, NETD 40 mK; optical: CMOS (2592x1944)",
+  "lens": {
+    "count": 2,
+    "focal_length_mm": "3.6 (optical) / 3.2 (thermal)",
+    "varifocal": false
+  },
+  "field_of_view_deg": "81 H / 57 V (optical); 56 H / 42 V (thermal)",
+  "night_vision": {
+    "type": "hybrid",
+    "range_m": 30,
+    "min_lux": 0.003
+  },
+  "power": {
+    "method": "PoE (IEEE 802.3af)",
+    "voltage": "12 V DC",
+    "consumption_w": 10.9
+  },
+  "storage": {
+    "onboard": true,
+    "max_microsd_gb": 512
+  },
+  "protocols": [
+    "rtsp",
+    "onvif",
+    "http"
+  ],
+  "ip_rating": "IP67",
+  "features": [
+    "bispectral thermal + optical camera with image fusion",
+    "optical channel: 5 MP (2592x1944)",
+    "thermal detector: 256x192 VOx, 8-14 um",
+    "temperature measurement -20 to +550 C (points, lines, areas), accuracy +/-3 C / 3%",
+    "fire detection and temperature exception alarm",
+    "AI object classification human / vehicle, intrusion, line crossing",
+    "IR illumination up to 30 m and warm light up to 15 m",
+    "audio / light alarm (red & blue flashing light)",
+    "WDR 120 dB",
+    "ONVIF Profile G/M/S/T"
+  ],
+  "soc": "SSC379G",
+  "operating_temp_c": "-35 to 60",
+  "weight_g": 1250,
+  "environment": [
+    "outdoor"
+  ],
+  "markets": [
+    "global"
+  ],
+  "status": "available",
+  "network": {
+    "ethernet_speed_mbps": 100
+  },
+  "sources": [
+    "https://eneo-security.com/en/eneo-inc-b02h05f2cc0a.html",
+    "https://eneo-security.com/en/generate/datasheet/render/product_sku/244038/"
+  ],
+  "last_verified": "2026-12-14",
+  "configs": {
+    "home_assistant": {
+      "integration": "onvif",
+      "notes": "Use the ONVIF integration (Profile S/T). Set the camera's ONVIF port and credentials."
+    },
+    "blue_iris": {
+      "profile": "Generic/ONVIF",
+      "notes": "Add as a Generic/ONVIF camera; Blue Iris auto-discovers the RTSP stream via ONVIF."
+    },
+    "frigate": {
+      "rtsp_url_template": "rtsp://{user}:{pass}@{ip}:554/1/stream1",
+      "verified": false,
+      "notes": "eneo IP camera — ONVIF Profile S/T; generic eneo RTSP path (channel/stream may vary by model)."
+    }
+  },
+  "cloud_dependency": "local"
+}

@@ -1,0 +1,54 @@
+# Pelco Sarix Enhanced 4 SRXE4-6V9-IMD-1
+
+*Also known as: SRXE4-6V9-IMD-1, SRXE4-6V9-IMD-1-B*
+
+| Field | Spec |
+|-------|------|
+| Brand | Pelco |
+| Model | Sarix Enhanced 4 SRXE4-6V9-IMD-1 |
+| Type | dome |
+| Connectivity | ethernet |
+| Resolution | 6MP (3328x1872) (6MP, 3328×1872) |
+| Sensor | 1/1.8" progressive scan CMOS |
+| Lens | 1× 4.4-9.3mm F1.3 |
+| Field of view | 47-109 horizontal, 26-57 vertical (16:9); 35-78 horizontal, 26-57 vertical (4:3)° |
+| Night vision | none, 0.006 lux, 0.02 lux color |
+| Power | PoE (IEEE 802.3af Class 3) / PoE+ (IEEE 802.3at Class 4) / 12-24 VDC +/-10% |
+| Storage | microSD ≤ 1500GB, NVR |
+| Protocols | onvif, rtsp, http |
+| IP rating | IP54 |
+| IK rating | IK11 |
+| Two-way audio | No |
+| Operating temp | -10 to 55°C |
+
+## Streams
+
+| Stream | Resolution | FPS | Codec |
+|--------|-----------|-----|-------|
+| main | 3328x1872 | 30 | H.265 |
+| sub | 3328x1872 | 15 | H.265 |
+| third | 1280x720 | — | H.265 |
+
+## Features
+
+- Pelco Smart Analytics powered by Motorola Solutions (person/vehicle detection and classification, crowd events)
+- Built-in microphone with physical disable switch; audio analytics (scream, glass break, gunshot and more)
+- Dynamic Privacy Masking (track and blur people and vehicles); up to 64 privacy zones
+- SureVision technology and WDR (dual/triple exposure)
+- Remote zoom and focus, autofocus, P-iris, IR cut filter
+- Pelco Smart Compression technology; idle scene mode
+- Electronic Image Stabilization, digital defog, corridor mode
+- Onboard FIPS 140-3 L3 certified TPM, Secure Boot, signed and encrypted firmware, CC EAL6+; FIPS 140-2 L1 with optional license
+- ONVIF Profile S, T, M and G
+- Two microSD/microSDHC/microSDXC slots (1.5 TB tested), USB 2.0, line-level audio in/out, 1 relay in / 1 relay out
+- Pelco Elevate: image health, firmware management, optional visible firearm detection
+- Manufactured in North America, NDAA and TAA compliant; 5-year limited warranty
+- Indoor dome: IP54, IK11; UL 2043 plenum (in-ceiling)
+
+## Sources
+
+- https://www.pelco.com/fs/documents/pelco-sarix-enhanced-4-dome-camera-specification-sheet-en-102626.pdf
+- https://www.pelco.com/cameras/dome/sarix-enhanced-series-4
+
+---
+*Auto-generated from pelco-sarix-enhanced-4-srxe4-6v9-imd-1.json — do not edit by hand.*

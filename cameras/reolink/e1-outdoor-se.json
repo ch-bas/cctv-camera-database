@@ -1,0 +1,125 @@
+{
+  "id": "reolink-e1-outdoor-se",
+  "brand": "Reolink",
+  "ndaa_compliant": true,
+  "model": "E1 Outdoor SE",
+  "type": "ptz",
+  "connectivity": [
+    "wifi"
+  ],
+  "resolution": {
+    "megapixels": 5,
+    "max_width": 2560,
+    "max_height": 1920,
+    "label": "5MP"
+  },
+  "sensor": "1/2.7\" CMOS",
+  "lens": {
+    "count": 1,
+    "focal_length_mm": "4 (fixed)",
+    "aperture": "F1.6",
+    "varifocal": false
+  },
+  "field_of_view_deg": "80 horizontal / 55 vertical",
+  "night_vision": {
+    "type": "hybrid",
+    "range_m": 12
+  },
+  "ptz": {
+    "autotracking": true
+  },
+  "power": {
+    "method": "DC 12V/1A"
+  },
+  "storage": {
+    "onboard": true,
+    "max_microsd_gb": 512,
+    "nvr_compatible": true,
+    "cloud": true
+  },
+  "protocols": [
+    "onvif",
+    "rtsp",
+    "rtmp",
+    "http",
+    "p2p"
+  ],
+  "ip_rating": "IP65",
+  "audio": {
+    "microphone": true,
+    "speaker": true,
+    "two_way": true
+  },
+  "features": [
+    "355° pan / 50° tilt",
+    "auto-tracking",
+    "1 guard position + up to 64 presets",
+    "spotlight color night vision (4 x 3.3W 6500K)",
+    "10 x 850nm IR LEDs",
+    "siren",
+    "person/vehicle/animal detection",
+    "dual-band 2.4/5GHz WiFi",
+    "Google Assistant",
+    "time lapse"
+  ],
+  "sources": [
+    "https://reolink.com/us/product/e1-outdoor-se/",
+    "https://reolink.com/product/e1-outdoor-se/"
+  ],
+  "power_source": [
+    "dc"
+  ],
+  "configs": {
+    "frigate": {
+      "detect": {
+        "width": 1280,
+        "height": 720,
+        "fps": 5
+      },
+      "rtsp_url_template": "rtsp://{user}:{pass}@{ip}:554/Preview_01_main",
+      "best_substream": "rtsp://{user}:{pass}@{ip}:554/Preview_01_sub",
+      "notes": "Use the official /Preview_01_main path (Reolink RTSP KB); it serves the stream at the codec configured in the camera. The legacy /h264Preview_01_main path forces an H.264 re-encode and delivers noticeably lower quality on current firmware (community report, GitHub #280).",
+      "onvif_port": 8000,
+      "two_way_audio": true
+    },
+    "home_assistant": {
+      "integration": "reolink",
+      "notes": "Native Reolink integration auto-discovers via ONVIF on port 8000."
+    },
+    "blue_iris": {
+      "profile": "Reolink",
+      "notes": "Select 'Reolink' profile. If not listed, use Generic/ONVIF with RTSP path /Preview_01_main."
+    }
+  },
+  "video": {
+    "codecs": [
+      "H.264"
+    ],
+    "max_fps": 20,
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "2560x1920",
+        "fps": 20,
+        "codec": "H.264"
+      },
+      {
+        "name": "sub",
+        "resolution": "unknown",
+        "fps": 15,
+        "codec": "H.264"
+      }
+    ]
+  },
+  "dimensions_mm": "Φ90 x 120",
+  "weight_g": 435,
+  "operating_temp_c": "-10 to 55",
+  "environment": [
+    "outdoor"
+  ],
+  "last_verified": "2026-12-14",
+  "markets": [
+    "global"
+  ],
+  "cloud_dependency": "cloud-optional"
+}

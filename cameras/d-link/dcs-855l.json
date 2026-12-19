@@ -1,0 +1,111 @@
+{
+  "id": "d-link-dcs-855l",
+  "brand": "D-Link",
+  "model": "DCS-855L",
+  "aliases": [
+    "EyeOn Baby Monitor HD 360"
+  ],
+  "type": "ptz",
+  "connectivity": [
+    "wifi"
+  ],
+  "power_source": [
+    "usb",
+    "battery"
+  ],
+  "resolution": {
+    "megapixels": 1,
+    "max_width": 1280,
+    "max_height": 720,
+    "label": "720p"
+  },
+  "sensor": "1/4\" megapixel CMOS",
+  "lens": {
+    "count": 1,
+    "focal_length_mm": "3.3",
+    "aperture": "F2.2",
+    "varifocal": false
+  },
+  "field_of_view_deg": "70.4h, 43v, 84.6d",
+  "night_vision": {
+    "type": "ir",
+    "range_m": 5
+  },
+  "video": {
+    "codecs": [
+      "H.264"
+    ],
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "1280x720",
+        "codec": "H.264"
+      }
+    ]
+  },
+  "audio": {
+    "microphone": true,
+    "speaker": true,
+    "two_way": true
+  },
+  "storage": {
+    "onboard": true,
+    "max_microsd_gb": 32,
+    "cloud": true
+  },
+  "power": {
+    "method": "Micro-USB 5V DC 2A (or external USB battery, 2A+)",
+    "voltage": "5V DC",
+    "consumption_w": 7.5
+  },
+  "protocols": [
+    "rtsp",
+    "http"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "operating_temp_c": "0 to 40",
+  "dimensions_mm": "114.16 x 109.16 x 131.3",
+  "weight_g": 396,
+  "features": [
+    "Pan -170 to 170 and tilt -25 to 95 (whisper-quiet motors)",
+    "5 m IR night vision",
+    "ICR filter",
+    "4x digital zoom",
+    "Two-way audio",
+    "Temperature detection with alerts",
+    "Sound and motion detection",
+    "16 GB microSD card included (up to 32 GB)",
+    "Direct local connection mode without Internet",
+    "5 built-in lullabies",
+    "mydlink Baby app"
+  ],
+  "status": "discontinued",
+  "cloud_dependency": "cloud-optional",
+  "sources": [
+    "https://www.dlink.com/uk/en/products/dcs-855l-eyeontm-baby-monitor-hd-360",
+    "https://www.dlink.com/uk/en/-/media/consumer_products/dcs/dcs-855l/datasheet/dcs_855l_datasheet_deu.pdf"
+  ],
+  "release_notes": "Built from D-Link datasheet dcs_855l_datasheet_deu.pdf (updated March 2015). The file is labelled 'deu' but its content is in English; values copied as printed. Datasheet model name is DCS-855L. Power_source 'battery' means an external USB power bank (not included). Frame rate not stated. No ONVIF documented; RTP/RTSP/RTCP listed in network protocols but no stream path published. Local microSD recording and direct-connect mode are stated alongside mydlink, hence cloud-optional.",
+  "last_verified": "2026-12-14",
+  "configs": {
+    "frigate": {
+      "detect": {
+        "width": 640,
+        "height": 480,
+        "fps": 5
+      },
+      "two_way_audio": true,
+      "notes": "RTSP is listed in the datasheet but no stream path is published; find the path in the camera web UI. No ONVIF documented."
+    },
+    "home_assistant": {
+      "integration": "generic",
+      "notes": "Generic camera via the MJPEG/RTSP URL (no ONVIF documented)."
+    },
+    "blue_iris": {
+      "profile": "Generic/ONVIF",
+      "notes": "Use 'Generic/ONVIF' or the D-Link RTSP URL."
+    }
+  }
+}

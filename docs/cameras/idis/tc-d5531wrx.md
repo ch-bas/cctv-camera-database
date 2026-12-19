@@ -13,7 +13,6 @@
 | Night vision | ir (30m), 0.13 lux color |
 | Power | DC 12V |
 | Storage | NVR |
-| Protocols | hdcvi |
 | IP rating | IP67 |
 | IK rating | IK10 |
 | Operating temp | -10°C ~ +55°C°C |

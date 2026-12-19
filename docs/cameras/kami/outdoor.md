@@ -26,8 +26,7 @@
 
 ## Sources
 
-- https://www.yitechnology.com/kami-outdoor
-- https://store.yitechnology.com/collections/kami-home/products/kami-outdoor-security-camera
+- https://www.yitechnology.com/kami-outdoor/
 
 ---
 *Auto-generated from kami-outdoor.json — do not edit by hand.*

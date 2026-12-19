@@ -9,14 +9,14 @@
 | Resolution | 6MP (6MP, 3296×1856) |
 | Sensor | 1/2.5" progressive scan CMOS |
 | Lens | 1× 2.8-12mm F1.6 |
-| Field of view | Horizontal 108-36° |
+| Field of view | 108-36 H / 57-20 V / 129-42 D° |
 | Night vision | ir (50m), 0.008 lux, 0.008 lux color |
 | Power | PoE (IEEE 802.3af) or 12VDC |
 | Storage | microSD ≤ 256GB, NVR |
 | Protocols | onvif, rtsp |
 | IP rating | IP67 |
 | IK rating | IK10 |
-| Two-way audio | No |
+| Two-way audio | Yes |
 | Operating temp | -30 to 60°C |
 
 ## Streams
@@ -24,6 +24,7 @@
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
 | main | 3296x1856 | 30 | H.265 |
+| sub | 1280x720 | 30 | — |
 
 ## Features
 
@@ -35,6 +36,9 @@
 - junction box included
 - 3.5mm audio in (plus built-in mic) and 3.5mm audio out for two-way audio support
 - NDAA compliant (Section 889 Part B), UL Listed, 5-year warranty
+- CVBS analog video output (BNC)
+- 1 alarm input / 1 alarm output
+- 3 simultaneous streams
 
 ## Sources
 

@@ -12,11 +12,12 @@
 | Sensor | CMOS (new wider aperture sensor) |
 | Lens | 1× Fixedmm |
 | Field of view | 152 diagonal° |
-| Night vision | color (10m) |
-| Power | Hardwired (AC / USB-C weatherproof cable) |
+| Night vision | ir (6m) |
+| Power | 12V 0.75A (18 ft outdoor-rated cable, 9W adapter) |
 | Protocols | http |
-| IP rating | IP54 |
+| IP rating | IP65 |
 | Two-way audio | Yes |
+| Operating temp | -20 to 40°C |
 | Released | 2025 |
 
 ## Features
@@ -25,7 +26,6 @@
 - Gemini AI event descriptions + search
 - person/package/animal/vehicle detection
 - 6x digital zoom
-- color night vision (wider aperture)
 - local event storage (1hr offline backup)
 - Google Home Premium for Gemini
 - encrypted video
@@ -33,7 +33,7 @@
 
 ## Sources
 
-- https://9to5google.com/2025/10/01/google-nest-camera-refresh-2025-2k-resolution/
+- https://support.google.com/googlenest/answer/9259110
 
 ---
 *Auto-generated from google-nest-cam-outdoor-2nd-gen.json — do not edit by hand.*

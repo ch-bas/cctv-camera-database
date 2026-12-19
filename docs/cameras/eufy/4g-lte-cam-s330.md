@@ -1,6 +1,6 @@
 # Eufy 4G LTE Cam S330
 
-*Also known as: T86P2121, eufy 4G Starlight Cam*
+*Also known as: T86P2121*
 
 | Field | Spec |
 |-------|------|

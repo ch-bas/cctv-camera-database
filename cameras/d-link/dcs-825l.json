@@ -1,0 +1,109 @@
+{
+  "id": "d-link-dcs-825l",
+  "brand": "D-Link",
+  "model": "DCS-825L",
+  "aliases": [
+    "EyeOn Baby Monitor"
+  ],
+  "type": "box",
+  "connectivity": [
+    "wifi"
+  ],
+  "power_source": [
+    "usb",
+    "battery"
+  ],
+  "resolution": {
+    "megapixels": 1,
+    "max_width": 1280,
+    "max_height": 720,
+    "label": "720p"
+  },
+  "sensor": "1/4\" megapixel progressive CMOS",
+  "lens": {
+    "count": 1,
+    "focal_length_mm": "3.3",
+    "aperture": "F2.2",
+    "varifocal": false
+  },
+  "field_of_view_deg": "66.18h, 35.9v, 76.22d",
+  "night_vision": {
+    "type": "ir",
+    "range_m": 5
+  },
+  "video": {
+    "codecs": [
+      "H.264"
+    ],
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "1280x720",
+        "codec": "H.264"
+      }
+    ]
+  },
+  "audio": {
+    "microphone": true,
+    "speaker": true,
+    "two_way": true
+  },
+  "storage": {
+    "onboard": true,
+    "max_microsd_gb": 32,
+    "cloud": true
+  },
+  "power": {
+    "method": "Micro-USB 5V DC 1.5A (or external USB battery, 2A+)",
+    "voltage": "5V DC",
+    "consumption_w": 7.5
+  },
+  "protocols": [
+    "rtsp",
+    "http"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "operating_temp_c": "0 to 40",
+  "dimensions_mm": "137.1 x 92.0 x 105.5",
+  "weight_g": 139.6,
+  "features": [
+    "5 m IR night vision",
+    "4x digital zoom",
+    "Two-way audio",
+    "Temperature sensor with alerts",
+    "Sound and motion detection",
+    "microSD recording triggered by motion or sound (up to 32 GB)",
+    "Direct local connection mode without Internet",
+    "5 built-in lullabies",
+    "mydlink Baby app"
+  ],
+  "status": "discontinued",
+  "cloud_dependency": "cloud-optional",
+  "sources": [
+    "https://www.dlink.com/uk/en/products/dcs-825l-wifi-baby-camera",
+    "https://www.dlink.com/uk/en/-/media/consumer_products/dcs/dcs-825l/datasheet/dcs_825l_datasheet_en_eu.pdf"
+  ],
+  "release_notes": "Built from D-Link datasheet dcs_825l_datasheet_en_eu.pdf (updated July 2014). Power_source 'battery' means an external USB power bank (not included). Dimensions are with the temperature sensor fully extended. Frame rate not stated. No ONVIF documented; RTP/RTSP/RTCP listed in network protocols but no stream path published. Local microSD recording and direct-connect mode are stated alongside mydlink, hence cloud-optional.",
+  "last_verified": "2026-12-14",
+  "configs": {
+    "frigate": {
+      "detect": {
+        "width": 640,
+        "height": 480,
+        "fps": 5
+      },
+      "two_way_audio": true,
+      "notes": "RTSP is listed in the datasheet but no stream path is published; find the path in the camera web UI. No ONVIF documented."
+    },
+    "home_assistant": {
+      "integration": "generic",
+      "notes": "Generic camera via the MJPEG/RTSP URL (no ONVIF documented)."
+    },
+    "blue_iris": {
+      "profile": "Generic/ONVIF",
+      "notes": "Use 'Generic/ONVIF' or the D-Link RTSP URL."
+    }
+  }
+}

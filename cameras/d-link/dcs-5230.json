@@ -1,0 +1,104 @@
+{
+  "id": "d-link-dcs-5230",
+  "brand": "D-Link",
+  "model": "DCS-5230",
+  "aliases": [
+    "Pan & Tilt Wireless N Network Camera"
+  ],
+  "type": "ptz",
+  "connectivity": [
+    "wifi",
+    "ethernet"
+  ],
+  "power_source": [
+    "dc"
+  ],
+  "resolution": {
+    "megapixels": 1.3,
+    "max_width": 1280,
+    "max_height": 1024,
+    "label": "SXGA"
+  },
+  "sensor": "1/3\" 1.3-megapixel CMOS",
+  "field_of_view_deg": "62",
+  "night_vision": {
+    "type": "ir",
+    "min_lux": 0.5
+  },
+  "video": {
+    "codecs": [
+      "MPEG-4",
+      "MJPEG"
+    ],
+    "max_fps": 30,
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "1280x1024",
+        "fps": 10
+      }
+    ]
+  },
+  "audio": {
+    "microphone": true
+  },
+  "storage": {
+    "onboard": true
+  },
+  "power": {
+    "method": "DC (external AC-to-DC adapter)",
+    "voltage": "12V 1.25A",
+    "consumption_w": 6
+  },
+  "network": {
+    "ethernet_speed_mbps": 100,
+    "ethernet_ports": 1
+  },
+  "protocols": [
+    "rtsp",
+    "http"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "operating_temp_c": "0 to 40",
+  "dimensions_mm": "110 x 105 x 112",
+  "weight_g": 393,
+  "features": [
+    "Motorised pan (+130 to -180) and tilt (+5 to -85)",
+    "Built-in IR LEDs",
+    "16x digital zoom",
+    "PIR sensor for motion detection",
+    "Privacy mode (lens rotates backwards to hide)",
+    "3GPP mobile streaming",
+    "micro SD card slot",
+    "Wi-Fi Protected Setup (WPS)",
+    "D-ViewCam software (32 cameras)"
+  ],
+  "status": "discontinued",
+  "cloud_dependency": "local",
+  "sources": [
+    "https://www.dlink.com/uk/en/products/dcs-5230-wireless-n-ptz-network-camera",
+    "https://www.dlink.com/uk/en/-/media/consumer_products/dcs/dcs-5230/datasheet/dcs_5230_datasheet_en_uk.pdf"
+  ],
+  "release_notes": "Built from D-Link datasheet dcs_5230_datasheet_en_uk.pdf (Release 02, August 2010). Lens omitted: the datasheet lists both '3.98 mm lens, F2.0' and '4mm, F2.0' (aperture F2.0 in both). IR LEDs are stated but no IR range is published. min_lux 0.5 is from the product description ('0.5 lux CMOS sensor'). Full SXGA 1280x1024 runs at 10 fps; 640x480 at 30 fps. Field of view given as '62' with no axis. microSD capacity not stated. No ONVIF documented; RTSP listed in network protocols but no stream path published.",
+  "last_verified": "2026-12-14",
+  "configs": {
+    "frigate": {
+      "detect": {
+        "width": 640,
+        "height": 480,
+        "fps": 5
+      },
+      "notes": "RTSP is listed in the datasheet but no stream path is published; find the path in the camera web UI. No ONVIF documented."
+    },
+    "home_assistant": {
+      "integration": "generic",
+      "notes": "Generic camera via the MJPEG/RTSP URL (no ONVIF documented)."
+    },
+    "blue_iris": {
+      "profile": "Generic/ONVIF",
+      "notes": "Use 'Generic/ONVIF' or the D-Link RTSP URL."
+    }
+  }
+}

@@ -9,9 +9,9 @@
 | Type | dome |
 | Connectivity | ethernet |
 | Resolution | 5MP (5MP, 2592×1944) |
-| Sensor | 1/1.8" progressive scan CMOS |
+| Sensor | 1/2.8" progressive scan CMOS |
 | Lens | 1× 9-22 (motorized)mm F1.6 |
-| Field of view | 31-14 horizontal° |
+| Field of view | 14-31 horizontal° |
 | Night vision | none, 0.029 lux, 0.058 lux color |
 | Power | PoE (802.3af) |
 | Storage | NVR |

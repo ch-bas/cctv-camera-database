@@ -1,0 +1,130 @@
+{
+  "id": "hanwha-qnv-8081r",
+  "brand": "Hanwha",
+  "model": "QNV-8081R",
+  "markets": [
+    "MEA"
+  ],
+  "aliases": [
+    "QNV-8081R/KME",
+    "Wisenet Q 5MP Network IR Vandal Dome"
+  ],
+  "generation": "Wisenet Q",
+  "type": "dome",
+  "connectivity": [
+    "ethernet"
+  ],
+  "ndaa_compliant": true,
+  "resolution": {
+    "megapixels": 5,
+    "max_width": 2592,
+    "max_height": 1944,
+    "label": "5MP"
+  },
+  "sensor": "1/2.8\" CMOS",
+  "lens": {
+    "count": 1,
+    "focal_length_mm": "2.7-12 (4.4x motorized varifocal)",
+    "aperture": "F1.6-2.9",
+    "varifocal": true
+  },
+  "field_of_view_deg": "101-31 horizontal / 73-23 vertical / 134-38 diagonal",
+  "night_vision": {
+    "type": "ir",
+    "range_m": 30,
+    "min_lux": 0.015,
+    "min_lux_color": 0.15
+  },
+  "video": {
+    "codecs": [
+      "H.265",
+      "H.264",
+      "MJPEG"
+    ],
+    "max_fps": 30,
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "2592x1944",
+        "fps": 30,
+        "codec": "H.265"
+      }
+    ]
+  },
+  "power": {
+    "method": "PoE (IEEE 802.3af, Class 3)",
+    "consumption_w": 8.9,
+    "poe_class": 3
+  },
+  "power_source": [
+    "poe"
+  ],
+  "storage": {
+    "onboard": true,
+    "max_microsd_gb": 256,
+    "nvr_compatible": true,
+    "notes": "1 microSD/SDHC/SDXC slot; spec table states max 256GB (key-features page says 128GB)."
+  },
+  "protocols": [
+    "onvif",
+    "rtsp",
+    "http"
+  ],
+  "ip_rating": "IP66",
+  "ik_rating": "IK10",
+  "audio": {
+    "microphone": false,
+    "speaker": false,
+    "two_way": false
+  },
+  "features": [
+    "5MP IR vandal dome",
+    "2.7-12mm (4.4x) motorized varifocal lens, simple focus",
+    "IR 30m (850nm)",
+    "120 dB WDR, SSDR, SSNR",
+    "WiseStream II",
+    "hallway view, LDC",
+    "analytics: defocus, motion, tampering, virtual area / line",
+    "IP66, IK10",
+    "sold in Hanwha Vision Middle East and Africa only (QNV-8081R/KME)"
+  ],
+  "operating_temp_c": "-30 to 60",
+  "dimensions_mm": "Ø137.0 x 106.1",
+  "weight_g": 704,
+  "environment": [
+    "outdoor"
+  ],
+  "network": {
+    "ethernet_speed_mbps": 100,
+    "ethernet_ports": 1
+  },
+  "cloud_dependency": "local",
+  "release_notes": "Specs per the official Hanwha Vision datasheet DataSheet_QNV-8081R (AR download, English content). The spec table lists PoE as the only input voltage, although the key-features page mentions DC 12V; recorded PoE only.",
+  "sources": [
+    "https://www.hanwhavision.com/mea/products/product-details/QNV-8081R",
+    "https://hvsgmpprdstorage.blob.core.windows.net/pim/QNV-8081R/DataSheet_QNV-8081R_20261209_AR_081605.pdf"
+  ],
+  "last_verified": "2026-12-14",
+  "configs": {
+    "frigate": {
+      "detect": {
+        "width": 1280,
+        "height": 720,
+        "fps": 5
+      },
+      "rtsp_url_template": "rtsp://{user}:{pass}@{ip}:554/profile2/media.smp",
+      "best_substream": "rtsp://{user}:{pass}@{ip}:554/profile3/media.smp",
+      "onvif_port": 80,
+      "verified": false,
+      "notes": "Hanwha profiles: profile1=MJPEG, profile2=main, profile3=sub (default Wisenet profile layout); not yet verified on this model."
+    },
+    "home_assistant": {
+      "integration": "onvif",
+      "notes": "Use the ONVIF integration (default port 80)."
+    },
+    "blue_iris": {
+      "profile": "Samsung/Hanwha",
+      "notes": "Select the Samsung/Hanwha profile."
+    }
+  }
+}

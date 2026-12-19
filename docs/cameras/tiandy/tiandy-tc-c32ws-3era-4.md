@@ -36,7 +36,7 @@
 
 ## Sources
 
-- https://en.tiandy.com/pro-2023790/68144435.html
+- https://en.tiandy.com/product/detail/b9776450fc4911f0a7e100163e0d61a3?type=normal&current=0
 
 ---
 *Auto-generated from tiandy-tc-c32ws-3era-4.json — do not edit by hand.*

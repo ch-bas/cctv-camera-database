@@ -1,6 +1,6 @@
 # EZVIZ C6N
 
-*Also known as: EZVIZ C6N 1080p Indoor Pan/Tilt*
+*Also known as: EZVIZ C6N 1080p Indoor Pan/Tilt, CS-C6N-A0-1C2WFR*
 
 | Field | Spec |
 |-------|------|

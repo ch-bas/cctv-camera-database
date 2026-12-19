@@ -12,11 +12,12 @@
 | Sensor | CMOS |
 | Lens | 1× Fixedmm |
 | Field of view | 166 diagonal (wider + taller vs Gen 2)° |
-| Night vision | color (6m) |
-| Power | Hardwired (existing doorbell wiring 16-24V AC, 10-40VA) |
+| Night vision | ir (3m) |
+| Power | Hardwired (doorbell transformer 16-24VAC, 10-40VA, 50/60Hz) |
 | Protocols | http |
-| IP rating | IP44 |
+| IP rating | IP65 |
 | Two-way audio | Yes |
+| Operating temp | -20 to 40°C |
 | Released | 2025 |
 
 ## Features
@@ -34,7 +35,7 @@
 
 ## Sources
 
-- https://9to5google.com/2025/10/01/google-nest-camera-refresh-2025-2k-resolution/
+- https://support.google.com/googlenest/answer/9259110
 
 ---
 *Auto-generated from google-nest-doorbell-3rd-gen.json — do not edit by hand.*

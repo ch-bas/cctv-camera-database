@@ -1,6 +1,6 @@
 # EZVIZ C8PF
 
-*Also known as: EZVIZ C8PF Dual-Lens Outdoor Pan/Tilt*
+*Also known as: EZVIZ C8PF Dual-Lens Outdoor Pan/Tilt, CS-C8PF (1080P)*
 
 | Field | Spec |
 |-------|------|

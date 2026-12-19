@@ -35,7 +35,7 @@
 
 ## Sources
 
-- https://en.tiandy.com/spark/68641415.html
+- https://en.tiandy.com/product/detail/b9680e2afc4911f0a7e100163e0d61a3?type=normal&current=0
 
 ---
 *Auto-generated from tiandy-tc-c34us-2gtb-2812.json — do not edit by hand.*

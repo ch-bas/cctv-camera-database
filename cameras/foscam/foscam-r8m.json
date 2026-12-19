@@ -7,7 +7,7 @@
     "wifi"
   ],
   "power_source": [
-    "dc"
+    "usb"
   ],
   "resolution": {
     "megapixels": 8,
@@ -15,9 +15,11 @@
     "max_height": 2160,
     "label": "4K/8MP"
   },
-  "sensor": "CMOS",
+  "sensor": "High Definition Color CMOS",
   "lens": {
     "count": 1,
+    "focal_length_mm": "2.8",
+    "aperture": "F1.6",
     "varifocal": false
   },
   "field_of_view_deg": "124.5 diagonal; Pan 350 / Tilt 150",
@@ -29,14 +31,15 @@
     "autotracking": true
   },
   "power": {
-    "method": "DC 5V/2A",
+    "method": "USB-C 5V/2A",
     "consumption_w": 10,
     "voltage": "5V"
   },
   "storage": {
-    "onboard": false,
+    "onboard": true,
+    "max_microsd_gb": 512,
     "cloud": true,
-    "notes": "Also supports FTP storage. Exact microSD capacity not confirmed — verify before publishing. Indoor-use only per the official user manual; no IP rating applies."
+    "notes": "Also supports FTP storage. Indoor-use only per the official user manual; no IP rating applies."
   },
   "protocols": [
     "rtsp"
@@ -60,17 +63,15 @@
     "indoor"
   ],
   "sources": [
-    "https://us.foscam.com/R8M.html",
-    "https://www.manualslib.com/manual/4024462/Foscam-R8m.html",
-    "https://manuals.plus/foscam/r8m-wireless-ip-camera-manual"
+    "https://us.foscam.com/R8M.html"
   ],
-  "last_verified": "2026-07-04",
+  "last_verified": "2026-12-14",
   "status": "available",
   "configs": {
     "frigate": {
       "rtsp_url_template": "rtsp://{user}:{pass}@{ip}:554/videoMain",
       "best_substream": "rtsp://{user}:{pass}@{ip}:554/videoSub",
-      "notes": "Not yet verified against a physical unit. Full native resolution/sensor numbers were not found in the official spec table snippet reviewed — confirm against us.foscam.com/R8M.html Tech Specs Table before publishing.",
+      "notes": "Not yet verified against a physical unit.",
       "verified": false,
       "autotracking": false,
       "two_way_audio": true
@@ -88,5 +89,14 @@
   "markets": [
     "global"
   ],
-  "cloud_dependency": "cloud-optional"
+  "cloud_dependency": "cloud-optional",
+  "video": {
+    "codecs": [
+      "H.264+",
+      "H.264"
+    ],
+    "max_fps": 25
+  },
+  "operating_temp_c": "-20 to 40",
+  "weight_g": 251
 }

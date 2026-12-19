@@ -1,5 +1,7 @@
 # Night Owl CAM-FTN8-DM
 
+*Also known as: CAM-FTN8-NEL-DM*
+
 | Field | Spec |
 |-------|------|
 | Brand | Night Owl |

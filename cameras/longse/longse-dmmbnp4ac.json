@@ -1,0 +1,119 @@
+{
+  "id": "longse-dmmbnp4ac",
+  "brand": "Longse",
+  "model": "DMMBNP4AC",
+  "type": "dome",
+  "connectivity": [
+    "ethernet"
+  ],
+  "resolution": {
+    "megapixels": 4,
+    "max_width": 2560,
+    "max_height": 1440,
+    "label": "4MP"
+  },
+  "sensor": "1/1.8\" SONY Starvis2 Back-illuminated CMOS sensor",
+  "video": {
+    "codecs": [
+      "H.265+",
+      "H.265",
+      "H.264+",
+      "H.264",
+      "MJPEG"
+    ],
+    "max_fps": 90,
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "2560x1440",
+        "fps": 90
+      },
+      {
+        "name": "sub",
+        "resolution": "1280x720",
+        "fps": 90
+      }
+    ]
+  },
+  "lens": {
+    "focal_length_mm": "4 or 6 (options)",
+    "varifocal": false,
+    "aperture": "F1.0"
+  },
+  "field_of_view_deg": "111 H / 61 V / 135 D (4mm); 94 H / 50 V / 114 D (6mm)",
+  "night_vision": {
+    "type": "hybrid",
+    "range_m": 30,
+    "min_lux_color": 0.0001
+  },
+  "power": {
+    "method": "DC12V±10%, 667mA"
+  },
+  "power_source": [
+    "poe",
+    "dc"
+  ],
+  "protocols": [
+    "onvif",
+    "rtsp",
+    "rtmp",
+    "http",
+    "p2p"
+  ],
+  "ip_rating": "IP67",
+  "ik_rating": "IK10",
+  "audio": {
+    "microphone": true
+  },
+  "storage": {
+    "onboard": true,
+    "max_microsd_gb": 512,
+    "nvr_compatible": true
+  },
+  "network": {
+    "ethernet_speed_mbps": 100
+  },
+  "environment": [
+    "outdoor"
+  ],
+  "operating_temp_c": "-30℃ ~ +60℃ RH95% Max",
+  "dimensions_mm": "Ø 128 × 100.5 mm",
+  "weight_g": 700,
+  "features": [
+    "Built-in Mic",
+    "External SD Card Slot, Alarm I/O",
+    "Face Detection",
+    "Line Crossing Count",
+    "Illegal Parking(based on vehicle shape and license plates)",
+    "License Plate Detection",
+    "Abandoned Object Detection & Removed Object Detection",
+    "Heat Map"
+  ],
+  "ndaa_compliant": true,
+  "release_notes": "NDAA: 'NDAA COMPLIANT' (and TAA) badge printed on the manufacturer datasheet.",
+  "cloud_dependency": "local",
+  "sources": [
+    "https://www.longse.com/Products/NetworkProducts/NetworkCameras/AIISPCameras/4MPCameras/2026/1109/10143.html",
+    "https://www.longse.com/uploadfile/longse/pdf/IPC/Longse%20AI%20ISP/DMMBNP4AC.pdf"
+  ],
+  "status": "available",
+  "configs": {
+    "frigate": {
+      "rtsp_url_template": "rtsp://{user}:{pass}@{ip}:554/0",
+      "best_substream": "rtsp://{user}:{pass}@{ip}:554/1",
+      "onvif_port": 80,
+      "verified": false,
+      "notes": "Longse official RTSP format (support FAQ): /0 = main stream, /1 = sub stream, /2 = third stream, port 554. Not independently verified for this exact model."
+    },
+    "home_assistant": {
+      "integration": "onvif",
+      "notes": "ONVIF supported per manufacturer datasheet.",
+      "connection_type": "local"
+    },
+    "blue_iris": {
+      "profile": "Generic/ONVIF",
+      "notes": "ONVIF/RTSP per datasheet; not independently verified for this exact model."
+    }
+  },
+  "last_verified": "2026-12-14"
+}

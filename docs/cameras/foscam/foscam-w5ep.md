@@ -4,7 +4,7 @@
 |-------|------|
 | Brand | Foscam |
 | Model | W5EP |
-| Type | bullet |
+| Type | turret |
 | Connectivity | ethernet |
 | Resolution | 3K/5MP QHD (5MP, 3072×1728) |
 | Sensor | High Definition Color CMOS |
@@ -27,6 +27,7 @@
 ## Sources
 
 - https://www.foscammall.com/products/foscam-w5ep-5mp-poe-security-camera-3k-ip-camera-outdoor-with-4mm-lens
+- https://us.foscam.com/W5EP.html
 
 ---
 *Auto-generated from foscam-w5ep.json — do not edit by hand.*

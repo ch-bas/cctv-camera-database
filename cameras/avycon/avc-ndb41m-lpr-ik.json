@@ -31,6 +31,16 @@
         "resolution": "2688x1520",
         "fps": 60,
         "codec": "H.265"
+      },
+      {
+        "name": "sub",
+        "resolution": "1920x1080",
+        "fps": 30
+      },
+      {
+        "name": "third",
+        "resolution": "640x480",
+        "fps": 30
       }
     ]
   },
@@ -38,14 +48,13 @@
   "lens": {
     "focal_length_mm": "2.8-12",
     "count": 1,
-    "aperture": "F1.4",
+    "aperture": "F1.4-2.5",
     "varifocal": true
   },
   "field_of_view_deg": "H: 111-40, V: 57-22, D: 137-46",
   "night_vision": {
-    "type": "ir",
-    "range_m": 50,
-    "min_lux_color": 0.007
+    "type": "hybrid",
+    "range_m": 50
   },
   "power": {
     "method": "PoE / DC12V",
@@ -64,13 +73,16 @@
   "ip_rating": "IP67",
   "ik_rating": "IK10",
   "audio": {
-    "microphone": true
+    "microphone": true,
+    "speaker": true
   },
   "features": [
     "long range LPR",
     "license plate recognition",
     "vehicle speed up to 120 km/h",
-    "human & vehicle detection"
+    "human & vehicle detection",
+    "alarm I/O (2 in / 2 out)",
+    "NEMA 4X"
   ],
   "dimensions_mm": "Ø134.34 x 351.92",
   "environment": [
@@ -81,15 +93,14 @@
     "ethernet_speed_mbps": 100
   },
   "sources": [
-    "https://www.avycon.com/products/network_camera/bullet-series/avc-ndb41m-lpr-ik",
-    "https://avyconaivo.com/data/item/AVC-NDB41M-LPR-IK/DataSheet_AVC-NDB41M-LPR-IK_EN_.pdf"
+    "https://www.avycon.com/products/network_camera/bullet-series/avc-ndb41m-lpr-ik"
   ],
-  "last_verified": "2026-09-22",
+  "last_verified": "2026-12-14",
   "configs": {
     "frigate": {
       "onvif_port": 80,
       "verified": false,
-      "notes": "AVYCON IP camera — ONVIF Profile S/T. Add via ONVIF; RTSP service on port 554."
+      "notes": "AVYCON IP camera — ONVIF Profile S/G/T. Add via ONVIF; RTSP service on port 554."
     },
     "home_assistant": {
       "integration": "onvif",
@@ -100,5 +111,8 @@
       "notes": "AVYCON ONVIF/RTSP."
     }
   },
-  "status": "available"
+  "status": "available",
+  "operating_temp_c": "-35 to 60",
+  "ndaa_compliant": true,
+  "release_notes": "Colour min. illumination omitted: the datasheet quotes 0.007 lux @ F1.0, but the same datasheet gives the lens aperture as F1.4 to F2.5."
 }

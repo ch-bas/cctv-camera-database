@@ -34,7 +34,7 @@
 
 ## Sources
 
-- https://en.tiandy.com/wireless/68785399.html
+- https://en.tiandy.com/product/detail/b96816b2fc4911f0a7e100163e0d61a3?type=normal&current=0
 
 ---
 *Auto-generated from tiandy-tc-c34cn-9ata-28.json — do not edit by hand.*

@@ -10,9 +10,9 @@
 | Connectivity | ethernet |
 | Resolution | 5MP HD (5MP, 2688×1944) |
 | Sensor | 1/2.7" CMOS |
-| Lens | 1× 2.7-12mm |
+| Lens | 1× 2.7-12mm F1.6 |
 | Field of view | 31.53-102.14 horizontal, 22.71-70.28 vertical° |
-| Night vision | ir (40m), 0.002 lux, 0.04 lux color |
+| Night vision | ir (40m), 0.008 lux, 0.08 lux color |
 | Power | PoE (802.3af, Class 0) or 24V AC/DC |
 | Storage | microSD ≤ 512GB |
 | Protocols | onvif, rtsp, http |
@@ -37,7 +37,7 @@
 
 ## Sources
 
-- https://flir.netx.net/file/asset/35611/original/attachment
+- https://www.flir.com/products/quasar-cm-6405/
 
 ---
 *Auto-generated from flir-cm-6405.json — do not edit by hand.*
