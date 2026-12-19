@@ -35,7 +35,7 @@
 
 ## Sources
 
-- https://en.tiandy.com/sunflower-solar-battery-integrated-camera/68386676.html
+- https://en.tiandy.com/product/detail/97affdf9a8d3490cada417adb29c4b30?type=normal&current=0
 
 ---
 *Auto-generated from tiandy-tc-h363n-8da-4.json — do not edit by hand.*

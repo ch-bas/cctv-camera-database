@@ -1,6 +1,6 @@
 # EZVIZ C8C
 
-*Also known as: EZVIZ C8C Outdoor Pan/Tilt 1080p*
+*Also known as: EZVIZ C8C Outdoor Pan/Tilt 1080p, CS-C8C (1080P)*
 
 | Field | Spec |
 |-------|------|

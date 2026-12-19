@@ -15,7 +15,7 @@
 | IP rating | IP66 |
 | IK rating | IK10 |
 | Two-way audio | No |
-| Released | 2022 |
+| Released | 2016 |
 
 ## Features
 

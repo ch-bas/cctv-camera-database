@@ -10,7 +10,7 @@
 | Sensor | 1/2.7" Progressive CMOS |
 | Lens | 1× 2.7-13.5mm F1.2 |
 | Field of view | H: 113-35, V: 59-20, D: 138-41° |
-| Night vision | ir (40m), 0.007 lux color |
+| Night vision | hybrid (40m) |
 | Power | PoE (802.3at) / DC12V |
 | Storage | microSD ≤ 512GB |
 | Protocols | rtsp, onvif, http |
@@ -24,6 +24,8 @@
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
 | main | 3840x2160 | 30 | H.265 |
+| sub | 1280x720 | — | — |
+| third | 640x480 | — | — |
 
 ## Features
 
@@ -33,11 +35,13 @@
 - line crossing
 - license plate detection
 - heat map
+- active deterrence
+- alarm I/O (1 in / 1 out)
+- NEMA 4X
 
 ## Sources
 
 - https://www.avycon.com/products/network_camera/bullet-series/avc-ncb81m-ik
-- https://avyconaivo.com/data/item/AVC-NCB81M-IK/DataSheet_AVC-NCB81M-IK-EN.pdf
 
 ---
 *Auto-generated from avycon-avc-ncb81m-ik.json — do not edit by hand.*

@@ -16,7 +16,7 @@
 
 ## Features
 
-- 340° pan / 90° tilt auto-cruise
+- 340° pan / 95° tilt auto-cruise
 - smart human detection
 - abnormal sound detection
 - dual-band Wi-Fi (2.4/5GHz)
@@ -25,8 +25,7 @@
 
 ## Sources
 
-- https://www.yitechnology.com/kami-indoor
-- https://store.yitechnology.com/products/kami-indoor-camera
+- https://www.yitechnology.com/kami-indoor/
 
 ---
 *Auto-generated from kami-indoor.json — do not edit by hand.*

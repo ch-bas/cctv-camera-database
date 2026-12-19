@@ -1,6 +1,6 @@
 # EZVIZ H3c 2K
 
-*Also known as: EZVIZ H3c 2K Outdoor Fixed Bullet*
+*Also known as: EZVIZ H3c 2K Outdoor Fixed Bullet, CS-H3c-R100-1K3WKFL*
 
 | Field | Spec |
 |-------|------|

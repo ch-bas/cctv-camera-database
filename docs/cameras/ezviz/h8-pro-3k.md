@@ -1,6 +1,6 @@
 # EZVIZ H8 Pro 3K
 
-*Also known as: EZVIZ H8 Pro 3K Outdoor Pan/Tilt*
+*Also known as: EZVIZ H8 Pro 3K Outdoor Pan/Tilt, CS-H8-R100-1J5WKFL*
 
 | Field | Spec |
 |-------|------|

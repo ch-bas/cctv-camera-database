@@ -34,7 +34,7 @@
 
 ## Sources
 
-- https://en.tiandy.com/wireless/68785415.html
+- https://en.tiandy.com/product/detail/b96a27d3fc4911f0a7e100163e0d61a3?type=normal&current=0
 
 ---
 *Auto-generated from tiandy-tc-h322a-9da-4.json — do not edit by hand.*

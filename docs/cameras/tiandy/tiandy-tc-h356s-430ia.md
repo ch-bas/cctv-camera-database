@@ -21,7 +21,7 @@
 
 ## Sources
 
-- https://en.tiandy.com/pro-2023800/68824459.html
+- https://en.tiandy.com/product/detail/b96a6d8bfc4911f0a7e100163e0d61a3?type=normal&current=0
 
 ---
 *Auto-generated from tiandy-tc-h356s-430ia.json — do not edit by hand.*

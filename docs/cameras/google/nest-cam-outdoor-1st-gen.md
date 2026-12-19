@@ -33,7 +33,7 @@
 
 ## Sources
 
-- https://scottco.com/wp-content/uploads/2018/11/NestCamOutdoo_nr11643.pdf
+- https://support.google.com/googlenest/answer/9259110
 
 ---
 *Auto-generated from google-nest-cam-outdoor-1st-gen.json — do not edit by hand.*

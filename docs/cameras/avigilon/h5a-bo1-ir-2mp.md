@@ -11,8 +11,8 @@
 | Resolution | 1080p (2MP, 1920×1080) |
 | Sensor | 1/2.8" progressive scan CMOS |
 | Lens | 1× 3.3-9 (motorized varifocal)mm F1.3 |
-| Field of view | 97-33 horizontal° |
-| Night vision | ir (30m), 0.014 lux, 0.027 lux color |
+| Field of view | 34-99 horizontal° |
+| Night vision | ir (50m), 0.014 lux, 0.027 lux color |
 | Power | PoE (802.3af/at) |
 | Storage | NVR |
 | Protocols | onvif, rtsp |

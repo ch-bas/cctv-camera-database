@@ -1,7 +1,5 @@
 # Milesight MS-C8164-PD
 
-*Also known as: 4mm*
-
 | Field | Spec |
 |-------|------|
 | Brand | Milesight |

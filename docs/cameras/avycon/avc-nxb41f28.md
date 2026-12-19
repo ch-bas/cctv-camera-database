@@ -10,7 +10,7 @@
 | Sensor | 1/1.8" Progressive CMOS |
 | Lens | 1× 2.8mm F1.0 |
 | Field of view | H: 112, V: 60, D: 137° |
-| Night vision | ir (25m), 0.0005 lux color |
+| Night vision | hybrid (25m), 0.0005 lux color |
 | Power | PoE (802.3af) |
 | Storage | microSD ≤ 512GB |
 | Protocols | rtsp, onvif |
@@ -18,12 +18,20 @@
 | Two-way audio | Yes |
 | Operating temp | -35 to 60°C |
 
+## Streams
+
+| Stream | Resolution | FPS | Codec |
+|--------|-----------|-----|-------|
+| main | 2688x1520 | 30 | — |
+| sub | 1920x1080 | — | — |
+| third | 640x480 | — | — |
+
 ## Features
 
 - Active Deterrence
 - InfiniteColor
 - Full AI
-- Face recognition
+- Face detection
 - Human & vehicle detection
 - License plate detection
 - 2-way audio
@@ -33,7 +41,6 @@
 ## Sources
 
 - https://www.avycon.com/products/network_camera/bullet-series/avc-nxb41f28
-- https://avyconaivo.com/shop/item.php?it_id=AVC-NXB41F28&ca_id=1030
 
 ---
 *Auto-generated from avycon-avc-nxb41f28.json — do not edit by hand.*

@@ -10,7 +10,7 @@
 | Sensor | 1/2.8" CMOS |
 | Lens | 1× 5.2 ~ 156mm F1.33 ~ F4.95 |
 | Field of view | Wide : 58.9(H), 34.4(V), 66.3(D) Tele : 2.7(H), 1.5(V), 3.1(D)° |
-| Night vision | ir, 0.1 lux color |
+| Night vision | none, 0.1 lux color |
 | Power | 24VAC, PoE IEEE 802.3at (Class 4) |
 | Storage | microSD ≤ 512GB, NVR |
 | Protocols | onvif, rtsp |

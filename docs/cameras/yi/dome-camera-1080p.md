@@ -25,8 +25,7 @@
 
 ## Sources
 
-- https://www.yitechnology.com/yi-dome-h20
-- https://store.yitechnology.com/collections/smart-home-security-cameras/products/yi-dome-camera-1080p
+- https://www.yitechnology.com/yi-dome-h20/
 
 ---
 *Auto-generated from yi-dome-camera-1080p.json — do not edit by hand.*

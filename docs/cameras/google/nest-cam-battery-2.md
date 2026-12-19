@@ -1,23 +1,21 @@
-# Google Nest Cam (Battery) 2nd Gen
+# Google Nest Cam (battery)
 
 | Field | Spec |
 |-------|------|
 | Brand | Google |
-| Model | Nest Cam (Battery) 2nd Gen |
+| Model | Nest Cam (battery) |
 | Type | bullet |
 | Connectivity | wifi |
 | Resolution | 1080p HD (2MP) |
-| Field of view | 130h° |
+| Field of view | 130 diagonal° |
 | Night vision | ir (6m) |
-| Power | Rechargeable battery / solar optional |
+| Power | Rechargeable battery (6 Ah) |
 | Protocols | http |
 | IP rating | IP54 |
 | Two-way audio | Yes |
-| Released | 2024 |
 
 ## Features
 
-- Google Nest Cam Battery Gen 2 upgraded sensor
 - 1080p HDR
 - person/animal/vehicle/motion detection
 - 3hr event history free
@@ -26,7 +24,7 @@
 
 ## Sources
 
-- https://store.google.com/gb/product/nest_cam_battery
+- https://support.google.com/googlenest/answer/9259110
 
 ---
 *Auto-generated from google-nest-cam-battery-2.json — do not edit by hand.*

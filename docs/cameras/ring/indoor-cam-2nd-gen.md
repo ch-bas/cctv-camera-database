@@ -14,6 +14,7 @@
 | Protocols | http |
 | IP rating | IP20 |
 | Two-way audio | Yes |
+| Operating temp | -20 to 45°C |
 | Released | 2022 |
 
 ## Features
@@ -22,13 +23,12 @@
 - motion detection
 - privacy cover
 - two-way audio
-- dual-band WiFi
 - Alexa integration
 - Ring subscription for cloud video
 
 ## Sources
 
-- https://ring.com/products/indoor-cam
+- https://ring.com/support/articles/et42e/Indoor-Cam-Information
 
 ---
 *Auto-generated from ring-indoor-cam-2nd-gen.json — do not edit by hand.*

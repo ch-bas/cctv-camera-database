@@ -11,7 +11,6 @@
 | Night vision | 0.06 lux, 0.11 lux color |
 | Power | PoC (42V) |
 | Storage | NVR |
-| Protocols | hdcvi |
 | Operating temp | -10°C ~ +50°C°C |
 
 ## Features

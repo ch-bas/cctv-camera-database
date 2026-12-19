@@ -12,7 +12,6 @@
 | Field of view | Wide : 91(H), 66(V), 120(D) Tele : 31(H), 23(V), 38(D)° |
 | Night vision | ir (30m), 0.13 lux color |
 | Power | DC 12V, AC 24V |
-| Protocols | hdcvi |
 | IP rating | IP67 |
 | IK rating | IK10 |
 | Operating temp | -10°C ~ +55°C°C |

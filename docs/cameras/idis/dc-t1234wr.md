@@ -1,0 +1,45 @@
+# IDIS DC-T1234WR
+
+| Field | Spec |
+|-------|------|
+| Brand | IDIS |
+| Model | DC-T1234WR |
+| Type | bullet |
+| Connectivity | ethernet |
+| Resolution | 2.1MP (2.1MP, 1920×1080) |
+| Sensor | 1/2.8" CMOS |
+| Lens | 1× 3.3 - 10mm F1.3 - 2.5 |
+| Field of view | Wide : 99.8(H), 52.2(V), 118.2(D) / Tele : 33.5(H), 18.6(V), 38.3(D)° |
+| Night vision | ir (30m), 0.1 lux color |
+| Power | 12VDC, PoE (IEEE 802.3af Class 3) |
+| Storage | NVR |
+| Protocols | onvif, rtsp |
+| IP rating | IP66 |
+| Two-way audio | No |
+| Operating temp | -10°C ~ +50°C°C |
+
+## Streams
+
+| Stream | Resolution | FPS | Codec |
+|--------|-----------|-----|-------|
+| main | 1920x1080 | 30 | — |
+
+## Features
+
+- Easy installation with DirectIP NVR
+- Full HD (1080p) resolution
+- Motorized Vari-focal(f=3.3 - 10mm)
+- Alarm out
+- Vandal proof/IP66 supports
+- PoE(IEEE 802.3af class 3), 12V DC
+- Day&night (ICR)
+- IR LED (Distance : 30m)
+- 3-axis mechanical design for installation
+- Supports ONVIF
+
+## Sources
+
+- https://www.idisglobal.com/index/product_view/62?country=IDIS
+
+---
+*Auto-generated from idis-dc-t1234wr.json — do not edit by hand.*

@@ -1,5 +1,7 @@
 # Foscam V4EC
 
+*Also known as: V4EC-W, V4EC-B*
+
 | Field | Spec |
 |-------|------|
 | Brand | Foscam |
@@ -26,7 +28,7 @@
 ## Sources
 
 - https://us.foscam.com/V4EC.html
-- https://www.foscam.eu/v4ec-wb.html
+- https://www.foscam.eu/v4ec-w.html
 
 ---
 *Auto-generated from foscam-v4ec.json — do not edit by hand.*

@@ -35,7 +35,7 @@
 
 ## Sources
 
-- https://en.tiandy.com/pro-2023800/68786462.html
+- https://en.tiandy.com/product/detail/b96a6ec1fc4911f0a7e100163e0d61a3?type=normal&current=0
 
 ---
 *Auto-generated from tiandy-tc-h366v-425da.json — do not edit by hand.*

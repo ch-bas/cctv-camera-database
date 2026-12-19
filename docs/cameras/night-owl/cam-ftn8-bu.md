@@ -1,5 +1,7 @@
 # Night Owl CAM-FTN8-BU
 
+*Also known as: CAM-FTN8-NEL-BU*
+
 | Field | Spec |
 |-------|------|
 | Brand | Night Owl |

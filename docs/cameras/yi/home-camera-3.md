@@ -25,8 +25,7 @@
 
 ## Sources
 
-- https://www.yitechnology.com/yi-home-camera-3-y25
-- https://store.yitechnology.com/collections/home-camera/products/yi-home-camera-3
+- https://www.yitechnology.com/yi-home-camera-3-y25/
 
 ---
 *Auto-generated from yi-home-camera-3.json — do not edit by hand.*

@@ -1,6 +1,6 @@
 # EZVIZ C8W Pro 2K
 
-*Also known as: EZVIZ C8W Pro 2K Outdoor Pan/Tilt*
+*Also known as: EZVIZ C8W Pro 2K Outdoor Pan/Tilt, CS-C8W-A0-1H3WKFL*
 
 | Field | Spec |
 |-------|------|

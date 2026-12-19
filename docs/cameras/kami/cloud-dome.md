@@ -25,8 +25,7 @@
 
 ## Sources
 
-- https://www.yitechnology.com/yi-clouddome
-- https://www.amazon.com/dp/B076BNBRKR
+- https://www.yitechnology.com/yi-clouddome/
 
 ---
 *Auto-generated from kami-cloud-dome.json — do not edit by hand.*

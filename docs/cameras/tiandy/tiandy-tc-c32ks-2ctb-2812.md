@@ -37,7 +37,7 @@
 
 ## Sources
 
-- https://en.tiandy.com/spark/68641441.html
+- https://en.tiandy.com/product/detail/b9680471fc4911f0a7e100163e0d61a3?type=normal&current=0
 
 ---
 *Auto-generated from tiandy-tc-c32ks-2ctb-2812.json — do not edit by hand.*

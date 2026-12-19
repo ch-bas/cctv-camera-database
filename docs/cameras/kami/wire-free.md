@@ -25,8 +25,7 @@
 
 ## Sources
 
-- https://www.yitechnology.com/wirefree-wk101
-- https://store.yitechnology.com/collections/kami-home/products/kami-wire-free-camera-kit
+- https://www.yitechnology.com/wirefree-wk101/
 
 ---
 *Auto-generated from kami-wire-free.json — do not edit by hand.*

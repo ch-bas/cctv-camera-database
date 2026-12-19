@@ -20,7 +20,7 @@
 
 ## Sources
 
-- https://en.tiandy.com/ak-network-camera/68824397.html
+- https://en.tiandy.com/product/detail/863d1b677fe0481984f655f1f936043c?type=normal&current=0
 
 ---
 *Auto-generated from tiandy-tc-c341n-1ana-4.json — do not edit by hand.*
