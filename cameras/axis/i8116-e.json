@@ -1,0 +1,115 @@
+{
+  "id": "axis-i8116-e",
+  "brand": "Axis",
+  "model": "I8116-E",
+  "type": "doorbell",
+  "connectivity": [
+    "ethernet"
+  ],
+  "resolution": {
+    "megapixels": 5,
+    "max_width": 2592,
+    "max_height": 1944,
+    "label": "5MP"
+  },
+  "sensor": "1/2.7\" progressive scan RGB CMOS",
+  "lens": {
+    "count": 1,
+    "focal_length_mm": "1.95",
+    "varifocal": false,
+    "aperture": "F2.2"
+  },
+  "field_of_view_deg": "162 horizontal / 118 vertical",
+  "night_vision": {
+    "min_lux_color": 0.15
+  },
+  "video": {
+    "codecs": [
+      "H.264",
+      "H.265",
+      "MJPEG"
+    ],
+    "max_fps": 30,
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "2592x1944",
+        "fps": 30,
+        "codec": "H.265"
+      }
+    ]
+  },
+  "power": {
+    "method": "PoE (IEEE 802.3af/802.3at Type 1)",
+    "consumption_w": 10.8
+  },
+  "power_source": [
+    "poe"
+  ],
+  "protocols": [
+    "onvif",
+    "rtsp"
+  ],
+  "storage": {
+    "onboard": true,
+    "nvr_compatible": true,
+    "cloud": false
+  },
+  "audio": {
+    "microphone": true,
+    "speaker": true,
+    "two_way": true
+  },
+  "ip_rating": "IP65",
+  "ik_rating": "IK08",
+  "environment": [
+    "outdoor"
+  ],
+  "operating_temp_c": "-30 to 60",
+  "weight_g": 400,
+  "soc": "CV25",
+  "network": {
+    "ethernet_speed_mbps": 100
+  },
+  "features": [
+    "mullion form-factor network video intercom",
+    "SIP / VoIP support",
+    "2 built-in microphones with beamforming, echo cancellation and noise reduction",
+    "built-in speaker 79 dB at 1 m",
+    "WDR up to 110 dB, Lightfinder",
+    "DLPU with AXIS Object Analytics",
+    "OSDP reader and AXIS A9801 Security Relay integration",
+    "IK10 with AXIS TI8605 Protection Cover"
+  ],
+  "sources": [
+    "https://www.axis.com/products/axis-i8116-e",
+    "https://www.axis.com/dam/public/cb/e3/c4/datasheet-axis-i8116-e-network-video-intercom-en-US-561112.pdf"
+  ],
+  "last_verified": "2026-12-14",
+  "markets": [
+    "global"
+  ],
+  "ndaa_compliant": true,
+  "cloud_dependency": "local",
+  "configs": {
+    "frigate": {
+      "detect": {
+        "width": 640,
+        "height": 480,
+        "fps": 5
+      },
+      "rtsp_url_template": "rtsp://{user}:{pass}@{ip}/axis-media/media.amp",
+      "onvif_port": 80,
+      "verified": false,
+      "two_way_audio": true
+    },
+    "home_assistant": {
+      "integration": "axis",
+      "notes": "Native Axis integration with auto-discovery via Zeroconf."
+    },
+    "blue_iris": {
+      "profile": "Axis",
+      "notes": "Select 'Axis' profile. Auto-discovery via ONVIF usually works."
+    }
+  }
+}
