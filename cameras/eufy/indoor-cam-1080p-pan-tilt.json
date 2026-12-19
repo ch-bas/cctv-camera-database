@@ -1,0 +1,91 @@
+{
+  "id": "eufy-indoor-cam-1080p-pan-tilt",
+  "brand": "Eufy",
+  "model": "Indoor Cam 1080p Pan & Tilt",
+  "aliases": [
+    "T8411",
+    "Solo IndoorCam P22"
+  ],
+  "type": "ptz",
+  "connectivity": [
+    "wifi"
+  ],
+  "power_source": [
+    "usb"
+  ],
+  "resolution": {
+    "megapixels": 2,
+    "max_width": 1920,
+    "max_height": 1080,
+    "label": "1080p"
+  },
+  "field_of_view_deg": "125",
+  "night_vision": {
+    "type": "ir",
+    "range_m": 10
+  },
+  "power": {
+    "method": "5V/2A plug-in adapter (Micro USB)"
+  },
+  "storage": {
+    "onboard": true,
+    "max_microsd_gb": 128,
+    "nvr_compatible": false,
+    "cloud": true,
+    "notes": "microSD up to 128GB (not included); cloud and NAS (Synology) storage. Sensor not published."
+  },
+  "protocols": [
+    "rtsp"
+  ],
+  "audio": {
+    "microphone": true,
+    "speaker": true,
+    "two_way": true
+  },
+  "features": [
+    "360° pan / 96° tilt",
+    "WDR",
+    "human / pet / crying / sound detection",
+    "8x digital zoom",
+    "24/7 recording with microSD",
+    "NAS (Synology)",
+    "Alexa / Google Assistant",
+    "2.4GHz Wi-Fi only"
+  ],
+  "operating_temp_c": "0 to 40",
+  "dimensions_mm": "75 x 75 x 108",
+  "weight_g": 217,
+  "environment": [
+    "indoor"
+  ],
+  "markets": [
+    "global"
+  ],
+  "sources": [
+    "https://service.eufy.com/article-description/Introducing-eufy-Indoor-Cam-1080p-Pan-Tilt",
+    "https://service.eufy.com/article-description/Differences-Between-eufy-Indoor-Cams"
+  ],
+  "last_verified": "2026-12-14",
+  "configs": {
+    "frigate": {
+      "detect": {
+        "width": 1280,
+        "height": 720,
+        "fps": 5
+      },
+      "rtsp_url_template": "rtsp://{user}:{pass}@{ip}:554/live0",
+      "notes": "RTSP must be enabled per camera in the Eufy app (Storage > RTSP/NAS). Community-reported path; eufy does not publish the URL.",
+      "verified": false,
+      "two_way_audio": true
+    },
+    "home_assistant": {
+      "integration": "eufy_security",
+      "notes": "Use eufy_security HACS integration. RTSP must be enabled in Eufy app per camera."
+    },
+    "blue_iris": {
+      "profile": "Generic/ONVIF",
+      "notes": "Use Generic/RTSP profile. RTSP must be enabled per camera in Eufy app."
+    }
+  },
+  "cloud_dependency": "cloud-optional"
+}
