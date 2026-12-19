@@ -1,0 +1,131 @@
+{
+  "id": "milesight-ts2841-x36tpc-w",
+  "brand": "Milesight",
+  "model": "TS2841-X36TPC/W",
+  "aliases": [],
+  "type": "ptz",
+  "connectivity": [
+    "ethernet"
+  ],
+  "resolution": {
+    "megapixels": 2,
+    "max_width": 1920,
+    "max_height": 1080,
+    "label": "2MP"
+  },
+  "sensor": "1/2\" Progressive Scan CMOS",
+  "video": {
+    "codecs": [
+      "H.264",
+      "H.264+",
+      "H.265",
+      "H.265+",
+      "MJPEG"
+    ],
+    "max_fps": 100,
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "1920x1080",
+        "fps": 100,
+        "codec": "H.265"
+      },
+      {
+        "name": "sub",
+        "resolution": "704x576",
+        "fps": 60,
+        "codec": "H.265"
+      },
+      {
+        "name": "third",
+        "resolution": "1920x1080",
+        "fps": 30,
+        "codec": "H.265"
+      }
+    ]
+  },
+  "lens": {
+    "count": 1,
+    "focal_length_mm": "5.7-205.2",
+    "aperture": "F1.55-F4.8",
+    "varifocal": true
+  },
+  "field_of_view_deg": "H63-H3 / D69-D3 / V38-V1",
+  "night_vision": {
+    "type": "ir",
+    "range_m": 110,
+    "min_lux_color": 0.002
+  },
+  "ip_rating": "IP66",
+  "environment": [
+    "outdoor"
+  ],
+  "power": {
+    "method": "PoE (802.3at) / AC 24V/3A",
+    "voltage": "AC 24V",
+    "consumption_w": 23
+  },
+  "power_source": [
+    "poe",
+    "ac-mains"
+  ],
+  "storage": {
+    "onboard": true,
+    "max_microsd_gb": 256
+  },
+  "audio": {
+    "two_way": true
+  },
+  "features": [
+    "AI Road Traffic Speed Dome Camera (wiper version)",
+    "wiper",
+    "heater",
+    "36x optical zoom",
+    "16x digital zoom",
+    "100fps @1080p",
+    "360° endless pan (preset speed 250°/s)",
+    "tilt -5° to 90° auto flip (preset speed 160°/s)",
+    "300 preset positions, 8 patrols, 4 patterns",
+    "3D positioning",
+    "LPR illumination distance up to 290m day / 110m night",
+    "AI LPR / ANPR, simultaneous detection of 4 regions, vehicles up to 120 km/h (>95% accuracy), 80+ countries/regions",
+    "Vehicle attributes: plate colour, type, colour, brand; no-plate capture",
+    "Evidence Camera Linkage, vehicle counting by type, specific lane management",
+    "White/Black list up to 1000 records on camera",
+    "LPR smart search",
+    "Audio I/O 1/1, alarm I/O 4/2, RS485"
+  ],
+  "protocols": [
+    "onvif",
+    "rtsp"
+  ],
+  "operating_temp_c": "-40 to 60",
+  "dimensions_mm": "Ø205 x 308",
+  "weight_g": 4000,
+  "sources": [
+    "https://resource.milesight.com/milesight/security/document/datasheet/ipc/traffic/milesight-road-traffic-management-datasheet-en.pdf"
+  ],
+  "last_verified": "2026-12-14",
+  "markets": [
+    "global"
+  ],
+  "configs": {
+    "frigate": {
+      "rtsp_url_template": "rtsp://{user}:{pass}@{ip}:554/main",
+      "best_substream": "rtsp://{user}:{pass}@{ip}:554/sub",
+      "onvif_port": 80,
+      "verified": false,
+      "notes": "Milesight uses /main and /sub RTSP paths; ONVIF on port 80."
+    },
+    "home_assistant": {
+      "integration": "onvif"
+    },
+    "blue_iris": {
+      "profile": "Generic/ONVIF"
+    }
+  },
+  "cloud_dependency": "local",
+  "network": {
+    "ethernet_speed_mbps": 100
+  }
+}
