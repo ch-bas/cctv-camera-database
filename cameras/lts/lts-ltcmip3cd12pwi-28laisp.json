@@ -1,0 +1,123 @@
+{
+  "id": "lts-ltcmip3cd12pwi-28laisp",
+  "brand": "LTS",
+  "model": "LTCMIP3CD12PWI-28LAISP",
+  "aliases": [
+    "CMIP3CD12PWI-28LAISP"
+  ],
+  "type": "panoramic",
+  "connectivity": [
+    "ethernet"
+  ],
+  "power_source": [
+    "poe",
+    "dc"
+  ],
+  "resolution": {
+    "megapixels": 12,
+    "max_width": 5200,
+    "max_height": 2320,
+    "label": "12MP"
+  },
+  "sensor": "1/2.5\" Progressive Scan CMOS",
+  "lens": {
+    "count": 1,
+    "focal_length_mm": "2.8",
+    "aperture": "F1.0",
+    "varifocal": false
+  },
+  "field_of_view_deg": "182.6 H / 74.6 V",
+  "night_vision": {
+    "type": "hybrid",
+    "range_m": 30,
+    "min_lux_color": 0.0005
+  },
+  "video": {
+    "codecs": [
+      "H.265+",
+      "H.265",
+      "H.264+",
+      "H.264",
+      "MJPEG"
+    ],
+    "max_fps": 20,
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "5200x2320",
+        "fps": 20,
+        "codec": "H.265"
+      },
+      {
+        "name": "sub",
+        "resolution": "1200x536",
+        "fps": 20,
+        "codec": "H.265"
+      }
+    ]
+  },
+  "power": {
+    "method": "PoE (IEEE 802.3at, Class 4) / 12 VDC",
+    "consumption_w": 24,
+    "voltage": "12 VDC ± 25%",
+    "poe_class": 4
+  },
+  "network": {
+    "ethernet_speed_mbps": 100,
+    "ethernet_ports": 1
+  },
+  "storage": {
+    "onboard": true,
+    "max_microsd_gb": 512
+  },
+  "protocols": [
+    "onvif",
+    "rtsp",
+    "http"
+  ],
+  "ip_rating": "IP67",
+  "audio": {
+    "microphone": true,
+    "speaker": true
+  },
+  "features": [
+    "180-degree panoramic view",
+    "Color 24/7 imaging with F1.0 aperture",
+    "White light, IR and Smart Hybrid Light modes",
+    "Active deterrence: red and blue strobe light and audio alarm",
+    "Human and vehicle classification (deep learning): line crossing, intrusion, region entrance, region exiting",
+    "Built-in arrayed dual microphone and speaker",
+    "130 dB WDR",
+    "NEMA 4X anti-corrosion",
+    "1 alarm in / 1 alarm out, audio line in / line out"
+  ],
+  "operating_temp_c": "-30 to 60",
+  "dimensions_mm": "Ø138.6 x 125",
+  "weight_g": 840,
+  "environment": [
+    "outdoor"
+  ],
+  "sources": [
+    "https://www.ltsmall.com/ipc-others/3469.html",
+    "https://pic.ltsmall.com/software/cfd46adf5b6fa43d66df28f374199eff/CMIP3CD12PWI-28LAISP_Spec%20Sheet_7.29.pdf"
+  ],
+  "last_verified": "2026-12-14",
+  "configs": {
+    "frigate": {
+      "rtsp_url_template": "rtsp://{user}:{pass}@{ip}:554/Streaming/Channels/101",
+      "best_substream": "rtsp://{user}:{pass}@{ip}:554/Streaming/Channels/102",
+      "onvif_port": 80,
+      "verified": false,
+      "notes": "LTS Platinum/LX line = Hikvision-OEM. The Hikvision /Streaming/Channels/101 (main) & 102 (sub) RTSP convention typically applies; ONVIF must be manually enabled (off by default on Hikvision firmware v5.5.0+). Not independently confirmed for this exact model."
+    },
+    "home_assistant": {
+      "integration": "onvif",
+      "connection_type": "local",
+      "notes": "Hikvision-OEM; enable ONVIF first, then add via the ONVIF integration."
+    },
+    "blue_iris": {
+      "profile": "Hikvision",
+      "notes": "Hikvision-OEM RTSP/ONVIF; not independently confirmed for this specific model."
+    }
+  }
+}

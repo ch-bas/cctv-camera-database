@@ -1,0 +1,128 @@
+{
+  "id": "lts-vsptzip424x25wir",
+  "brand": "LTS",
+  "model": "VSPTZIP424X25WIR",
+  "type": "ptz",
+  "connectivity": [
+    "ethernet"
+  ],
+  "power_source": [
+    "poe",
+    "dc"
+  ],
+  "resolution": {
+    "megapixels": 4,
+    "max_width": 2688,
+    "max_height": 1520,
+    "label": "4MP"
+  },
+  "sensor": "1/2.8\", 4.0 megapixel, progressive scan, CMOS",
+  "lens": {
+    "count": 1,
+    "focal_length_mm": "4.8-120",
+    "aperture": "F1.5-F3.8",
+    "varifocal": true
+  },
+  "field_of_view_deg": "52.20-2.74 H / 30.81-1.54 V / 64.20-3.23 D",
+  "night_vision": {
+    "type": "ir",
+    "range_m": 100,
+    "min_lux_color": 0.003
+  },
+  "video": {
+    "codecs": [
+      "Ultra265",
+      "H.265",
+      "H.264",
+      "MJPEG"
+    ],
+    "max_fps": 30,
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "2688x1520",
+        "fps": 30
+      },
+      {
+        "name": "sub",
+        "resolution": "1920x1080",
+        "fps": 30
+      },
+      {
+        "name": "third",
+        "resolution": "720x576",
+        "fps": 30
+      }
+    ]
+  },
+  "power": {
+    "method": "PoE+ (IEEE 802.3at) / DC12V",
+    "consumption_w": 21,
+    "voltage": "DC12V ±25%"
+  },
+  "network": {
+    "ethernet_speed_mbps": 100,
+    "ethernet_ports": 1
+  },
+  "storage": {
+    "onboard": true,
+    "max_microsd_gb": 256
+  },
+  "protocols": [
+    "onvif",
+    "rtsp",
+    "rtmp",
+    "http"
+  ],
+  "ip_rating": "IP67",
+  "ik_rating": "IK10",
+  "audio": {
+    "microphone": false,
+    "speaker": false,
+    "two_way": true
+  },
+  "features": [
+    "Pro-VS",
+    "25x optical zoom, 16x digital zoom",
+    "Auto tracking",
+    "Smart intrusion prevention: line crossing, intrusion, region entrance, region exit",
+    "Face capture",
+    "People counting",
+    "Smart IR up to 100 m",
+    "120 dB WDR",
+    "1024 presets",
+    "Two-way audio via 1 audio in / 1 audio out (no built-in mic or speaker)",
+    "2 alarm in / 1 alarm out, RS-485, BNC video output"
+  ],
+  "ptz": {
+    "autotracking": true
+  },
+  "operating_temp_c": "-40 to 70",
+  "dimensions_mm": "Ø166 x 295",
+  "weight_g": 3050,
+  "environment": [
+    "outdoor"
+  ],
+  "sources": [
+    "https://www.ltsmall.com/ipc-4mp/2934.html",
+    "https://pic.ltsmall.com/software/51400645976cff414f9518795c46074f/VSPTZIP424X25WIR%20Spec.pdf"
+  ],
+  "last_verified": "2026-12-14",
+  "configs": {
+    "frigate": {
+      "rtsp_url_template": "rtsp://{user}:{pass}@{ip}:554/unicast/c1/s0/live",
+      "best_substream": "rtsp://{user}:{pass}@{ip}:554/unicast/c1/s1/live",
+      "onvif_port": 80,
+      "verified": false,
+      "notes": "LTS IP camera (Uniview-OEM firmware) — enable ONVIF/RTSP and set a dedicated user."
+    },
+    "home_assistant": {
+      "integration": "onvif",
+      "notes": "ONVIF (LTS)."
+    },
+    "blue_iris": {
+      "profile": "Generic/ONVIF",
+      "notes": "LTS RTSP/ONVIF."
+    }
+  }
+}

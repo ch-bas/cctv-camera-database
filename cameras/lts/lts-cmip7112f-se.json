@@ -1,0 +1,115 @@
+{
+  "id": "lts-cmip7112f-se",
+  "brand": "LTS",
+  "model": "CMIP7112F-SE",
+  "type": "fisheye",
+  "connectivity": [
+    "ethernet"
+  ],
+  "power_source": [
+    "poe",
+    "dc"
+  ],
+  "resolution": {
+    "megapixels": 12,
+    "max_width": 3504,
+    "max_height": 3504,
+    "label": "12MP"
+  },
+  "sensor": "1/1.8\" Progressive Scan CMOS",
+  "lens": {
+    "count": 1,
+    "focal_length_mm": "1.29",
+    "aperture": "F2.2",
+    "varifocal": false
+  },
+  "field_of_view_deg": "180 H / 180 V",
+  "night_vision": {
+    "type": "ir",
+    "range_m": 15,
+    "min_lux": 0.006,
+    "min_lux_color": 0.03
+  },
+  "video": {
+    "codecs": [
+      "H.265+",
+      "H.265",
+      "H.264+",
+      "H.264"
+    ],
+    "max_fps": 30,
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "3504x3504",
+        "fps": 30,
+        "codec": "H.265"
+      }
+    ]
+  },
+  "power": {
+    "method": "PoE (IEEE 802.3af, Class 3) / 12 VDC",
+    "consumption_w": 12.5,
+    "voltage": "12 VDC ± 20%",
+    "poe_class": 3
+  },
+  "network": {
+    "ethernet_speed_mbps": 1000,
+    "ethernet_ports": 1
+  },
+  "storage": {
+    "onboard": true,
+    "max_microsd_gb": 256
+  },
+  "protocols": [
+    "onvif",
+    "rtsp",
+    "http"
+  ],
+  "ip_rating": "IP67",
+  "ik_rating": "IK10",
+  "audio": {
+    "microphone": true,
+    "speaker": true,
+    "two_way": true
+  },
+  "features": [
+    "360-degree fisheye with up to 20 dewarping display modes",
+    "Heat map, people counting, queue management, intersection analysis",
+    "4 built-in microphones and 1 built-in speaker (two-way audio)",
+    "Line crossing, intrusion, region entrance/exiting, unattended baggage and object removal detection",
+    "Built-in IR up to 50 ft",
+    "Heater",
+    "2 alarm in / 2 alarm out, RS-485"
+  ],
+  "operating_temp_c": "-40 to 60",
+  "dimensions_mm": "Ø140.3 x 59.4",
+  "weight_g": 715,
+  "environment": [
+    "outdoor"
+  ],
+  "release_notes": "IR range 'Up to 50 ft' converted to 15 m.",
+  "sources": [
+    "https://www.ltsmall.com/ipc-others/3228.html",
+    "https://pic.ltsmall.com/software/11d4f205d0ba160a0519531bc5c2e653/CMIP7112F-SE_Datasheet.pdf"
+  ],
+  "last_verified": "2026-12-14",
+  "configs": {
+    "frigate": {
+      "rtsp_url_template": "rtsp://{user}:{pass}@{ip}:554/Streaming/Channels/101",
+      "best_substream": "rtsp://{user}:{pass}@{ip}:554/Streaming/Channels/102",
+      "onvif_port": 80,
+      "verified": false,
+      "notes": "LTS Platinum/LX line = Hikvision-OEM. The Hikvision /Streaming/Channels/101 (main) & 102 (sub) RTSP convention typically applies; ONVIF must be manually enabled (off by default on Hikvision firmware v5.5.0+). Not independently confirmed for this exact model."
+    },
+    "home_assistant": {
+      "integration": "onvif",
+      "connection_type": "local",
+      "notes": "Hikvision-OEM; enable ONVIF first, then add via the ONVIF integration."
+    },
+    "blue_iris": {
+      "profile": "Hikvision",
+      "notes": "Hikvision-OEM RTSP/ONVIF; not independently confirmed for this specific model."
+    }
+  }
+}
