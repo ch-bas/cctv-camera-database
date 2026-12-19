@@ -10,7 +10,7 @@
 | Sensor | 1/3" progressive scan CMOS |
 | Lens | 1× 2.8-12mm F1.6 |
 | Field of view | Horizontal 92-31, Vertical 48-17.2, Diagonal 112-35.6° |
-| Night vision | ir (50m), 0.005 lux color |
+| Night vision | ir (51m), 0.005 lux color |
 | Power | PoE (IEEE 802.3af) or 12VDC |
 | Storage | microSD ≤ 256GB, NVR |
 | Protocols | onvif, rtsp |
@@ -23,6 +23,7 @@
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
 | main | 2560x1440 | 30 | H.265 |
+| sub | 1280x720 | 15 | — |
 
 ## Features
 

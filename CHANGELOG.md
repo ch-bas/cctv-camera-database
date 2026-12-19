@@ -24,6 +24,7 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 - **Dallmeier Stadium: 14 records** re-sourced to the MK2 sheets, with codecs, 48 V DC power and field of view corrected.
 - **Verkada: 13 records** marked as working locally, and corrections to Digital Watchdog, EZVIZ (CS- part numbers as aliases), Milesight, IDIS, i-PRO, Foscam, Google Nest, SimpliSafe, Ring, FLIR, YI/Kami, March Networks and D-Link records from their official pages.
 
+- **Speco: 11 records checked against their official spec sheets** (O4P25X2, O4VB2, O4VB2M, O4VBW2, O4VD2G, O4VT2G, O4VT2M, O5TMLB1, O6B1, O6B1M, O6D1): NDAA compliance set from each sheet's Section 889 Part B statement, sub streams, Ethernet speed and alarm I/O added, and IR range, codecs, dimensions and audio corrected. IK10 was removed from O6B1 (not on its sheet) and the IR range from O4VT2G (its sheet gives both 100 ft and 167 ft). Retailer sources were replaced with the spec sheets.
 - **NDAA claims removed from 19 feature lists** where the manufacturer's page and datasheet don't state it for that model: 12 older Costar/Arecont ConteraIP models (the newer model in each pair carries the claim), 6 Kenik analog HD cameras and Homaxi IPC8TF4R8-AD2 (found while reviewing #444). Bosch NBI-7803-AX now cites its own datasheet.
 
 ### Removed
