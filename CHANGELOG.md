@@ -6,6 +6,14 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 
 ---
 
+## [2.41.0] — Unreleased
+
+### Changed
+- **Power consumption** filled on 31 cameras (ESCAM, Foscam, HOLOWITS, ZKTeco) from the figure already stated in each record's features, using the maximum stated value (#452 by kaanuunl, closes #449).
+- **IP rating** set on 3 Jovision cameras from the rating already stated in their features (#453 by kaanuunl, closes #451).
+
+---
+
 ## [2.40.0] — 2026-12-19
 
 **31,153 cameras / 238 brands** (+834 net: 883 new models, 49 duplicate or non-existent records removed) and **4,544 recorders**. New models across 57 brands, each from the manufacturer's own product page or datasheet for that exact model; values a source doesn't state, or contradicts itself on, were left out.
