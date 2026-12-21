@@ -14,7 +14,7 @@
 | Field of view | 89-111.3h° |
 | Night vision | hybrid (25m), 0.001 lux, 0.01 lux color |
 | Power | 12 VDC |
-| Two-way audio | No |
+| Two-way audio | Yes |
 | Operating temp | -40 to 60°C |
 
 ## Features

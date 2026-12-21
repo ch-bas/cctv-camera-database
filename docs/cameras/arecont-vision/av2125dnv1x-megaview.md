@@ -12,7 +12,7 @@
 | Sensor | 1/2.7" CMOS |
 | Lens | 4.5-10mm F1.6 |
 | Field of view | 33 to 71° |
-| Night vision | ir, 0.1 lux |
+| Night vision | ir (25m), 0.1 lux |
 | Power | PoE (802.3af) |
 | IP rating | IP66 |
 | IK rating | IK10 |

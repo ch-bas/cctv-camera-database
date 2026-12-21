@@ -13,6 +13,7 @@
 | Lens | 2× 8, 16, 25, 35 or 50 (fixed lens options)mm |
 | Night vision | ir |
 | Power | PoE (IEEE 802.3af PD) |
+| Protocols | onvif |
 | IP rating | IP68 |
 | Operating temp | -40 to 65°C |
 

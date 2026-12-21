@@ -14,7 +14,7 @@
 | Power | 12 VDC / PoE |
 | Storage | microSD ≤ 256GB |
 | Protocols | rtsp |
-| Two-way audio | No |
+| Two-way audio | Yes |
 | Operating temp | -10 to 45°C |
 
 ## Streams

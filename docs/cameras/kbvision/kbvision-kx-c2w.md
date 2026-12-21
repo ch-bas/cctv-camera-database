@@ -16,6 +16,7 @@
 | Power | 5 VDC, 1 A ± 10% (Type-C) |
 | Storage | microSD ≤ 512GB |
 | Protocols | onvif, rtsp |
+| Two-way audio | Yes |
 | Operating temp | -10 to 40°C |
 
 ## Streams

@@ -15,7 +15,7 @@
 | Protocols | rtsp, onvif |
 | IP rating | IP67 |
 | IK rating | IK10 |
-| Two-way audio | No |
+| Two-way audio | Yes |
 | Operating temp | -35 to 60°C |
 
 ## Features

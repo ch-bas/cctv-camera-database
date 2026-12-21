@@ -15,7 +15,7 @@
 | Storage | microSD ≤ 256GB |
 | Protocols | rtsp, onvif, http, rtmp |
 | IP rating | IP67 |
-| Two-way audio | No |
+| Two-way audio | Yes |
 | Operating temp | -35 to 60°C |
 
 ## Streams

@@ -17,6 +17,7 @@
 | Storage | microSD ≤ 256GB |
 | Protocols | onvif |
 | IP rating | IP67 |
+| Two-way audio | Yes |
 
 ## Streams
 

@@ -13,6 +13,7 @@
 | Night vision | ir (10m) |
 | Power | DC12V/2A |
 | Protocols | http, p2p |
+| IP rating | IP65 |
 | Operating temp | -30 to 60 C°C |
 
 ## Streams

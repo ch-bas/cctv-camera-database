@@ -11,6 +11,7 @@
 | Resolution | 1080p (2MP, 1920×1080) |
 | Sensor | 1/3" CMOS |
 | Lens | 1× |
+| Night vision | ir (30m) |
 | Power | 12V DC |
 | IP rating | IP67 |
 | Operating temp | -30 to +60°C |
