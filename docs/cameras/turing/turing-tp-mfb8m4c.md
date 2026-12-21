@@ -11,7 +11,7 @@
 | Resolution | 8MP (8MP, 3840×2160) |
 | Sensor | 1/1.8" 8.0 megapixel Progressive Scan CMOS |
 | Lens | 1× 4mm F1.0 |
-| Field of view | H: 94.3; V: 49.7; D: 116.0° |
+| Field of view | 94.3° |
 | Night vision | color (30m), 0.0005 lux color |
 | Power | DC 12V±25% / PoE (IEEE 802.3af) |
 | Storage | microSD ≤ 256GB |

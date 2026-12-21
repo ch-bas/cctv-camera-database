@@ -9,13 +9,12 @@
 | Type | turret |
 | Connectivity | ethernet |
 | Resolution | 8MP (8MP, 3840×2160) |
-| Sensor | 1/1.28" 8MP Progressive Scan CMOS |
 | Lens | 1× 2.8mm F1.0 |
-| Field of view | H: 106.5; V: 57.9; D: 132.0° |
+| Field of view | 106.5° |
 | Night vision | hybrid (30m), 0.001 lux color |
-| Power | DC 12V / PoE (IEEE 802.3af) |
-| Storage | microSD ≤ 512GB |
-| Protocols | onvif, rtsp |
+| Power | DC 12V±25% / PoE (IEEE 802.3af) |
+| Storage | microSD ≤ 512GB, NVR |
+| Protocols | onvif, rtsp, rtmp, http |
 | IP rating | IP67 |
 | IK rating | IK10 |
 | Two-way audio | Yes |
@@ -25,17 +24,17 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 3840x2160 | 30 | H.265 |
-| sub | 1920x1080 | 30 | H.265 |
-| third | 720x576 | 30 | H.265 |
+| main | 3840x2160 | 30 | — |
+| sub | 1920x1080 | 30 | — |
+| third | 720x576 | 30 | — |
 
 ## Features
 
-- Turing SMART Series 8MP active-deterrence turret; Turing Vision cloud VMS via SMART Series NVR & Bridge
-- White + IR LED (up to 30 m, 850 nm) plus blue/red strobe active deterrence
-- Built-in mic and speaker for audible deterrence and two-way audio (G.711/G.711A)
-- 130 dB True WDR (Intelligent WDR), 2D/3D DNR, defog, HLC/BLC
-- Onboard people & vehicle detection/classification; DORI detect 285 ft
+- Turing SMART Series active-deterrence turret; Turing Vision cloud VMS via SMART Series NVR & Bridge
+- White + IR LED (up to 30 m, 850 nm) plus blue/red strobe deterrence light
+- Built-in mic and speaker for audible deterrence; two-way audio (G.711/G.711A); 1 audio in / 1 audio out; 1 alarm in / 1 alarm out
+- 130 dB WDR (Intelligent WDR), 2D/3D DNR, defog, HLC/BLC
+- Motion detection, tampering, audio detection; cross line, intrusion, enter area with people, vehicle and non-motor vehicle classification; DORI detect 285 ft
 - ONVIF Profile S/G/T/M, API, SDK; IP67 / IK10; 4KV surge protection; NDAA compliant
 
 ## Sources

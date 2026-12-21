@@ -11,11 +11,11 @@
 | Resolution | 4MP (4MP, 2688×1520) |
 | Sensor | Optical: 1/2.8" 4MP CMOS; Thermal: 256x192 uncooled VOx focal plane array (12 μm) |
 | Lens | 2× 6 (optical) / 7 (thermal)mm F1.6 |
-| Field of view | Optical H: 53.8, V: 29.3, D: 66.2; Thermal H: 25, V: 18.8, D: 30.8° |
+| Field of view | 53.8 (optical); 25 (thermal)° |
 | Night vision | ir (50m), 0.003 lux color |
 | Power | DC 12V / PoE (IEEE 802.3af) |
 | Storage | microSD ≤ 512GB |
-| Protocols | onvif, rtsp |
+| Protocols | onvif, rtsp, rtmp, http |
 | IP rating | IP67 |
 | IK rating | IK10 |
 | Two-way audio | Yes |
@@ -25,9 +25,9 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 2688x1520 | 30 | H.265 |
-| sub | 1920x1080 | 30 | H.265 |
-| third | 720x576 | 30 | H.265 |
+| main | 2688x1520 | 30 | — |
+| sub | 1920x1080 | 30 | — |
+| third | 720x576 | 30 | — |
 
 ## Features
 

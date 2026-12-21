@@ -11,10 +11,10 @@
 | Resolution | 4MP (4MP, 2688×1520) |
 | Sensor | 1/3" 4MP 16:9 Progressive Scan CMOS |
 | Lens | 1× 2.8mm F1.6 |
-| Field of view | H: 101.1; V: 55.3; D: 111.1° |
+| Field of view | 101.1° |
 | Night vision | ir (30m), 0.002 lux color |
-| Power | DC 12V / PoE (IEEE 802.3af) |
-| Storage | microSD ≤ 256GB |
+| Power | DC 12V±25% / PoE (IEEE 802.3af) |
+| Storage | microSD ≤ 256GB, NVR |
 | Protocols | onvif, rtsp |
 | IP rating | IP67 |
 | Two-way audio | No |
@@ -24,19 +24,19 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 2688x1520 | 30 | H.265 |
-| sub | 1280x720 | 30 | H.265 |
-| third | 720x576 | 30 | H.265 |
+| main | 2688x1520 | 30 | — |
+| sub | 1280x720 | 30 | — |
+| third | 720x576 | 30 | — |
 
 ## Features
 
 - Turing SMART Series turret; Turing CORE AI cloud VSaaS-ready with SMART Series NVR & bridge
-- TwilightVision low-light performance; Smart IR up to 30 m (850 nm)
+- TwilightVision low-light performance; IR up to 30 m (850 nm)
 - 120 dB WDR, 2D & 3D DNR, defog
-- Onboard people & vehicle (and non-motor vehicle) classification; cross line, intrusion, enter area
-- Built-in microphone (G.711)
-- ONVIF Profile S/G/T; API
-- IP67; NDAA compliant; up to 10-year extended warranty with CORE AI license
+- Basic: motion detection, tampering alarm, audio detection; intelligent: cross line, intrusion, enter area with people, vehicle and non-motor vehicle classification
+- CORE AI: people & vehicle attribute search, license plate recognition with black/white lists, smart alerts
+- Built-in microphone (G.711, noise suppression)
+- ONVIF Profiles S/G/T; FCC, UL, CE; IP67; 4KV surge protection; NDAA compliant; up to 10-year extended warranty with CORE AI license
 
 ## Sources
 

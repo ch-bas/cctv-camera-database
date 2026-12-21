@@ -11,9 +11,9 @@
 | Resolution | 4MP (4MP, 2688×1520) |
 | Sensor | 1/1.8" 4MP progressive scan CMOS |
 | Lens | 1× 2.8mm F1.0 |
-| Field of view | H: 111; V: 60; D: 135° |
-| Night vision | hybrid (30m), 0.0005 lux color |
-| Power | 12 VDC / PoE (802.3at) / S-PoE |
+| Field of view | 111° |
+| Night vision | hybrid (30m), 0.0003 lux, 0.0005 lux color |
+| Power | 12 VDC / PoE (IEEE 802.3at) / S-PoE |
 | Storage | microSD ≤ 1000GB |
 | Protocols | onvif, rtsp |
 | IP rating | IP67 |
@@ -24,19 +24,19 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 2688x1520 | 30 | H.265 |
-| sub | 720x576 | 30 | H.265 |
-| third | 1920x1080 | 30 | H.265 |
+| main | 2688x1520 | 30 | — |
+| sub | — | 30 | — |
+| third | 1920x1080 | 30 | — |
 
 ## Features
 
-- Turing Edge+ direct-to-cloud (no NVR), included Turing Vision cloud VMS + 1-Year CORE AI license
+- Turing Edge+ direct-to-cloud (no NVR), included Turing Vision cloud VMS + 1-Year CORE AI license (TV-CORE1Y)
 - Smart Dual Light: built-in IR LED + warm light LED, illumination up to 30 m
-- CORE AI: onboard people & vehicle detection/classification, license-plate search, tripwire, intrusion
-- 130 dB TrueWDR, 3D DNR, HLC, BLC, Defog; smart codec, triple stream
+- Onboard people & vehicle classification, intelligent motion detection, tripwire, intrusion; people/vehicle attribute search, license plate detection, smart alerts (CORE AI)
+- 130 dB TrueWDR, 3D DNR, HLC, BLC, Defog; H.265/H.264, MJPEG (sub-stream), smart codec; 3 simultaneous streams (sub stream D1)
 - DORI: detect 56.6 m / observe 22.6 m / recognize 11.3 m / identify 5.7 m
-- audio: built-in mic, 1 line in / 1 line out (G.711a/G.711Mu/PCM); 1 alarm in / 1 alarm out
-- ONVIF Profile S/G/T, API, SDK; IP67; up to 10-year extended warranty
+- Audio: built-in mic, 1 line in / 1 line out (G.711a/G.711Mu/PCM); 1 alarm in / 1 alarm out
+- ONVIF Profile S/G/T, API, SDK; FCC, UL; IP67; up to 10-year extended warranty
 
 ## Sources
 

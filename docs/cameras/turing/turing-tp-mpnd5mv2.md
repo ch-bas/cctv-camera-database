@@ -11,11 +11,11 @@
 | Resolution | 5MP (5MP, 2880×1620) |
 | Sensor | 1/2.7" 5.0 megapixel progressive scan CMOS |
 | Lens | 1× 2.8-12mm |
-| Field of view | H: 104.1-30.6; V: 54.9-17.4; D: 108.3-34.4° |
+| Field of view | 30.6-104.1° |
 | Night vision | hybrid (50m), 0.003 lux color |
 | Power | DC 12V±25% / PoE+ (IEEE 802.3at) |
 | Storage | microSD ≤ 256GB |
-| Protocols | onvif, rtsp |
+| Protocols | onvif, rtsp, http |
 | IP rating | IP66 |
 | Two-way audio | Yes |
 | Operating temp | -20 to 60°C |

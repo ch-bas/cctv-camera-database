@@ -11,11 +11,11 @@
 | Resolution | 5MP (5MP, 2880×1620) |
 | Sensor | 1/2.7" 5MP Progressive Scan CMOS |
 | Lens | 1× 4.0mm F1.0 |
-| Field of view | H: 80.2; V: 43.0; O: 94.7° |
+| Field of view | 80.2° |
 | Night vision | color (30m), 0.001 lux color |
 | Power | DC 12V / PoE (IEEE 802.3af) |
-| Storage | microSD ≤ 256GB |
-| Protocols | onvif, rtsp |
+| Storage | microSD ≤ 256GB, NVR |
+| Protocols | onvif, rtsp, http |
 | IP rating | IP67 |
 | IK rating | IK10 |
 | Two-way audio | Yes |
@@ -25,9 +25,9 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 2880x1620 | 30 | H.265 |
-| sub | 1280x720 | 30 | H.265 |
-| third | 720x576 | 30 | H.265 |
+| main | 2880x1620 | 30 | — |
+| sub | 1280x720 | 30 | — |
+| third | 720x576 | 30 | — |
 
 ## Features
 
