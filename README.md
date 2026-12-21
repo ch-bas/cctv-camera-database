@@ -244,14 +244,14 @@ A device type is only emitted when the camera has a known RJ45 link speed (`netw
 | Total cameras | **31,181** |
 | Brands | **238** |
 | Form factors | 11 (bullet, dome, turret, PTZ, dual-lens, panoramic, covert, box, fisheye, floodlight, doorbell) |
-| PoE wired | 21,532 |
+| PoE wired | 21,520 |
 | WiFi | 2,810 |
 | Battery / wire-free | 814 |
 | 4K / 8MP+ | 5,922 |
 | 4–7MP | 12,108 |
 | Under 4MP | 13,151 |
 | With integration configs (Frigate / Home Assistant) | 24,335 |
-| With color-lux rating (`night_vision.min_lux_color`) | 21,024 |
+| With color-lux rating (`night_vision.min_lux_color`) | 20,993 |
 
 ### All 238 brands
 

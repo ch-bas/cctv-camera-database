@@ -10,25 +10,33 @@
 | Sensor | 1/2.3-inch Sony CMOS |
 | Lens | 1× F2.0 |
 | Field of view | 180° |
-| Night vision | color, 0.1 lux color |
 | Storage | microSD ≤ 128GB |
-| Protocols | rtsp, onvif |
-| IP rating | IP68 |
-| Two-way audio | No |
-| Operating temp | -20 to +55°C |
+| Protocols | rtsp, onvif, http |
+| Operating temp | -20 to 55°C |
+
+## Streams
+
+| Stream | Resolution | FPS | Codec |
+|--------|-----------|-----|-------|
+| main | 3200x3000 | 12 | H.264 |
+| sub | 544x512 | — | H.264 |
+| third | 544x512 | — | MJPEG |
 
 ## Features
 
 - 360-degree fisheye
-- 180-degree panoramic
-- 3D dewarping
-- multi-stream (4x onboard dewarped VCam regions)
-- 10x digital zoom
-- electronic WDR
-- explosion-proof (ATEX / IECEx)
+- 185-degree F2.0 lens
+- 3D dewarping (client-side)
+- 4x onboard dewarped VCam streams
+- 10x digital zoom (client-side dewarping)
+- electronic WDR 60 dB
+- explosion-proof (ATEX Gas Zone 1/2, Dust Zone 21/22; IECEx)
 - 316L stainless steel housing
-- audio microphone input
-- privacy regions
+- audio microphone input (3.5 mm jack)
+- 1x alarm input / 1x alarm output
+- 8 video motion detection regions
+- 10 privacy regions
+- ONVIF Profile S
 
 ## Sources
 

@@ -9,13 +9,20 @@
 | Resolution | 5MP (5MP, 2592×1944) |
 | Sensor | 1/2.5-inch CMOS |
 | Lens | 1× F2.0 |
-| Field of view | 180 H x 168 V° |
-| Night vision | 0.2 lux color |
+| Field of view | 180° |
 | Power | PoE (IEEE 802.3af) |
 | Storage | microSD ≤ 128GB |
-| Protocols | rtsp, onvif |
+| Protocols | rtsp, onvif, http |
 | IP rating | IP40 |
-| Operating temp | 0 to +40°C |
+| Operating temp | 0 to 40°C |
+
+## Streams
+
+| Stream | Resolution | FPS | Codec |
+|--------|-----------|-----|-------|
+| main | 2144x1944 | 10 | — |
+| sub | 2144x1944 | 10 | — |
+| third | 528x480 | 30 | MJPEG |
 
 ## Features
 
@@ -23,11 +30,11 @@
 - microSD card slot (up to 128 GB)
 - flying lead RJ45 connection
 - 360-degree fisheye, 185° F2.0 lens
-- 30 fps at 1MP and ¼MP
+- 30 fps at 1MP and ¼MP, 15 fps at 2MP, 10 fps at 4MP
 - 3D dewarping (live and retrospective)
 - 10x digital zoom via client-side dewarping
 - electronic WDR 60 dB
-- privacy regions, motion detection regions
+- 8 motion detection regions, 10 privacy regions
 - ONVIF Profile S and G
 
 ## Sources
