@@ -9,13 +9,19 @@
 | Resolution | 5MP (2880x1620) (5MP, 2880×1620) |
 | Sensor | 1/2.7-in. 5MP CMOS |
 | Lens | 1× 2.8mm F2.0 |
-| Field of view | 105.5 horizontal, 56.5 vertical, 125.3 diagonal° |
+| Field of view | 105.5° |
 | Night vision | hybrid (20m), 0.002 lux, 0.02 lux color |
 | Power | 12 VDC |
 | Protocols | hdcvi |
 | IP rating | IP67 |
 | Two-way audio | No |
 | Operating temp | -40 to 60°C |
+
+## Streams
+
+| Stream | Resolution | FPS | Codec |
+|--------|-----------|-----|-------|
+| main | 2880x1620 | 25 | — |
 
 ## Features
 

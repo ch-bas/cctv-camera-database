@@ -9,7 +9,7 @@
 | Resolution | 8MP (3840x2160) (8MP, 3840×2160) |
 | Sensor | 1/1.8-in. 8MP Progressive CMOS |
 | Lens | 1× 8.0-32.0mm F1.6 |
-| Field of view | 42-15 horizontal, 23-9 vertical, 48-17 diagonal° |
+| Field of view | 42-15° |
 | Night vision | hybrid (50m), 0.0005 lux, 0.0007 lux color |
 | Power | PoE (802.3af), 12 VDC (±25%), S-PoE |
 | Storage | microSD ≤ 1024GB |
@@ -18,6 +18,14 @@
 | IK rating | IK10 |
 | Two-way audio | No |
 | Operating temp | -40 to 60°C |
+
+## Streams
+
+| Stream | Resolution | FPS | Codec |
+|--------|-----------|-----|-------|
+| main | 3840x2160 | 30 | — |
+| sub | 704x480 | 30 | — |
+| third | 1920x1080 | 30 | — |
 
 ## Features
 

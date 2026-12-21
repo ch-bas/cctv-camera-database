@@ -9,24 +9,33 @@
 | Resolution | 8MP (3280x2480) (8MP, 3280×2480) |
 | Sensor | 1/1.7-in. 8MP Progressive CMOS |
 | Lens | 1× 1.85mmmm F2.0 |
-| Field of view | 185 horizontal, 180 vertical° |
+| Field of view | 185° |
 | Night vision | ir (10m), 0.001 lux, 0.01 lux color |
 | Power | PoE+, 12 VDC |
 | Storage | microSD ≤ 256GB |
-| Protocols | rtsp, onvif |
+| Protocols | rtsp, onvif, http, rtmp, p2p |
 | IP rating | IP67 |
 | IK rating | IK10 |
 | Two-way audio | Yes |
 | Operating temp | -40 to 60°C |
 
+## Streams
+
+| Stream | Resolution | FPS | Codec |
+|--------|-----------|-----|-------|
+| main | 3280x2480 | 30 | — |
+| sub | 704x480 | 30 | — |
+| third | 1920x1080 | 30 | — |
+
 ## Features
 
-- 360-degree fisheye with dewarping modes
+- 360-degree fisheye or 180-degree stitched single-sensor views with dewarping modes (1O, 1P, 2P, 1R, 2R, 4R, 1O+3R)
 - Digital Wide Dynamic Range (DWDR)
 - 3D noise reduction
 - Video Content Analytics (line crossing, intrusion)
-- People counting and heat map
-- NDAA compliant
+- People counting, queue management and heat map
+- Built-in dual microphone and speaker (two-way audio)
+- ONVIF Profile S/G/T
 
 ## Sources
 

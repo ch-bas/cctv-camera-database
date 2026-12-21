@@ -9,7 +9,7 @@
 | Resolution | 4MP (4MP, 2688×1520) |
 | Sensor | 1/1.8-in. 4MP Progressive CMOS |
 | Lens | 1× 2.8mm F1.0 |
-| Field of view | 112h° |
+| Field of view | 112° |
 | Night vision | color (30m), 0.0006 lux color |
 | Power | 12 VDC/PoE (802.3af) |
 | Storage | microSD ≤ 256GB |
@@ -17,6 +17,13 @@
 | IP rating | IP67 |
 | Two-way audio | No |
 | Operating temp | -40 to 60°C |
+
+## Streams
+
+| Stream | Resolution | FPS | Codec |
+|--------|-----------|-----|-------|
+| main | 2688x1520 | 30 | — |
+| sub | 704x480 | 30 | — |
 
 ## Features
 
@@ -31,7 +38,7 @@
 ## Sources
 
 - https://www.luminyscorp.com/products/N4T-4VA2
-- https://datacenter.luminyscorp.com/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBaEVTIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--5ad45886fc0421076eea89396977c611b649ae4b/Datasheet_N4T-4VA2_Rev3_Final.pdf
+- https://datacenter.luminyscorp.com/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBbm9nIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--7f2236ad772f3f18dfa1172665b23850f7fe44bf/Datasheet_N4T-4VA2_Rev4_Final.pdf
 
 ---
 *Auto-generated from luminys-n4t-4va2.json — do not edit by hand.*
