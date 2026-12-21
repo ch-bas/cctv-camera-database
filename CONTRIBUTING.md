@@ -17,7 +17,7 @@ This is the right path if you:
 
 ## Option 2 — CLI wizard (recommended for regular contributors)
 
-Clone the repo, run the wizard, and it writes the JSON file for you:
+Clone the repo (requires **Node.js 20+**, matching `.nvmrc`), run the wizard, and it writes the JSON file for you:
 
 ```bash
 git clone https://github.com/YOUR_USERNAME/cctv-camera-database.git
@@ -59,7 +59,7 @@ git push origin add/reolink-rlc-823a
 
 1. Create `cameras/<brand-slug>/<model-slug>.json`
 2. Follow the schema below
-3. Run `npm run build` to validate (schema) and `npm run lint` to check
+3. Ensure Node.js 20+ is active (see `.nvmrc`), then run `npm run build` to validate (schema) and `npm run lint` to check
    cross-field consistency (`npm run lint -- --fix` auto-formats the JSON)
 4. Open a pull request
 
