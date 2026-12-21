@@ -47,6 +47,9 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 ### Tooling
 - **Tests**: `npm test` runs an automated suite for the build and lint scripts, with fixtures for each validation rule (#511 by Poda204, closes #498).
 - **Citation**: `CITATION.cff` added, so GitHub shows a "Cite this repository" button (#515 by m7wr, closes #500).
+- **Node version**: `.editorconfig`, `.nvmrc` and `engines: node >=20`, matching CI (#518 by Poda204, closes #499).
+- **Dead-source issue form**: a dedicated template for broken or wrong manufacturer links (#519 by Poda204, closes #501).
+- **API docs**: `docs/api.md` documents the static JSON API with response shapes and examples (#520 by Poda204, closes #506).
 
 ### Contributors
 Thanks to **ezherulutas**, **kaanuunl**, **m7wr**, **ajayraho**, **Poonam146** and **Poda204** for their first contributions.
