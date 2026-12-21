@@ -22,7 +22,7 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 - **Turing Video: all 66 cameras re-checked against their official datasheets.** Field of view now holds the horizontal angle, as the schema specifies. Per-stream codecs and PoE classes the sheets don't state were removed, and sub and third streams, minimum illumination, voltage, microSD limits, HTTP/RTMP protocols and NVR compatibility were added where stated. Corrections include EVD5LP power draw (25 → 29.5 W). Values a sheet contradicts itself on were left out and explained in each record: sensor size on four HD-series models, operating temperature on TP-MED4M28C/TP-MED8M28C, EVC5ZB dimensions, lens aperture on TP-MPN5MV2/TP-X4D5AV2, and two garbled sub-stream entries.
 
 ### Added
-- **Uniview**: 10 EasyStar DL3 dual-light cameras (6MP and 8MP bullet, dome and turret models, fixed 2.8 mm and motorized 2.8–12 mm), each built from its official datasheet and listed on Uniview's NDAA compliance statement.
+- **Uniview**: 12 EasyStar DL3 dual-light cameras (6MP and 8MP bullet, dome and turret models, fixed 2.8 mm and motorized 2.8–12 mm), each built from its official datasheet and listed on Uniview's NDAA compliance statement.
 
 ### Checked against datasheets
 - **Luminys**: all 77 cameras re-checked against their current official datasheets. Replaced 54 datasheet links that now return 404, added NDAA compliance and the stream tables each sheet states, set night vision to hybrid where the camera has IR and white-light LEDs, corrected four values (power, operating temperature, frame rate, housing type), and removed audio, colour min-lux and stream values the sheets don't support. Where a sheet contradicts itself, the field is left out and the reason is in `release_notes`.
