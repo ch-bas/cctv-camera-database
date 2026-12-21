@@ -19,6 +19,8 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 - **IR range** filled on 4 cameras (Arecont Vision, IDIS, Trassir, TVT) (#478 by ezherulutas, closes #463).
 - **IP rating** set on 3 Jovision cameras (#453 by kaanuunl, closes #451).
 
+- **Turing Video: all 66 cameras re-checked against their official datasheets.** Field of view now holds the horizontal angle, as the schema specifies. Per-stream codecs and PoE classes the sheets don't state were removed, and sub and third streams, minimum illumination, voltage, microSD limits, HTTP/RTMP protocols and NVR compatibility were added where stated. Corrections include EVD5LP power draw (25 → 29.5 W). Values a sheet contradicts itself on were left out and explained in each record: sensor size on four HD-series models, operating temperature on TP-MED4M28C/TP-MED8M28C, EVC5ZB dimensions, lens aperture on TP-MPN5MV2/TP-X4D5AV2, and two garbled sub-stream entries.
+
 ### Contributors
 Thanks to **ezherulutas** and **kaanuunl** for their first contributions to the dataset.
 
