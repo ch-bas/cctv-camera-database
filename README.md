@@ -93,7 +93,7 @@ Or open `data/cameras.csv` in any spreadsheet for a quick browse.
 
 ### Static JSON API
 
-A read-only, static JSON API is hosted alongside the site (CC0, no key, no rate limit):
+A read-only, static JSON API is hosted alongside the site (CC0, no key, no rate limit) — see [docs/api.md](docs/api.md) for response shapes, ID rules, and JS/Python examples:
 
 | Endpoint | Returns |
 |----------|---------|
