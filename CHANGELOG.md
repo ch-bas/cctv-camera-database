@@ -21,8 +21,11 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 
 - **Turing Video: all 66 cameras re-checked against their official datasheets.** Field of view now holds the horizontal angle, as the schema specifies. Per-stream codecs and PoE classes the sheets don't state were removed, and sub and third streams, minimum illumination, voltage, microSD limits, HTTP/RTMP protocols and NVR compatibility were added where stated. Corrections include EVD5LP power draw (25 → 29.5 W). Values a sheet contradicts itself on were left out and explained in each record: sensor size on four HD-series models, operating temperature on TP-MED4M28C/TP-MED8M28C, EVC5ZB dimensions, lens aperture on TP-MPN5MV2/TP-X4D5AV2, and two garbled sub-stream entries.
 
+### Offline viewer
+- **Empty search results** now show the active filter chips and a **Reset filters** button, so it's clear which filters exclude everything and one click restores the full list (#509 by m7wr, closes #504).
+
 ### Contributors
-Thanks to **ezherulutas** and **kaanuunl** for their first contributions to the dataset.
+Thanks to **ezherulutas**, **kaanuunl** and **m7wr** for their first contributions.
 
 ---
 
