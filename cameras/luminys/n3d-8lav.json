@@ -13,7 +13,6 @@
   "lens": {
     "count": 1,
     "focal_length_mm": "2.7-13.5",
-    "aperture": "F1.5",
     "varifocal": true
   },
   "video": {
@@ -24,19 +23,29 @@
       "H.264",
       "MJPEG"
     ],
-    "max_fps": 20
+    "max_fps": 20,
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "3840x2160",
+        "fps": 20
+      },
+      {
+        "name": "sub",
+        "resolution": "704x480",
+        "fps": 30
+      }
+    ]
   },
   "night_vision": {
-    "type": "ir",
+    "type": "hybrid",
     "range_m": 61,
     "min_lux": 0.0007,
     "min_lux_color": 0.007
   },
-  "field_of_view_deg": "114-32h",
+  "field_of_view_deg": "114-32",
   "audio": {
-    "microphone": true,
-    "speaker": true,
-    "two_way": true
+    "microphone": true
   },
   "ip_rating": "IP67",
   "ik_rating": "IK10",
@@ -65,7 +74,9 @@
   },
   "protocols": [
     "rtsp",
-    "onvif"
+    "onvif",
+    "rtmp",
+    "p2p"
   ],
   "dimensions_mm": "Ø126.0 x 100.0",
   "operating_temp_c": "-40 to 60",
@@ -80,6 +91,7 @@
     "Video Content Analytics: line crossing, intrusion",
     "RCA audio in/out",
     "Alarm I/O",
+    "LumiPolarPro and LumiDesertPro",
     "NDAA compliant"
   ],
   "markets": [
@@ -87,8 +99,10 @@
   ],
   "sources": [
     "https://www.luminyscorp.com/products/N3D-8LAV",
-    "https://datacenter.luminyscorp.com/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBazhMIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--b0aac0e7fbe2b8ce84c3d23e314c989aa8cead74/Datasheet_N3D-8LAV_Rev2_Final.pdf"
+    "https://datacenter.luminyscorp.com/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBbFloIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--ec2a8c18c6ba39b83f3e02d992c8ca6ad07bc1af/Datasheet_N3D-8LAV_Rev4_Final.pdf"
   ],
-  "last_verified": "2026-09-01",
-  "cloud_dependency": "local"
+  "last_verified": "2026-12-21",
+  "cloud_dependency": "local",
+  "ndaa_compliant": true,
+  "release_notes": "Datasheet Rev4 gives the maximum aperture as F1.5 in the lens table but quotes the minimum illumination at F1.6, so lens.aperture is omitted."
 }

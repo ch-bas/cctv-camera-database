@@ -16,7 +16,7 @@
     "aperture": "F2.0",
     "varifocal": false
   },
-  "field_of_view_deg": "185 horizontal, 180 vertical",
+  "field_of_view_deg": "185",
   "night_vision": {
     "type": "ir",
     "range_m": 10,
@@ -31,7 +31,24 @@
       "H.264",
       "MJPEG"
     ],
-    "max_fps": 25
+    "max_fps": 25,
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "4000x3000",
+        "fps": 25
+      },
+      {
+        "name": "sub",
+        "resolution": "704x576",
+        "fps": 30
+      },
+      {
+        "name": "third",
+        "resolution": "1280x960",
+        "fps": 30
+      }
+    ]
   },
   "audio": {
     "microphone": true,
@@ -43,7 +60,10 @@
   ],
   "protocols": [
     "rtsp",
-    "onvif"
+    "onvif",
+    "http",
+    "rtmp",
+    "p2p"
   ],
   "power_source": [
     "poe",
@@ -70,20 +90,22 @@
   "dimensions_mm": "59.8 x 149.8",
   "weight_g": 790,
   "features": [
-    "360-degree fisheye with dewarping modes",
+    "360-degree fisheye or 180-degree stitched single-sensor views with dewarping modes (1O, 1P, 2P, 1R, 2R, 4R, 1O+3R)",
     "Digital Wide Dynamic Range (DWDR)",
     "3D noise reduction",
     "Video Content Analytics (line crossing, intrusion)",
-    "People counting and heat map",
-    "NDAA compliant"
+    "People counting, queue management and heat map",
+    "Built-in dual microphone and speaker (two-way audio)",
+    "ONVIF Profile S/G/T"
   ],
   "sources": [
     "https://www.luminyscorp.com/products/N9F-12RA1",
-    "https://datacenter.luminyscorp.com/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBZ3dVIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--b11da6ef0289547f783506f81564e868612be3cd/Datasheet_N9F-12RA1_Rev4_Final.pdf"
+    "https://datacenter.luminyscorp.com/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBaUVpIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--439a48e94f41fe285a577e8603c4921b97db604f/Datasheet_N9F-12RA1_Rev5_Final.pdf"
   ],
-  "last_verified": "2026-09-01",
+  "last_verified": "2026-12-21",
   "markets": [
     "us"
   ],
-  "cloud_dependency": "local"
+  "cloud_dependency": "local",
+  "ndaa_compliant": true
 }

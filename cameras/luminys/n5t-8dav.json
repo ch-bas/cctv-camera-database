@@ -16,9 +16,9 @@
     "aperture": "F1.0",
     "varifocal": true
   },
-  "field_of_view_deg": "108 to 34 horizontal, 56 to 19 vertical, 130 to 39 diagonal",
+  "field_of_view_deg": "108-34",
   "night_vision": {
-    "type": "ir",
+    "type": "hybrid",
     "range_m": 50,
     "min_lux": 0.0002,
     "min_lux_color": 0.002
@@ -31,7 +31,24 @@
       "H.264",
       "MJPEG"
     ],
-    "max_fps": 30
+    "max_fps": 30,
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "3840x2160",
+        "fps": 30
+      },
+      {
+        "name": "sub",
+        "resolution": "704x480",
+        "fps": 30
+      },
+      {
+        "name": "third",
+        "resolution": "1920x1080",
+        "fps": 30
+      }
+    ]
   },
   "audio": {
     "microphone": true,
@@ -43,7 +60,9 @@
   ],
   "protocols": [
     "rtsp",
-    "onvif"
+    "onvif",
+    "http",
+    "rtmp"
   ],
   "network": {
     "ethernet_speed_mbps": 100,
@@ -60,7 +79,8 @@
   },
   "storage": {
     "onboard": true,
-    "max_microsd_gb": 256
+    "max_microsd_gb": 256,
+    "nvr_compatible": true
   },
   "environment": [
     "outdoor"
@@ -72,20 +92,22 @@
   "features": [
     "Motorized vari-focal lens (2.7-13.5 mm)",
     "LumiDeterrent red/blue warning lights and built-in speaker",
-    "LumiLuxSmart dual IR and white-light LEDs",
+    "LumiLuxSmart dual IR and white-light LEDs (IR up to 50 m, white light up to 40 m)",
     "Wide Dynamic Range (120 dB)",
     "3D noise reduction",
     "Video Content Analytics+ (line crossing, intrusion, loitering)",
-    "LumiSearch",
-    "NDAA compliant"
+    "Intelligent Motion Detection (iMD)",
+    "LumiSearch (with LumiSearch-enabled NVRs)",
+    "ONVIF Profile S/G/T"
   ],
   "sources": [
     "https://www.luminyscorp.com/products/N5T-8DAV",
-    "https://datacenter.luminyscorp.com/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBbFFSIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--ff55292a9a1c56bee16ac7734c65071116eba378/Datasheet_N5T-8DAV_Rev4_Final.pdf"
+    "https://datacenter.luminyscorp.com/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBZ29oIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--28032c53eeb6d54b217122b96b454c099643f72b/Datasheet_N5T-8DAV_Rev5_Final.pdf"
   ],
-  "last_verified": "2026-09-01",
+  "last_verified": "2026-12-21",
   "markets": [
     "us"
   ],
-  "cloud_dependency": "local"
+  "cloud_dependency": "local",
+  "ndaa_compliant": true
 }
