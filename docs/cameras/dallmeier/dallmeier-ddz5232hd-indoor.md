@@ -11,26 +11,26 @@
 | Resolution | 1080p (2MP, 1920×1080) |
 | Sensor | 1/2.8" CMOS |
 | Lens | 1× 4.5-144mm F1.6-F4.4 |
-| Field of view | 61.4 - 2.1° |
-| Night vision | 0.05 lux |
+| Field of view | 61.4-2.1° |
 | Power | PoE+ |
+| Storage | microSD ≤ 64GB |
 | Protocols | rtsp, onvif, http |
-| Two-way audio | Yes |
-| Operating temp | -10 to +50°C |
+| Operating temp | -10 to 50°C |
 
 ## Streams
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 1920x1080 | 60 | H.265 |
+| main | 1920x1080 | 60 | — |
 
 ## Features
 
 - 32x optical / 8x digital zoom with autofocus
 - High-speed pan/tilt (360° endless pan, auto flip)
-- 300 presets / 8 patrols
-- WDR (120 dB)
-- UL 2043 plenum-rated (in-ceiling)
+- 300 presets / 8 patrols / 4 patterns
+- WDR (120 dB), BLC, HLC
+- UL 2043 plenum-rated (in-ceiling variant)
+- Audio line in/out (half duplex)
 - EdgeStorage + SmartBackfill
 - 3D-DNR
 - ONVIF Profile S/T

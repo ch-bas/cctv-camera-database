@@ -9,25 +9,28 @@
 | Type | dome |
 | Connectivity | ethernet |
 | Resolution | 5MP (5MP, 2592×1944) |
+| Sensor | CMOS |
 | Lens | 1× 2.8mm F2.0 |
-| Field of view | 103.6 H / 76.5 V° |
-| Night vision | ir, 0.2 lux |
-| Power | PoE |
-| Protocols | rtsp, onvif |
+| Field of view | 103.6° |
+| Night vision | ir (30m) |
+| Power | PoE (IEEE 802.3af) |
+| Protocols | rtsp, onvif, http |
 | IP rating | IP66 |
 | IK rating | IK10 |
+| Operating temp | -20 to 50°C |
 
 ## Features
 
 - compact surface-mount dome housing
 - fixed focus lens 2.8 mm
 - integrated IR illumination
-- WDR/HDR (> 100 dB)
+- WDR/HDR > 100 dB (function in preparation)
 - Basic AI object classification / EdgeAnalytics (optional)
 - EdgeRecording (two tracks) / EdgeStorage
 - Domera OS (hardened Linux)
 - ONVIF Profile G/M/S/T
-- IK10 vandal resistance
+- IR range up to approx. 30 m
+- MQTT
 - article 009257
 
 ## Sources

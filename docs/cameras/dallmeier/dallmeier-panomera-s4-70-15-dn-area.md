@@ -9,25 +9,34 @@
 | Type | panoramic |
 | Connectivity | ethernet |
 | Resolution | 70 MPe (70MP) |
+| Sensor | CMOS (4 sensors, 48 MP total) |
 | Field of view | 15° |
 | Night vision | none |
-| Power | 48 V DC (Mountera PSU) / PoE |
-| Protocols | rtsp, onvif |
+| Power | 48 V DC via HARTING 5-pole connector |
+| Protocols | rtsp, onvif, http |
 | IP rating | IP69 |
+| Operating temp | -40 to 60°C |
 
 ## Features
 
 - multifocal sensor system
-- Panomera Grand View
-- UWDR 130dB (effective)
-- Deep AI object classification (EdgeAnalytics, optional)
-- integrated heater
-- Mountera mounting system
-- Domera OS (hardened Linux)
-- ONVIF Profile M/S/T
-- 70 MPe multifocal
-- 15° hFOV
+- 70 MPe effective resolution
 - 125 px/m up to 194 m
+- day/night (ICR)
+- UWDR 130 dB (effective)
+- Deep AI object classification
+- EdgeAnalytics AI Essentials Apps (optional licence)
+- VCA motion/tamper/intrusion/line crossing
+- privacy masking (up to 16 zones per sensor)
+- Domera OS (hardened Linux)
+- Secure Boot, fTPM security module
+- IEEE 802.1X, TLS 1.2/1.3
+- ONVIF Profile M/S/T
+- MQTT
+- integrated heater (max 60 W)
+- seawater-resistant powder coating
+- Mountera mounting system
+- PoE+ Out 30 W on service port (Ethernet 2)
 - article 009205
 
 ## Sources

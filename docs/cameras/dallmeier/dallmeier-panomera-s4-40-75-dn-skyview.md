@@ -10,27 +10,34 @@
 | Connectivity | ethernet |
 | Resolution | 40MP (40MP) |
 | Sensor | CMOS (4 sensors, 48 MP total) |
-| Lens | 4× |
 | Field of view | 75° |
-| Night vision | none, 0.0005 lux |
-| Power | 48 V DC (Mountera PSU) |
+| Night vision | none |
+| Power | 48 V DC via HARTING 5-pole connector |
 | Storage | NVR |
-| Protocols | rtsp, onvif |
+| Protocols | rtsp, onvif, http |
 | IP rating | IP69 |
 | Operating temp | -40 to 60°C |
 
 ## Features
 
 - multifocal sensor system
-- large upward vertical field of view for airspace observation (52.4 deg vertical: 41.0 up / 11.4 down)
-- UWDR 130dB effective
-- Deep AI object classification (EdgeAnalytics)
+- vertical field of view 52.4° (41.0° upward, 11.4° downward) for airspace surveillance
 - 125 px/m up to 40 m
-- aspect ratio 7:5
+- day/night (ICR)
+- UWDR 130 dB (effective)
+- Deep AI object classification
+- EdgeAnalytics AI Essentials Apps (optional licence)
+- VCA motion/tamper/intrusion/line crossing
+- privacy masking (up to 16 zones per sensor)
 - Domera OS (hardened Linux)
-- integrated heater
+- Secure Boot, fTPM security module
+- IEEE 802.1X, TLS 1.2/1.3
+- ONVIF Profile M/S/T
+- MQTT
+- integrated heater (max 60 W), double-walled convection cooling
+- seawater-resistant powder coating
 - Mountera mounting system
-- airport airspace solution
+- PoE+ Out 30 W on service port (Ethernet 2)
 - article 009557
 
 ## Sources

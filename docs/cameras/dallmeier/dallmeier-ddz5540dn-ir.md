@@ -8,27 +8,41 @@
 | Model | DDZ5540DN-IR |
 | Type | ptz |
 | Connectivity | ethernet |
-| Resolution | 5MP (5MP) |
+| Resolution | 5MP (5MP, 2592×1944) |
 | Sensor | CMOS |
 | Lens | 1× 4.25-170mm F1.6 |
-| Field of view | 62.6 H / 48.8 V° |
-| Night vision | ir (100m), 0.002 lux |
-| Power | PoE++ |
+| Field of view | 62.6-1.9° |
+| Night vision | ir (100m) |
+| Power | 48 V DC or PoE++ (IEEE 802.3bt Class 6) |
 | Protocols | rtsp, onvif, http |
-| IP rating | IP66 |
 | IK rating | IK10 |
+| Operating temp | -40 to 50°C |
+
+## Streams
+
+| Stream | Resolution | FPS | Codec |
+|--------|-----------|-----|-------|
+| main | 2592x1944 | 60 | — |
 
 ## Features
 
-- 40x optical zoom with autofocus
-- Integrated adaptive IR illumination up to 100 m
-- Integrated heater
+- 40x optical zoom (4.25-170 mm) with autofocus
+- integrated IR illumination up to approx. 100 m
+- integrated heater
+- pan 360° endless, tilt -10° to 190°
 - 128 presets / 32 patrols
-- EdgeAnalytics AI Apps
+- EdgeAnalytics AI Essentials Apps at stored PTZ positions (optional license)
 - WDR/HDR
+- digital image stabilization (EIS)
+- audio line in/out (G.711, AAC, Opus)
+- 2 contact inputs / 2 relay outputs
+- EdgeRecording on optional microSDXC card
 - Mountera mounting system
 - Domera OS (hardened Linux)
-- ONVIF Profile G/M/S/T
+- ONVIF Profile S/T
+- MQTT
+- IEEE 802.1X
+- article 009087
 
 ## Sources
 

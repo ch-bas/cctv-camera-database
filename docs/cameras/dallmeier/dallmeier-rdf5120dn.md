@@ -11,22 +11,22 @@
 | Resolution | 1080p (2MP, 1920×1080) |
 | Sensor | 1/2.8" CMOS |
 | Lens | 1× 3-10 / 12-40mm F1.4 / F1.8 |
-| Field of view | 93.8 H / 50.8 V° |
-| Night vision | ir (30m), 0.03 lux |
+| Field of view | 93.8-29.7 / 23.8-8.3° |
+| Night vision | ir (30m) |
 | Power | PoE |
 | Protocols | rtsp, onvif, http |
 | IK rating | IK10 |
-| Operating temp | -20 to +50°C |
+| Operating temp | -20 to 50°C |
 
 ## Streams
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 1920x1080 | 60 | H.265 |
+| main | 1920x1080 | 60 | — |
 
 ## Features
 
-- Remote Positioning Dome (RPoD / PTRZ motorized 3-axis)
+- Remote Positioning Dome (RPoD, motorized 3-axis adjustment)
 - Motor-driven varifocal P-Iris lens
 - Adaptive IR illumination (optional)
 - WDR/HDR (>100 dB)

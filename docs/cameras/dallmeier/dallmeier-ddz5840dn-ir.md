@@ -8,33 +8,41 @@
 | Model | DDZ5840DN-IR |
 | Type | ptz |
 | Connectivity | ethernet |
-| Resolution | 4K (8MP, 3840×2160) |
+| Resolution | 8MP (8MP, 3840×2160) |
 | Sensor | CMOS |
 | Lens | 1× 4.5-135mm F1.8 |
-| Field of view | 62.7 H / 37.1 V° |
-| Night vision | ir (100m), 0.005 lux |
-| Power | PoE++ |
+| Field of view | 62.7-2.5° |
+| Night vision | ir (100m) |
+| Power | 48 V DC or PoE++ (IEEE 802.3bt Class 6) |
 | Protocols | rtsp, onvif, http |
-| IP rating | IP66 |
 | IK rating | IK10 |
+| Operating temp | -40 to 50°C |
 
 ## Streams
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 3840x2160 | — | H.265 |
+| main | 3840x2160 | 30 | — |
 
 ## Features
 
-- 30x optical zoom (with 1.33x digital) and autofocus
-- Integrated adaptive IR illumination up to 100 m
-- Integrated heater
+- 30x optical zoom (4.5-135 mm) plus 1.33x digital, autofocus
+- integrated IR illumination up to approx. 100 m
+- integrated heater
+- pan 360° endless, tilt -10° to 190°
 - 128 presets / 32 patrols
-- EdgeAnalytics AI Apps
+- EdgeAnalytics AI Essentials Apps at stored PTZ positions (optional license)
 - WDR/HDR
+- digital image stabilization (EIS)
+- audio line in/out (G.711, AAC, Opus)
+- 2 contact inputs / 2 relay outputs
+- EdgeRecording on optional microSDXC card
 - Mountera mounting system
 - Domera OS (hardened Linux)
-- ONVIF Profile G/M/S/T
+- ONVIF Profile S/T
+- MQTT
+- IEEE 802.1X
+- article 009086
 
 ## Sources
 

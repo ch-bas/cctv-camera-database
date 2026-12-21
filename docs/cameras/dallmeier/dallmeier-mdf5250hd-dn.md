@@ -11,28 +11,30 @@
 | Resolution | 1080p (2MP, 1920×1080) |
 | Sensor | 1/1.9" CMOS |
 | Lens | 1× 4.5-10 / 12-40mm F1.6 |
-| Field of view | 87 H / 50 V° |
-| Night vision | 0.002 lux |
+| Field of view | 87-40 / 35-11° |
 | Power | PoE |
+| Storage | microSD ≤ 64GB |
 | Protocols | rtsp, onvif, http |
-| Two-way audio | No |
-| Operating temp | -20 to +45°C |
+| Operating temp | -20 to 45°C |
 
 ## Streams
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 1920x1080 | 60 | H.265 |
+| main | 1920x1080 | 60 | — |
 
 ## Features
 
 - Module camera (separate sensor + encoder housing)
-- Motor-driven varifocal P-Iris lens
-- AI neural-network object classification
+- Motor-driven varifocal P-Iris lens, one-push autofocus
+- 0.002 lux low-light sensitivity (F1.6, AGC on)
+- AI-supported object classification (neural networks)
+- VCA with face detection
 - H.265
 - Automatic corridor mode
 - 3D-DNR
-- HDMI preview
+- Digital Image Shift
+- HDMI micro preview output
 - Audio line in/out
 - EdgeStorage
 - ONVIF Profile S/T

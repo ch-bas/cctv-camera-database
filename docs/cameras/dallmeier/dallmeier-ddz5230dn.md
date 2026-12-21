@@ -11,28 +11,36 @@
 | Resolution | 1080p (2MP, 1920×1080) |
 | Sensor | CMOS |
 | Lens | 1× 4.5-135mm F1.8 |
-| Field of view | 59.4 H / 46.1 V° |
-| Night vision | 0.05 lux |
-| Power | PoE+ |
+| Field of view | 59.4-2.4° |
+| Power | 24 V AC or PoE+ (IEEE 802.3at) |
 | Protocols | rtsp, onvif, http |
 | IP rating | IP66 |
 | IK rating | IK10 |
+| Operating temp | -25 to 50°C |
 
 ## Streams
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 1920x1080 | 60 | H.265 |
+| main | 1920x1080 | 60 | — |
 
 ## Features
 
 - 30x optical / 2.5x digital zoom with autofocus
-- High-speed pan/tilt (360° endless pan)
+- pan 360° endless, tilt 0° to 180° (-10° to 190° optional)
 - 128 presets / 32 patrols
 - WDR/HDR
-- EdgeRecording / EdgeStorage
-- Domera OS event management
-- ONVIF Profile G/M/S/T
+- digital image stabilization (EIS)
+- 4 contact inputs / 2 relay outputs
+- audio line in/out (G.711, AAC, Opus)
+- EdgeRecording / EdgeStorage on optional microSDXC card
+- EdgeAnalytics AI Essentials Apps at stored PTZ positions (optional license)
+- Domera OS (hardened Linux)
+- ONVIF Profile S/T
+- MQTT
+- IEEE 802.1X
+- outdoor variant with passive heating
+- variants: Indoor IM 009080, Indoor SM 009081, Outdoor 009082
 
 ## Sources
 

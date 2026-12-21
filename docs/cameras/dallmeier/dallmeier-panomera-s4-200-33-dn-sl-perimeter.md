@@ -10,29 +10,36 @@
 | Connectivity | ethernet |
 | Resolution | 200MPe (200MP) |
 | Sensor | CMOS (4 sensors, 48 MP total) |
-| Lens | 4× |
-| Field of view | 33° |
-| Night vision | none, 0.0005 lux |
-| Power | 48 V DC (Mountera PSU) |
+| Field of view | 33.2° |
+| Night vision | none |
+| Power | 48 V DC via HARTING 5-pole connector |
 | Storage | NVR |
-| Protocols | rtsp, onvif |
+| Protocols | rtsp, onvif, http |
 | IP rating | IP69 |
 | Operating temp | -40 to 60°C |
 
 ## Features
 
 - multifocal sensor system
-- perimeter geometry (sensors/field of view aligned to the left)
-- UWDR 130dB effective
+- sensors and field of view aligned to the left
+- 200 MPe effective resolution
+- 125 px/m up to approx. 200 m with continuous 5 m width
+- day/night (ICR)
+- UWDR 130 dB (effective)
 - AI Perimeter object classification
 - AI Perimeter App
 - AI Extended Tamper Detection App
-- 125 px/m up to 200 m with continuous 5 m width
+- VCA motion/tamper/intrusion/line crossing
+- privacy masking (up to 16 zones per sensor)
 - Domera OS (hardened Linux)
+- Secure Boot, fTPM security module
+- IEEE 802.1X, TLS 1.2/1.3
 - ONVIF Profile M/S/T
-- integrated heater
-- seawater-resistant housing coating
+- MQTT
+- integrated heater (max 60 W)
+- seawater-resistant powder coating
 - Mountera mounting system
+- PoE+ Out 30 W on service port (Ethernet 2)
 - article 009049
 
 ## Sources

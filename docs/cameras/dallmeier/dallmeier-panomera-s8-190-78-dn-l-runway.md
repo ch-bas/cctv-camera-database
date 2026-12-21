@@ -9,27 +9,35 @@
 | Type | panoramic |
 | Connectivity | ethernet |
 | Resolution | 190MPe (190MP) |
-| Sensor | CMOS (8 sensors) |
-| Lens | 8× |
+| Sensor | CMOS |
 | Field of view | 78° |
-| Night vision | none, 0.05 lux |
-| Power | 48 V DC (Mountera PSU) |
+| Night vision | none |
+| Power | 48 V DC via HARTING 5-pole connector |
 | Storage | NVR |
-| Protocols | rtsp, onvif |
+| Protocols | rtsp, onvif, http |
 | IP rating | IP69 |
 | Operating temp | -40 to 60°C |
 
 ## Features
 
 - multifocal sensor system
-- runway/apron long horizontal coverage (78 deg per unit, 156.6 deg combined L+R)
-- UWDR 130dB effective
-- Deep AI object classification (EdgeAnalytics)
 - version for the capture of the left side
+- 156.6° combined horizontal field of view with L and R units (380 MPe combined)
+- day/night (ICR)
+- UWDR 130 dB (effective)
+- Deep AI object classification
+- EdgeAnalytics AI Essentials Apps (optional licence)
+- VCA motion/tamper/intrusion/line crossing
+- privacy masking (up to 16 zones per sensor)
 - Domera OS (hardened Linux)
-- integrated heater
+- Secure Boot, fTPM security module
+- IEEE 802.1X, TLS 1.2/1.3
+- ONVIF Profile M/S/T
+- MQTT
+- integrated heater (max 60 W)
+- seawater-resistant powder coating
 - Mountera mounting system
-- 1000BASE-T copper Ethernet
+- PoE+ Out 30 W on service port (Ethernet 2)
 - article 008840
 
 ## Sources

@@ -12,28 +12,29 @@
 | Sensor | 1/1.7" CMOS |
 | Lens | 1× 1.6mm F2.8 |
 | Field of view | 360° |
-| Night vision | 0.05 lux |
 | Power | PoE |
+| Storage | microSD ≤ 64GB |
 | Protocols | rtsp, onvif, http |
 | IP rating | IP54 |
-| Two-way audio | No |
-| Operating temp | -20 to +50°C |
+| Operating temp | -20 to 50°C |
 
 ## Streams
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 2880x2880 | 30 | H.265 |
+| main | 2880x2880 | 30 | — |
 
 ## Features
 
-- Surface-mount fisheye, 360° panoramic
-- AI neural-network object classification
+- Surface-mount fisheye, 360° panoramic view (12 MP sensor)
+- AI-supported object classification (neural networks)
+- VCA with face detection
 - H.265
-- Dewarped display with digital PTZ
+- Dewarped display with digital PTZ (Dallmeier client software / SeMSy)
 - 3D-DNR
+- Audio line in/out
 - EdgeStorage
-- ONVIF Profile S/T
+- ONVIF Profile S
 
 ## Sources
 

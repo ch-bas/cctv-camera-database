@@ -11,18 +11,18 @@
 | Resolution | 5MP (5MP, 2592×1944) |
 | Sensor | 1/2.8" CMOS |
 | Lens | 1× 3-10 / 12-40mm F1.4 / F1.8 |
-| Field of view | 93.8 H / 68.7 V° |
-| Night vision | ir (30m), 0.03 lux |
+| Field of view | 93.8-29.7 / 23.8-8.3° |
+| Night vision | ir (30m) |
 | Power | PoE |
 | Protocols | rtsp, onvif, http |
 | IK rating | IK10 |
-| Operating temp | -20 to +50°C |
+| Operating temp | -20 to 50°C |
 
 ## Streams
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 2592x1944 | 30 | H.265 |
+| main | 2592x1944 | 15 | — |
 
 ## Features
 
@@ -31,7 +31,7 @@
 - IR LED Stripe (three 850 nm LEDs, 180°, optional)
 - WDR/HDR (>100 dB)
 - VCA analytics
-- EdgeRecording (licensed) / EdgeStorage
+- EdgeRecording to SD card (licensed)
 - Domera OS (802.1X, TLS 1.3)
 - ONVIF Profile G/S/T
 

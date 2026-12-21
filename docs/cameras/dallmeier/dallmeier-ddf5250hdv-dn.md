@@ -11,31 +11,35 @@
 | Resolution | 1080p (2MP, 1920×1080) |
 | Sensor | 1/2" CMOS |
 | Lens | 1× 4.5-10 / 12-40mm F1.6 |
-| Field of view | 87 H / 50 V° |
-| Night vision | 0.0005 lux |
-| Power | PoE |
+| Field of view | 87-11° |
+| Power | PoE (IEEE 802.3af, Class 0) or 24 V DC |
+| Storage | microSD ≤ 64GB |
 | Protocols | rtsp, onvif, http |
 | IK rating | IK10 |
-| Two-way audio | Yes |
-| Operating temp | -20 to +50°C |
+| Operating temp | -20 to 50°C |
 
 ## Streams
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 1920x1080 | 60 | H.265 |
+| main | 1920x1080 | 60 | — |
 
 ## Features
 
-- Nightline low-light dome
-- Motor-driven varifocal P-Iris lens
-- Day/Night (removable IR cut filter)
-- AI neural-network object classification
+- Nightline low-light dome, in-ceiling variant
+- motor-driven varifocal P-Iris lens (4.5-10 mm or 12-40 mm, F1.6)
+- day/night (removable IR cut filter, ambient light sensor)
+- HDR 120 dB (94 dB without HDR)
+- VCA: intrusion detection, line crossing, tamper detection, AI-supported object classification, face detection
+- EdgeStorage (RAM buffer)
+- digital image shift
+- corridor mode
 - 3D-DNR
-- EdgeStorage
-- Audio in/out (G.711)
-- BNC + HDMI micro preview
+- audio line in/out (G.711)
+- BNC (CVBS) + micro HDMI preview outputs
 - ONVIF Profile S/T
+- IEEE 802.1X
+- article 007160.409 / 007160.410
 
 ## Sources
 

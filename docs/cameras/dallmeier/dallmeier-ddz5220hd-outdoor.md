@@ -10,29 +10,29 @@
 | Connectivity | ethernet |
 | Resolution | 1080p (2MP, 1920×1080) |
 | Sensor | 1/2.8" CMOS |
-| Lens | 1× 4.7-94mm F1.6-F3.5 |
-| Field of view | 58 - 3° |
-| Night vision | 0.05 lux |
+| Lens | 1× |
+| Field of view | 58-3° |
 | Power | PoE+ |
+| Storage | microSD ≤ 64GB |
 | Protocols | rtsp, onvif, http |
-| IP rating | IP66 |
 | IK rating | IK10 |
-| Two-way audio | Yes |
-| Operating temp | -40 to +55°C |
+| Operating temp | -40 to 55°C |
 
 ## Streams
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 1920x1080 | 60 | H.265 |
+| main | 1920x1080 | 60 | — |
 
 ## Features
 
 - 20x optical zoom with autofocus
-- Outdoor weatherproof housing with integrated heater
+- Outdoor weatherproof housing with integrated heater (heater not supported on PoE)
 - High-speed pan/tilt (360° endless pan, auto flip)
-- 300 presets / 8 patrols
-- WDR (120 dB)
+- 300 presets / 8 patrols / 4 patterns
+- WDR (120 dB), BLC, HLC
+- 3D-DNR
+- 2 contact in / 2 relay out
 - EdgeStorage + SmartBackfill
 - Mountera Quick-Lock mount
 - ONVIF Profile S/T

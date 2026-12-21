@@ -9,27 +9,41 @@
 | Type | fisheye |
 | Connectivity | ethernet |
 | Resolution | 8MP (8MP, 2880×2880) |
+| Sensor | CMOS |
 | Lens | 1× 1.6mm F2.8 |
 | Field of view | 360° |
-| Night vision | ir |
-| Power | PoE |
-| Protocols | rtsp, onvif |
+| Night vision | ir (30m) |
+| Power | PoE (IEEE 802.3af, Class 0) or 24-48 V DC via Domera Breakout Cable |
+| Protocols | rtsp, onvif, http |
 | IP rating | IP55 |
 | IK rating | IK10 |
+| Two-way audio | No |
+| Operating temp | -40 to 50°C |
+
+## Streams
+
+| Stream | Resolution | FPS | Codec |
+|--------|-----------|-----|-------|
+| main | 2880x2880 | 30 | — |
 
 ## Features
 
-- fisheye lens, 360° panoramic view (complete half-space)
+- fisheye lens 1.6 mm F2.8, 360° x 90° field of view
 - on-camera dewarping
-- motorized fine alignment of image sensor over the network
-- Deep AI object classification / EdgeAnalytics AI Apps
-- WDR (92 dB)
-- EdgeRecording (two tracks) / EdgeStorage
-- variable Domera mounting system (in-ceiling / surface / wall)
+- motorized fine alignment of the image sensor over the network
+- Deep AI object classification / VCA
+- EdgeAnalytics AI Essentials Apps (license included)
+- 92 dB WDR
+- EdgeRecording / EdgeStorage on optional microSDXC card
+- integrated speaker
+- 2 contact inputs / 2 contact outputs, audio line in/out (via optional breakout cable)
+- position sensor
+- optional Domera Dual Matrix LED Ring (IR and white light LEDs, integrated microphone)
 - in-ceiling housing UL 2043 plenum rated
 - Domera OS (hardened Linux)
 - ONVIF Profile G/M/S/T
-- IK10 vandal resistance
+- MQTT
+- IEEE 802.1X
 - article 008355
 
 ## Sources
