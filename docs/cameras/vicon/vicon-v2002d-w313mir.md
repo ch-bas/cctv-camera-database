@@ -11,15 +11,22 @@
 | Resolution | 1080p (2MP, 1920×1080) |
 | Sensor | 1/2.8" CMOS |
 | Lens | 3.1-10mm f/1.4 - f/2.8 |
-| Field of view | H: 34 (tele) - 110 (wide); V: 20 (tele) - 58 (wide)° |
-| Night vision | ir (40m), 0.007 lux color |
+| Field of view | 110-34° |
+| Night vision | ir (40m), 0.002 lux, 0.007 lux color |
 | Power | PoE IEEE 802.3af Class 3; 12 VDC; 24 VAC |
 | Storage | microSD ≤ 128GB |
-| Protocols | rtsp, onvif |
+| Protocols | rtsp, onvif, http, rtmp |
 | IP rating | IP67 |
 | IK rating | IK10 |
-| Two-way audio | No |
 | Operating temp | -40 to 60°C |
+
+## Streams
+
+| Stream | Resolution | FPS | Codec |
+|--------|-----------|-----|-------|
+| main | 1920x1080 | 30 | — |
+| sub | 1280x720 | 30 | — |
+| third | 640x360 | 30 | — |
 
 ## Features
 

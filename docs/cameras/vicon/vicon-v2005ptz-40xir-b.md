@@ -11,22 +11,21 @@
 | Resolution | 5MP (5MP, 2592×1944) |
 | Sensor | 1/2.8" Sony progressive CMOS |
 | Lens | 4.25-170mm F1.6 |
-| Field of view | H: 1.9 (tele) - 62.6 (wide); V: 1.4 (tele) - 48.8 (wide)° |
+| Field of view | 62.6-1.9° |
 | Night vision | ir (250m), 0.02 lux color |
 | Power | PoE++ IEEE 802.3bt Type 3; 24 VAC |
-| Storage | NVR |
+| Storage | microSD ≤ 1500GB |
 | Protocols | onvif, rtsp, rtmp, http |
 | IP rating | IP66 |
 | IK rating | IK10 |
 | Two-way audio | Yes |
 | Operating temp | -40 to 60°C |
-| Released | 2026 |
 
 ## Streams
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 2592x1944 | 30 | H.265 |
+| main | 2592x1944 | 30 | — |
 
 ## Features
 
@@ -34,13 +33,13 @@
 - Gen3 multi-exposure HDR
 - True WDR 120 dB
 - electronic image stabilizer (EIS)
-- Advanced AF with built-in LiDAR module
+- LiDAR or wiper support
 - Smart/Adaptive IR up to 250 m
 - auto-tracking of people
 - servo feedback zero-drifting positioning
 - 3D motion-compensated noise reduction (MCTF)
-- wiper support
 - quad streaming
+- alarm 4 in / 2 out
 - 256 presets, 8 sequence / 8 cruise / 4 auto pan
 - extensive VCA (line crossing, LPR, face recognition, object classification)
 - TPM 2.0, FIPS 140 compliant

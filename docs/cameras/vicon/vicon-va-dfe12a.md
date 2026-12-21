@@ -9,9 +9,9 @@
 | Type | fisheye |
 | Connectivity | ethernet |
 | Resolution | 12MP (2976x2976) (12MP, 2976×2976) |
-| Sensor | 1/2.3" CMOS |
+| Sensor | 1/2.3" |
 | Lens | 1× 1.6mm f/2.0 |
-| Field of view | 195 full / 360 surround° |
+| Field of view | 195° |
 | Night vision | ir (15m), 0.1 lux, 0.007 lux color |
 | Power | PoE+ 802.3at / 24 VAC |
 | IP rating | IP67 |
@@ -24,15 +24,18 @@
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
 | main | 2976x2976 | 24 | H.264 |
+| sub | 960x960 | — | H.264 |
 
 ## Features
 
-- 12MP cloud-managed AI fisheye camera for the Vicon Anavio platform, 1 TB microSD included
-- 1/2.3" sensor, fixed 1.6 mm f/2.0 lens, 195 full-resolution / 360 surround view, true WDR 120 dB
-- Starlight low-light color + Smart IR to 49 ft (15 m), built-in mic
-- AI object classification (people, vehicles, animals)
-- single PoE+ 802.3at connection, dual heater system, storage up to 60 days
-- IP67, IK10, NDAA/GSA/TAA compliant
+- 12MP cloud-managed AI fisheye camera for the Vicon Anavio platform, 1 TB microSD card included
+- 1/2.3" sensor, fixed 1.6 mm f/2.0 lens, 195° full-resolution / 360° surround view, digital PTZ, true WDR 120 dB
+- Starlight low-light colour + Smart IR to 49 ft (15 m)
+- built-in microphone, 1 audio input / 1 audio output, 1 alarm input / 1 alarm output
+- AI object classification (vehicles, people, animals), object-based motion detection
+- dual heater system
+- IP67, IK10
+- NDAA, GSA, TAA certified
 
 ## Sources
 

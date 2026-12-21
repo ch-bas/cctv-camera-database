@@ -10,7 +10,7 @@
 | Connectivity | ethernet |
 | Resolution | 5MP (5MP, 2592×1944) |
 | Sensor | 1/2.7" Progressive CMOS |
-| Night vision | none, 0.08 lux color |
+| Night vision | none, 0.008 lux, 0.08 lux color |
 | Power | PoE IEEE 802.3af (class 0); 12 VDC; 24 VAC |
 | Storage | microSD ≤ 1500GB |
 | Protocols | onvif, rtsp, rtmp, http |

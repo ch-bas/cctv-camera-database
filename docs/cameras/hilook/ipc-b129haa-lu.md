@@ -1,6 +1,6 @@
 # HiLook IPC-B129HAA-LU
 
-*Also known as: IPC-B129HAA-LUF, IPC-B129HAA-LUF/SL, IPC-B129HAA-LUF/SRB, HiLook 2 MP ColorVu 3.0 Fixed Bullet*
+*Also known as: HiLook 2 MP ColorVu 3.0 Fixed Bullet*
 
 | Field | Spec |
 |-------|------|

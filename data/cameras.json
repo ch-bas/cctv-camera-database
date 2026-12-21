@@ -1668180,9 +1668180,6 @@
     "brand": "HiLook",
     "model": "IPC-B129HAA-LU",
     "aliases": [
-      "IPC-B129HAA-LUF",
-      "IPC-B129HAA-LUF/SL",
-      "IPC-B129HAA-LUF/SRB",
       "HiLook 2 MP ColorVu 3.0 Fixed Bullet"
     ],
     "type": "bullet",
@@ -1668282,8 +1668279,8 @@
         "notes": "Select 'Hikvision' profile. HiLook uses Hikvision protocol."
       }
     },
-    "release_notes": "HiLook 2 MP ColorVu 3.0 fixed bullet with 24/7 full-color imaging, Smart Hybrid Light and Motion Detection 3.0 (person/vehicle). Specs verified against the official HiLook datasheet IPC-B129HAA-LUF_SL_SRB_Datasheet_20260409.",
-    "last_verified": "2026-12-12",
+    "release_notes": "HiLook 2 MP ColorVu 3.0 fixed bullet (-LU version, no microSD slot or speaker) with 24/7 full-color imaging, Smart Hybrid Light and Motion Detection 3.0 (person/vehicle). The -LUF/SL and -LUF/SRB versions on the same datasheet have their own record (hilook-ipc-b129haa-luf-sl). Specs verified against the official HiLook datasheet IPC-B129HAA-LUF_SL_SRB_Datasheet_20260409.",
+    "last_verified": "2026-12-21",
     "environment": [
       "outdoor"
     ],
@@ -1668314,6 +1668311,149 @@
     "ndaa_compliant": false,
     "cloud_dependency": "local",
     "added": "2026-07-06",
+    "sensor_size_inch": 0.3571,
+    "substream_count": 1,
+    "substream_max_resolution": "640x480"
+  },
+  {
+    "id": "hilook-ipc-b129haa-luf-sl",
+    "brand": "HiLook",
+    "model": "IPC-B129HAA-LUF/SL",
+    "aliases": [
+      "IPC-B129HAA-LUF/SRB"
+    ],
+    "type": "bullet",
+    "connectivity": [
+      "ethernet"
+    ],
+    "resolution": {
+      "megapixels": 2,
+      "max_width": 1920,
+      "max_height": 1080,
+      "label": "1080p"
+    },
+    "sensor": "1/2.8\" Progressive Scan CMOS",
+    "lens": {
+      "count": 1,
+      "focal_length_mm": "2.8 / 4 (fixed)",
+      "aperture": "F1.0",
+      "varifocal": false
+    },
+    "field_of_view_deg": "106 horizontal (2.8 mm) / 88 horizontal (4 mm)",
+    "night_vision": {
+      "type": "hybrid",
+      "range_m": 30,
+      "min_lux_color": 0.0005
+    },
+    "power": {
+      "method": "PoE (802.3af Class 3) / DC 12V",
+      "consumption_w": 10.5,
+      "poe_class": 3,
+      "voltage": "12 VDC"
+    },
+    "storage": {
+      "onboard": true,
+      "max_microsd_gb": 512,
+      "nvr_compatible": true,
+      "cloud": false
+    },
+    "protocols": [
+      "onvif",
+      "rtsp",
+      "http"
+    ],
+    "ip_rating": "IP67",
+    "audio": {
+      "microphone": true,
+      "speaker": true,
+      "two_way": true
+    },
+    "operating_temp_c": "-30 to 60",
+    "dimensions_mm": "69.1 x 67.4 x 179",
+    "weight_g": 450,
+    "network": {
+      "ethernet_speed_mbps": 100,
+      "ethernet_ports": 1
+    },
+    "markets": [
+      "global"
+    ],
+    "features": [
+      "2 MP ColorVu 3.0 fixed bullet",
+      "24/7 full-color imaging",
+      "Smart Hybrid Light (IR + white LED)",
+      "Motion Detection 3.0 (person/vehicle)",
+      "HikAI-ISP noise reduction",
+      "120dB WDR",
+      "built-in mic and speaker (two-way audio)",
+      "strobe light alarm (/SL white, /SRB red and blue)",
+      "microSD up to 512 GB",
+      "H.265+",
+      "ONVIF/RTSP",
+      "IP67",
+      "Hikvision NVR compatible"
+    ],
+    "sources": [
+      "https://assets.hikvision.com/prd/normal/all/doc/sm000098784/IPC-B129HAA-LUF_SL_SRB_Datasheet_20260409.pdf",
+      "https://www.hikvision.com/mena-en/products/HiLook-IP-Products/Network-Cameras/Value-Camera/ipc-b129haa-lu-f---sl---srb-/"
+    ],
+    "power_source": [
+      "poe",
+      "dc"
+    ],
+    "configs": {
+      "frigate": {
+        "detect": {
+          "width": 640,
+          "height": 480,
+          "fps": 5
+        },
+        "rtsp_url_template": "rtsp://{user}:{pass}@{ip}:554/Streaming/Channels/101",
+        "best_substream": "rtsp://{user}:{pass}@{ip}:554/Streaming/Channels/102",
+        "onvif_port": 80,
+        "verified": false
+      },
+      "home_assistant": {
+        "integration": "onvif",
+        "notes": "Uses Hikvision protocol. ONVIF integration works. Default port 80."
+      },
+      "blue_iris": {
+        "profile": "Hikvision",
+        "notes": "Select 'Hikvision' profile. HiLook uses Hikvision protocol."
+      }
+    },
+    "release_notes": "HiLook 2 MP ColorVu 3.0 fixed bullet, -LUF/SL version (white strobe light) and -LUF/SRB version (red and blue strobe light), with built-in two-way audio and a microSD slot (up to 512 GB). Same datasheet as the -LU version (hilook-ipc-b129haa-lu), which has no speaker, strobe or card slot. Specs verified against the official HiLook datasheet IPC-B129HAA-LUF_SL_SRB_Datasheet_20260409.",
+    "last_verified": "2026-12-21",
+    "environment": [
+      "outdoor"
+    ],
+    "video": {
+      "codecs": [
+        "H.265+",
+        "H.265",
+        "H.264+",
+        "H.264",
+        "MJPEG"
+      ],
+      "max_fps": 30,
+      "streams": [
+        {
+          "name": "main",
+          "resolution": "1920x1080",
+          "fps": 30,
+          "codec": "H.265+"
+        },
+        {
+          "name": "sub",
+          "resolution": "640x480",
+          "fps": 30,
+          "codec": "H.265"
+        }
+      ]
+    },
+    "ndaa_compliant": false,
+    "cloud_dependency": "local",
+    "added": "2026-12-21",
     "sensor_size_inch": 0.3571,
     "substream_count": 1,
     "substream_max_resolution": "640x480"
@@ -3041371,7 +3041511,7 @@
       "global"
     ],
     "status": "available",
-    "last_verified": "2026-12-06",
+    "last_verified": "2026-12-21",
     "sources": [
       "https://vicon-security.com/product/ce202d-wn"
     ],
@@ -3041416,21 +3041556,25 @@
       "aperture": "f/2.1",
       "varifocal": false
     },
-    "field_of_view_deg": "H: 121; V: 93",
+    "field_of_view_deg": "121",
     "connectivity": [
       "ethernet"
     ],
     "power_source": [
       "poe",
-      "dc"
+      "dc",
+      "ac-mains"
     ],
     "protocols": [
       "rtsp",
-      "onvif"
+      "onvif",
+      "http"
     ],
     "night_vision": {
       "type": "ir",
-      "range_m": 30
+      "range_m": 30,
+      "min_lux": 0.001,
+      "min_lux_color": 0.003
     },
     "video": {
       "codecs": [
@@ -3041438,7 +3041582,24 @@
         "H.264",
         "MJPEG"
       ],
-      "max_fps": 30
+      "max_fps": 30,
+      "streams": [
+        {
+          "name": "main",
+          "resolution": "2592x1944",
+          "fps": 30
+        },
+        {
+          "name": "sub",
+          "resolution": "1600x1200",
+          "fps": 30
+        },
+        {
+          "name": "third",
+          "resolution": "640x480",
+          "fps": 30
+        }
+      ]
     },
     "power": {
       "method": "PoE IEEE 802.3af Class 3; 12 VDC; 24 VAC",
@@ -3041476,7 +3041637,7 @@
       "global"
     ],
     "status": "available",
-    "last_verified": "2026-09-02",
+    "last_verified": "2026-12-21",
     "sources": [
       "https://www.vicon-security.com/",
       "https://info.vicon-security.com/hubfs/Product%20Resources/V-CELL-HD-C_Datasheet-3.pdf"
@@ -3041500,7 +3041661,9 @@
     },
     "cloud_dependency": "local",
     "added": "2026-09-02",
-    "sensor_size_inch": 0.3571
+    "sensor_size_inch": 0.3571,
+    "substream_count": 2,
+    "substream_max_resolution": "1600x1200"
   },
   {
     "id": "vicon-v1020-wir-180-1-g",
@@ -3041554,7 +3041717,7 @@
       "global"
     ],
     "status": "discontinued",
-    "last_verified": "2026-12-06",
+    "last_verified": "2026-12-21",
     "sources": [
       "https://vicon-security.com/product/v1020-wir-180-1-g"
     ],
@@ -3041598,22 +3041761,26 @@
       "aperture": "f/1.4 - f/2.8",
       "varifocal": true
     },
-    "field_of_view_deg": "H: 34 (tele) - 110 (wide); V: 20 (tele) - 58 (wide)",
+    "field_of_view_deg": "110-34",
     "connectivity": [
       "ethernet"
     ],
     "power_source": [
       "poe",
-      "dc"
+      "dc",
+      "ac-mains"
     ],
     "protocols": [
       "rtsp",
-      "onvif"
+      "onvif",
+      "http",
+      "rtmp"
     ],
     "night_vision": {
       "type": "ir",
       "range_m": 40,
-      "min_lux_color": 0.007
+      "min_lux_color": 0.007,
+      "min_lux": 0.002
     },
     "video": {
       "codecs": [
@@ -3041621,7 +3041788,24 @@
         "H.264",
         "MJPEG"
       ],
-      "max_fps": 30
+      "max_fps": 30,
+      "streams": [
+        {
+          "name": "main",
+          "resolution": "1920x1080",
+          "fps": 30
+        },
+        {
+          "name": "sub",
+          "resolution": "1280x720",
+          "fps": 30
+        },
+        {
+          "name": "third",
+          "resolution": "640x360",
+          "fps": 30
+        }
+      ]
     },
     "power": {
       "method": "PoE+ IEEE 802.3at Class 4; 12 VDC; 24 VAC",
@@ -3041634,10 +3041818,6 @@
     "storage": {
       "onboard": true,
       "max_microsd_gb": 128
-    },
-    "audio": {
-      "microphone": false,
-      "speaker": false
     },
     "ip_rating": "IP67",
     "ik_rating": "IK10",
@@ -3041665,7 +3041845,7 @@
       "global"
     ],
     "status": "available",
-    "last_verified": "2026-09-02",
+    "last_verified": "2026-12-21",
     "sources": [
       "https://www.vicon-security.com/",
       "https://info.vicon-security.com/hubfs/Product%20Resources/V2000B-Bullet-Series_Datasheet.pdf"
@@ -3041689,7 +3041869,123 @@
     },
     "cloud_dependency": "local",
     "added": "2026-09-02",
-    "sensor_size_inch": 0.3571
+    "sensor_size_inch": 0.3571,
+    "substream_count": 2,
+    "substream_max_resolution": "1280x720"
+  },
+  {
+    "id": "vicon-v2002d-ptz",
+    "brand": "Vicon",
+    "model": "V2002D-PTZ",
+    "aliases": [
+      "Vicon V2002D-PTZ"
+    ],
+    "type": "ptz",
+    "resolution": {
+      "megapixels": 2,
+      "max_width": 1920,
+      "max_height": 1080,
+      "label": "1080p"
+    },
+    "sensor": "1/2.8\" Sony CMOS",
+    "lens": {
+      "focal_length_mm": "4.5-135",
+      "aperture": "f/1.6 - f/4.4",
+      "varifocal": true
+    },
+    "field_of_view_deg": "60-5",
+    "connectivity": [
+      "ethernet"
+    ],
+    "power_source": [
+      "poe",
+      "dc"
+    ],
+    "protocols": [
+      "rtsp",
+      "onvif",
+      "http",
+      "rtmp"
+    ],
+    "night_vision": {
+      "type": "ir",
+      "range_m": 150,
+      "min_lux": 0.002,
+      "min_lux_color": 0.007
+    },
+    "video": {
+      "codecs": [
+        "H.265",
+        "H.264",
+        "MJPEG"
+      ],
+      "max_fps": 30,
+      "streams": [
+        {
+          "name": "main",
+          "resolution": "1920x1080",
+          "fps": 30
+        },
+        {
+          "name": "sub",
+          "resolution": "1280x720",
+          "fps": 15
+        }
+      ]
+    },
+    "power": {
+      "method": "PoE++ IEEE 802.3bt Class 7; 24 VAC; 48 VDC",
+      "consumption_w": 48,
+      "poe_class": 7
+    },
+    "network": {
+      "ethernet_speed_mbps": 100
+    },
+    "storage": {
+      "onboard": true
+    },
+    "audio": {
+      "two_way": true
+    },
+    "ip_rating": "IP66",
+    "ik_rating": "IK10",
+    "dimensions_mm": "190 diameter x 336",
+    "weight_g": 5200,
+    "operating_temp_c": "-40 to 60",
+    "environment": [
+      "outdoor"
+    ],
+    "features": [
+      "30x optical / 8x digital zoom",
+      "Starlight low-light technology",
+      "True WDR 120 dB",
+      "true day/night IR cut filter",
+      "adaptive/smart IR",
+      "360° continuous pan, -15° to 90° tilt",
+      "128 presets, 4 tours, 4 patterns",
+      "electronic image stabilization (EIS)",
+      "2 alarm inputs / 2 alarm outputs",
+      "heater and fan",
+      "VCA: motion, tamper/defocus, intrusion, loitering, line crossing, object left/removed; museum search",
+      "ONVIF Profile S/G/T/M",
+      "NDAA-compliant"
+    ],
+    "ndaa_compliant": true,
+    "markets": [
+      "global"
+    ],
+    "status": "discontinued",
+    "last_verified": "2026-12-21",
+    "sources": [
+      "https://vicon-security.com/hubfs/Product%20Resources/V2000D-PTZ-AI_Datasheet-SP.pdf",
+      "https://vicon-security.com/product/v2002d-ptz"
+    ],
+    "cloud_dependency": "local",
+    "release_notes": "Specs from the Spanish-language V2000D-PTZ series datasheet (V320-20-02), 2 MP column. The third stream is given only as 'VGA' and is not recorded. AI object classification and tailgating/crowding analytics are 5 MP (V2005D-PTZ) only. Product page marks the model End of Life.",
+    "added": "2026-12-21",
+    "sensor_size_inch": 0.3571,
+    "substream_count": 1,
+    "substream_max_resolution": "1280x720"
   },
   {
     "id": "vicon-v2002d-w313mir",
@@ -3041711,22 +3042007,26 @@
       "aperture": "f/1.4 - f/2.8",
       "varifocal": true
     },
-    "field_of_view_deg": "H: 34 (tele) - 110 (wide); V: 20 (tele) - 58 (wide)",
+    "field_of_view_deg": "110-34",
     "connectivity": [
       "ethernet"
     ],
     "power_source": [
       "poe",
-      "dc"
+      "dc",
+      "ac-mains"
     ],
     "protocols": [
       "rtsp",
-      "onvif"
+      "onvif",
+      "http",
+      "rtmp"
     ],
     "night_vision": {
       "type": "ir",
       "range_m": 40,
-      "min_lux_color": 0.007
+      "min_lux_color": 0.007,
+      "min_lux": 0.002
     },
     "video": {
       "codecs": [
@@ -3041734,7 +3042034,24 @@
         "H.264",
         "MJPEG"
       ],
-      "max_fps": 30
+      "max_fps": 30,
+      "streams": [
+        {
+          "name": "main",
+          "resolution": "1920x1080",
+          "fps": 30
+        },
+        {
+          "name": "sub",
+          "resolution": "1280x720",
+          "fps": 30
+        },
+        {
+          "name": "third",
+          "resolution": "640x360",
+          "fps": 30
+        }
+      ]
     },
     "power": {
       "method": "PoE IEEE 802.3af Class 3; 12 VDC; 24 VAC",
@@ -3041747,10 +3042064,6 @@
     "storage": {
       "onboard": true,
       "max_microsd_gb": 128
-    },
-    "audio": {
-      "microphone": false,
-      "speaker": false
     },
     "ip_rating": "IP67",
     "ik_rating": "IK10",
@@ -3041778,7 +3042091,7 @@
       "global"
     ],
     "status": "available",
-    "last_verified": "2026-09-02",
+    "last_verified": "2026-12-21",
     "sources": [
       "https://www.vicon-security.com/",
       "https://info.vicon-security.com/hubfs/Product%20Resources/V2000D-Dome-Series_Datasheet1.pdf"
@@ -3041802,7 +3042115,9 @@
     },
     "cloud_dependency": "local",
     "added": "2026-09-02",
-    "sensor_size_inch": 0.3571
+    "sensor_size_inch": 0.3571,
+    "substream_count": 2,
+    "substream_max_resolution": "1280x720"
   },
   {
     "id": "vicon-v2005b-vf312-b",
@@ -3041825,10 +3042140,10 @@
     "lens": {
       "count": 1,
       "focal_length_mm": "2.7-12",
-      "aperture": "F1.6 (standard) / F1.4 (optional)",
+      "aperture": "F1.6",
       "varifocal": true
     },
-    "field_of_view_deg": "H: 31.5 (tele) - 102.1 (wide); V: 22.7 (tele) - 70.3 (wide)",
+    "field_of_view_deg": "102.1-31.5",
     "night_vision": {
       "type": "ir",
       "range_m": 50,
@@ -3041851,7 +3042166,8 @@
     },
     "power": {
       "method": "PoE+ IEEE 802.3at (class 0); 12 VDC; 24 VAC",
-      "consumption_w": 22.37
+      "consumption_w": 22.37,
+      "poe_class": 0
     },
     "power_source": [
       "poe",
@@ -3041869,8 +3042185,6 @@
       "max_microsd_gb": 1500
     },
     "audio": {
-      "microphone": false,
-      "speaker": false,
       "two_way": true
     },
     "ip_rating": "IP67",
@@ -3041878,7 +3042192,7 @@
     "environment": [
       "outdoor"
     ],
-    "operating_temp_c": "-30 to 60 (without heater)",
+    "operating_temp_c": "-30 to 60",
     "dimensions_mm": "92 x 224.6",
     "weight_g": 780,
     "network": {
@@ -3041889,6 +3042203,7 @@
       "AI Engine Gen 2 (deep neural network accelerated) analytics incl. line crossing, loitering, face recognition, LPR, PPE detection",
       "Multi-exposure HDR (Gen3), 120 dB WDR",
       "Motorized zoom and smart focus, P-Iris / Auto-Iris",
+      "F1.4 lens optional",
       "Smart/Adaptive IR up to 50 m",
       "EIS",
       "3D MCTF noise reduction",
@@ -3041920,7 +3042235,7 @@
         "notes": "Add as a Generic/ONVIF camera; Blue Iris auto-discovers the RTSP stream via ONVIF."
       }
     },
-    "last_verified": "2026-12-14",
+    "last_verified": "2026-12-21",
     "cloud_dependency": "local",
     "release_notes": "Datasheet gives operating temperature -30 to 60 C without heater; the with-heater figure is internally inconsistent (-131 F vs -55 C), so only the no-heater range is recorded.",
     "added": "2026-12-19",
@@ -3041948,22 +3042263,26 @@
       "aperture": "f/1.4 - f/2.8",
       "varifocal": true
     },
-    "field_of_view_deg": "H: 32 (tele) - 96 (wide); V: 24 (tele) - 69 (wide)",
+    "field_of_view_deg": "96-32",
     "connectivity": [
       "ethernet"
     ],
     "power_source": [
       "poe",
-      "dc"
+      "dc",
+      "ac-mains"
     ],
     "protocols": [
       "rtsp",
-      "onvif"
+      "onvif",
+      "http",
+      "rtmp"
     ],
     "night_vision": {
       "type": "ir",
       "range_m": 40,
-      "min_lux_color": 0.03
+      "min_lux_color": 0.03,
+      "min_lux": 0.01
     },
     "video": {
       "codecs": [
@@ -3041971,7 +3042290,24 @@
         "H.264",
         "MJPEG"
       ],
-      "max_fps": 30
+      "max_fps": 30,
+      "streams": [
+        {
+          "name": "main",
+          "resolution": "2592x1944",
+          "fps": 30
+        },
+        {
+          "name": "sub",
+          "resolution": "1600x1200",
+          "fps": 30
+        },
+        {
+          "name": "third",
+          "resolution": "640x480",
+          "fps": 30
+        }
+      ]
     },
     "power": {
       "method": "PoE+ IEEE 802.3at Class 4; 12 VDC; 24 VAC",
@@ -3041984,10 +3042320,6 @@
     "storage": {
       "onboard": true,
       "max_microsd_gb": 128
-    },
-    "audio": {
-      "microphone": false,
-      "speaker": false
     },
     "ip_rating": "IP67",
     "ik_rating": "IK10",
@@ -3042003,7 +3042335,6 @@
       "true day/night IR cut filter",
       "smart/adaptive IR",
       "motorized zoom and focus varifocal lens",
-      "DC autoiris",
       "AI object classification (people, vehicles, animals)",
       "triple streaming",
       "corridor mode",
@@ -3042016,7 +3042347,7 @@
       "global"
     ],
     "status": "available",
-    "last_verified": "2026-09-02",
+    "last_verified": "2026-12-21",
     "sources": [
       "https://www.vicon-security.com/",
       "https://info.vicon-security.com/hubfs/Product%20Resources/V2000B-Bullet-Series_Datasheet.pdf"
@@ -3042040,7 +3042371,9 @@
     },
     "cloud_dependency": "local",
     "added": "2026-09-02",
-    "sensor_size_inch": 0.3571
+    "sensor_size_inch": 0.3571,
+    "substream_count": 2,
+    "substream_max_resolution": "1600x1200"
   },
   {
     "id": "vicon-v2005b-w818mir",
@@ -3042062,22 +3042395,26 @@
       "aperture": "f/1.6 - f/2.8",
       "varifocal": true
     },
-    "field_of_view_deg": "H: 19 (tele) - 40 (wide); V: 13 (tele) - 29 (wide)",
+    "field_of_view_deg": "40-19",
     "connectivity": [
       "ethernet"
     ],
     "power_source": [
       "poe",
-      "dc"
+      "dc",
+      "ac-mains"
     ],
     "protocols": [
       "rtsp",
-      "onvif"
+      "onvif",
+      "http",
+      "rtmp"
     ],
     "night_vision": {
       "type": "ir",
       "range_m": 40,
-      "min_lux_color": 0.02
+      "min_lux_color": 0.02,
+      "min_lux": 0.01
     },
     "video": {
       "codecs": [
@@ -3042085,7 +3042422,24 @@
         "H.264",
         "MJPEG"
       ],
-      "max_fps": 30
+      "max_fps": 30,
+      "streams": [
+        {
+          "name": "main",
+          "resolution": "2592x1944",
+          "fps": 30
+        },
+        {
+          "name": "sub",
+          "resolution": "1600x1200",
+          "fps": 30
+        },
+        {
+          "name": "third",
+          "resolution": "640x480",
+          "fps": 30
+        }
+      ]
     },
     "power": {
       "method": "PoE+ IEEE 802.3at Class 4; 12 VDC; 24 VAC",
@@ -3042098,10 +3042452,6 @@
     "storage": {
       "onboard": true,
       "max_microsd_gb": 128
-    },
-    "audio": {
-      "microphone": false,
-      "speaker": false
     },
     "ip_rating": "IP67",
     "ik_rating": "IK10",
@@ -3042117,7 +3042467,6 @@
       "true day/night IR cut filter",
       "smart/adaptive IR",
       "motorized zoom and focus varifocal lens",
-      "P-iris",
       "AI object classification (people, vehicles, animals)",
       "triple streaming",
       "corridor mode",
@@ -3042130,7 +3042479,7 @@
       "global"
     ],
     "status": "available",
-    "last_verified": "2026-09-02",
+    "last_verified": "2026-12-21",
     "sources": [
       "https://www.vicon-security.com/",
       "https://info.vicon-security.com/hubfs/Product%20Resources/V2000B-Bullet-Series_Datasheet.pdf"
@@ -3042154,7 +3042503,9 @@
     },
     "cloud_dependency": "local",
     "added": "2026-09-02",
-    "sensor_size_inch": 0.3571
+    "sensor_size_inch": 0.3571,
+    "substream_count": 2,
+    "substream_max_resolution": "1600x1200"
   },
   {
     "id": "vicon-v2005bx-nl-b",
@@ -3042176,7 +3042527,8 @@
     "sensor": "1/2.7\" Progressive CMOS",
     "night_vision": {
       "type": "none",
-      "min_lux_color": 0.08
+      "min_lux_color": 0.08,
+      "min_lux": 0.008
     },
     "video": {
       "codecs": [
@@ -3042195,7 +3042547,8 @@
     },
     "power": {
       "method": "PoE IEEE 802.3af (class 0); 12 VDC; 24 VAC",
-      "consumption_w": 11.55
+      "consumption_w": 11.55,
+      "poe_class": 0
     },
     "power_source": [
       "poe",
@@ -3042214,7 +3042567,6 @@
     },
     "audio": {
       "microphone": true,
-      "speaker": false,
       "two_way": true
     },
     "environment": [
@@ -3042258,7 +3042610,7 @@
         "notes": "Add as a Generic/ONVIF camera; Blue Iris auto-discovers the RTSP stream via ONVIF."
       }
     },
-    "last_verified": "2026-12-14",
+    "last_verified": "2026-12-21",
     "cloud_dependency": "local",
     "release_notes": "Box camera sold without lens; lens and field of view depend on the chosen CS/i-CS lens. Datasheet overview text mentions a motorized varifocal lens, which contradicts the no-lens spec table and ordering description, so no lens data is recorded. No built-in IR; IP/IK ratings apply only to the optional V-HSG-POE housing and are not recorded.",
     "added": "2026-12-19",
@@ -3042291,7 +3042643,7 @@
       "aperture": "F1.6",
       "varifocal": true
     },
-    "field_of_view_deg": "1.9-62.6 H / 1.4-48.8 V",
+    "field_of_view_deg": "62.6-1.9",
     "night_vision": {
       "type": "none",
       "min_lux_color": 0.08
@@ -3042307,7 +3042659,6 @@
         {
           "resolution": "2592x1944",
           "fps": 30,
-          "codec": "H.265",
           "name": "main"
         }
       ]
@@ -3042330,11 +3042681,9 @@
     ],
     "storage": {
       "onboard": true,
-      "nvr_compatible": true
+      "max_microsd_gb": 1500
     },
     "audio": {
-      "microphone": true,
-      "speaker": true,
       "two_way": true
     },
     "environment": [
@@ -3042369,7 +3042718,7 @@
     "sources": [
       "https://vicon-security.com/hubfs/V2005BX-VF40X-B_Datasheet.pdf"
     ],
-    "last_verified": "2026-09-28",
+    "last_verified": "2026-12-21",
     "markets": [
       "us",
       "emea",
@@ -3042377,8 +3042726,11 @@
     ],
     "cloud_dependency": "local",
     "operating_temp_c": "-30 to 60",
-    "dimensions_mm": "116 × 82.6 × 60 mm",
+    "dimensions_mm": "116 x 82.6 x 60",
     "ndaa_compliant": true,
+    "network": {
+      "ethernet_speed_mbps": 1000
+    },
     "added": "2026-09-29",
     "sensor_size_inch": 0.3571,
     "substream_count": 0,
@@ -3042404,21 +3042756,25 @@
       "aperture": "f/2.1",
       "varifocal": false
     },
-    "field_of_view_deg": "H: 121; V: 93",
+    "field_of_view_deg": "121",
     "connectivity": [
       "ethernet"
     ],
     "power_source": [
       "poe",
-      "dc"
+      "dc",
+      "ac-mains"
     ],
     "protocols": [
       "rtsp",
-      "onvif"
+      "onvif",
+      "http"
     ],
     "night_vision": {
       "type": "ir",
-      "range_m": 30
+      "range_m": 30,
+      "min_lux": 0.001,
+      "min_lux_color": 0.003
     },
     "video": {
       "codecs": [
@@ -3042426,7 +3042782,24 @@
         "H.264",
         "MJPEG"
       ],
-      "max_fps": 30
+      "max_fps": 30,
+      "streams": [
+        {
+          "name": "main",
+          "resolution": "2592x1944",
+          "fps": 30
+        },
+        {
+          "name": "sub",
+          "resolution": "1600x1200",
+          "fps": 30
+        },
+        {
+          "name": "third",
+          "resolution": "640x480",
+          "fps": 30
+        }
+      ]
     },
     "power": {
       "method": "PoE IEEE 802.3af Class 3; 12 VDC; 24 VAC",
@@ -3042453,9 +3042826,10 @@
       "outdoor"
     ],
     "features": [
-      "tamper-resistant corner-mount housing",
+      "anti-ligature tamper-resistant aluminum corner-mount housing",
       "built-in microphone and speaker",
-      "corrosion-resistant aluminum enclosure",
+      "Starlight low-light technology",
+      "AI object classification (people, vehicles, animals)",
       "Smart Codec",
       "NDAA-compliant"
     ],
@@ -3042464,7 +3042838,7 @@
       "global"
     ],
     "status": "available",
-    "last_verified": "2026-09-02",
+    "last_verified": "2026-12-21",
     "sources": [
       "https://www.vicon-security.com/",
       "https://info.vicon-security.com/hubfs/Product%20Resources/V2005CNR-W24IR_Datasheet-3.pdf"
@@ -3042488,7 +3042862,9 @@
     },
     "cloud_dependency": "local",
     "added": "2026-09-02",
-    "sensor_size_inch": 0.3571
+    "sensor_size_inch": 0.3571,
+    "substream_count": 2,
+    "substream_max_resolution": "1600x1200"
   },
   {
     "id": "vicon-v2005d-ptz",
@@ -3042508,21 +3042884,26 @@
       "aperture": "f/1.3 - f/4.8",
       "varifocal": true
     },
-    "field_of_view_deg": "H: 2.14 (tele) - 58.1 (wide); V: 1.2 (tele) - 33.8 (wide)",
+    "field_of_view_deg": "58.1-2.14",
     "connectivity": [
       "ethernet"
     ],
     "power_source": [
       "poe",
-      "dc"
+      "dc",
+      "ac-mains"
     ],
     "protocols": [
       "rtsp",
-      "onvif"
+      "onvif",
+      "http",
+      "rtmp"
     ],
     "night_vision": {
       "type": "ir",
-      "range_m": 150
+      "range_m": 150,
+      "min_lux": 0.01,
+      "min_lux_color": 0.03
     },
     "video": {
       "codecs": [
@@ -3042532,12 +3042913,10 @@
       ],
       "max_fps": 30
     },
-    "ptz": {
-      "onvif_ptz": "continuous"
-    },
     "power": {
-      "method": "PoE; 24 VAC",
-      "consumption_w": 48
+      "method": "PoE++ IEEE 802.3bt Class 7; 24 VAC; 48 VDC",
+      "consumption_w": 48,
+      "poe_class": 7
     },
     "network": {
       "ethernet_speed_mbps": 100
@@ -3042559,7 +3042938,12 @@
     "features": [
       "30X optical zoom (8X digital)",
       "360 continuous pan; tilt -15 to 90; 128 presets",
+      "True WDR 120 dB",
+      "Starlight low-light technology",
+      "electronic image stabilization",
       "smart/adaptive IR",
+      "AI object classification (people, vehicles, animals)",
+      "heater/blower",
       "two-way audio",
       "motorized zoom and focus autoiris lens",
       "NDAA-compliant"
@@ -3042569,7 +3042953,7 @@
       "global"
     ],
     "status": "available",
-    "last_verified": "2026-09-02",
+    "last_verified": "2026-12-21",
     "sources": [
       "https://www.vicon-security.com/",
       "https://info.vicon-security.com/hubfs/Product%20Resources/Vicon-RNAI-PTZ-DS.pdf"
@@ -3042619,7 +3043003,7 @@
       "aperture": "F1.6",
       "varifocal": true
     },
-    "field_of_view_deg": "H: 31.5 (tele) - 102 (wide); V: 22.7 (tele) - 70.3 (wide)",
+    "field_of_view_deg": "102-31.5",
     "night_vision": {
       "type": "ir",
       "range_m": 50,
@@ -3042642,7 +3043026,8 @@
     },
     "power": {
       "method": "PoE+ IEEE 802.3at (class 0); 12 VDC; 24 VAC",
-      "consumption_w": 22.37
+      "consumption_w": 22.37,
+      "poe_class": 0
     },
     "power_source": [
       "poe",
@@ -3042660,8 +3043045,6 @@
       "max_microsd_gb": 1500
     },
     "audio": {
-      "microphone": false,
-      "speaker": false,
       "two_way": true
     },
     "ip_rating": "IP66",
@@ -3042669,7 +3043052,7 @@
     "environment": [
       "outdoor"
     ],
-    "operating_temp_c": "-30 to 60 (without heater)",
+    "operating_temp_c": "-30 to 60",
     "dimensions_mm": "133.8 x 117.4",
     "weight_g": 760,
     "network": {
@@ -3042707,7 +3043090,7 @@
         "notes": "Add as a Generic/ONVIF camera; Blue Iris auto-discovers the RTSP stream via ONVIF."
       }
     },
-    "last_verified": "2026-12-14",
+    "last_verified": "2026-12-21",
     "cloud_dependency": "local",
     "release_notes": "Datasheet gives operating temperature -30 to 60 C without heater; the with-heater figure is internally inconsistent (-131 F vs -55 C), so only the no-heater range is recorded.",
     "added": "2026-12-19",
@@ -3042743,11 +3043126,15 @@
     ],
     "protocols": [
       "rtsp",
-      "onvif"
+      "onvif",
+      "http",
+      "rtmp"
     ],
     "night_vision": {
       "type": "ir",
-      "range_m": 15
+      "range_m": 15,
+      "min_lux": 0.01,
+      "min_lux_color": 0.03
     },
     "video": {
       "codecs": [
@@ -3042755,7 +3043142,24 @@
         "H.264",
         "MJPEG"
       ],
-      "max_fps": 30
+      "max_fps": 30,
+      "streams": [
+        {
+          "name": "main",
+          "resolution": "2592x1944",
+          "fps": 30
+        },
+        {
+          "name": "sub",
+          "resolution": "1600x1200",
+          "fps": 30
+        },
+        {
+          "name": "third",
+          "resolution": "640x480",
+          "fps": 30
+        }
+      ]
     },
     "power": {
       "method": "PoE IEEE 802.3af Class 3",
@@ -3042782,8 +3043186,11 @@
     ],
     "features": [
       "low-profile micro-dome (2-inch)",
+      "True WDR 120 dB",
+      "Starlight low-light technology",
       "smart/adaptive IR",
       "built-in microphone",
+      "AI object classification (people, vehicles, animals)",
       "corridor mode",
       "NDAA-compliant"
     ],
@@ -3042792,7 +3043199,7 @@
       "global"
     ],
     "status": "available",
-    "last_verified": "2026-09-02",
+    "last_verified": "2026-12-21",
     "sources": [
       "https://www.vicon-security.com/",
       "https://info.vicon-security.com/hubfs/Product%20Resources/Vicon-RNAI-MicroDome-DS.pdf"
@@ -3042815,8 +3043222,11 @@
       }
     },
     "cloud_dependency": "local",
+    "field_of_view_deg": "104",
     "added": "2026-09-02",
-    "sensor_size_inch": 0.3571
+    "sensor_size_inch": 0.3571,
+    "substream_count": 2,
+    "substream_max_resolution": "1600x1200"
   },
   {
     "id": "vicon-v2005d-w313mir",
@@ -3042838,22 +3043248,26 @@
       "aperture": "f/1.4 - f/2.8",
       "varifocal": true
     },
-    "field_of_view_deg": "H: 32 (tele) - 96 (wide); V: 24 (tele) - 69 (wide)",
+    "field_of_view_deg": "96-32",
     "connectivity": [
       "ethernet"
     ],
     "power_source": [
       "poe",
-      "dc"
+      "dc",
+      "ac-mains"
     ],
     "protocols": [
       "rtsp",
-      "onvif"
+      "onvif",
+      "http",
+      "rtmp"
     ],
     "night_vision": {
       "type": "ir",
       "range_m": 40,
-      "min_lux_color": 0.03
+      "min_lux_color": 0.03,
+      "min_lux": 0.01
     },
     "video": {
       "codecs": [
@@ -3042861,7 +3043275,24 @@
         "H.264",
         "MJPEG"
       ],
-      "max_fps": 30
+      "max_fps": 30,
+      "streams": [
+        {
+          "name": "main",
+          "resolution": "2592x1944",
+          "fps": 30
+        },
+        {
+          "name": "sub",
+          "resolution": "1600x1200",
+          "fps": 30
+        },
+        {
+          "name": "third",
+          "resolution": "640x480",
+          "fps": 30
+        }
+      ]
     },
     "power": {
       "method": "PoE IEEE 802.3af Class 3; 12 VDC; 24 VAC",
@@ -3042874,10 +3043305,6 @@
     "storage": {
       "onboard": true,
       "max_microsd_gb": 128
-    },
-    "audio": {
-      "microphone": false,
-      "speaker": false
     },
     "ip_rating": "IP67",
     "ik_rating": "IK10",
@@ -3042893,7 +3043320,6 @@
       "true day/night IR cut filter",
       "smart/adaptive IR",
       "motorized zoom and focus varifocal lens",
-      "DC autoiris",
       "AI object classification (people, vehicles, animals)",
       "triple streaming",
       "corridor mode",
@@ -3042906,7 +3043332,7 @@
       "global"
     ],
     "status": "available",
-    "last_verified": "2026-09-02",
+    "last_verified": "2026-12-21",
     "sources": [
       "https://www.vicon-security.com/",
       "https://info.vicon-security.com/hubfs/Product%20Resources/V2000D-Dome-Series_Datasheet1.pdf"
@@ -3042930,7 +3043356,9 @@
     },
     "cloud_dependency": "local",
     "added": "2026-09-02",
-    "sensor_size_inch": 0.3571
+    "sensor_size_inch": 0.3571,
+    "substream_count": 2,
+    "substream_max_resolution": "1600x1200"
   },
   {
     "id": "vicon-v2005d-w818mir",
@@ -3042952,22 +3043380,26 @@
       "aperture": "f/1.6 - f/2.8",
       "varifocal": true
     },
-    "field_of_view_deg": "H: 17 (tele) - 40 (wide); V: 13 (tele) - 29 (wide)",
+    "field_of_view_deg": "40-17",
     "connectivity": [
       "ethernet"
     ],
     "power_source": [
       "poe",
-      "dc"
+      "dc",
+      "ac-mains"
     ],
     "protocols": [
       "rtsp",
-      "onvif"
+      "onvif",
+      "http",
+      "rtmp"
     ],
     "night_vision": {
       "type": "ir",
       "range_m": 40,
-      "min_lux_color": 0.02
+      "min_lux_color": 0.02,
+      "min_lux": 0.01
     },
     "video": {
       "codecs": [
@@ -3042975,7 +3043407,24 @@
         "H.264",
         "MJPEG"
       ],
-      "max_fps": 30
+      "max_fps": 30,
+      "streams": [
+        {
+          "name": "main",
+          "resolution": "2592x1944",
+          "fps": 30
+        },
+        {
+          "name": "sub",
+          "resolution": "1600x1200",
+          "fps": 30
+        },
+        {
+          "name": "third",
+          "resolution": "640x480",
+          "fps": 30
+        }
+      ]
     },
     "power": {
       "method": "PoE IEEE 802.3af Class 3; 12 VDC; 24 VAC",
@@ -3042988,10 +3043437,6 @@
     "storage": {
       "onboard": true,
       "max_microsd_gb": 128
-    },
-    "audio": {
-      "microphone": false,
-      "speaker": false
     },
     "ip_rating": "IP67",
     "ik_rating": "IK10",
@@ -3043007,7 +3043452,6 @@
       "true day/night IR cut filter",
       "smart/adaptive IR",
       "motorized zoom and focus varifocal lens",
-      "P-iris",
       "AI object classification (people, vehicles, animals)",
       "triple streaming",
       "corridor mode",
@@ -3043020,7 +3043464,7 @@
       "global"
     ],
     "status": "available",
-    "last_verified": "2026-09-02",
+    "last_verified": "2026-12-21",
     "sources": [
       "https://www.vicon-security.com/",
       "https://info.vicon-security.com/hubfs/Product%20Resources/V2000D-Dome-Series_Datasheet1.pdf"
@@ -3043044,7 +3043488,9 @@
     },
     "cloud_dependency": "local",
     "added": "2026-09-02",
-    "sensor_size_inch": 0.3571
+    "sensor_size_inch": 0.3571,
+    "substream_count": 2,
+    "substream_max_resolution": "1600x1200"
   },
   {
     "id": "vicon-v2005ptz-40xir-b",
@@ -3043084,8 +3043530,7 @@
         {
           "name": "main",
           "resolution": "2592x1944",
-          "fps": 30,
-          "codec": "H.265"
+          "fps": 30
         }
       ]
     },
@@ -3043095,19 +3043540,18 @@
       "aperture": "F1.6",
       "varifocal": true
     },
-    "field_of_view_deg": "H: 1.9 (tele) - 62.6 (wide); V: 1.4 (tele) - 48.8 (wide)",
+    "field_of_view_deg": "62.6-1.9",
     "night_vision": {
       "type": "ir",
       "range_m": 250,
       "min_lux_color": 0.02
     },
     "ptz": {
-      "autotracking": true,
-      "onvif_ptz": "continuous"
+      "autotracking": true
     },
     "power": {
       "method": "PoE++ IEEE 802.3bt Type 3; 24 VAC",
-      "consumption_w": 51,
+      "consumption_w": 53.1,
       "voltage": "24 VAC / PoE++",
       "poe_class": 6
     },
@@ -3043116,12 +3043560,10 @@
     },
     "storage": {
       "onboard": true,
-      "nvr_compatible": true,
+      "max_microsd_gb": 1500,
       "notes": "microSD/microSDHC/microSDXC up to 1.5 TB; NAS recording supported."
     },
     "audio": {
-      "microphone": true,
-      "speaker": true,
       "two_way": true
     },
     "ip_rating": "IP66",
@@ -3043137,13 +3043579,13 @@
       "Gen3 multi-exposure HDR",
       "True WDR 120 dB",
       "electronic image stabilizer (EIS)",
-      "Advanced AF with built-in LiDAR module",
+      "LiDAR or wiper support",
       "Smart/Adaptive IR up to 250 m",
       "auto-tracking of people",
       "servo feedback zero-drifting positioning",
       "3D motion-compensated noise reduction (MCTF)",
-      "wiper support",
       "quad streaming",
+      "alarm 4 in / 2 out",
       "256 presets, 8 sequence / 8 cruise / 4 auto pan",
       "extensive VCA (line crossing, LPR, face recognition, object classification)",
       "TPM 2.0, FIPS 140 compliant",
@@ -3043154,8 +3043596,7 @@
       "global"
     ],
     "status": "available",
-    "release_year": 2026,
-    "last_verified": "2026-09-24",
+    "last_verified": "2026-12-21",
     "sources": [
       "https://vicon-security.com/5mp-pro-ptz-dome-camera",
       "https://vicon-security.com/hubfs/V2005PTZ-40XIR-B%203.pdf"
@@ -3043182,6 +3043623,7 @@
       }
     },
     "cloud_dependency": "local",
+    "release_notes": "Datasheet spec table marks both LiDAR and wiper support as Yes, but its product-at-a-glance lists them as alternatives (LiDAR or wiper), so features record them as either/or.",
     "added": "2026-09-24",
     "sensor_size_inch": 0.3571,
     "substream_count": 0,
@@ -3043207,11 +3043649,14 @@
     ],
     "power_source": [
       "poe",
-      "dc"
+      "dc",
+      "ac-mains"
     ],
     "protocols": [
       "rtsp",
-      "onvif"
+      "onvif",
+      "http",
+      "rtmp"
     ],
     "video": {
       "codecs": [
@@ -3043219,7 +3043664,24 @@
         "H.264",
         "MJPEG"
       ],
-      "max_fps": 30
+      "max_fps": 30,
+      "streams": [
+        {
+          "name": "main",
+          "resolution": "3840x2160",
+          "fps": 30
+        },
+        {
+          "name": "sub",
+          "resolution": "640x480",
+          "fps": 30
+        },
+        {
+          "name": "third",
+          "resolution": "320x240",
+          "fps": 15
+        }
+      ]
     },
     "power": {
       "method": "PoE IEEE 802.3af Class 3; 12 VDC; 24 VAC",
@@ -3043230,11 +3043692,8 @@
       "ethernet_speed_mbps": 100
     },
     "storage": {
-      "onboard": true
-    },
-    "audio": {
-      "microphone": false,
-      "speaker": false
+      "onboard": true,
+      "max_microsd_gb": 128
     },
     "operating_temp_c": "-10 to 55",
     "environment": [
@@ -3043244,7 +3043703,9 @@
       "box camera; no lens included (CS/i-CS lens accepted)",
       "supports DC iris, P-iris, i-CS lenses",
       "automatic backfocus button",
-      "AI analytics",
+      "True WDR 120 dB",
+      "Starlight low-light technology",
+      "AI object classification (people, vehicles, animals)",
       "outdoor housing available (V-HSG-POE)",
       "NDAA-compliant"
     ],
@@ -3043253,7 +3043714,7 @@
       "global"
     ],
     "status": "available",
-    "last_verified": "2026-09-02",
+    "last_verified": "2026-12-21",
     "sources": [
       "https://www.vicon-security.com/",
       "https://info.vicon-security.com/hubfs/Product%20Resources/V2008-NLBox_Datasheet2.pdf"
@@ -3043276,8 +3043737,16 @@
       }
     },
     "cloud_dependency": "local",
+    "night_vision": {
+      "min_lux": 0.01,
+      "min_lux_color": 0.02
+    },
+    "dimensions_mm": "73 x 62 x 104",
+    "weight_g": 600,
     "added": "2026-09-02",
-    "sensor_size_inch": 0.5556
+    "sensor_size_inch": 0.5556,
+    "substream_count": 2,
+    "substream_max_resolution": "640x480"
   },
   {
     "id": "vicon-v2008-w0950-lpr",
@@ -3043299,7 +3043768,7 @@
       "aperture": "f/1.5",
       "varifocal": true
     },
-    "field_of_view_deg": "46.1 x 26.3",
+    "field_of_view_deg": "46.1",
     "connectivity": [
       "ethernet"
     ],
@@ -3043308,10 +3043777,15 @@
     ],
     "protocols": [
       "rtsp",
-      "onvif"
+      "onvif",
+      "http",
+      "rtmp"
     ],
     "night_vision": {
-      "type": "ir"
+      "type": "ir",
+      "range_m": 140,
+      "min_lux": 0.01,
+      "min_lux_color": 0.02
     },
     "video": {
       "codecs": [
@@ -3043319,10 +3043793,27 @@
         "H.264",
         "MJPEG"
       ],
-      "max_fps": 30
+      "max_fps": 30,
+      "streams": [
+        {
+          "name": "main",
+          "resolution": "3840x2160",
+          "fps": 30
+        },
+        {
+          "name": "sub",
+          "resolution": "640x480",
+          "fps": 30
+        },
+        {
+          "name": "third",
+          "resolution": "320x240",
+          "fps": 30
+        }
+      ]
     },
     "power": {
-      "method": "PoE",
+      "method": "PoE IEEE 802.3bt (60 W/90 W), 50-57 VDC",
       "consumption_w": 37.5
     },
     "network": {
@@ -3043344,6 +3043835,9 @@
       "embedded license plate recognition (LPR)",
       "single-lane stop-and-go applications",
       "10,000 plates per list",
+      "True WDR 120 dB",
+      "Starlight low-light technology",
+      "remote zoom and focus",
       "de-icing window heater and fan",
       "NDAA-compliant"
     ],
@@ -3043352,7 +3043846,7 @@
       "global"
     ],
     "status": "available",
-    "last_verified": "2026-09-02",
+    "last_verified": "2026-12-21",
     "sources": [
       "https://www.vicon-security.com/",
       "https://info.vicon-security.com/hubfs/Product%20Resources/Vicon-RNP-LPR-Box_datasheet.pdf"
@@ -3043376,7 +3043870,9 @@
     },
     "cloud_dependency": "local",
     "added": "2026-09-02",
-    "sensor_size_inch": 0.5556
+    "sensor_size_inch": 0.5556,
+    "substream_count": 2,
+    "substream_max_resolution": "640x480"
   },
   {
     "id": "vicon-v2008b-vf411-b",
@@ -3043402,7 +3043898,7 @@
       "aperture": "F1.5",
       "varifocal": true
     },
-    "field_of_view_deg": "H: 47.1 (tele) - 111 (wide); V: 26.6 (tele) - 60 (wide)",
+    "field_of_view_deg": "111-47.1",
     "night_vision": {
       "type": "ir",
       "range_m": 50,
@@ -3043425,7 +3043921,8 @@
     },
     "power": {
       "method": "PoE+ IEEE 802.3at (class 0); 12 VDC; 24 VAC",
-      "consumption_w": 22.37
+      "consumption_w": 22.37,
+      "poe_class": 0
     },
     "power_source": [
       "poe",
@@ -3043443,8 +3043940,6 @@
       "max_microsd_gb": 1500
     },
     "audio": {
-      "microphone": false,
-      "speaker": false,
       "two_way": true
     },
     "ip_rating": "IP67",
@@ -3043452,7 +3043947,7 @@
     "environment": [
       "outdoor"
     ],
-    "operating_temp_c": "-30 to 60 (without heater)",
+    "operating_temp_c": "-30 to 60",
     "dimensions_mm": "92 x 224.6",
     "weight_g": 780,
     "network": {
@@ -3043490,7 +3043985,7 @@
         "notes": "Add as a Generic/ONVIF camera; Blue Iris auto-discovers the RTSP stream via ONVIF."
       }
     },
-    "last_verified": "2026-12-14",
+    "last_verified": "2026-12-21",
     "cloud_dependency": "local",
     "release_notes": "Datasheet gives operating temperature -30 to 60 C without heater; the with-heater figure is internally inconsistent (-131 F vs -55 C), so only the no-heater range is recorded.",
     "added": "2026-12-19",
@@ -3043519,21 +3044014,26 @@
       "aperture": "f/1.5 - f/2.8",
       "varifocal": true
     },
-    "field_of_view_deg": "H: 46 (tele) - 98 (wide); V: 26 (tele) - 54 (wide)",
+    "field_of_view_deg": "98-46",
     "connectivity": [
       "ethernet"
     ],
     "power_source": [
       "poe",
-      "dc"
+      "dc",
+      "ac-mains"
     ],
     "protocols": [
       "rtsp",
-      "onvif"
+      "onvif",
+      "http",
+      "rtmp"
     ],
     "night_vision": {
       "type": "ir",
-      "range_m": 40
+      "range_m": 40,
+      "min_lux": 0.01,
+      "min_lux_color": 0.02
     },
     "video": {
       "codecs": [
@@ -3043541,7 +3044041,24 @@
         "H.264",
         "MJPEG"
       ],
-      "max_fps": 30
+      "max_fps": 30,
+      "streams": [
+        {
+          "name": "main",
+          "resolution": "3840x2160",
+          "fps": 30
+        },
+        {
+          "name": "sub",
+          "resolution": "640x480",
+          "fps": 30
+        },
+        {
+          "name": "third",
+          "resolution": "320x240",
+          "fps": 30
+        }
+      ]
     },
     "power": {
       "method": "PoE+ IEEE 802.3at Class 4; 12 VDC; 24 VAC",
@@ -3043553,11 +3044070,7 @@
     },
     "storage": {
       "onboard": true,
-      "max_microsd_gb": 32
-    },
-    "audio": {
-      "microphone": false,
-      "speaker": false
+      "notes": "32 GB microSD card supplied"
     },
     "ip_rating": "IP67",
     "ik_rating": "IK10",
@@ -3043571,8 +3044084,10 @@
       "embedded license plate recognition (LPR)",
       "supports plates from over 70 countries",
       "10,000 plates per list",
+      "True WDR 120 dB",
+      "Starlight low-light technology",
       "smart/adaptive IR",
-      "motorized zoom and focus autoiris lens",
+      "motorized zoom and focus P-iris lens",
       "dual heater system",
       "NDAA-compliant"
     ],
@@ -3043581,7 +3044096,7 @@
       "global"
     ],
     "status": "available",
-    "last_verified": "2026-09-02",
+    "last_verified": "2026-12-21",
     "sources": [
       "https://www.vicon-security.com/",
       "https://info.vicon-security.com/hubfs/Product%20Resources/Vicon-RNP-LPR-Bullet_datasheet.pdf"
@@ -3043605,7 +3044120,9 @@
     },
     "cloud_dependency": "local",
     "added": "2026-09-02",
-    "sensor_size_inch": 0.5556
+    "sensor_size_inch": 0.5556,
+    "substream_count": 2,
+    "substream_max_resolution": "640x480"
   },
   {
     "id": "vicon-v2008b-w310mir",
@@ -3043627,22 +3044144,26 @@
       "aperture": "f/1.5 - f/2.8",
       "varifocal": true
     },
-    "field_of_view_deg": "H: 46 (tele) - 98 (wide); V: 26 (tele) - 54 (wide)",
+    "field_of_view_deg": "98-46",
     "connectivity": [
       "ethernet"
     ],
     "power_source": [
       "poe",
-      "dc"
+      "dc",
+      "ac-mains"
     ],
     "protocols": [
       "rtsp",
-      "onvif"
+      "onvif",
+      "http",
+      "rtmp"
     ],
     "night_vision": {
       "type": "ir",
       "range_m": 40,
-      "min_lux_color": 0.02
+      "min_lux_color": 0.02,
+      "min_lux": 0.01
     },
     "video": {
       "codecs": [
@@ -3043650,7 +3044171,24 @@
         "H.264",
         "MJPEG"
       ],
-      "max_fps": 30
+      "max_fps": 30,
+      "streams": [
+        {
+          "name": "main",
+          "resolution": "3840x2160",
+          "fps": 30
+        },
+        {
+          "name": "sub",
+          "resolution": "640x480",
+          "fps": 30
+        },
+        {
+          "name": "third",
+          "resolution": "320x240",
+          "fps": 30
+        }
+      ]
     },
     "power": {
       "method": "PoE+ IEEE 802.3at Class 4; 12 VDC; 24 VAC",
@@ -3043663,10 +3044201,6 @@
     "storage": {
       "onboard": true,
       "max_microsd_gb": 128
-    },
-    "audio": {
-      "microphone": false,
-      "speaker": false
     },
     "ip_rating": "IP67",
     "ik_rating": "IK10",
@@ -3043695,7 +3044229,7 @@
       "global"
     ],
     "status": "available",
-    "last_verified": "2026-09-02",
+    "last_verified": "2026-12-21",
     "sources": [
       "https://www.vicon-security.com/",
       "https://info.vicon-security.com/hubfs/Product%20Resources/V2000B-Bullet-Series_Datasheet.pdf"
@@ -3043719,7 +3044253,9 @@
     },
     "cloud_dependency": "local",
     "added": "2026-09-02",
-    "sensor_size_inch": 0.5556
+    "sensor_size_inch": 0.5556,
+    "substream_count": 2,
+    "substream_max_resolution": "640x480"
   },
   {
     "id": "vicon-v2008b-w818lpr",
@@ -3043747,15 +3044283,20 @@
     ],
     "power_source": [
       "poe",
-      "dc"
+      "dc",
+      "ac-mains"
     ],
     "protocols": [
       "rtsp",
-      "onvif"
+      "onvif",
+      "http",
+      "rtmp"
     ],
     "night_vision": {
       "type": "ir",
-      "range_m": 40
+      "range_m": 40,
+      "min_lux": 0.01,
+      "min_lux_color": 0.01
     },
     "video": {
       "codecs": [
@@ -3043763,7 +3044304,24 @@
         "H.264",
         "MJPEG"
       ],
-      "max_fps": 30
+      "max_fps": 30,
+      "streams": [
+        {
+          "name": "main",
+          "resolution": "3840x2160",
+          "fps": 30
+        },
+        {
+          "name": "sub",
+          "resolution": "640x480",
+          "fps": 30
+        },
+        {
+          "name": "third",
+          "resolution": "320x240",
+          "fps": 30
+        }
+      ]
     },
     "power": {
       "method": "PoE+ IEEE 802.3at Class 4; 12 VDC; 24 VAC",
@@ -3043775,11 +3044333,7 @@
     },
     "storage": {
       "onboard": true,
-      "max_microsd_gb": 32
-    },
-    "audio": {
-      "microphone": false,
-      "speaker": false
+      "notes": "32 GB microSD card supplied"
     },
     "ip_rating": "IP67",
     "ik_rating": "IK10",
@@ -3043793,8 +3044347,10 @@
       "embedded license plate recognition (LPR)",
       "supports plates from over 70 countries",
       "10,000 plates per list",
+      "True WDR 120 dB",
+      "Starlight low-light technology",
       "smart/adaptive IR",
-      "motorized zoom and focus autoiris lens",
+      "motorized zoom and focus P-iris lens",
       "dual heater system",
       "NDAA-compliant"
     ],
@@ -3043803,7 +3044359,7 @@
       "global"
     ],
     "status": "available",
-    "last_verified": "2026-09-02",
+    "last_verified": "2026-12-21",
     "sources": [
       "https://www.vicon-security.com/",
       "https://info.vicon-security.com/hubfs/Product%20Resources/Vicon-RNP-LPR-Bullet_datasheet.pdf"
@@ -3043826,8 +3044382,11 @@
       }
     },
     "cloud_dependency": "local",
+    "field_of_view_deg": "60-25",
     "added": "2026-09-02",
-    "sensor_size_inch": 0.5556
+    "sensor_size_inch": 0.5556,
+    "substream_count": 2,
+    "substream_max_resolution": "640x480"
   },
   {
     "id": "vicon-v2008b-w818mir",
@@ -3043849,22 +3044408,26 @@
       "aperture": "f/1.6 - f/2.8",
       "varifocal": true
     },
-    "field_of_view_deg": "H: 25 (tele) - 60 (wide); V: 12 (tele) - 33 (wide)",
+    "field_of_view_deg": "60-25",
     "connectivity": [
       "ethernet"
     ],
     "power_source": [
       "poe",
-      "dc"
+      "dc",
+      "ac-mains"
     ],
     "protocols": [
       "rtsp",
-      "onvif"
+      "onvif",
+      "http",
+      "rtmp"
     ],
     "night_vision": {
       "type": "ir",
       "range_m": 40,
-      "min_lux_color": 0.01
+      "min_lux_color": 0.01,
+      "min_lux": 0.01
     },
     "video": {
       "codecs": [
@@ -3043872,7 +3044435,24 @@
         "H.264",
         "MJPEG"
       ],
-      "max_fps": 30
+      "max_fps": 30,
+      "streams": [
+        {
+          "name": "main",
+          "resolution": "3840x2160",
+          "fps": 30
+        },
+        {
+          "name": "sub",
+          "resolution": "640x480",
+          "fps": 30
+        },
+        {
+          "name": "third",
+          "resolution": "320x240",
+          "fps": 30
+        }
+      ]
     },
     "power": {
       "method": "PoE+ IEEE 802.3at Class 4; 12 VDC; 24 VAC",
@@ -3043885,10 +3044465,6 @@
     "storage": {
       "onboard": true,
       "max_microsd_gb": 128
-    },
-    "audio": {
-      "microphone": false,
-      "speaker": false
     },
     "ip_rating": "IP67",
     "ik_rating": "IK10",
@@ -3043917,7 +3044493,7 @@
       "global"
     ],
     "status": "available",
-    "last_verified": "2026-09-02",
+    "last_verified": "2026-12-21",
     "sources": [
       "https://www.vicon-security.com/",
       "https://info.vicon-security.com/hubfs/Product%20Resources/V2000B-Bullet-Series_Datasheet.pdf"
@@ -3043941,7 +3044517,9 @@
     },
     "cloud_dependency": "local",
     "added": "2026-09-02",
-    "sensor_size_inch": 0.5556
+    "sensor_size_inch": 0.5556,
+    "substream_count": 2,
+    "substream_max_resolution": "640x480"
   },
   {
     "id": "vicon-v2008bx-nl-b",
@@ -3043982,7 +3044560,8 @@
     },
     "power": {
       "method": "PoE IEEE 802.3af (class 0); 12 VDC; 24 VAC",
-      "consumption_w": 11.55
+      "consumption_w": 11.55,
+      "poe_class": 0
     },
     "power_source": [
       "poe",
@@ -3044001,7 +3044580,6 @@
     },
     "audio": {
       "microphone": true,
-      "speaker": false,
       "two_way": true
     },
     "environment": [
@@ -3044045,7 +3044623,7 @@
         "notes": "Add as a Generic/ONVIF camera; Blue Iris auto-discovers the RTSP stream via ONVIF."
       }
     },
-    "last_verified": "2026-12-14",
+    "last_verified": "2026-12-21",
     "cloud_dependency": "local",
     "release_notes": "Box camera sold without lens; lens and field of view depend on the chosen CS/i-CS lens. No built-in IR; IP/IK ratings apply only to the optional V-HSG-POE housing and are not recorded. Datasheet lists BW min. illumination (0.05 lux) higher than color (0.02 lux); only the color figure is recorded.",
     "added": "2026-12-19",
@@ -3044077,7 +3044655,7 @@
       "aperture": "F1.5",
       "varifocal": true
     },
-    "field_of_view_deg": "H: 47.1 (tele) - 111 (wide); V: 26.6 (tele) - 60 (wide)",
+    "field_of_view_deg": "111-47.1",
     "night_vision": {
       "type": "ir",
       "range_m": 50,
@@ -3044100,7 +3044678,8 @@
     },
     "power": {
       "method": "PoE+ IEEE 802.3at (class 0); 12 VDC; 24 VAC",
-      "consumption_w": 22.37
+      "consumption_w": 22.37,
+      "poe_class": 0
     },
     "power_source": [
       "poe",
@@ -3044118,8 +3044697,6 @@
       "max_microsd_gb": 1500
     },
     "audio": {
-      "microphone": false,
-      "speaker": false,
       "two_way": true
     },
     "ip_rating": "IP66",
@@ -3044127,7 +3044704,7 @@
     "environment": [
       "outdoor"
     ],
-    "operating_temp_c": "-30 to 60 (without heater)",
+    "operating_temp_c": "-30 to 60",
     "dimensions_mm": "133.8 x 117.4",
     "weight_g": 760,
     "network": {
@@ -3044165,7 +3044742,7 @@
         "notes": "Add as a Generic/ONVIF camera; Blue Iris auto-discovers the RTSP stream via ONVIF."
       }
     },
-    "last_verified": "2026-12-14",
+    "last_verified": "2026-12-21",
     "cloud_dependency": "local",
     "release_notes": "Datasheet gives operating temperature -30 to 60 C without heater; the with-heater figure is internally inconsistent (-131 F vs -55 C), so only the no-heater range is recorded.",
     "added": "2026-12-19",
@@ -3044193,22 +3044770,26 @@
       "aperture": "f/1.5 - f/2.8",
       "varifocal": true
     },
-    "field_of_view_deg": "H: 46 (tele) - 98 (wide); V: 26 (tele) - 54 (wide)",
+    "field_of_view_deg": "98-46",
     "connectivity": [
       "ethernet"
     ],
     "power_source": [
       "poe",
-      "dc"
+      "dc",
+      "ac-mains"
     ],
     "protocols": [
       "rtsp",
-      "onvif"
+      "onvif",
+      "http",
+      "rtmp"
     ],
     "night_vision": {
       "type": "ir",
       "range_m": 40,
-      "min_lux_color": 0.02
+      "min_lux_color": 0.02,
+      "min_lux": 0.01
     },
     "video": {
       "codecs": [
@@ -3044216,7 +3044797,24 @@
         "H.264",
         "MJPEG"
       ],
-      "max_fps": 30
+      "max_fps": 30,
+      "streams": [
+        {
+          "name": "main",
+          "resolution": "3840x2160",
+          "fps": 30
+        },
+        {
+          "name": "sub",
+          "resolution": "640x480",
+          "fps": 30
+        },
+        {
+          "name": "third",
+          "resolution": "320x240",
+          "fps": 30
+        }
+      ]
     },
     "power": {
       "method": "PoE IEEE 802.3af Class 3; 12 VDC; 24 VAC",
@@ -3044229,10 +3044827,6 @@
     "storage": {
       "onboard": true,
       "max_microsd_gb": 128
-    },
-    "audio": {
-      "microphone": false,
-      "speaker": false
     },
     "ip_rating": "IP67",
     "ik_rating": "IK10",
@@ -3044261,7 +3044855,7 @@
       "global"
     ],
     "status": "available",
-    "last_verified": "2026-09-02",
+    "last_verified": "2026-12-21",
     "sources": [
       "https://www.vicon-security.com/",
       "https://info.vicon-security.com/hubfs/Product%20Resources/V2000D-Dome-Series_Datasheet1.pdf"
@@ -3044285,7 +3044879,9 @@
     },
     "cloud_dependency": "local",
     "added": "2026-09-02",
-    "sensor_size_inch": 0.5556
+    "sensor_size_inch": 0.5556,
+    "substream_count": 2,
+    "substream_max_resolution": "640x480"
   },
   {
     "id": "vicon-v2008d-w818mir",
@@ -3044307,22 +3044903,26 @@
       "aperture": "f/1.6 - f/2.8",
       "varifocal": true
     },
-    "field_of_view_deg": "H: 25 (tele) - 60 (wide); V: 12 (tele) - 33 (wide)",
+    "field_of_view_deg": "60-25",
     "connectivity": [
       "ethernet"
     ],
     "power_source": [
       "poe",
-      "dc"
+      "dc",
+      "ac-mains"
     ],
     "protocols": [
       "rtsp",
-      "onvif"
+      "onvif",
+      "http",
+      "rtmp"
     ],
     "night_vision": {
       "type": "ir",
       "range_m": 40,
-      "min_lux_color": 0.01
+      "min_lux_color": 0.01,
+      "min_lux": 0.01
     },
     "video": {
       "codecs": [
@@ -3044330,7 +3044930,24 @@
         "H.264",
         "MJPEG"
       ],
-      "max_fps": 30
+      "max_fps": 30,
+      "streams": [
+        {
+          "name": "main",
+          "resolution": "3840x2160",
+          "fps": 30
+        },
+        {
+          "name": "sub",
+          "resolution": "640x480",
+          "fps": 30
+        },
+        {
+          "name": "third",
+          "resolution": "320x240",
+          "fps": 30
+        }
+      ]
     },
     "power": {
       "method": "PoE IEEE 802.3af Class 3; 12 VDC; 24 VAC",
@@ -3044343,10 +3044960,6 @@
     "storage": {
       "onboard": true,
       "max_microsd_gb": 128
-    },
-    "audio": {
-      "microphone": false,
-      "speaker": false
     },
     "ip_rating": "IP67",
     "ik_rating": "IK10",
@@ -3044375,7 +3044988,7 @@
       "global"
     ],
     "status": "available",
-    "last_verified": "2026-09-02",
+    "last_verified": "2026-12-21",
     "sources": [
       "https://www.vicon-security.com/",
       "https://info.vicon-security.com/hubfs/Product%20Resources/V2000D-Dome-Series_Datasheet1.pdf"
@@ -3044399,7 +3045012,9 @@
     },
     "cloud_dependency": "local",
     "added": "2026-09-02",
-    "sensor_size_inch": 0.5556
+    "sensor_size_inch": 0.5556,
+    "substream_count": 2,
+    "substream_max_resolution": "640x480"
   },
   {
     "id": "vicon-v2008ptz-30xir-b",
@@ -3044422,11 +3045037,10 @@
     "sensor": "1/1.8\" Progressive CMOS",
     "lens": {
       "count": 1,
-      "focal_length_mm": "6.9-214.6",
       "aperture": "F1.35",
       "varifocal": true
     },
-    "field_of_view_deg": "2.3-62 H / 1.3-35.8 V",
+    "field_of_view_deg": "62-2.3",
     "night_vision": {
       "type": "ir",
       "range_m": 250,
@@ -3044443,14 +3045057,13 @@
         {
           "resolution": "3840x2160",
           "fps": 30,
-          "codec": "H.265",
           "name": "main"
         }
       ]
     },
     "power": {
       "method": "PoE 802.3bt Type 3 / 24 VAC",
-      "consumption_w": 51,
+      "consumption_w": 53.1,
       "poe_class": 6
     },
     "power_source": [
@@ -3044465,11 +3045078,9 @@
     ],
     "storage": {
       "onboard": true,
-      "nvr_compatible": true
+      "max_microsd_gb": 1500
     },
     "audio": {
-      "microphone": true,
-      "speaker": true,
       "two_way": true
     },
     "ptz": {
@@ -3044481,12 +3045092,12 @@
     "ip_rating": "IP66",
     "weight_g": 5500,
     "features": [
-      "8MP Roughneck Pro ruggedized PTZ dome, 31x optical zoom (6.9-214.6 mm) with motorized focus and P-iris",
+      "8MP Roughneck Pro ruggedized PTZ dome, 31x optical zoom with motorized focus and P-iris",
       "Multi-exposure HDR Gen3 engine (120 dB WDR), electronic image stabilizer (EIS), LiDAR-assisted advanced autofocus",
       "Smart/Adaptive IR up to 820 ft (250 m), true day/night ICR, auto-tracking of people, servo feedback zero drift",
       "endless 360 pan (0.1-300/s), -20 to 100 tilt, 256 presets, 8 sequence / 8 cruise / 4 auto-pan",
       "quad streaming H.265/H.264/MJPEG up to 30 fps (8MP) / 60 fps (2MP), 2-way audio, 4 alarm in / 2 out",
-      "PoE 802.3bt Type 3 (max 51 W) or 24 VAC, heater, IP66/IK10/NEMA4X, microSD to 1.5 TB, ONVIF S/G/T/M, NDAA/GSA/TAA"
+      "PoE 802.3bt Type 3 (max 51 W) or 24 VAC (max 53.1 W), heater, IP66/IK10/NEMA4X, microSD to 1.5 TB, ONVIF S/G/T/M, NDAA/GSA/TAA"
     ],
     "configs": {
       "frigate": {
@@ -3044508,7 +3045119,7 @@
     "sources": [
       "https://vicon-security.com/hubfs/V2008PTZ-30XIR-B_Datasheet.pdf"
     ],
-    "last_verified": "2026-09-28",
+    "last_verified": "2026-12-21",
     "markets": [
       "us",
       "emea",
@@ -3044517,8 +3045128,12 @@
     "cloud_dependency": "local",
     "ik_rating": "IK10",
     "operating_temp_c": "-40 to 60",
-    "dimensions_mm": "Ø241 × 349 mm",
+    "dimensions_mm": "Ø241 x 349 (with sunshield)",
     "ndaa_compliant": true,
+    "network": {
+      "ethernet_speed_mbps": 1000
+    },
+    "release_notes": "Datasheet spec table gives the focal length as 6.9-214.6 mm but the ordering information says 4.5-135 mm, so focal length is not recorded.",
     "added": "2026-09-29",
     "sensor_size_inch": 0.5556,
     "substream_count": 0,
@@ -3044544,7 +3045159,7 @@
       "aperture": "f/1.5 - f/5.3",
       "varifocal": true
     },
-    "field_of_view_deg": "H: 2.0 (tele) - 60.4 (wide); V: 1.2 (tele) - 35.9 (wide)",
+    "field_of_view_deg": "60.4-2.0",
     "connectivity": [
       "ethernet"
     ],
@@ -3044554,11 +3045169,15 @@
     ],
     "protocols": [
       "rtsp",
-      "onvif"
+      "onvif",
+      "http",
+      "rtmp"
     ],
     "night_vision": {
       "type": "ir",
-      "range_m": 400
+      "range_m": 400,
+      "min_lux": 0.01,
+      "min_lux_color": 0.04
     },
     "video": {
       "codecs": [
@@ -3044569,8 +3045188,7 @@
       "max_fps": 30
     },
     "ptz": {
-      "autotracking": true,
-      "onvif_ptz": "continuous"
+      "autotracking": true
     },
     "power": {
       "method": "PoE++ IEEE 802.3bt Class 8; 24 VAC",
@@ -3044597,11 +3045215,16 @@
     ],
     "features": [
       "35X optical zoom (8X digital)",
+      "P-iris",
+      "optical image stabilization",
+      "True WDR 130 dB",
+      "Starlight low-light technology",
       "360 continuous pan; tilt -20 to 90; 256 presets",
       "auto-tracking of people",
       "adaptive IR to 400 m",
+      "speed-dry",
       "two-way audio",
-      "AI analytics (intrusion, line cross, loitering, tailgating, crowding)",
+      "video analytics (intrusion, line cross, loitering, tailgating, crowding)",
       "NDAA-compliant"
     ],
     "ndaa_compliant": true,
@@ -3044609,7 +3045232,7 @@
       "global"
     ],
     "status": "available",
-    "last_verified": "2026-09-02",
+    "last_verified": "2026-12-21",
     "sources": [
       "https://www.vicon-security.com/",
       "https://info.vicon-security.com/hubfs/Product%20Resources/Vicon-RNAI-4K-PTZ-DS.pdf"
@@ -3044657,7 +3045280,6 @@
     "lens": {
       "count": 1,
       "focal_length_mm": "1.7",
-      "aperture": "F2.0",
       "varifocal": false
     },
     "field_of_view_deg": "360",
@@ -3044676,7 +3045298,6 @@
         {
           "resolution": "3520x3520",
           "fps": 30,
-          "codec": "H.265",
           "name": "main"
         }
       ]
@@ -3044698,11 +3045319,10 @@
     ],
     "storage": {
       "onboard": true,
-      "nvr_compatible": true
+      "max_microsd_gb": 1500
     },
     "audio": {
       "microphone": true,
-      "speaker": true,
       "two_way": true
     },
     "environment": [
@@ -3044712,9 +3045332,9 @@
     "weight_g": 700,
     "features": [
       "12MP Roughneck Pro panoramic fisheye dome, 1/1.6\" Sony sensor, 360 hemispheric view",
-      "fixed 1.7 mm F2.0 fisheye lens, edge + backend dewarping (digital PTZ / panorama / quad view)",
+      "fixed 1.7 mm fisheye lens, edge + backend dewarping (digital PTZ / panorama / quad view)",
       "AI Engine Gen 2 (deep neural network), human/vehicle classification, people counting, line crossing",
-      "HDR 120 dB, true day/night ICR, 3D MCTF noise reduction, integrated IR to 15 m",
+      "HDR, 120 dB WDR, true day/night ICR, 3D MCTF noise reduction, integrated IR to 15 m",
       "quad streaming H.265/H.264/MJPEG at 30 fps, 2-way audio, built-in mic, 1 alarm in / 1 out",
       "PoE 802.3at (20.6 W) or 12 VDC, IP66/IK10, microSD to 1.5 TB, ONVIF S/G/T/M, NDAA compliant"
     ],
@@ -3044738,7 +3045358,7 @@
     "sources": [
       "https://vicon-security.com/hubfs/V2012FE-B_Datasheet.pdf"
     ],
-    "last_verified": "2026-09-28",
+    "last_verified": "2026-12-21",
     "markets": [
       "us",
       "emea",
@@ -3044747,8 +3045367,12 @@
     "cloud_dependency": "local",
     "ik_rating": "IK10",
     "operating_temp_c": "-30 to 60",
-    "dimensions_mm": "147 × 62.8 mm",
+    "dimensions_mm": "147 x 62.8",
     "ndaa_compliant": true,
+    "network": {
+      "ethernet_speed_mbps": 1000
+    },
+    "release_notes": "Datasheet spec table gives the fisheye lens as F2.0 but the ordering information says f/1.6, so aperture is not recorded. Operating temperature is the no-heater range (-30 to 60 C); the with-heater figure is internally inconsistent (-131 F vs -55 C).",
     "added": "2026-09-29",
     "sensor_size_inch": 0.625,
     "substream_count": 0,
@@ -3044769,22 +3045393,28 @@
     "sensor": "4x 1/2.8\" 5MP CMOS progressive scan Starlight",
     "lens": {
       "count": 4,
-      "aperture": "f/1.4 - f/2.8"
+      "aperture": "f/1.4 - f/2.8",
+      "focal_length_mm": "3.1-10",
+      "varifocal": true
     },
     "connectivity": [
       "ethernet"
     ],
     "power_source": [
       "poe",
-      "dc"
+      "dc",
+      "ac-mains"
     ],
     "protocols": [
       "rtsp",
-      "onvif"
+      "onvif",
+      "http"
     ],
     "night_vision": {
       "type": "ir",
-      "range_m": 40
+      "range_m": 40,
+      "min_lux": 0.01,
+      "min_lux_color": 0.03
     },
     "video": {
       "codecs": [
@@ -3044817,10 +3045447,11 @@
       "outdoor"
     ],
     "features": [
-      "multi-sensor panoramic (four repositionable sensors)",
+      "multi-sensor panoramic (four remotely repositionable sensors)",
       "180/270/360 degree preset views",
       "True WDR 120 dB",
       "Starlight low-light",
+      "AI object classification (people, vehicles, animals)",
       "two-way audio",
       "NDAA-compliant"
     ],
@@ -3044829,7 +3045460,7 @@
       "global"
     ],
     "status": "available",
-    "last_verified": "2026-10-01",
+    "last_verified": "2026-12-21",
     "sources": [
       "https://www.vicon-security.com/",
       "https://info.vicon-security.com/hubfs/Product%20Resources/Vicon-RNAI-Multi-Sensor_DS.pdf",
@@ -3044856,6 +3045487,7 @@
       }
     },
     "cloud_dependency": "local",
+    "field_of_view_deg": "96-32",
     "added": "2026-09-02",
     "sensor_size_inch": 0.3571
   },
@@ -3044874,22 +3045506,28 @@
     "sensor": "4x 1/1.8\" 8MP CMOS progressive scan Starlight",
     "lens": {
       "count": 4,
-      "aperture": "f/1.5 - f/2.8"
+      "aperture": "f/1.5 - f/2.8",
+      "focal_length_mm": "3.6-10",
+      "varifocal": true
     },
     "connectivity": [
       "ethernet"
     ],
     "power_source": [
       "poe",
-      "dc"
+      "dc",
+      "ac-mains"
     ],
     "protocols": [
       "rtsp",
-      "onvif"
+      "onvif",
+      "http"
     ],
     "night_vision": {
       "type": "ir",
-      "range_m": 40
+      "range_m": 40,
+      "min_lux": 0.01,
+      "min_lux_color": 0.02
     },
     "video": {
       "codecs": [
@@ -3044922,10 +3045560,11 @@
       "outdoor"
     ],
     "features": [
-      "multi-sensor panoramic (four repositionable sensors)",
+      "multi-sensor panoramic (four remotely repositionable sensors)",
       "180/270/360 degree preset views",
       "True WDR 120 dB",
       "Starlight low-light",
+      "AI object classification (people, vehicles, animals)",
       "two-way audio",
       "NDAA-compliant"
     ],
@@ -3044934,7 +3045573,7 @@
       "global"
     ],
     "status": "available",
-    "last_verified": "2026-10-01",
+    "last_verified": "2026-12-21",
     "sources": [
       "https://www.vicon-security.com/",
       "https://info.vicon-security.com/hubfs/Product%20Resources/Vicon-RNAI-Multi-Sensor_DS.pdf",
@@ -3044961,6 +3045600,7 @@
       }
     },
     "cloud_dependency": "local",
+    "field_of_view_deg": "98-46",
     "added": "2026-09-02",
     "sensor_size_inch": 0.5556
   },
@@ -3044982,18 +3045622,18 @@
       "max_height": 1080,
       "label": "2MP (1920x1080)"
     },
-    "sensor": "1/2.8\" CMOS",
+    "sensor": "1/2.8\" Sony STARVIS CMOS",
     "lens": {
       "count": 1,
       "focal_length_mm": "3.1-10",
       "aperture": "f/1.4-f/2.8",
       "varifocal": true
     },
-    "field_of_view_deg": "39-100 H / 22-55 V",
+    "field_of_view_deg": "100-39",
     "night_vision": {
       "type": "ir",
-      "range_m": 40,
-      "min_lux_color": 0.04
+      "range_m": 60,
+      "min_lux_color": 0.01
     },
     "video": {
       "codecs": [
@@ -3045004,10 +3045644,24 @@
       "max_fps": 30,
       "streams": [
         {
+          "name": "main",
           "resolution": "1920x1080",
-          "fps": 30,
-          "codec": "H.265",
-          "name": "main"
+          "fps": 30
+        },
+        {
+          "name": "sub",
+          "resolution": "1920x1080",
+          "fps": 30
+        },
+        {
+          "name": "third",
+          "resolution": "384x216",
+          "fps": 30
+        },
+        {
+          "name": "fourth",
+          "resolution": "384x216",
+          "fps": 30
         }
       ]
     },
@@ -3045026,24 +3045680,26 @@
     ],
     "storage": {
       "onboard": true,
+      "max_microsd_gb": 512,
       "nvr_compatible": true
     },
     "audio": {
-      "microphone": false,
       "two_way": true
     },
     "environment": [
       "outdoor"
     ],
-    "ip_rating": "IP66",
+    "ip_rating": "IP67",
     "weight_g": 1450,
     "features": [
-      "2MP Roughneck outdoor bullet camera (India market), 1/2.8\" CMOS, true WDR 120 dB",
+      "2MP Roughneck outdoor Starlight bullet camera, 1/2.8\" Sony STARVIS CMOS, true WDR 120 dB",
       "motorized 3.1-10 mm 3.2x optical zoom P-iris lens with smart focus",
-      "Smart IR to 131 ft (40 m), true day/night ICR",
-      "quad streaming H.265/H.264/MJPEG at 30 fps, 2-way audio, 1 alarm in / 1 out",
-      "PoE 802.3af or 12 VDC (9 W), microSD to 512 GB, ONVIF Profile S/G/T",
-      "metal housing, IP66/IK10, NDAA compliant, STQC IoTSCS cyber-security certified"
+      "Smart IR to 196.8 ft (60 m), true day/night (IR cut filter)",
+      "quad streaming H.265/H.264/M-JPEG at 30 fps",
+      "two-way audio (line in/out, G.711), 1 alarm in / 1 out",
+      "VCA: motion, tampering, intrusion/line cross",
+      "PoE 802.3af or 12 VDC (9 W), microSD up to 512 GB, ONVIF Profile S/G/T/M",
+      "metal housing, IP67, IK10, NEMA-4X, NDAA compliant, STQC IoTSCS cyber-security certified"
     ],
     "configs": {
       "frigate": {
@@ -3045065,19 +3045721,255 @@
     "sources": [
       "https://vicon-security.com/hubfs/Product%20Resources/V2102B-W310MIR-A_Datasheet4%202.pdf"
     ],
-    "last_verified": "2026-09-28",
+    "last_verified": "2026-12-21",
     "markets": [
       "in"
     ],
     "cloud_dependency": "local",
     "ik_rating": "IK10",
-    "operating_temp_c": "-40 to 50",
-    "dimensions_mm": "303.8 × 108.7 × 122 mm",
+    "operating_temp_c": "-40 to 60",
+    "dimensions_mm": "303.8 x 108.7 x 122",
     "ndaa_compliant": true,
+    "network": {
+      "ethernet_speed_mbps": 100
+    },
     "added": "2026-09-29",
     "sensor_size_inch": 0.3571,
-    "substream_count": 0,
-    "substream_max_resolution": null
+    "substream_count": 3,
+    "substream_max_resolution": "1920x1080"
+  },
+  {
+    "id": "vicon-v2102b-w313mir",
+    "brand": "Vicon",
+    "model": "V2102B-W313MIR",
+    "aliases": [
+      "Vicon V2102B-W313MIR"
+    ],
+    "type": "bullet",
+    "resolution": {
+      "megapixels": 2,
+      "max_width": 1920,
+      "max_height": 1080,
+      "label": "1080p"
+    },
+    "sensor": "1/2.8\" CMOS",
+    "lens": {
+      "focal_length_mm": "3.1-10",
+      "aperture": "f/1.4 - f/2.8",
+      "varifocal": true
+    },
+    "field_of_view_deg": "102-34",
+    "connectivity": [
+      "ethernet"
+    ],
+    "power_source": [
+      "poe",
+      "dc"
+    ],
+    "protocols": [
+      "rtsp",
+      "onvif",
+      "http",
+      "rtmp"
+    ],
+    "night_vision": {
+      "type": "ir",
+      "range_m": 30,
+      "min_lux": 0.01,
+      "min_lux_color": 0.015
+    },
+    "video": {
+      "codecs": [
+        "H.265",
+        "H.264",
+        "MJPEG"
+      ],
+      "max_fps": 30,
+      "streams": [
+        {
+          "name": "main",
+          "resolution": "1920x1080",
+          "fps": 30
+        },
+        {
+          "name": "sub",
+          "resolution": "1920x1080",
+          "fps": 30
+        },
+        {
+          "name": "third",
+          "resolution": "1280x720",
+          "fps": 30
+        }
+      ]
+    },
+    "power": {
+      "method": "PoE IEEE 802.3af Class 3; 12 VDC",
+      "consumption_w": 7.6,
+      "poe_class": 3
+    },
+    "network": {
+      "ethernet_speed_mbps": 100
+    },
+    "storage": {
+      "onboard": true,
+      "max_microsd_gb": 128
+    },
+    "ip_rating": "IP67",
+    "ik_rating": "IK08",
+    "dimensions_mm": "84 x 79 x 177",
+    "weight_g": 900,
+    "operating_temp_c": "-30 to 60",
+    "environment": [
+      "outdoor"
+    ],
+    "features": [
+      "True WDR 120 dB",
+      "true day/night IR cut filter",
+      "smart/adjustable IR (16 LEDs, 850 nm)",
+      "motorized zoom and focus varifocal lens (3.2x optical)",
+      "DC autoiris",
+      "triple streaming",
+      "smart encoding",
+      "corridor mode",
+      "privacy masking (8 masks)",
+      "motion and tamper detection",
+      "ONVIF Profile S/T/G/Q",
+      "NDAA/GSA/TAA-compliant"
+    ],
+    "ndaa_compliant": true,
+    "markets": [
+      "global"
+    ],
+    "status": "available",
+    "last_verified": "2026-12-21",
+    "sources": [
+      "https://vicon-security.com/hubfs/Product%20Resources/V2100B-Bullet-Series_DatasheetSP.pdf",
+      "https://vicon-security.com/product/v2102b-w313mir"
+    ],
+    "cloud_dependency": "local",
+    "release_notes": "Only a Spanish-language V2100B series datasheet (V318-00-01) is published. Its ordering table lists the lens as 2.7-13.5 mm while the specification table and the product page give 3.1-10 mm; 3.1-10 mm is recorded. The feature list mentions 24 VAC but the electrical specification lists only PoE and 12 VDC, so 24 VAC is not recorded.",
+    "added": "2026-12-21",
+    "sensor_size_inch": 0.3571,
+    "substream_count": 2,
+    "substream_max_resolution": "1920x1080"
+  },
+  {
+    "id": "vicon-v2102d-w313mir",
+    "brand": "Vicon",
+    "model": "V2102D-W313MIR",
+    "aliases": [
+      "Vicon V2102D-W313MIR"
+    ],
+    "type": "dome",
+    "resolution": {
+      "megapixels": 2,
+      "max_width": 1920,
+      "max_height": 1080,
+      "label": "1080p"
+    },
+    "sensor": "1/2.8\" CMOS",
+    "lens": {
+      "focal_length_mm": "3.1-10",
+      "aperture": "f/1.4 - f/2.8",
+      "varifocal": true
+    },
+    "field_of_view_deg": "102-34",
+    "connectivity": [
+      "ethernet"
+    ],
+    "power_source": [
+      "poe",
+      "dc"
+    ],
+    "protocols": [
+      "rtsp",
+      "onvif",
+      "http",
+      "rtmp"
+    ],
+    "night_vision": {
+      "type": "ir",
+      "range_m": 30,
+      "min_lux": 0.005,
+      "min_lux_color": 0.015
+    },
+    "video": {
+      "codecs": [
+        "H.265",
+        "H.264",
+        "MJPEG"
+      ],
+      "max_fps": 30,
+      "streams": [
+        {
+          "name": "main",
+          "resolution": "1920x1080",
+          "fps": 30
+        },
+        {
+          "name": "sub",
+          "resolution": "1920x1080",
+          "fps": 30
+        },
+        {
+          "name": "third",
+          "resolution": "1280x720",
+          "fps": 30
+        }
+      ]
+    },
+    "power": {
+      "method": "PoE IEEE 802.3af Class 3; 12 VDC",
+      "consumption_w": 7.6,
+      "poe_class": 3
+    },
+    "network": {
+      "ethernet_speed_mbps": 100
+    },
+    "storage": {
+      "onboard": true,
+      "max_microsd_gb": 128
+    },
+    "ip_rating": "IP67",
+    "ik_rating": "IK10",
+    "dimensions_mm": "135 diameter x 112",
+    "weight_g": 1000,
+    "operating_temp_c": "-30 to 60",
+    "environment": [
+      "outdoor"
+    ],
+    "features": [
+      "True WDR 120 dB",
+      "true day/night IR cut filter",
+      "smart IR (16 LEDs)",
+      "motorized zoom and focus varifocal lens (3.2x optical)",
+      "DC autoiris",
+      "triple streaming",
+      "smart encoding",
+      "corridor mode",
+      "privacy masking (8 masks)",
+      "motion and tamper detection",
+      "3-axis adjustment",
+      "ONVIF Profile S/G/Q/T",
+      "NDAA/GSA/TAA-compliant"
+    ],
+    "ndaa_compliant": true,
+    "markets": [
+      "global"
+    ],
+    "status": "available",
+    "last_verified": "2026-12-21",
+    "sources": [
+      "https://vicon-security.com/hubfs/Product%20Resources/V2100D-Series-Dome_DatasheetSP.pdf",
+      "https://vicon-security.com/product/v2102d-w313mir"
+    ],
+    "cloud_dependency": "local",
+    "release_notes": "Only a Spanish-language V2100D series datasheet (V318-20-00) covers this model (the current English V2100D sheet lists only the V2105D). Its ordering table lists the lens as 2.7-13.5 mm while the specification table and the product page give 3.1-10 mm; 3.1-10 mm is recorded.",
+    "added": "2026-12-21",
+    "sensor_size_inch": 0.3571,
+    "substream_count": 2,
+    "substream_max_resolution": "1920x1080"
   },
   {
     "id": "vicon-v2102od-w310mir-a",
@@ -3045105,7 +3045997,7 @@
       "aperture": "f/1.4-f/2.8",
       "varifocal": true
     },
-    "field_of_view_deg": "39-100 H / 22-55 V",
+    "field_of_view_deg": "100-39",
     "night_vision": {
       "type": "ir",
       "range_m": 25,
@@ -3045120,10 +3046012,14 @@
       "max_fps": 30,
       "streams": [
         {
+          "name": "main",
           "resolution": "1920x1080",
-          "fps": 30,
-          "codec": "H.265",
-          "name": "main"
+          "fps": 30
+        },
+        {
+          "name": "sub",
+          "resolution": "1920x1080",
+          "fps": 30
         }
       ]
     },
@@ -3045144,10 +3046040,10 @@
     ],
     "storage": {
       "onboard": true,
+      "max_microsd_gb": 512,
       "nvr_compatible": true
     },
     "audio": {
-      "microphone": false,
       "two_way": true
     },
     "environment": [
@@ -3045156,12 +3046052,14 @@
     "ip_rating": "IP66",
     "weight_g": 950,
     "features": [
-      "2MP Roughneck outdoor starlight dome camera (India market), 1/2.8\" CMOS, true WDR 120 dB",
+      "2MP Roughneck outdoor Starlight dome camera, 1/2.8\" CMOS, true WDR 120 dB",
       "motorized 3.1-10 mm 3.2x optical zoom P-iris lens with smart focus, 3-axis adjustment",
-      "Smart IR to 82 ft (25 m), true day/night ICR",
-      "quad streaming H.265/H.264/MJPEG at 30 fps, 2-way audio (G.711), 1 alarm in / 1 out",
-      "PoE 802.3af class 3 or 12 VDC (7.5 W), microSD to 512 GB, ONVIF Profile S/G/T",
-      "metal housing, IP66/IK10, NDAA compliant, STQC IoTSCS cyber-security certified"
+      "Smart IR to 82 ft (25 m), true day/night (IR cut filter)",
+      "quad streaming H.265/H.264/M-JPEG at 30 fps",
+      "two-way audio (line in/out, G.711), 1 alarm in / 1 out",
+      "VCA: motion detection, tamper detection",
+      "PoE 802.3af class 3 or 12 VDC (7.5 W), microSD up to 512 GB, ONVIF Profile S/G/T",
+      "metal housing, IP66, IK10, NDAA compliant, STQC IoTSCS cyber-security certified"
     ],
     "configs": {
       "frigate": {
@@ -3045183,19 +3046081,23 @@
     "sources": [
       "https://vicon-security.com/hubfs/Product%20Resources/V2102OD-W310-A_Datasheet2%204.pdf"
     ],
-    "last_verified": "2026-09-28",
+    "last_verified": "2026-12-21",
     "markets": [
       "in"
     ],
     "cloud_dependency": "local",
     "ik_rating": "IK10",
     "operating_temp_c": "-40 to 50",
-    "dimensions_mm": "Ø141 × 103.5 mm",
+    "dimensions_mm": "Ø141 x 103.5",
     "ndaa_compliant": true,
+    "network": {
+      "ethernet_speed_mbps": 100
+    },
+    "release_notes": "Datasheet lists the low resolution as \"384 x 2164\" in the Resolution row but \"384 x 216\" for streams 3 and 4 in the Streaming row; streams 3 and 4 are omitted until the sheet is corrected.",
     "added": "2026-09-29",
     "sensor_size_inch": 0.3571,
-    "substream_count": 0,
-    "substream_max_resolution": null
+    "substream_count": 1,
+    "substream_max_resolution": "1920x1080"
   },
   {
     "id": "vicon-v2105b-w313mir",
@@ -3045226,11 +3046128,15 @@
     ],
     "protocols": [
       "rtsp",
-      "onvif"
+      "onvif",
+      "http",
+      "rtmp"
     ],
     "night_vision": {
       "type": "ir",
-      "range_m": 30
+      "range_m": 30,
+      "min_lux": 0.03,
+      "min_lux_color": 0.05
     },
     "video": {
       "codecs": [
@@ -3045238,15 +3046144,29 @@
         "H.264",
         "MJPEG"
       ],
-      "max_fps": 30
+      "max_fps": 30,
+      "streams": [
+        {
+          "name": "main",
+          "resolution": "2592x1944",
+          "fps": 30
+        },
+        {
+          "name": "sub",
+          "resolution": "640x480",
+          "fps": 30
+        },
+        {
+          "name": "third",
+          "resolution": "640x480",
+          "fps": 30
+        }
+      ]
     },
     "power": {
       "method": "PoE IEEE 802.3af Class 3; 12 VDC",
       "consumption_w": 7.6,
       "poe_class": 3
-    },
-    "network": {
-      "ethernet_speed_mbps": 100
     },
     "storage": {
       "onboard": true,
@@ -3045261,10 +3046181,12 @@
       "outdoor"
     ],
     "features": [
+      "True WDR 120 dB",
       "true day/night IR cut filter",
       "smart/adjustable IR",
       "motorized zoom and focus varifocal lens",
-      "autoiris",
+      "DC autoiris",
+      "tamper/defocus alert",
       "NDAA-compliant"
     ],
     "ndaa_compliant": true,
@@ -3045272,7 +3046194,7 @@
       "global"
     ],
     "status": "available",
-    "last_verified": "2026-09-02",
+    "last_verified": "2026-12-21",
     "sources": [
       "https://www.vicon-security.com/",
       "https://info.vicon-security.com/hubfs/Product%20Resources/Vicon-RN-Bullet-DS.pdf"
@@ -3045295,8 +3046217,12 @@
       }
     },
     "cloud_dependency": "local",
+    "field_of_view_deg": "96-32",
+    "release_notes": "Ethernet speed omitted: the datasheet lists the network port as \"10/1000Base-T/TX\", which is not a standard rating and cannot be read as either 100 or 1000 Mbps.",
     "added": "2026-09-02",
-    "sensor_size_inch": 0.3571
+    "sensor_size_inch": 0.3571,
+    "substream_count": 2,
+    "substream_max_resolution": "640x480"
   },
   {
     "id": "vicon-v2105d-w313mir",
@@ -3045318,7 +3046244,7 @@
       "aperture": "f/1.4 - f/2.8",
       "varifocal": true
     },
-    "field_of_view_deg": "H: 32 (tele) - 96 (wide); V: 24 (tele) - 69 (wide)",
+    "field_of_view_deg": "96-32",
     "connectivity": [
       "ethernet"
     ],
@@ -3045328,11 +3046254,15 @@
     ],
     "protocols": [
       "rtsp",
-      "onvif"
+      "onvif",
+      "http",
+      "rtmp"
     ],
     "night_vision": {
       "type": "ir",
-      "range_m": 30
+      "range_m": 30,
+      "min_lux": 0.03,
+      "min_lux_color": 0.05
     },
     "video": {
       "codecs": [
@@ -3045340,15 +3046270,29 @@
         "H.264",
         "MJPEG"
       ],
-      "max_fps": 30
+      "max_fps": 30,
+      "streams": [
+        {
+          "name": "main",
+          "resolution": "2592x1944",
+          "fps": 30
+        },
+        {
+          "name": "sub",
+          "resolution": "640x480",
+          "fps": 30
+        },
+        {
+          "name": "third",
+          "resolution": "640x480",
+          "fps": 30
+        }
+      ]
     },
     "power": {
       "method": "PoE IEEE 802.3af Class 3; 12 VDC",
       "consumption_w": 7.6,
       "poe_class": 3
-    },
-    "network": {
-      "ethernet_speed_mbps": 100
     },
     "storage": {
       "onboard": true,
@@ -3045363,10 +3046307,12 @@
       "outdoor"
     ],
     "features": [
+      "True WDR 120 dB",
       "true day/night IR cut filter",
       "smart IR",
       "motorized zoom and focus varifocal lens",
-      "autoiris",
+      "DC autoiris",
+      "tamper/defocus alert",
       "NDAA-compliant"
     ],
     "ndaa_compliant": true,
@@ -3045374,7 +3046320,7 @@
       "global"
     ],
     "status": "available",
-    "last_verified": "2026-09-02",
+    "last_verified": "2026-12-21",
     "sources": [
       "https://www.vicon-security.com/",
       "https://info.vicon-security.com/hubfs/Product%20Resources/Vicon-RN-Dome-DS.pdf"
@@ -3045397,8 +3046343,11 @@
       }
     },
     "cloud_dependency": "local",
+    "release_notes": "Ethernet speed omitted: the datasheet lists the network port as \"10/1000Base-T/TX\", which is not a standard rating and cannot be read as either 100 or 1000 Mbps.",
     "added": "2026-09-02",
-    "sensor_size_inch": 0.3571
+    "sensor_size_inch": 0.3571,
+    "substream_count": 2,
+    "substream_max_resolution": "640x480"
   },
   {
     "id": "vicon-v2360w-12-1",
@@ -3045417,10 +3046366,9 @@
     "sensor": "1/2.3\" CMOS",
     "lens": {
       "focal_length_mm": "1.6",
-      "aperture": "f/2.0",
       "varifocal": false
     },
-    "field_of_view_deg": "195 (full resolution); 360 (surround view)",
+    "field_of_view_deg": "195",
     "connectivity": [
       "ethernet"
     ],
@@ -3045430,11 +3046378,15 @@
     ],
     "protocols": [
       "rtsp",
-      "onvif"
+      "onvif",
+      "http",
+      "rtmp"
     ],
     "night_vision": {
       "type": "ir",
-      "range_m": 15
+      "range_m": 15,
+      "min_lux": 0.1,
+      "min_lux_color": 0.007
     },
     "video": {
       "codecs": [
@@ -3045442,7 +3046394,24 @@
         "H.264",
         "MJPEG"
       ],
-      "max_fps": 30
+      "max_fps": 30,
+      "streams": [
+        {
+          "name": "main",
+          "resolution": "2976x2976",
+          "fps": 30
+        },
+        {
+          "name": "sub",
+          "resolution": "960x960",
+          "fps": 30
+        },
+        {
+          "name": "third",
+          "resolution": "640x640",
+          "fps": 30
+        }
+      ]
     },
     "power": {
       "method": "PoE+ IEEE 802.3at Class 4; 24 VAC",
@@ -3045469,10 +3046438,12 @@
     ],
     "features": [
       "360 degree panoramic fisheye",
+      "digital PTZ",
       "True WDR 120 dB",
       "smart IR",
       "built-in microphone",
-      "3D dewarping in Valerus VMS",
+      "AI object classification (people, vehicles, animals)",
+      "client de-warping via Valerus VMS",
       "dual heater system",
       "NDAA-compliant"
     ],
@@ -3045481,7 +3046452,7 @@
       "global"
     ],
     "status": "available",
-    "last_verified": "2026-09-02",
+    "last_verified": "2026-12-21",
     "sources": [
       "https://www.vicon-security.com/",
       "https://info.vicon-security.com/hubfs/Product%20Resources/Vicon-RNAI-Fisheye-DS.pdf"
@@ -3045504,8 +3046475,11 @@
       }
     },
     "cloud_dependency": "local",
+    "release_notes": "Aperture omitted: the specification table gives f/2.0 while the ordering information describes a fixed f/1.2 fisheye lens. The sheet also calls the sensor \"412 MP\" in its overview (12 MP in the specification table, which is what is recorded).",
     "added": "2026-09-02",
-    "sensor_size_inch": 0.4348
+    "sensor_size_inch": 0.4348,
+    "substream_count": 2,
+    "substream_max_resolution": "960x960"
   },
   {
     "id": "vicon-v812b-312mir",
@@ -3045528,7 +3046502,7 @@
       "aperture": "f/1.4",
       "varifocal": true
     },
-    "field_of_view_deg": "35-95 H",
+    "field_of_view_deg": "95-35",
     "connectivity": [
       "ethernet"
     ],
@@ -3045556,8 +3046530,7 @@
         {
           "name": "main",
           "resolution": "1920x1080",
-          "fps": 30,
-          "codec": "H.265"
+          "fps": 30
         }
       ]
     },
@@ -3045577,20 +3046550,20 @@
       "outdoor"
     ],
     "features": [
-      "autoiris lens",
-      "IR LEDs (98 ft/30 m)",
       "Digital WDR",
+      "IR LEDs (1 array / 24 SMD LEDs, 98 ft / 30 m)",
       "Smart Encoding",
-      "triple streaming",
-      "Video Content Analysis (VCA)",
-      "Museum Search",
-      "motorized zoom and focus varifocal lens"
+      "triple streaming (H.264/H.265 x2, M-JPEG x1)",
+      "VCA: tampering, intelligent video motion detection, intrusion detection, Museum Search",
+      "3D DNR, privacy masking (4 masks)",
+      "2.8-12 mm motorized zoom and focus lens, autoiris",
+      "aluminum housing"
     ],
     "markets": [
       "global"
     ],
     "status": "available",
-    "last_verified": "2026-09-22",
+    "last_verified": "2026-12-21",
     "sources": [
       "https://vicon-security.com/hubfs/Product%20Resources/V800B-Series-Datasheet21.pdf"
     ],
@@ -3045666,8 +3046639,7 @@
         {
           "name": "main",
           "resolution": "1920x1080",
-          "fps": 30,
-          "codec": "H.265"
+          "fps": 30
         }
       ]
     },
@@ -3045687,20 +3046659,20 @@
       "outdoor"
     ],
     "features": [
-      "autoiris lens",
-      "IR LEDs (98 ft/30 m)",
       "Digital WDR",
+      "IR LEDs (1 array / 24 SMD LEDs, 98 ft / 30 m)",
       "Smart Encoding",
-      "triple streaming",
-      "Video Content Analysis (VCA)",
-      "Museum Search",
-      "fixed lens"
+      "triple streaming (H.264/H.265 x2, M-JPEG x1)",
+      "VCA: tampering, intelligent video motion detection, intrusion detection, Museum Search",
+      "3D DNR, privacy masking (4 masks)",
+      "3.6 mm fixed lens, fixed iris",
+      "aluminum housing"
     ],
     "markets": [
       "global"
     ],
     "status": "available",
-    "last_verified": "2026-09-22",
+    "last_verified": "2026-12-21",
     "sources": [
       "https://vicon-security.com/hubfs/Product%20Resources/V800B-Series-Datasheet21.pdf"
     ],
@@ -3045748,7 +3046720,7 @@
       "aperture": "f/1.4",
       "varifocal": true
     },
-    "field_of_view_deg": "35-95 H",
+    "field_of_view_deg": "95-35",
     "connectivity": [
       "ethernet"
     ],
@@ -3045776,14 +3046748,12 @@
         {
           "name": "main",
           "resolution": "2592x1520",
-          "fps": 20,
-          "codec": "H.265"
+          "fps": 20
         }
       ]
     },
     "power": {
       "method": "PoE IEEE 802.3af; 12 VDC",
-      "consumption_w": 7,
       "voltage": "12 VDC"
     },
     "network": {
@@ -3045797,20 +3046767,20 @@
       "outdoor"
     ],
     "features": [
-      "autoiris lens",
-      "IR LEDs (98 ft/30 m)",
       "Digital WDR",
+      "IR LEDs (1 array / 24 SMD LEDs, 98 ft / 30 m)",
       "Smart Encoding",
-      "triple streaming",
-      "Video Content Analysis (VCA)",
-      "Museum Search",
-      "motorized zoom and focus varifocal lens"
+      "triple streaming (H.264/H.265 x2, M-JPEG x1)",
+      "VCA: tampering, intelligent video motion detection, intrusion detection, Museum Search",
+      "3D DNR, privacy masking (4 masks)",
+      "2.8-12 mm motorized zoom and focus lens, autoiris",
+      "aluminum housing"
     ],
     "markets": [
       "global"
     ],
     "status": "available",
-    "last_verified": "2026-09-22",
+    "last_verified": "2026-12-21",
     "sources": [
       "https://vicon-security.com/hubfs/Product%20Resources/V800B-Series-Datasheet21.pdf",
       "https://vicon-security.com/product/v814b-312mir"
@@ -3045833,6 +3046803,7 @@
       }
     },
     "cloud_dependency": "local",
+    "release_notes": "Datasheet power table lists current/consumption for \"V814B-312IR\" (not an orderable model); since it does not name V814B-312MIR, power consumption is omitted.",
     "added": "2026-09-23",
     "sensor_size_inch": 0.3333,
     "substream_count": 0,
@@ -3045887,8 +3046858,7 @@
         {
           "name": "main",
           "resolution": "2592x1520",
-          "fps": 20,
-          "codec": "H.265"
+          "fps": 20
         }
       ]
     },
@@ -3045908,20 +3046878,20 @@
       "outdoor"
     ],
     "features": [
-      "autoiris lens",
-      "IR LEDs (98 ft/30 m)",
       "Digital WDR",
+      "IR LEDs (1 array / 24 SMD LEDs, 98 ft / 30 m)",
       "Smart Encoding",
-      "triple streaming",
-      "Video Content Analysis (VCA)",
-      "Museum Search",
-      "fixed lens"
+      "triple streaming (H.264/H.265 x2, M-JPEG x1)",
+      "VCA: tampering, intelligent video motion detection, intrusion detection, Museum Search",
+      "3D DNR, privacy masking (4 masks)",
+      "3.6 mm fixed lens, fixed iris",
+      "aluminum housing"
     ],
     "markets": [
       "global"
     ],
     "status": "available",
-    "last_verified": "2026-09-22",
+    "last_verified": "2026-12-21",
     "sources": [
       "https://vicon-security.com/hubfs/Product%20Resources/V800B-Series-Datasheet21.pdf"
     ],
@@ -3045984,7 +3046954,8 @@
     ],
     "night_vision": {
       "type": "ir",
-      "min_lux_color": 0.09
+      "min_lux_color": 0.09,
+      "range_m": 10
     },
     "video": {
       "codecs": [
@@ -3045997,8 +3046968,7 @@
         {
           "name": "main",
           "resolution": "4000x3000",
-          "fps": 20,
-          "codec": "H.265"
+          "fps": 20
         }
       ]
     },
@@ -3046013,7 +3046983,6 @@
       "max_microsd_gb": 256
     },
     "audio": {
-      "microphone": true,
       "two_way": true
     },
     "ip_rating": "IP66",
@@ -3046025,21 +3046994,24 @@
       "outdoor"
     ],
     "features": [
-      "integral fisheye lens; 180 degree panoramic view",
+      "integral fisheye lens; 180° (H) / 180° (V) angle of view, 360° panorama when ceiling-mounted",
       "fixed 1.29 mm f/2.4 lens",
       "server-based and edge-based dewarping",
       "True WDR 120 dB",
-      "Day/Night mechanical IR cut filter",
-      "quad-stream H.265/H.264/MJPEG",
-      "two-way audio",
+      "day/night with mechanical IR cut filter",
+      "IR LEDs (6) up to 32 ft (10 m)",
+      "quad streaming (H.264/H.265 x3, M-JPEG x1), Smart Encoding",
+      "two-way audio (G.711), 1 alarm input / 1 relay output",
       "analog composite (CVBS) out",
-      "advanced analytics: tampering, motion, intrusion, line cross/counter, loitering"
+      "advanced analytics: tampering, motion, intrusion, line cross/counter, loitering, object left/removed, wrong direction, crowd detection; human/vehicle classification filter",
+      "ONVIF Profile S/T",
+      "IP66, IK10"
     ],
     "markets": [
       "global"
     ],
     "status": "available",
-    "last_verified": "2026-09-22",
+    "last_verified": "2026-12-21",
     "sources": [
       "https://vicon-security.com/hubfs/Product%20Resources/V8360W-CameraSeries_Datasheet.pdf"
     ],
@@ -3046102,7 +3047074,8 @@
     ],
     "night_vision": {
       "type": "ir",
-      "min_lux_color": 0.09
+      "min_lux_color": 0.09,
+      "range_m": 10
     },
     "video": {
       "codecs": [
@@ -3046115,8 +3047088,7 @@
         {
           "name": "main",
           "resolution": "2560x2560",
-          "fps": 20,
-          "codec": "H.265"
+          "fps": 20
         }
       ]
     },
@@ -3046131,7 +3047103,6 @@
       "max_microsd_gb": 256
     },
     "audio": {
-      "microphone": true,
       "two_way": true
     },
     "ip_rating": "IP66",
@@ -3046143,21 +3047114,24 @@
       "outdoor"
     ],
     "features": [
-      "integral fisheye lens; 180 degree panoramic view",
+      "integral fisheye lens; 180° (H) / 180° (V) angle of view, 360° panorama when ceiling-mounted",
       "fixed 1.29 mm f/2.4 lens",
       "server-based and edge-based dewarping",
       "True WDR 120 dB",
-      "Day/Night mechanical IR cut filter",
-      "quad-stream H.265/H.264/MJPEG",
-      "two-way audio",
+      "day/night with mechanical IR cut filter",
+      "IR LEDs (6) up to 32 ft (10 m)",
+      "quad streaming (H.264/H.265 x3, M-JPEG x1), Smart Encoding",
+      "two-way audio (G.711), 1 alarm input / 1 relay output",
       "analog composite (CVBS) out",
-      "advanced analytics: tampering, motion, intrusion, line cross/counter, loitering"
+      "advanced analytics: tampering, motion, intrusion, line cross/counter, loitering, object left/removed, wrong direction, crowd detection; human/vehicle classification filter",
+      "ONVIF Profile S/T",
+      "IP66, IK10"
     ],
     "markets": [
       "global"
     ],
     "status": "available",
-    "last_verified": "2026-09-22",
+    "last_verified": "2026-12-21",
     "sources": [
       "https://vicon-security.com/hubfs/Product%20Resources/V8360W-CameraSeries_Datasheet.pdf"
     ],
@@ -3046233,7 +3047207,7 @@
       "global"
     ],
     "status": "available",
-    "last_verified": "2026-12-06",
+    "last_verified": "2026-12-21",
     "sources": [
       "https://vicon-security.com/product/v921d-39d-ip"
     ],
@@ -3046307,8 +3047281,7 @@
         {
           "name": "main",
           "resolution": "1920x1080",
-          "fps": 30,
-          "codec": "H.265"
+          "fps": 30
         }
       ]
     },
@@ -3046320,25 +3047293,27 @@
     "network": {
       "ethernet_speed_mbps": 100
     },
-    "dimensions_mm": "90.1 diameter x 85.1",
     "weight_g": 250,
     "operating_temp_c": "-10 to 50",
+    "dimensions_mm": "90.1 diameter x 85.1",
     "environment": [
       "outdoor"
     ],
     "features": [
-      "fixed 3.6 mm lens",
-      "Smart IR (98 ft/30 m, 15 IR LEDs)",
-      "Digital WDR",
+      "fixed 3.6 mm f/2.1 lens, fixed iris",
+      "IR LEDs (15) up to 98 ft (30 m)",
+      "Digital WDR (D-WDR)",
       "Smart Encoding",
-      "triple streaming",
-      "intelligent motion / intrusion detection"
+      "triple streaming (H.264/H.265 x2, M-JPEG x1)",
+      "VCA: tampering, intelligent video motion detection, intrusion detection, Museum Search",
+      "3D DNR, privacy masking (4 masks)",
+      "3-axis adjustment, aluminum housing"
     ],
     "markets": [
       "global"
     ],
     "status": "available",
-    "last_verified": "2026-09-22",
+    "last_verified": "2026-12-21",
     "sources": [
       "https://vicon-security.com/hubfs/Product%20Resources/V930D-Turret_Datasheet2.pdf",
       "https://vicon-security.com/product/v932d-ir-1"
@@ -3046416,8 +3047391,7 @@
         {
           "name": "main",
           "resolution": "2592x1520",
-          "fps": 20,
-          "codec": "H.265"
+          "fps": 20
         }
       ]
     },
@@ -3046429,25 +3047403,27 @@
     "network": {
       "ethernet_speed_mbps": 100
     },
-    "dimensions_mm": "90.1 diameter x 85.1",
     "weight_g": 250,
     "operating_temp_c": "-10 to 50",
+    "dimensions_mm": "90.1 diameter x 85.1",
     "environment": [
       "outdoor"
     ],
     "features": [
-      "fixed 3.6 mm lens",
-      "Smart IR (98 ft/30 m, 15 IR LEDs)",
-      "Digital WDR",
+      "fixed 3.6 mm f/2.1 lens, fixed iris",
+      "IR LEDs (15) up to 98 ft (30 m)",
+      "Digital WDR (D-WDR)",
       "Smart Encoding",
-      "triple streaming",
-      "intelligent motion / intrusion detection"
+      "triple streaming (H.264/H.265 x2, M-JPEG x1)",
+      "VCA: tampering, intelligent video motion detection, intrusion detection, Museum Search",
+      "3D DNR, privacy masking (4 masks)",
+      "3-axis adjustment, aluminum housing"
     ],
     "markets": [
       "global"
     ],
     "status": "available",
-    "last_verified": "2026-09-22",
+    "last_verified": "2026-12-21",
     "sources": [
       "https://vicon-security.com/hubfs/Product%20Resources/V930D-Turret_Datasheet2.pdf",
       "https://vicon-security.com/product/v934d-ir"
@@ -3046497,6 +3047473,7 @@
       "aperture": "f/2.8",
       "varifocal": false
     },
+    "field_of_view_deg": "190",
     "connectivity": [
       "ethernet"
     ],
@@ -3046511,6 +3047488,8 @@
     ],
     "night_vision": {
       "type": "ir",
+      "range_m": 5,
+      "min_lux": 0.01,
       "min_lux_color": 0.1
     },
     "video": {
@@ -3046530,7 +3047509,7 @@
     },
     "power": {
       "method": "PoE IEEE 802.3af Class 3; 12 VDC",
-      "consumption_w": 7.1,
+      "consumption_w": 8.1,
       "voltage": "12 VDC",
       "poe_class": 3
     },
@@ -3046547,26 +3047526,28 @@
     },
     "ik_rating": "IK10",
     "dimensions_mm": "117 diameter x 55",
-    "weight_g": 400,
     "operating_temp_c": "-10 to 50",
     "environment": [
       "indoor"
     ],
     "features": [
-      "integral fisheye lens; 360 degree panoramic view",
-      "software dewarping up to 12 MP; edge dewarping up to 4 MP",
+      "integral fisheye lens; 360° panoramic view, 190° angle of view at full resolution",
+      "server-based (software) dewarping up to 12 MP; edge dewarping up to 4 MP",
       "Sony progressive-scan CMOS sensor",
-      "Day/Night with mechanical IR cut filter",
-      "Wide Dynamic Range (WDR)",
-      "quad-stream compression",
-      "two-way audio",
-      "built-in microphone and speaker"
+      "day/night with mechanical IR cut filter",
+      "Smart IR LED module, 850 nm, 4 LEDs, up to 16 ft (5 m)",
+      "Wide Dynamic Range (WDR), BLC, 3D DNR, privacy masks (5)",
+      "quad-stream compression (H.264 + M-JPEG)",
+      "smart events: tampering, motion, network failure, audio detection",
+      "two-way audio (line in/line out, G.711/G.726); built-in speaker (2 W) and microphone",
+      "1 alarm input / 1 alarm output",
+      "IK10"
     ],
     "markets": [
       "global"
     ],
     "status": "available",
-    "last_verified": "2026-09-22",
+    "last_verified": "2026-12-21",
     "sources": [
       "https://vicon-security.com/hubfs/Product%20Resources/V9360_CameraSeries_datasheet2.pdf"
     ],
@@ -3046588,6 +3047569,7 @@
       }
     },
     "cloud_dependency": "local",
+    "release_notes": "Datasheet states the weight as \"0.88 lb (0.40 g)\" (pound and gram values disagree); weight omitted.",
     "added": "2026-09-23",
     "sensor_size_inch": 0.5882,
     "substream_count": 0,
@@ -3046614,6 +3047596,7 @@
       "aperture": "f/1.6",
       "varifocal": false
     },
+    "field_of_view_deg": "185",
     "connectivity": [
       "ethernet"
     ],
@@ -3046628,6 +3047611,8 @@
     ],
     "night_vision": {
       "type": "ir",
+      "range_m": 5,
+      "min_lux": 0.002,
       "min_lux_color": 0.04
     },
     "video": {
@@ -3046647,7 +3047632,7 @@
     },
     "power": {
       "method": "PoE IEEE 802.3af Class 3; 12 VDC",
-      "consumption_w": 7.1,
+      "consumption_w": 8.1,
       "voltage": "12 VDC",
       "poe_class": 3
     },
@@ -3046664,26 +3047649,28 @@
     },
     "ik_rating": "IK10",
     "dimensions_mm": "117 diameter x 55",
-    "weight_g": 400,
     "operating_temp_c": "-10 to 50",
     "environment": [
       "indoor"
     ],
     "features": [
-      "integral fisheye lens; 360 degree panoramic view",
-      "software dewarping up to 6 MP; edge dewarping up to 4 MP",
+      "integral fisheye lens; 360° panoramic view, 185° angle of view at full resolution",
+      "server-based (software) dewarping up to 6 MP; edge dewarping up to 4 MP",
       "Sony progressive-scan CMOS sensor",
-      "Day/Night with mechanical IR cut filter",
-      "Wide Dynamic Range (WDR)",
-      "quad-stream compression",
-      "two-way audio",
-      "built-in microphone and speaker"
+      "day/night with mechanical IR cut filter",
+      "Smart IR LED module, 850 nm, 4 LEDs, up to 16 ft (5 m)",
+      "Wide Dynamic Range (WDR), BLC, 3D DNR, privacy masks (5)",
+      "quad-stream compression (H.264 + M-JPEG)",
+      "smart events: tampering, motion, network failure, audio detection",
+      "two-way audio (line in/line out, G.711/G.726); built-in speaker (2 W) and microphone",
+      "1 alarm input / 1 alarm output",
+      "IK10"
     ],
     "markets": [
       "global"
     ],
     "status": "available",
-    "last_verified": "2026-09-22",
+    "last_verified": "2026-12-21",
     "sources": [
       "https://vicon-security.com/hubfs/Product%20Resources/V9360_CameraSeries_datasheet2.pdf"
     ],
@@ -3046705,6 +3047692,7 @@
       }
     },
     "cloud_dependency": "local",
+    "release_notes": "Datasheet states the weight as \"0.88 lb (0.40 g)\" (pound and gram values disagree); weight omitted.",
     "added": "2026-09-23",
     "sensor_size_inch": 0.5556,
     "substream_count": 0,
@@ -3046731,6 +3047719,7 @@
       "aperture": "f/2.8",
       "varifocal": false
     },
+    "field_of_view_deg": "190",
     "connectivity": [
       "ethernet"
     ],
@@ -3046745,6 +3047734,8 @@
     ],
     "night_vision": {
       "type": "ir",
+      "range_m": 5,
+      "min_lux": 0.01,
       "min_lux_color": 0.1
     },
     "video": {
@@ -3046764,7 +3047755,7 @@
     },
     "power": {
       "method": "PoE IEEE 802.3af Class 3; 12 VDC",
-      "consumption_w": 7.1,
+      "consumption_w": 8.1,
       "voltage": "12 VDC",
       "poe_class": 3
     },
@@ -3046779,25 +3047770,28 @@
     },
     "ik_rating": "IK10",
     "dimensions_mm": "117 diameter x 55",
-    "weight_g": 400,
     "operating_temp_c": "-30 to 50",
     "environment": [
       "outdoor"
     ],
     "features": [
-      "integral fisheye lens; 360 degree panoramic view",
-      "software dewarping up to 12 MP; edge dewarping up to 4 MP",
+      "integral fisheye lens; 360° panoramic view, 190° angle of view at full resolution",
+      "server-based (software) dewarping up to 12 MP; edge dewarping up to 4 MP",
       "Sony progressive-scan CMOS sensor",
-      "Day/Night with mechanical IR cut filter",
-      "Wide Dynamic Range (WDR)",
-      "quad-stream compression",
-      "two-way audio"
+      "day/night with mechanical IR cut filter",
+      "Smart IR LED module, 850 nm, 4 LEDs, up to 16 ft (5 m)",
+      "Wide Dynamic Range (WDR), BLC, 3D DNR, privacy masks (5)",
+      "quad-stream compression (H.264 + M-JPEG)",
+      "smart events: tampering, motion, network failure, audio detection",
+      "two-way audio (line in/line out, G.711/G.726)",
+      "1 alarm input / 1 alarm output",
+      "IK10, IP66"
     ],
     "markets": [
       "global"
     ],
     "status": "available",
-    "last_verified": "2026-09-22",
+    "last_verified": "2026-12-21",
     "sources": [
       "https://vicon-security.com/hubfs/Product%20Resources/V9360_CameraSeries_datasheet2.pdf"
     ],
@@ -3046820,6 +3047814,7 @@
     },
     "cloud_dependency": "local",
     "ip_rating": "IP66",
+    "release_notes": "Datasheet states the weight as \"0.88 lb (0.40 g)\" (pound and gram values disagree); weight omitted.",
     "added": "2026-09-23",
     "sensor_size_inch": 0.5882,
     "substream_count": 0,
@@ -3046846,6 +3047841,7 @@
       "aperture": "f/1.6",
       "varifocal": false
     },
+    "field_of_view_deg": "185",
     "connectivity": [
       "ethernet"
     ],
@@ -3046860,6 +3047856,8 @@
     ],
     "night_vision": {
       "type": "ir",
+      "range_m": 5,
+      "min_lux": 0.002,
       "min_lux_color": 0.04
     },
     "video": {
@@ -3046879,7 +3047877,7 @@
     },
     "power": {
       "method": "PoE IEEE 802.3af Class 3; 12 VDC",
-      "consumption_w": 7.1,
+      "consumption_w": 8.1,
       "voltage": "12 VDC",
       "poe_class": 3
     },
@@ -3046894,25 +3047892,28 @@
     },
     "ik_rating": "IK10",
     "dimensions_mm": "117 diameter x 55",
-    "weight_g": 400,
     "operating_temp_c": "-30 to 50",
     "environment": [
       "outdoor"
     ],
     "features": [
-      "integral fisheye lens; 360 degree panoramic view",
-      "software dewarping up to 6 MP; edge dewarping up to 4 MP",
+      "integral fisheye lens; 360° panoramic view, 185° angle of view at full resolution",
+      "server-based (software) dewarping up to 6 MP; edge dewarping up to 4 MP",
       "Sony progressive-scan CMOS sensor",
-      "Day/Night with mechanical IR cut filter",
-      "Wide Dynamic Range (WDR)",
-      "quad-stream compression",
-      "two-way audio"
+      "day/night with mechanical IR cut filter",
+      "Smart IR LED module, 850 nm, 4 LEDs, up to 16 ft (5 m)",
+      "Wide Dynamic Range (WDR), BLC, 3D DNR, privacy masks (5)",
+      "quad-stream compression (H.264 + M-JPEG)",
+      "smart events: tampering, motion, network failure, audio detection",
+      "two-way audio (line in/line out, G.711/G.726)",
+      "1 alarm input / 1 alarm output",
+      "IK10, IP66"
     ],
     "markets": [
       "global"
     ],
     "status": "available",
-    "last_verified": "2026-09-22",
+    "last_verified": "2026-12-21",
     "sources": [
       "https://vicon-security.com/hubfs/Product%20Resources/V9360_CameraSeries_datasheet2.pdf"
     ],
@@ -3046935,6 +3047936,7 @@
     },
     "cloud_dependency": "local",
     "ip_rating": "IP66",
+    "release_notes": "Datasheet states the weight as \"0.88 lb (0.40 g)\" (pound and gram values disagree); weight omitted.",
     "added": "2026-09-23",
     "sensor_size_inch": 0.5556,
     "substream_count": 0,
@@ -3046961,7 +3047963,7 @@
       "aperture": "f/1.5",
       "varifocal": true
     },
-    "field_of_view_deg": "44.3-101.8 H / 24.5-56.5 V",
+    "field_of_view_deg": "101.8-44.3",
     "connectivity": [
       "ethernet"
     ],
@@ -3046977,7 +3047979,8 @@
     "night_vision": {
       "type": "ir",
       "range_m": 30,
-      "min_lux_color": 0.002
+      "min_lux_color": 0.002,
+      "min_lux": 0.0006
     },
     "video": {
       "codecs": [
@@ -3046990,8 +3047993,15 @@
         {
           "name": "main",
           "resolution": "1920x1080",
-          "fps": 30,
-          "codec": "H.265"
+          "fps": 30
+        },
+        {
+          "name": "sub",
+          "resolution": "1920x1080"
+        },
+        {
+          "name": "third",
+          "resolution": "640x480"
         }
       ]
     },
@@ -3047012,28 +3048022,30 @@
     },
     "ip_rating": "IP67",
     "ik_rating": "IK10",
-    "dimensions_mm": "90 W x 84.6 H x 300.4 D",
+    "dimensions_mm": "84.6 x 90 x 300.4",
     "weight_g": 950,
     "operating_temp_c": "-40 to 60",
     "environment": [
       "outdoor"
     ],
     "features": [
-      "motorized zoom and focus varifocal autoiris lens",
-      "Smart IR LED technology (98 ft/30 m)",
+      "motorized zoom and focus (auto focus) varifocal lens, autoiris",
+      "Smart IR LED technology, 850 nm, up to 98 ft (30 m)",
+      "Starlight ultra-high-sensitivity; True WDR 120 dB",
+      "EIS, defog, 3D DNR",
+      "VCA: intrusion detection, line cross detection, camera tampering; Museum Search",
       "Smart Encoding",
-      "triple streaming",
-      "two-way audio",
-      "analog composite video out",
-      "Video Content Analysis (VCA)",
-      "Museum Search",
-      "Starlight ultra-high-sensitivity; True WDR 120 dB"
+      "triple streaming (H.264/H.265 x2, H.264/H.265/M-JPEG x1)",
+      "two-way audio (1 in / 1 out, G.711)",
+      "2 alarm inputs / 1 output",
+      "analog composite video out (BNC)",
+      "aluminum housing, IP67, IK10"
     ],
     "markets": [
       "global"
     ],
     "status": "available",
-    "last_verified": "2026-10-01",
+    "last_verified": "2026-12-21",
     "sources": [
       "https://vicon-security.com/hubfs/Product%20Resources/V940B-1-Series_Datasheet12.pdf",
       "https://vicon-security.com/product/v942b-w310mir-xs-1",
@@ -3047060,10 +3048072,11 @@
       }
     },
     "cloud_dependency": "local",
+    "release_notes": "Datasheet spec table names this model V942B-W310MIR-XS-1 while its ordering table lists V942B-W310IR-XS-1.",
     "added": "2026-09-23",
     "sensor_size_inch": 0.5263,
-    "substream_count": 0,
-    "substream_max_resolution": null
+    "substream_count": 2,
+    "substream_max_resolution": "1920x1080"
   },
   {
     "id": "vicon-v942b-w310mir-xw-1",
@@ -3047083,10 +3048096,10 @@
     "lens": {
       "count": 1,
       "focal_length_mm": "3-10.5",
-      "aperture": "f/1.5",
+      "aperture": "f/1.4",
       "varifocal": true
     },
-    "field_of_view_deg": "33-92.5 H / 18.8-49.6 V",
+    "field_of_view_deg": "92.5-33",
     "connectivity": [
       "ethernet"
     ],
@@ -3047102,7 +3048115,8 @@
     "night_vision": {
       "type": "ir",
       "range_m": 30,
-      "min_lux_color": 0.01
+      "min_lux_color": 0.01,
+      "min_lux": 0.001
     },
     "video": {
       "codecs": [
@@ -3047115,8 +3048129,15 @@
         {
           "name": "main",
           "resolution": "1920x1080",
-          "fps": 30,
-          "codec": "H.265"
+          "fps": 30
+        },
+        {
+          "name": "sub",
+          "resolution": "1920x1080"
+        },
+        {
+          "name": "third",
+          "resolution": "640x480"
         }
       ]
     },
@@ -3047137,28 +3048158,30 @@
     },
     "ip_rating": "IP67",
     "ik_rating": "IK10",
-    "dimensions_mm": "90 W x 84.6 H x 300.4 D",
+    "dimensions_mm": "84.6 x 90 x 300.4",
     "weight_g": 950,
     "operating_temp_c": "-40 to 60",
     "environment": [
       "outdoor"
     ],
     "features": [
-      "motorized zoom and focus varifocal autoiris lens",
-      "Smart IR LED technology (98 ft/30 m)",
+      "motorized zoom and focus (auto focus) varifocal lens, autoiris",
+      "Smart IR LED technology, 850 nm, up to 98 ft (30 m)",
+      "132 dB WDR",
+      "EIS, defog, 3D DNR",
+      "VCA: intrusion detection, line cross detection, camera tampering; Museum Search",
       "Smart Encoding",
-      "triple streaming",
-      "two-way audio",
-      "analog composite video out",
-      "Video Content Analysis (VCA)",
-      "Museum Search",
-      "132 dB WDR"
+      "triple streaming (H.264/H.265 x2, H.264/H.265/M-JPEG x1)",
+      "two-way audio (1 in / 1 out, G.711)",
+      "2 alarm inputs / 1 output",
+      "analog composite video out (BNC)",
+      "aluminum housing, IP67, IK10"
     ],
     "markets": [
       "global"
     ],
     "status": "available",
-    "last_verified": "2026-10-01",
+    "last_verified": "2026-12-21",
     "sources": [
       "https://vicon-security.com/hubfs/Product%20Resources/V940B-1-Series_Datasheet12.pdf",
       "https://vicon-security.com/hubfs/Product%20Resources/V940B-series-Manual-04.pdf"
@@ -3047186,8 +3048209,8 @@
     "cloud_dependency": "local",
     "added": "2026-09-23",
     "sensor_size_inch": 0.3571,
-    "substream_count": 0,
-    "substream_max_resolution": null
+    "substream_count": 2,
+    "substream_max_resolution": "1920x1080"
   },
   {
     "id": "vicon-v942b-w312mir-1",
@@ -3047210,7 +3048233,7 @@
       "aperture": "f/1.4",
       "varifocal": true
     },
-    "field_of_view_deg": "29.8-85 H / 17.3-40.3 V",
+    "field_of_view_deg": "85-29.8",
     "connectivity": [
       "ethernet"
     ],
@@ -3047239,8 +3048262,15 @@
         {
           "name": "main",
           "resolution": "1920x1080",
-          "fps": 30,
-          "codec": "H.265"
+          "fps": 30
+        },
+        {
+          "name": "sub",
+          "resolution": "1920x1080"
+        },
+        {
+          "name": "third",
+          "resolution": "640x480"
         }
       ]
     },
@@ -3047261,28 +3048291,30 @@
     },
     "ip_rating": "IP67",
     "ik_rating": "IK10",
-    "dimensions_mm": "90 W x 84.6 H x 300.4 D",
+    "dimensions_mm": "84.6 x 90 x 300.4",
     "weight_g": 950,
     "operating_temp_c": "-40 to 60",
     "environment": [
       "outdoor"
     ],
     "features": [
-      "motorized zoom and focus varifocal autoiris lens",
-      "Smart IR LED technology (98 ft/30 m)",
+      "motorized zoom and focus (auto focus) varifocal lens, autoiris",
+      "Smart IR LED technology, 850 nm, up to 98 ft (30 m)",
+      "True WDR 120 dB",
+      "EIS, defog, 3D DNR",
+      "VCA: intrusion detection, line cross detection, camera tampering; Museum Search",
       "Smart Encoding",
-      "triple streaming",
-      "two-way audio",
-      "analog composite video out",
-      "Video Content Analysis (VCA)",
-      "Museum Search",
-      "True WDR 120 dB"
+      "triple streaming (H.264/H.265 x2, H.264/H.265/M-JPEG x1)",
+      "two-way audio (1 in / 1 out, G.711)",
+      "2 alarm inputs / 1 output",
+      "analog composite video out (BNC)",
+      "aluminum housing, IP67, IK10"
     ],
     "markets": [
       "global"
     ],
     "status": "available",
-    "last_verified": "2026-10-01",
+    "last_verified": "2026-12-21",
     "sources": [
       "https://vicon-security.com/hubfs/Product%20Resources/V940B-1-Series_Datasheet12.pdf",
       "https://vicon-security.com/hubfs/Product%20Resources/V940B-series-Manual-04.pdf"
@@ -3047310,8 +3048342,8 @@
     "cloud_dependency": "local",
     "added": "2026-09-23",
     "sensor_size_inch": 0.3333,
-    "substream_count": 0,
-    "substream_max_resolution": null
+    "substream_count": 2,
+    "substream_max_resolution": "1920x1080"
   },
   {
     "id": "vicon-v942d-w310mir-xs",
@@ -3047334,7 +3048366,7 @@
       "aperture": "f/1.5",
       "varifocal": true
     },
-    "field_of_view_deg": "44.3-101.8 H / 24.5-56.5 V",
+    "field_of_view_deg": "101.8-44.3",
     "connectivity": [
       "ethernet"
     ],
@@ -3047350,7 +3048382,8 @@
     "night_vision": {
       "type": "ir",
       "range_m": 30,
-      "min_lux_color": 0.002
+      "min_lux_color": 0.002,
+      "min_lux": 0.0006
     },
     "video": {
       "codecs": [
@@ -3047363,13 +3048396,21 @@
         {
           "name": "main",
           "resolution": "1920x1080",
-          "fps": 30,
-          "codec": "H.265"
+          "fps": 30
+        },
+        {
+          "name": "sub",
+          "resolution": "1920x1080"
+        },
+        {
+          "name": "third",
+          "resolution": "640x480"
         }
       ]
     },
     "power": {
       "method": "PoE IEEE 802.3af; 12 VDC; 24 VAC",
+      "consumption_w": 9,
       "voltage": "12 VDC / 24 VAC"
     },
     "network": {
@@ -3047391,21 +3048432,23 @@
       "outdoor"
     ],
     "features": [
-      "motorized zoom and focus varifocal autoiris lens",
-      "Smart IR LED technology (98 ft/30 m)",
+      "Starlight ultra-high-sensitivity 1/1.9\" sensor; True WDR 120 dB",
+      "motorized zoom and focus (auto focus) varifocal lens, autoiris",
+      "Smart IR LED technology, 850 nm, up to 98 ft (30 m)",
+      "EIS, defog, 3D DNR",
+      "VCA: intrusion detection, line cross detection, camera tampering; Museum Search",
       "Smart Encoding",
-      "triple streaming",
-      "two-way audio",
-      "analog composite video out",
-      "Video Content Analysis (VCA)",
-      "Museum Search",
-      "Starlight ultra-high-sensitivity; True WDR 120 dB"
+      "triple streaming (H.264/H.265 x2, H.264/H.265/M-JPEG x1)",
+      "two-way audio (1 in / 1 out, G.711)",
+      "2 alarm inputs / 1 output",
+      "analog video output (BNC, setup only)",
+      "aluminum base, polycarbonate dome, tamperproof screws, IP66, IK10"
     ],
     "markets": [
       "global"
     ],
     "status": "available",
-    "last_verified": "2026-10-01",
+    "last_verified": "2026-12-21",
     "sources": [
       "https://vicon-security.com/hubfs/Product%20Resources/V940D-Series_Datasheet9.pdf",
       "https://vicon-security.com/product/v942d-w310mir-xs",
@@ -3047432,10 +3048475,11 @@
       }
     },
     "cloud_dependency": "local",
+    "release_notes": "Datasheet spec table names this model V942D-W310MIR-XS while its ordering table lists V942D-W310IR-XS.",
     "added": "2026-09-23",
     "sensor_size_inch": 0.5263,
-    "substream_count": 0,
-    "substream_max_resolution": null
+    "substream_count": 2,
+    "substream_max_resolution": "1920x1080"
   },
   {
     "id": "vicon-v942d-w310mir-xw",
@@ -3047455,10 +3048499,10 @@
     "lens": {
       "count": 1,
       "focal_length_mm": "3-10.5",
-      "aperture": "f/1.5",
+      "aperture": "f/1.4",
       "varifocal": true
     },
-    "field_of_view_deg": "33-92.5 H / 18.8-49.6 V",
+    "field_of_view_deg": "92.5-33",
     "connectivity": [
       "ethernet"
     ],
@@ -3047474,7 +3048518,8 @@
     "night_vision": {
       "type": "ir",
       "range_m": 30,
-      "min_lux_color": 0.01
+      "min_lux_color": 0.01,
+      "min_lux": 0.001
     },
     "video": {
       "codecs": [
@@ -3047487,14 +3048532,22 @@
         {
           "name": "main",
           "resolution": "1920x1080",
-          "fps": 30,
-          "codec": "H.265"
+          "fps": 30
+        },
+        {
+          "name": "sub",
+          "resolution": "1920x1080"
+        },
+        {
+          "name": "third",
+          "resolution": "640x480"
         }
       ]
     },
     "power": {
       "method": "PoE IEEE 802.3af; 12 VDC; 24 VAC",
-      "voltage": "12 VDC / 24 VAC"
+      "voltage": "12 VDC / 24 VAC",
+      "consumption_w": 9
     },
     "network": {
       "ethernet_speed_mbps": 100
@@ -3047529,7 +3048582,7 @@
       "global"
     ],
     "status": "available",
-    "last_verified": "2026-10-01",
+    "last_verified": "2026-12-21",
     "sources": [
       "https://vicon-security.com/hubfs/Product%20Resources/V940D-Series_Datasheet9.pdf",
       "https://vicon-security.com/hubfs/Product%20Resources/V940D-series-Manual-02.pdf"
@@ -3047557,8 +3048610,8 @@
     "cloud_dependency": "local",
     "added": "2026-09-23",
     "sensor_size_inch": 0.3571,
-    "substream_count": 0,
-    "substream_max_resolution": null
+    "substream_count": 2,
+    "substream_max_resolution": "1920x1080"
   },
   {
     "id": "vicon-v942d-w312mir",
@@ -3047581,7 +3048634,7 @@
       "aperture": "f/1.4",
       "varifocal": true
     },
-    "field_of_view_deg": "29.8-85 H / 17.3-40.3 V",
+    "field_of_view_deg": "85-29.8",
     "connectivity": [
       "ethernet"
     ],
@@ -3047610,14 +3048663,22 @@
         {
           "name": "main",
           "resolution": "1920x1080",
-          "fps": 30,
-          "codec": "H.265"
+          "fps": 30
+        },
+        {
+          "name": "sub",
+          "resolution": "1920x1080"
+        },
+        {
+          "name": "third",
+          "resolution": "640x480"
         }
       ]
     },
     "power": {
       "method": "PoE IEEE 802.3af; 12 VDC; 24 VAC",
-      "voltage": "12 VDC / 24 VAC"
+      "voltage": "12 VDC / 24 VAC",
+      "consumption_w": 9
     },
     "network": {
       "ethernet_speed_mbps": 100
@@ -3047652,7 +3048713,7 @@
       "global"
     ],
     "status": "available",
-    "last_verified": "2026-10-01",
+    "last_verified": "2026-12-21",
     "sources": [
       "https://vicon-security.com/hubfs/Product%20Resources/V940D-Series_Datasheet9.pdf",
       "https://vicon-security.com/product/v942d-w312mir",
@@ -3047681,8 +3048742,8 @@
     "cloud_dependency": "local",
     "added": "2026-09-23",
     "sensor_size_inch": 0.3333,
-    "substream_count": 0,
-    "substream_max_resolution": null
+    "substream_count": 2,
+    "substream_max_resolution": "1920x1080"
   },
   {
     "id": "vicon-v944b-w312mir-1",
@@ -3047705,7 +3048766,7 @@
       "aperture": "f/1.4",
       "varifocal": true
     },
-    "field_of_view_deg": "31-94 H / 19.2-48.9 V",
+    "field_of_view_deg": "94-31",
     "connectivity": [
       "ethernet"
     ],
@@ -3047734,8 +3048795,15 @@
         {
           "name": "main",
           "resolution": "2592x1520",
-          "fps": 20,
-          "codec": "H.265"
+          "fps": 20
+        },
+        {
+          "name": "sub",
+          "resolution": "1920x1080"
+        },
+        {
+          "name": "third",
+          "resolution": "640x480"
         }
       ]
     },
@@ -3047756,28 +3048824,30 @@
     },
     "ip_rating": "IP67",
     "ik_rating": "IK10",
-    "dimensions_mm": "90 W x 84.6 H x 300.4 D",
+    "dimensions_mm": "84.6 x 90 x 300.4",
     "weight_g": 950,
     "operating_temp_c": "-40 to 60",
     "environment": [
       "outdoor"
     ],
     "features": [
-      "motorized zoom and focus varifocal autoiris lens",
-      "Smart IR LED technology (98 ft/30 m)",
+      "motorized zoom and focus (auto focus) varifocal lens, autoiris",
+      "Smart IR LED technology, 850 nm, up to 98 ft (30 m)",
+      "True WDR 120 dB",
+      "EIS, defog, 3D DNR",
+      "VCA: intrusion detection, line cross detection, camera tampering; Museum Search",
       "Smart Encoding",
-      "triple streaming",
-      "two-way audio",
-      "analog composite video out",
-      "Video Content Analysis (VCA)",
-      "Museum Search",
-      "True WDR 120 dB"
+      "triple streaming (H.264/H.265 x2, H.264/H.265/M-JPEG x1)",
+      "two-way audio (1 in / 1 out, G.711)",
+      "2 alarm inputs / 1 output",
+      "analog composite video out (BNC)",
+      "aluminum housing, IP67, IK10"
     ],
     "markets": [
       "global"
     ],
     "status": "available",
-    "last_verified": "2026-10-01",
+    "last_verified": "2026-12-21",
     "sources": [
       "https://vicon-security.com/hubfs/Product%20Resources/V940B-1-Series_Datasheet12.pdf",
       "https://vicon-security.com/hubfs/Product%20Resources/V940B-series-Manual-04.pdf"
@@ -3047805,8 +3048875,8 @@
     "cloud_dependency": "local",
     "added": "2026-09-23",
     "sensor_size_inch": 0.3333,
-    "substream_count": 0,
-    "substream_max_resolution": null
+    "substream_count": 2,
+    "substream_max_resolution": "1920x1080"
   },
   {
     "id": "vicon-v944d-w312mir",
@@ -3047829,7 +3048899,7 @@
       "aperture": "f/1.4",
       "varifocal": true
     },
-    "field_of_view_deg": "31-94 H / 19.2-48.9 V",
+    "field_of_view_deg": "94-31",
     "connectivity": [
       "ethernet"
     ],
@@ -3047858,14 +3048928,22 @@
         {
           "name": "main",
           "resolution": "2592x1520",
-          "fps": 20,
-          "codec": "H.265"
+          "fps": 20
+        },
+        {
+          "name": "sub",
+          "resolution": "1920x1080"
+        },
+        {
+          "name": "third",
+          "resolution": "640x480"
         }
       ]
     },
     "power": {
       "method": "PoE IEEE 802.3af; 12 VDC; 24 VAC",
-      "voltage": "12 VDC / 24 VAC"
+      "voltage": "12 VDC / 24 VAC",
+      "consumption_w": 9
     },
     "network": {
       "ethernet_speed_mbps": 100
@@ -3047900,7 +3048978,7 @@
       "global"
     ],
     "status": "available",
-    "last_verified": "2026-10-01",
+    "last_verified": "2026-12-21",
     "sources": [
       "https://vicon-security.com/hubfs/Product%20Resources/V940D-Series_Datasheet9.pdf",
       "https://vicon-security.com/hubfs/Product%20Resources/V940D-series-Manual-02.pdf"
@@ -3047928,8 +3049006,8 @@
     "cloud_dependency": "local",
     "added": "2026-09-23",
     "sensor_size_inch": 0.3333,
-    "substream_count": 0,
-    "substream_max_resolution": null
+    "substream_count": 2,
+    "substream_max_resolution": "1920x1080"
   },
   {
     "id": "vicon-v945b-w310mir-1",
@@ -3047952,7 +3049030,7 @@
       "aperture": "f/1.5",
       "varifocal": true
     },
-    "field_of_view_deg": "38.4-87.9 H / 28.1-65 V",
+    "field_of_view_deg": "87.9-38.4",
     "connectivity": [
       "ethernet"
     ],
@@ -3047968,7 +3049046,8 @@
     "night_vision": {
       "type": "ir",
       "range_m": 30,
-      "min_lux_color": 0.1
+      "min_lux_color": 0.1,
+      "min_lux": 0.02
     },
     "video": {
       "codecs": [
@@ -3047981,8 +3049060,15 @@
         {
           "name": "main",
           "resolution": "2592x1944",
-          "fps": 30,
-          "codec": "H.265"
+          "fps": 30
+        },
+        {
+          "name": "sub",
+          "resolution": "720x480"
+        },
+        {
+          "name": "third",
+          "resolution": "720x480"
         }
       ]
     },
@@ -3048003,28 +3049089,30 @@
     },
     "ip_rating": "IP67",
     "ik_rating": "IK10",
-    "dimensions_mm": "90 W x 84.6 H x 300.4 D",
+    "dimensions_mm": "84.6 x 90 x 300.4",
     "weight_g": 950,
     "operating_temp_c": "-40 to 60",
     "environment": [
       "outdoor"
     ],
     "features": [
-      "motorized zoom and focus varifocal autoiris lens",
-      "Smart IR LED technology (98 ft/30 m)",
+      "motorized zoom and focus (auto focus) varifocal lens, autoiris",
+      "Smart IR LED technology, 850 nm, up to 98 ft (30 m)",
+      "True WDR at 15 fps; Digital WDR at 30 fps",
+      "EIS, defog, 3D DNR",
+      "VCA: intrusion detection, line cross detection, camera tampering; Museum Search",
       "Smart Encoding",
-      "triple streaming",
-      "two-way audio",
-      "analog composite video out",
-      "Video Content Analysis (VCA)",
-      "Museum Search",
-      "True WDR"
+      "triple streaming (H.264/H.265 x2, H.264/H.265/M-JPEG x1)",
+      "two-way audio (1 in / 1 out, G.711)",
+      "2 alarm inputs / 1 output",
+      "analog composite video out (BNC)",
+      "aluminum housing, IP67, IK10"
     ],
     "markets": [
       "global"
     ],
     "status": "available",
-    "last_verified": "2026-10-01",
+    "last_verified": "2026-12-21",
     "sources": [
       "https://vicon-security.com/hubfs/Product%20Resources/V940B-1-Series_Datasheet12.pdf",
       "https://vicon-security.com/hubfs/Product%20Resources/V945B-series-Manual-01.pdf"
@@ -3048052,8 +3049140,8 @@
     "cloud_dependency": "local",
     "added": "2026-09-23",
     "sensor_size_inch": 0.5556,
-    "substream_count": 0,
-    "substream_max_resolution": null
+    "substream_count": 2,
+    "substream_max_resolution": "720x480"
   },
   {
     "id": "vicon-v945d-w310mir",
@@ -3048076,7 +3049164,7 @@
       "aperture": "f/1.5",
       "varifocal": true
     },
-    "field_of_view_deg": "38.4-87.9 H / 28.1-65 V",
+    "field_of_view_deg": "87.9-38.4",
     "connectivity": [
       "ethernet"
     ],
@@ -3048092,7 +3049180,8 @@
     "night_vision": {
       "type": "ir",
       "range_m": 30,
-      "min_lux_color": 0.1
+      "min_lux_color": 0.1,
+      "min_lux": 0.02
     },
     "video": {
       "codecs": [
@@ -3048105,14 +3049194,22 @@
         {
           "name": "main",
           "resolution": "2592x1944",
-          "fps": 30,
-          "codec": "H.265"
+          "fps": 30
+        },
+        {
+          "name": "sub",
+          "resolution": "720x480"
+        },
+        {
+          "name": "third",
+          "resolution": "720x480"
         }
       ]
     },
     "power": {
       "method": "PoE IEEE 802.3af; 12 VDC; 24 VAC",
-      "voltage": "12 VDC / 24 VAC"
+      "voltage": "12 VDC / 24 VAC",
+      "consumption_w": 9
     },
     "network": {
       "ethernet_speed_mbps": 100
@@ -3048147,7 +3049244,7 @@
       "global"
     ],
     "status": "available",
-    "last_verified": "2026-10-01",
+    "last_verified": "2026-12-21",
     "sources": [
       "https://vicon-security.com/hubfs/Product%20Resources/V940D-Series_Datasheet9.pdf",
       "https://vicon-security.com/hubfs/Product%20Resources/V945D-series-Manual-01.pdf"
@@ -3048175,8 +3049272,91 @@
     "cloud_dependency": "local",
     "added": "2026-09-23",
     "sensor_size_inch": 0.5556,
-    "substream_count": 0,
-    "substream_max_resolution": null
+    "substream_count": 2,
+    "substream_max_resolution": "720x480"
+  },
+  {
+    "id": "vicon-v9520d-312mir",
+    "brand": "Vicon",
+    "model": "V9520D-312MIR",
+    "aliases": [
+      "Vicon V9520D-312MIR"
+    ],
+    "type": "turret",
+    "resolution": {
+      "megapixels": 2,
+      "max_width": 1920,
+      "max_height": 1080,
+      "label": "1080p"
+    },
+    "sensor": "1/2.9\" CMOS",
+    "lens": {
+      "focal_length_mm": "2.8-12",
+      "aperture": "f/1.4",
+      "varifocal": true
+    },
+    "field_of_view_deg": "95-35",
+    "connectivity": [
+      "ethernet"
+    ],
+    "power_source": [
+      "poe",
+      "dc"
+    ],
+    "protocols": [
+      "rtsp",
+      "http"
+    ],
+    "night_vision": {
+      "type": "ir",
+      "range_m": 30,
+      "min_lux_color": 0.1
+    },
+    "video": {
+      "codecs": [
+        "H.265",
+        "H.264",
+        "MJPEG"
+      ],
+      "max_fps": 30
+    },
+    "power": {
+      "method": "PoE IEEE 802.3af; 12 VDC",
+      "consumption_w": 6.9
+    },
+    "network": {
+      "ethernet_speed_mbps": 100
+    },
+    "ip_rating": "IP66",
+    "dimensions_mm": "151.5 diameter x 112.7",
+    "weight_g": 900,
+    "operating_temp_c": "-10 to 50",
+    "environment": [
+      "outdoor"
+    ],
+    "features": [
+      "D-WDR",
+      "true day/night IR cut filter",
+      "IR LEDs (24)",
+      "motorized zoom and focus varifocal lens",
+      "autoiris",
+      "triple streaming (2x H.264/H.265, 1x M-JPEG)",
+      "smart encoding",
+      "VCA: tamper, intelligent motion detection, intrusion detection; museum search",
+      "privacy masking (4 masks)",
+      "3-axis adjustment"
+    ],
+    "markets": [
+      "global"
+    ],
+    "last_verified": "2026-12-21",
+    "sources": [
+      "https://vicon-security.com/hubfs/Product%20Resources/V9500D-Turret_Datasheet-1_SP.pdf"
+    ],
+    "cloud_dependency": "local",
+    "release_notes": "Specs from the Spanish-language V9500D series datasheet (V297-10-01, 10/2017). The model has no product page on vicon-security.com (404 on 2026-12-21), so its availability is not recorded; the datasheet makes no NDAA statement. Dimensions follow the specification table (151.5 x 112.7 mm); the dimension drawing rounds them to 151.4 x 112 mm. B/W minimum illumination is given only as 0.0 lux and is not recorded.",
+    "added": "2026-12-21",
+    "sensor_size_inch": 0.3448
   },
   {
     "id": "vicon-v9521d-312mir",
@@ -3048199,7 +3049379,7 @@
       "aperture": "f/1.4",
       "varifocal": true
     },
-    "field_of_view_deg": "35-95 H",
+    "field_of_view_deg": "95-35",
     "connectivity": [
       "ethernet"
     ],
@@ -3048227,8 +3049407,7 @@
         {
           "name": "main",
           "resolution": "1920x1080",
-          "fps": 30,
-          "codec": "H.265"
+          "fps": 30
         }
       ]
     },
@@ -3048248,16 +3049427,18 @@
     ],
     "features": [
       "motorized zoom and focus autoiris varifocal lens",
-      "Smart IR (98 ft/30 m, 24 IR LEDs)",
+      "IR LEDs (98 ft/30 m, 24 IR LEDs)",
       "Digital WDR",
       "Smart Encoding",
-      "triple streaming"
+      "triple streaming",
+      "Video Content Analysis (tampering, intelligent video motion detection, intrusion detection)",
+      "Museum Search"
     ],
     "markets": [
       "global"
     ],
     "status": "available",
-    "last_verified": "2026-09-22",
+    "last_verified": "2026-12-21",
     "sources": [
       "https://vicon-security.com/hubfs/Product%20Resources/V9501D-Turret_Datasheet-02.pdf",
       "https://vicon-security.com/product/v9521d-312mir"
@@ -3048287,27 +3049468,24 @@
     "substream_max_resolution": null
   },
   {
-    "id": "vicon-v9541d-312mir",
+    "id": "vicon-v9540d-312mir",
     "brand": "Vicon",
-    "model": "V9541D-312MIR",
+    "model": "V9540D-312MIR",
     "aliases": [
-      "Vicon V9541D-312MIR"
+      "Vicon V9540D-312MIR"
     ],
     "type": "turret",
     "resolution": {
       "megapixels": 4,
-      "max_width": 2688,
-      "max_height": 1520,
       "label": "4MP"
     },
     "sensor": "1/3\" CMOS",
     "lens": {
-      "count": 1,
       "focal_length_mm": "2.8-12",
       "aperture": "f/1.4",
       "varifocal": true
     },
-    "field_of_view_deg": "35-95 H",
+    "field_of_view_deg": "95-35",
     "connectivity": [
       "ethernet"
     ],
@@ -3048330,15 +3049508,89 @@
         "H.264",
         "MJPEG"
       ],
-      "max_fps": 20,
-      "streams": [
-        {
-          "name": "main",
-          "resolution": "2688x1520",
-          "fps": 20,
-          "codec": "H.265"
-        }
-      ]
+      "max_fps": 20
+    },
+    "power": {
+      "method": "PoE IEEE 802.3af; 12 VDC",
+      "consumption_w": 8.4
+    },
+    "network": {
+      "ethernet_speed_mbps": 100
+    },
+    "ip_rating": "IP66",
+    "dimensions_mm": "151.5 diameter x 112.7",
+    "weight_g": 900,
+    "operating_temp_c": "-10 to 50",
+    "environment": [
+      "outdoor"
+    ],
+    "features": [
+      "D-WDR",
+      "true day/night IR cut filter",
+      "IR LEDs (24)",
+      "motorized zoom and focus varifocal lens",
+      "autoiris",
+      "triple streaming (2x H.264/H.265, 1x M-JPEG)",
+      "smart encoding",
+      "VCA: tamper, intelligent motion detection, intrusion detection; museum search",
+      "privacy masking (4 masks)",
+      "3-axis adjustment"
+    ],
+    "markets": [
+      "global"
+    ],
+    "last_verified": "2026-12-21",
+    "sources": [
+      "https://vicon-security.com/hubfs/Product%20Resources/V9500D-Turret_Datasheet-1_SP.pdf"
+    ],
+    "cloud_dependency": "local",
+    "release_notes": "Specs from the Spanish-language V9500D series datasheet (V297-10-01, 10/2017). The model has no product page on vicon-security.com (404 on 2026-12-21), so its availability is not recorded; the datasheet makes no NDAA statement. Dimensions follow the specification table (151.5 x 112.7 mm); the dimension drawing rounds them to 151.4 x 112 mm. B/W minimum illumination is given only as 0.0 lux and is not recorded. Max resolution omitted: the specification table says 2688x1520 but the resolution list tops out at 2592x1520.",
+    "added": "2026-12-21",
+    "sensor_size_inch": 0.3333
+  },
+  {
+    "id": "vicon-v9541d-312mir",
+    "brand": "Vicon",
+    "model": "V9541D-312MIR",
+    "aliases": [
+      "Vicon V9541D-312MIR"
+    ],
+    "type": "turret",
+    "resolution": {
+      "megapixels": 4,
+      "label": "4MP"
+    },
+    "sensor": "1/3\" CMOS",
+    "lens": {
+      "count": 1,
+      "focal_length_mm": "2.8-12",
+      "aperture": "f/1.4",
+      "varifocal": true
+    },
+    "field_of_view_deg": "95-35",
+    "connectivity": [
+      "ethernet"
+    ],
+    "power_source": [
+      "poe",
+      "dc"
+    ],
+    "protocols": [
+      "rtsp",
+      "http"
+    ],
+    "night_vision": {
+      "type": "ir",
+      "range_m": 30,
+      "min_lux_color": 0.1
+    },
+    "video": {
+      "codecs": [
+        "H.265",
+        "H.264",
+        "MJPEG"
+      ],
+      "max_fps": 20
     },
     "power": {
       "method": "PoE IEEE 802.3af; 12 VDC",
@@ -3048356,16 +3049608,18 @@
     ],
     "features": [
       "motorized zoom and focus autoiris varifocal lens",
-      "Smart IR (98 ft/30 m, 24 IR LEDs)",
+      "IR LEDs (98 ft/30 m, 24 IR LEDs)",
       "Digital WDR",
       "Smart Encoding",
-      "triple streaming"
+      "triple streaming",
+      "Video Content Analysis (tampering, intelligent video motion detection, intrusion detection)",
+      "Museum Search"
     ],
     "markets": [
       "global"
     ],
     "status": "available",
-    "last_verified": "2026-09-22",
+    "last_verified": "2026-12-21",
     "sources": [
       "https://vicon-security.com/hubfs/Product%20Resources/V9501D-Turret_Datasheet-02.pdf",
       "https://vicon-security.com/product/v9541d-312mir"
@@ -3048389,10 +3049643,9 @@
     },
     "cloud_dependency": "local",
     "ip_rating": "IP66",
+    "release_notes": "Datasheet states the max resolution as 2688 x 1520 but its resolution list tops out at 2592x1520, so pixel dimensions and the main-stream resolution are not recorded.",
     "added": "2026-09-23",
-    "sensor_size_inch": 0.3333,
-    "substream_count": 0,
-    "substream_max_resolution": null
+    "sensor_size_inch": 0.3333
   },
   {
     "id": "vicon-v982b-w312mir",
@@ -3048415,7 +3049668,7 @@
       "aperture": "f/1.6",
       "varifocal": true
     },
-    "field_of_view_deg": "33-100 H / 18-56 V",
+    "field_of_view_deg": "100-33",
     "connectivity": [
       "ethernet"
     ],
@@ -3048444,14 +3049697,13 @@
         {
           "name": "main",
           "resolution": "1920x1080",
-          "fps": 30,
-          "codec": "H.265"
+          "fps": 30
         }
       ]
     },
     "power": {
       "method": "PoE IEEE 802.3af; 12 VDC",
-      "consumption_w": 9,
+      "consumption_w": 11.9,
       "voltage": "12 VDC"
     },
     "network": {
@@ -3048486,7 +3049738,7 @@
       "global"
     ],
     "status": "available",
-    "last_verified": "2026-09-22",
+    "last_verified": "2026-12-21",
     "sources": [
       "https://vicon-security.com/hubfs/Product%20Resources/V980B-Series-Datasheet.pdf"
     ],
@@ -3048534,7 +3049786,7 @@
       "aperture": "f/1.6",
       "varifocal": true
     },
-    "field_of_view_deg": "33-100 H / 18-56 V",
+    "field_of_view_deg": "100-33",
     "connectivity": [
       "ethernet"
     ],
@@ -3048563,14 +3049815,13 @@
         {
           "name": "main",
           "resolution": "1920x1080",
-          "fps": 30,
-          "codec": "H.265"
+          "fps": 30
         }
       ]
     },
     "power": {
       "method": "PoE IEEE 802.3af; 12 VDC",
-      "consumption_w": 8.5,
+      "consumption_w": 11.4,
       "voltage": "12 VDC"
     },
     "network": {
@@ -3048605,7 +3049856,7 @@
       "global"
     ],
     "status": "available",
-    "last_verified": "2026-09-22",
+    "last_verified": "2026-12-21",
     "sources": [
       "https://vicon-security.com/hubfs/Product%20Resources/V980D-Series_Datasheet.pdf"
     ],
@@ -3048653,7 +3049904,7 @@
       "aperture": "f/1.6",
       "varifocal": true
     },
-    "field_of_view_deg": "31-97 H / 18-55 V",
+    "field_of_view_deg": "97-31",
     "connectivity": [
       "ethernet"
     ],
@@ -3048682,8 +3049933,7 @@
         {
           "name": "main",
           "resolution": "2592x1520",
-          "fps": 30,
-          "codec": "H.265"
+          "fps": 30
         }
       ]
     },
@@ -3048724,7 +3049974,7 @@
       "global"
     ],
     "status": "available",
-    "last_verified": "2026-09-22",
+    "last_verified": "2026-12-21",
     "sources": [
       "https://vicon-security.com/hubfs/Product%20Resources/V980B-Series-Datasheet.pdf"
     ],
@@ -3048772,7 +3050022,7 @@
       "aperture": "f/1.6",
       "varifocal": true
     },
-    "field_of_view_deg": "31-97 H / 18-55 V",
+    "field_of_view_deg": "97-31",
     "connectivity": [
       "ethernet"
     ],
@@ -3048801,8 +3050051,7 @@
         {
           "name": "main",
           "resolution": "2592x1520",
-          "fps": 30,
-          "codec": "H.265"
+          "fps": 30
         }
       ]
     },
@@ -3048843,7 +3050092,7 @@
       "global"
     ],
     "status": "available",
-    "last_verified": "2026-09-22",
+    "last_verified": "2026-12-21",
     "sources": [
       "https://vicon-security.com/hubfs/Product%20Resources/V980D-Series_Datasheet.pdf"
     ],
@@ -3048891,7 +3050140,7 @@
       "aperture": "f/1.5",
       "varifocal": true
     },
-    "field_of_view_deg": "38-87 H / 21-49 V",
+    "field_of_view_deg": "87-38",
     "connectivity": [
       "ethernet"
     ],
@@ -3048920,14 +3050169,13 @@
         {
           "name": "main",
           "resolution": "2592x1944",
-          "fps": 30,
-          "codec": "H.265"
+          "fps": 30
         }
       ]
     },
     "power": {
       "method": "PoE IEEE 802.3af; 12 VDC",
-      "consumption_w": 9.6,
+      "consumption_w": 12.5,
       "voltage": "12 VDC"
     },
     "network": {
@@ -3048962,7 +3050210,7 @@
       "global"
     ],
     "status": "available",
-    "last_verified": "2026-09-22",
+    "last_verified": "2026-12-21",
     "sources": [
       "https://vicon-security.com/hubfs/Product%20Resources/V980B-Series-Datasheet.pdf",
       "https://vicon-security.com/product/v985b-w311mir"
@@ -3049011,7 +3050259,7 @@
       "aperture": "f/1.5",
       "varifocal": true
     },
-    "field_of_view_deg": "38-87 H / 21-49 V",
+    "field_of_view_deg": "87-38",
     "connectivity": [
       "ethernet"
     ],
@@ -3049040,14 +3050288,13 @@
         {
           "name": "main",
           "resolution": "2592x1944",
-          "fps": 30,
-          "codec": "H.265"
+          "fps": 30
         }
       ]
     },
     "power": {
       "method": "PoE IEEE 802.3af; 12 VDC",
-      "consumption_w": 9.6,
+      "consumption_w": 12.5,
       "voltage": "12 VDC"
     },
     "network": {
@@ -3049082,7 +3050329,7 @@
       "global"
     ],
     "status": "available",
-    "last_verified": "2026-09-22",
+    "last_verified": "2026-12-21",
     "sources": [
       "https://vicon-security.com/hubfs/Product%20Resources/V980D-Series_Datasheet.pdf"
     ],
@@ -3049130,7 +3050377,7 @@
       "aperture": "f/1.5",
       "varifocal": true
     },
-    "field_of_view_deg": "38-87 H / 21-49 V",
+    "field_of_view_deg": "87-38",
     "connectivity": [
       "ethernet"
     ],
@@ -3049159,8 +3050406,7 @@
         {
           "name": "main",
           "resolution": "3840x2160",
-          "fps": 30,
-          "codec": "H.265"
+          "fps": 30
         }
       ]
     },
@@ -3049201,7 +3050447,7 @@
       "global"
     ],
     "status": "available",
-    "last_verified": "2026-09-22",
+    "last_verified": "2026-12-21",
     "sources": [
       "https://vicon-security.com/hubfs/Product%20Resources/V980B-Series-Datasheet.pdf",
       "https://vicon-security.com/product/v988b-w311mir"
@@ -3049250,7 +3050496,7 @@
       "aperture": "f/1.5",
       "varifocal": true
     },
-    "field_of_view_deg": "38-87 H / 21-49 V",
+    "field_of_view_deg": "87-38",
     "connectivity": [
       "ethernet"
     ],
@@ -3049279,8 +3050525,7 @@
         {
           "name": "main",
           "resolution": "3840x2160",
-          "fps": 30,
-          "codec": "H.265"
+          "fps": 30
         }
       ]
     },
@@ -3049321,7 +3050566,7 @@
       "global"
     ],
     "status": "available",
-    "last_verified": "2026-09-22",
+    "last_verified": "2026-12-21",
     "sources": [
       "https://vicon-security.com/hubfs/Product%20Resources/V980D-Series_Datasheet.pdf",
       "https://vicon-security.com/product/v988d-w311mir"
@@ -3049374,9 +3050619,9 @@
       "aperture": "f/1.5-f/2.8",
       "varifocal": true
     },
-    "field_of_view_deg": "46-98 H / 26-54 V",
+    "field_of_view_deg": "98-46",
     "night_vision": {
-      "type": "hybrid",
+      "type": "ir",
       "range_m": 40,
       "min_lux_color": 0.02,
       "min_lux": 0.01
@@ -3049392,6 +3050637,12 @@
           "fps": 24,
           "codec": "H.264",
           "name": "main"
+        },
+        {
+          "resolution": "1280x720",
+          "fps": 24,
+          "codec": "H.264",
+          "name": "sub"
         }
       ]
     },
@@ -3049407,9 +3050658,8 @@
     ],
     "storage": {
       "onboard": true,
-      "nvr_compatible": false
+      "notes": "1 TB microSD card included"
     },
-    "audio": {},
     "environment": [
       "outdoor"
     ],
@@ -3049426,7 +3050676,7 @@
     "sources": [
       "https://vicon-security.com/hubfs/AnavioAssets/Documentation/ANAVIO-BulletCamera-Datasheet.pdf"
     ],
-    "last_verified": "2026-09-28",
+    "last_verified": "2026-12-21",
     "markets": [
       "us",
       "emea"
@@ -3049434,12 +3050684,15 @@
     "cloud_dependency": "cloud-required",
     "ik_rating": "IK10",
     "operating_temp_c": "-40 to 60",
-    "dimensions_mm": "261 × 89 mm",
+    "dimensions_mm": "89 diameter x 261",
     "ndaa_compliant": true,
+    "network": {
+      "ethernet_speed_mbps": 100
+    },
     "added": "2026-09-29",
     "sensor_size_inch": 0.5556,
-    "substream_count": 0,
-    "substream_max_resolution": null
+    "substream_count": 1,
+    "substream_max_resolution": "1280x720"
   },
   {
     "id": "vicon-va-cnr05a",
@@ -3049459,14 +3050712,14 @@
       "max_height": 1944,
       "label": "5MP (2592x1944)"
     },
-    "sensor": "1/2.8\" CMOS",
+    "sensor": "1/2.8\"",
     "lens": {
       "count": 1,
       "focal_length_mm": "2.4",
       "aperture": "f/2.1",
       "varifocal": false
     },
-    "field_of_view_deg": "121 H / 93 V",
+    "field_of_view_deg": "121",
     "night_vision": {
       "type": "ir",
       "range_m": 30,
@@ -3049484,6 +3050737,11 @@
           "fps": 24,
           "codec": "H.264",
           "name": "main"
+        },
+        {
+          "name": "sub",
+          "resolution": "720x544",
+          "codec": "H.264"
         }
       ]
     },
@@ -3049498,8 +3050756,7 @@
       "ac-mains"
     ],
     "storage": {
-      "onboard": true,
-      "nvr_compatible": false
+      "onboard": true
     },
     "audio": {
       "microphone": true,
@@ -3049513,17 +3050770,19 @@
     "ip_rating": "IP66",
     "weight_g": 2000,
     "features": [
-      "5MP cloud-managed AI corner-mount camera for the Vicon Anavio platform, 512 GB microSD included",
-      "1/2.8\" sensor, fixed 2.4 mm f/2.1 lens, true WDR 120 dB, ligature-resistant corner form factor",
-      "Smart/Adaptive IR to 98 ft (30 m) with 940 nm invisible IR, built-in speaker and microphone",
-      "AI object classification (people, vehicles, animals)",
-      "PoE 802.3af, storage up to 60 days",
-      "IP66, IK10, NDAA/GSA/TAA compliant"
+      "5MP cloud-managed AI corner camera for the Vicon Anavio platform, 512 GB microSD card included",
+      "1/2.8\" sensor, fixed 2.4 mm f/2.1 lens, true WDR 120 dB, Starlight low-light colour",
+      "Smart/Adaptive IR to 98 ft (30 m), 940 nm invisible IR",
+      "built-in speaker and microphone",
+      "AI object classification (vehicles, people, animals), object-based motion detection",
+      "1 alarm input / 1 alarm output",
+      "vandal and impact-resistant, IP66, IK10",
+      "NDAA, GSA, TAA certified"
     ],
     "sources": [
       "https://vicon-security.com/hubfs/AnavioAssets/Documentation/ANAVIO-CornerCamera-Datasheet.pdf"
     ],
-    "last_verified": "2026-09-28",
+    "last_verified": "2026-12-21",
     "markets": [
       "us",
       "emea"
@@ -3049531,12 +3050790,15 @@
     "cloud_dependency": "cloud-required",
     "ik_rating": "IK10",
     "operating_temp_c": "-20 to 60",
-    "dimensions_mm": "208 × 200 × 60 mm",
+    "dimensions_mm": "208 x 200 x 60",
     "ndaa_compliant": true,
+    "network": {
+      "ethernet_speed_mbps": 100
+    },
     "added": "2026-09-29",
     "sensor_size_inch": 0.3571,
-    "substream_count": 0,
-    "substream_max_resolution": null
+    "substream_count": 1,
+    "substream_max_resolution": "720x544"
   },
   {
     "id": "vicon-va-dfe12a",
@@ -3049556,14 +3050818,14 @@
       "max_height": 2976,
       "label": "12MP (2976x2976)"
     },
-    "sensor": "1/2.3\" CMOS",
+    "sensor": "1/2.3\"",
     "lens": {
       "count": 1,
       "focal_length_mm": "1.6",
       "aperture": "f/2.0",
       "varifocal": false
     },
-    "field_of_view_deg": "195 full / 360 surround",
+    "field_of_view_deg": "195",
     "night_vision": {
       "type": "ir",
       "range_m": 15,
@@ -3049581,6 +3050843,11 @@
           "fps": 24,
           "codec": "H.264",
           "name": "main"
+        },
+        {
+          "name": "sub",
+          "resolution": "960x960",
+          "codec": "H.264"
         }
       ]
     },
@@ -3049594,8 +3050861,7 @@
       "ac-mains"
     ],
     "storage": {
-      "onboard": true,
-      "nvr_compatible": false
+      "onboard": true
     },
     "audio": {
       "microphone": true
@@ -3049606,17 +3050872,19 @@
     "ip_rating": "IP67",
     "weight_g": 900,
     "features": [
-      "12MP cloud-managed AI fisheye camera for the Vicon Anavio platform, 1 TB microSD included",
-      "1/2.3\" sensor, fixed 1.6 mm f/2.0 lens, 195 full-resolution / 360 surround view, true WDR 120 dB",
-      "Starlight low-light color + Smart IR to 49 ft (15 m), built-in mic",
-      "AI object classification (people, vehicles, animals)",
-      "single PoE+ 802.3at connection, dual heater system, storage up to 60 days",
-      "IP67, IK10, NDAA/GSA/TAA compliant"
+      "12MP cloud-managed AI fisheye camera for the Vicon Anavio platform, 1 TB microSD card included",
+      "1/2.3\" sensor, fixed 1.6 mm f/2.0 lens, 195° full-resolution / 360° surround view, digital PTZ, true WDR 120 dB",
+      "Starlight low-light colour + Smart IR to 49 ft (15 m)",
+      "built-in microphone, 1 audio input / 1 audio output, 1 alarm input / 1 alarm output",
+      "AI object classification (vehicles, people, animals), object-based motion detection",
+      "dual heater system",
+      "IP67, IK10",
+      "NDAA, GSA, TAA certified"
     ],
     "sources": [
       "https://vicon-security.com/hubfs/AnavioAssets/Documentation/ANAVIO-FisheyeCamera-Datasheet.pdf"
     ],
-    "last_verified": "2026-09-28",
+    "last_verified": "2026-12-21",
     "markets": [
       "us",
       "emea"
@@ -3049624,12 +3050892,15 @@
     "cloud_dependency": "cloud-required",
     "ik_rating": "IK10",
     "operating_temp_c": "-40 to 50",
-    "dimensions_mm": "57 × 150 mm",
+    "dimensions_mm": "57 x 150",
     "ndaa_compliant": true,
+    "network": {
+      "ethernet_speed_mbps": 100
+    },
     "added": "2026-09-29",
     "sensor_size_inch": 0.4348,
-    "substream_count": 0,
-    "substream_max_resolution": null
+    "substream_count": 1,
+    "substream_max_resolution": "960x960"
   },
   {
     "id": "vicon-va-dlp05a",
@@ -3049649,14 +3050920,14 @@
       "max_height": 1944,
       "label": "5MP (2592x1944)"
     },
-    "sensor": "1/2.8\" CMOS",
+    "sensor": "1/2.8\"",
     "lens": {
       "count": 1,
       "focal_length_mm": "2.8",
       "aperture": "f/1.8",
       "varifocal": false
     },
-    "field_of_view_deg": "104 H / 78 V",
+    "field_of_view_deg": "104",
     "night_vision": {
       "type": "ir",
       "range_m": 15,
@@ -3049674,6 +3050945,11 @@
           "fps": 24,
           "codec": "H.264",
           "name": "main"
+        },
+        {
+          "name": "sub",
+          "resolution": "720x544",
+          "codec": "H.264"
         }
       ]
     },
@@ -3049686,13 +3050962,11 @@
       "poe"
     ],
     "storage": {
-      "onboard": true,
-      "nvr_compatible": false
+      "onboard": true
     },
     "audio": {
       "microphone": true,
-      "speaker": true,
-      "two_way": true
+      "speaker": true
     },
     "environment": [
       "outdoor"
@@ -3049700,17 +3050974,18 @@
     "ip_rating": "IP67",
     "weight_g": 750,
     "features": [
-      "5MP cloud-managed AI micro dome camera for the Vicon Anavio platform, 512 GB microSD included",
-      "1/2.8\" sensor, fixed 2.8 mm f/1.8 lens, true WDR 120 dB",
-      "Smart/Adaptive IR to 49 ft (15 m), built-in speaker and microphone",
-      "AI object classification (people, vehicles, animals)",
-      "single PoE 802.3af connection, storage up to 60 days",
-      "IP67, IK10, NDAA/GSA/TAA compliant"
+      "5MP cloud-managed AI micro dome camera for the Vicon Anavio platform, 512 GB microSD card included",
+      "1/2.8\" sensor, fixed 2.8 mm f/1.8 lens, true WDR 120 dB, Starlight low-light colour",
+      "Smart/Adaptive IR to 49 ft (15 m), invisible IR",
+      "built-in speaker and microphone",
+      "AI object classification (vehicles, people, animals), object-based motion detection",
+      "IP67, IK10",
+      "NDAA, GSA, TAA certified"
     ],
     "sources": [
       "https://vicon-security.com/hubfs/AnavioAssets/Documentation/ANAVIO-MicroDomeCamera-Datasheet.pdf"
     ],
-    "last_verified": "2026-09-28",
+    "last_verified": "2026-12-21",
     "markets": [
       "us",
       "emea"
@@ -3049718,12 +3050993,15 @@
     "cloud_dependency": "cloud-required",
     "ik_rating": "IK10",
     "operating_temp_c": "-30 to 55",
-    "dimensions_mm": "57 × 110 mm",
+    "dimensions_mm": "57 x 110",
     "ndaa_compliant": true,
+    "network": {
+      "ethernet_speed_mbps": 100
+    },
     "added": "2026-09-29",
     "sensor_size_inch": 0.3571,
-    "substream_count": 0,
-    "substream_max_resolution": null
+    "substream_count": 1,
+    "substream_max_resolution": "720x544"
   },
   {
     "id": "vicon-va-dvf05a",
@@ -3049743,16 +3051021,16 @@
       "max_height": 1944,
       "label": "5MP (2592x1944)"
     },
-    "sensor": "1/2.8\" CMOS",
+    "sensor": "1/2.8\"",
     "lens": {
       "count": 1,
       "focal_length_mm": "3.1-10",
       "aperture": "f/1.4-f/2.8",
       "varifocal": true
     },
-    "field_of_view_deg": "32-96 H / 24-69 V",
+    "field_of_view_deg": "96-32",
     "night_vision": {
-      "type": "hybrid",
+      "type": "ir",
       "range_m": 40,
       "min_lux_color": 0.03,
       "min_lux": 0.01
@@ -3049768,6 +3051046,11 @@
           "fps": 24,
           "codec": "H.264",
           "name": "main"
+        },
+        {
+          "name": "sub",
+          "resolution": "720x544",
+          "codec": "H.264"
         }
       ]
     },
@@ -3049782,27 +3051065,27 @@
       "ac-mains"
     ],
     "storage": {
-      "onboard": true,
-      "nvr_compatible": false
+      "onboard": true
     },
-    "audio": {},
     "environment": [
       "outdoor"
     ],
     "ip_rating": "IP67",
     "weight_g": 1200,
     "features": [
-      "5MP cloud-managed AI dome camera for the Vicon Anavio platform, 512 GB microSD included",
+      "5MP cloud-managed AI dome camera for the Vicon Anavio platform, 512 GB microSD card included",
       "1/2.8\" sensor, motorized 3.1-10 mm 3.2x optical zoom P-iris lens, true WDR 120 dB",
-      "Starlight low-light color + Smart/Adaptive IR to 131 ft (40 m)",
-      "AI object classification (people, vehicles, animals), object-based motion detection",
-      "single PoE 802.3af connection, dual heater system, storage up to 60 days",
-      "IP67, IK10, NDAA/GSA/TAA compliant"
+      "Starlight low-light colour + Smart/Adaptive IR to 131 ft (40 m)",
+      "AI object classification (vehicles, people, animals), object-based motion detection",
+      "1 audio input / 1 audio output, 1 alarm input / 1 alarm output",
+      "dual heater system",
+      "IP67, IK10",
+      "NDAA, GSA, TAA certified"
     ],
     "sources": [
       "https://vicon-security.com/hubfs/AnavioAssets/Documentation/ANAVIO-DomeCamera-Datasheet.pdf"
     ],
-    "last_verified": "2026-09-28",
+    "last_verified": "2026-12-21",
     "markets": [
       "us",
       "emea"
@@ -3049810,12 +3051093,15 @@
     "cloud_dependency": "cloud-required",
     "ik_rating": "IK10",
     "operating_temp_c": "-40 to 60",
-    "dimensions_mm": "125 × 135 mm",
+    "dimensions_mm": "125 x 135",
     "ndaa_compliant": true,
+    "network": {
+      "ethernet_speed_mbps": 100
+    },
     "added": "2026-09-29",
     "sensor_size_inch": 0.3571,
-    "substream_count": 0,
-    "substream_max_resolution": null
+    "substream_count": 1,
+    "substream_max_resolution": "720x544"
   },
   {
     "id": "vicon-va-dvf08a",
@@ -3049835,16 +3051121,16 @@
       "max_height": 2160,
       "label": "8MP (3840x2160)"
     },
-    "sensor": "1/1.8\" CMOS",
+    "sensor": "1/1.8\"",
     "lens": {
       "count": 1,
       "focal_length_mm": "3.6-10",
       "aperture": "f/1.5-f/2.8",
       "varifocal": true
     },
-    "field_of_view_deg": "46-98 H / 26-54 V",
+    "field_of_view_deg": "98-46",
     "night_vision": {
-      "type": "hybrid",
+      "type": "ir",
       "range_m": 40,
       "min_lux_color": 0.02,
       "min_lux": 0.01
@@ -3049860,6 +3051146,11 @@
           "fps": 24,
           "codec": "H.264",
           "name": "main"
+        },
+        {
+          "name": "sub",
+          "resolution": "1280x720",
+          "codec": "H.264"
         }
       ]
     },
@@ -3049874,27 +3051165,27 @@
       "ac-mains"
     ],
     "storage": {
-      "onboard": true,
-      "nvr_compatible": false
+      "onboard": true
     },
-    "audio": {},
     "environment": [
       "outdoor"
     ],
     "ip_rating": "IP67",
     "weight_g": 1200,
     "features": [
-      "8MP (4K) cloud-managed AI dome camera for the Vicon Anavio platform, 1 TB microSD included",
+      "8MP (4K) cloud-managed AI dome camera for the Vicon Anavio platform, 1 TB microSD card included",
       "1/1.8\" sensor, motorized 3.6-10 mm 2.8x optical zoom P-iris lens, true WDR 120 dB",
-      "Starlight low-light color + Smart/Adaptive IR to 131 ft (40 m)",
-      "AI object classification (people, vehicles, animals), object-based motion detection",
-      "single PoE 802.3af connection, dual heater system, storage up to 60 days",
-      "IP67, IK10, NDAA/GSA/TAA compliant"
+      "Starlight low-light colour + Smart/Adaptive IR to 131 ft (40 m)",
+      "AI object classification (vehicles, people, animals), object-based motion detection",
+      "1 audio input / 1 audio output, 1 alarm input / 1 alarm output",
+      "dual heater system",
+      "IP67, IK10",
+      "NDAA, GSA, TAA certified"
     ],
     "sources": [
       "https://vicon-security.com/hubfs/AnavioAssets/Documentation/ANAVIO-DomeCamera-Datasheet.pdf"
     ],
-    "last_verified": "2026-09-28",
+    "last_verified": "2026-12-21",
     "markets": [
       "us",
       "emea"
@@ -3049902,12 +3051193,15 @@
     "cloud_dependency": "cloud-required",
     "ik_rating": "IK10",
     "operating_temp_c": "-40 to 60",
-    "dimensions_mm": "125 × 135 mm",
+    "dimensions_mm": "125 x 135",
     "ndaa_compliant": true,
+    "network": {
+      "ethernet_speed_mbps": 100
+    },
     "added": "2026-09-29",
     "sensor_size_inch": 0.5556,
-    "substream_count": 0,
-    "substream_max_resolution": null
+    "substream_count": 1,
+    "substream_max_resolution": "1280x720"
   },
   {
     "id": "videotec-maximus-mhx",

@@ -11,8 +11,8 @@
 | Resolution | 5MP (5MP, 2592×1944) |
 | Sensor | 1/1.8" CMOS |
 | Lens | 1× 3.6-10mm f/1.5 |
-| Field of view | 38.4-87.9 H / 28.1-65 V° |
-| Night vision | ir (30m), 0.1 lux color |
+| Field of view | 87.9-38.4° |
+| Night vision | ir (30m), 0.02 lux, 0.1 lux color |
 | Power | PoE IEEE 802.3af; 12 VDC; 24 VAC |
 | Storage | microSD ≤ 128GB |
 | Protocols | rtsp, http |
@@ -25,7 +25,9 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 2592x1944 | 30 | H.265 |
+| main | 2592x1944 | 30 | — |
+| sub | 720x480 | — | — |
+| third | 720x480 | — | — |
 
 ## Features
 

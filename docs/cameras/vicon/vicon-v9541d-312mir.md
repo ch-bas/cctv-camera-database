@@ -8,29 +8,25 @@
 | Model | V9541D-312MIR |
 | Type | turret |
 | Connectivity | ethernet |
-| Resolution | 4MP (4MP, 2688×1520) |
+| Resolution | 4MP (4MP) |
 | Sensor | 1/3" CMOS |
 | Lens | 1× 2.8-12mm f/1.4 |
-| Field of view | 35-95 H° |
+| Field of view | 95-35° |
 | Night vision | ir (30m), 0.1 lux color |
 | Power | PoE IEEE 802.3af; 12 VDC |
 | Protocols | rtsp, http |
 | IP rating | IP66 |
 | Operating temp | -10 to 50°C |
 
-## Streams
-
-| Stream | Resolution | FPS | Codec |
-|--------|-----------|-----|-------|
-| main | 2688x1520 | 20 | H.265 |
-
 ## Features
 
 - motorized zoom and focus autoiris varifocal lens
-- Smart IR (98 ft/30 m, 24 IR LEDs)
+- IR LEDs (98 ft/30 m, 24 IR LEDs)
 - Digital WDR
 - Smart Encoding
 - triple streaming
+- Video Content Analysis (tampering, intelligent video motion detection, intrusion detection)
+- Museum Search
 
 ## Sources
 

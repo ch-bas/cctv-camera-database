@@ -11,7 +11,7 @@
 | Resolution | 5MP (5MP, 2592×1944) |
 | Sensor | 1/2.7" Progressive CMOS |
 | Lens | 1× 2.7-12mm F1.6 |
-| Field of view | H: 31.5 (tele) - 102 (wide); V: 22.7 (tele) - 70.3 (wide)° |
+| Field of view | 102-31.5° |
 | Night vision | ir (50m), 0.1 lux color |
 | Power | PoE+ IEEE 802.3at (class 0); 12 VDC; 24 VAC |
 | Storage | microSD ≤ 1500GB |
@@ -19,7 +19,7 @@
 | IP rating | IP66 |
 | IK rating | IK10 |
 | Two-way audio | Yes |
-| Operating temp | -30 to 60 (without heater)°C |
+| Operating temp | -30 to 60°C |
 
 ## Streams
 

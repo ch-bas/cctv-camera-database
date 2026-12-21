@@ -11,7 +11,7 @@
 | Resolution | 4K (8MP, 3840×2160) |
 | Sensor | 1/1.8" Progressive CMOS |
 | Lens | 1× 3.6-11mm F1.5 |
-| Field of view | H: 47.1 (tele) - 111 (wide); V: 26.6 (tele) - 60 (wide)° |
+| Field of view | 111-47.1° |
 | Night vision | ir (50m), 0.08 lux color |
 | Power | PoE+ IEEE 802.3at (class 0); 12 VDC; 24 VAC |
 | Storage | microSD ≤ 1500GB |
@@ -19,7 +19,7 @@
 | IP rating | IP66 |
 | IK rating | IK10 |
 | Two-way audio | Yes |
-| Operating temp | -30 to 60 (without heater)°C |
+| Operating temp | -30 to 60°C |
 
 ## Streams
 

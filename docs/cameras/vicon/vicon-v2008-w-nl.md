@@ -10,17 +10,28 @@
 | Connectivity | ethernet |
 | Resolution | 4K (8MP, 3840×2160) |
 | Sensor | 1/1.8" CMOS |
+| Night vision | 0.01 lux, 0.02 lux color |
 | Power | PoE IEEE 802.3af Class 3; 12 VDC; 24 VAC |
-| Protocols | rtsp, onvif |
-| Two-way audio | No |
+| Storage | microSD ≤ 128GB |
+| Protocols | rtsp, onvif, http, rtmp |
 | Operating temp | -10 to 55°C |
+
+## Streams
+
+| Stream | Resolution | FPS | Codec |
+|--------|-----------|-----|-------|
+| main | 3840x2160 | 30 | — |
+| sub | 640x480 | 30 | — |
+| third | 320x240 | 15 | — |
 
 ## Features
 
 - box camera; no lens included (CS/i-CS lens accepted)
 - supports DC iris, P-iris, i-CS lenses
 - automatic backfocus button
-- AI analytics
+- True WDR 120 dB
+- Starlight low-light technology
+- AI object classification (people, vehicles, animals)
 - outdoor housing available (V-HSG-POE)
 - NDAA-compliant
 

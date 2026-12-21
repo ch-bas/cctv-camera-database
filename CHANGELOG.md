@@ -23,8 +23,11 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 
 ### Added
 - **Uniview**: 12 EasyStar DL3 dual-light cameras (6MP and 8MP bullet, dome and turret models, fixed 2.8 mm and motorized 2.8–12 mm), each built from its official datasheet and listed on Uniview's NDAA compliance statement.
+- **Vicon**: 5 cameras built from Vicon's official datasheets: V2102B-W313MIR bullet, V2102D-W313MIR dome, V2002D-PTZ, and the V9520D-312MIR and V9540D-312MIR turrets.
+- **HiLook**: IPC-B129HAA-LUF/SL (alias -LUF/SRB) split out of the IPC-B129HAA-LU record. The datasheet gives these versions a microSD slot, two-way audio, a strobe light, 10.5 W max power, 450 g and a longer body, so they are not aliases of the -LU.
 
 ### Checked against datasheets
+- **Vicon**: all 77 cameras re-checked against their official datasheets (74) and product pages (3). Corrected power on 9 models, IR range, IP rating, temperature and colour min-lux on the V2102B-W310MIR-A, and aperture on the V942 XW models; added B/W and colour minimum illumination, stream tables and 24 VAC power; removed audio, iris, storage and PTZ values the sheets don't support. Sheet self-contradictions are left out and noted in `release_notes`.
 - **Luminys**: all 77 cameras re-checked against their current official datasheets. Replaced 54 datasheet links that now return 404, added NDAA compliance and the stream tables each sheet states, set night vision to hybrid where the camera has IR and white-light LEDs, corrected four values (power, operating temperature, frame rate, housing type), and removed audio, colour min-lux and stream values the sheets don't support. Where a sheet contradicts itself, the field is left out and the reason is in `release_notes`.
 
 ### Offline viewer

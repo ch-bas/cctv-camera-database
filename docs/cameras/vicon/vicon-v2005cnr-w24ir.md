@@ -11,21 +11,30 @@
 | Resolution | 5MP (5MP, 2592×1944) |
 | Sensor | 1/2.8" CMOS |
 | Lens | 2.4mm f/2.1 |
-| Field of view | H: 121; V: 93° |
-| Night vision | ir (30m) |
+| Field of view | 121° |
+| Night vision | ir (30m), 0.001 lux, 0.003 lux color |
 | Power | PoE IEEE 802.3af Class 3; 12 VDC; 24 VAC |
 | Storage | microSD ≤ 1024GB |
-| Protocols | rtsp, onvif |
+| Protocols | rtsp, onvif, http |
 | IP rating | IP66 |
 | IK rating | IK10 |
 | Two-way audio | No |
 | Operating temp | -20 to 60°C |
 
+## Streams
+
+| Stream | Resolution | FPS | Codec |
+|--------|-----------|-----|-------|
+| main | 2592x1944 | 30 | — |
+| sub | 1600x1200 | 30 | — |
+| third | 640x480 | 30 | — |
+
 ## Features
 
-- tamper-resistant corner-mount housing
+- anti-ligature tamper-resistant aluminum corner-mount housing
 - built-in microphone and speaker
-- corrosion-resistant aluminum enclosure
+- Starlight low-light technology
+- AI object classification (people, vehicles, animals)
 - Smart Codec
 - NDAA-compliant
 

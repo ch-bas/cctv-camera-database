@@ -22,18 +22,18 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 2592x1520 | 20 | H.265 |
+| main | 2592x1520 | 20 | — |
 
 ## Features
 
-- autoiris lens
-- IR LEDs (98 ft/30 m)
 - Digital WDR
+- IR LEDs (1 array / 24 SMD LEDs, 98 ft / 30 m)
 - Smart Encoding
-- triple streaming
-- Video Content Analysis (VCA)
-- Museum Search
-- fixed lens
+- triple streaming (H.264/H.265 x2, M-JPEG x1)
+- VCA: tampering, intelligent video motion detection, intrusion detection, Museum Search
+- 3D DNR, privacy masking (4 masks)
+- 3.6 mm fixed lens, fixed iris
+- aluminum housing
 
 ## Sources
 

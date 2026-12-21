@@ -12,7 +12,7 @@
 | Sensor | 1/1.7" Sony CMOS |
 | Lens | 1× 1.29mm f/2.4 |
 | Field of view | 180° |
-| Night vision | ir, 0.09 lux color |
+| Night vision | ir (10m), 0.09 lux color |
 | Power | PoE IEEE 802.3af Class 0; 12 VDC |
 | Storage | microSD ≤ 256GB |
 | Protocols | onvif, rtsp, http |
@@ -25,19 +25,22 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 4000x3000 | 20 | H.265 |
+| main | 4000x3000 | 20 | — |
 
 ## Features
 
-- integral fisheye lens; 180 degree panoramic view
+- integral fisheye lens; 180° (H) / 180° (V) angle of view, 360° panorama when ceiling-mounted
 - fixed 1.29 mm f/2.4 lens
 - server-based and edge-based dewarping
 - True WDR 120 dB
-- Day/Night mechanical IR cut filter
-- quad-stream H.265/H.264/MJPEG
-- two-way audio
+- day/night with mechanical IR cut filter
+- IR LEDs (6) up to 32 ft (10 m)
+- quad streaming (H.264/H.265 x3, M-JPEG x1), Smart Encoding
+- two-way audio (G.711), 1 alarm input / 1 relay output
 - analog composite (CVBS) out
-- advanced analytics: tampering, motion, intrusion, line cross/counter, loitering
+- advanced analytics: tampering, motion, intrusion, line cross/counter, loitering, object left/removed, wrong direction, crowd detection; human/vehicle classification filter
+- ONVIF Profile S/T
+- IP66, IK10
 
 ## Sources
 
