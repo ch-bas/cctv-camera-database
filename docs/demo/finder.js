@@ -182,7 +182,9 @@ function restoreState(params) {
 }
 
 /* ── Filtering ─────────────────────────────────────────────────── */
+let searchTimer;
 function applyFilters(keepPage) {
+  clearTimeout(searchTimer);
   const q = $('search').value.trim().toLowerCase();
   const get = id => ms[id] || new Set();
   const brands = get('ms-brand'), types = get('ms-type'), powers = get('ms-power'), sensors = get('ms-sensor'),
@@ -366,7 +368,16 @@ const exportJSON = () => D.download(JSON.stringify(filtered.map(D.rawCamera), nu
 function build() {
   renderStats();
   populateFilters();
-  ['search', 'filter-nv', 'filter-res', 'filter-market'].forEach(id => $(id).addEventListener(id === 'search' ? 'input' : 'change', () => applyFilters()));
+  $('search').addEventListener('input', () => {
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(() => {
+      if (D.current && D.current.name === 'home') applyFilters();
+    }, 150);
+  });
+  $('search').addEventListener('keydown', e => {
+    if (e.key === 'Enter' && !e.isComposing) applyFilters();
+  });
+  SELECTS.forEach(k => $('filter-' + k).addEventListener('change', () => applyFilters()));
   $('filter-frigate').addEventListener('change', () => applyFilters());
   $('filter-current').addEventListener('change', () => applyFilters());
   $('reset-filters').addEventListener('click', resetAll);
@@ -423,7 +434,7 @@ D.route('home', /^\/$/, params => {
   D.setTitle('Camera finder');
   if (!built) build();
   const qs = params.toString();
-  if (qs !== lastQs) {
+  if (qs !== lastQs || $('search').value.trim() !== (params.get('q') || '')) {
     const p = restoreState(params);
     applyFilters();
     if (p) { page = Math.min(p, Math.max(0, Math.ceil(filtered.length / PAGE_SIZE) - 1)); renderRows(); renderPagination(); pushState(); }
