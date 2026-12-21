@@ -10,9 +10,9 @@
 | Connectivity | ethernet |
 | Resolution | 4K (3840x2160) (8.29MP, 3840×2160) |
 | Sensor | 1" Sony Exmor R back-illuminated CMOS |
-| Lens | 1× |
-| Field of view | 64.6-6.1 H° |
-| Night vision | color, 0.5 lux color |
+| Lens | 1× 9.3-111.6mm |
+| Field of view | 64.6-6.1° |
+| Night vision | 0.5 lux color |
 | Power | PoE++ (IEEE 802.3bt) / DC 12V / PoH |
 | Storage | microSD ≤ 128GB |
 | Protocols | onvif, rtsp, rtmp, http |
@@ -22,14 +22,16 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 3840x2160 | 30 | H.265 |
+| main | 3840x2160 | 30 | — |
 
 ## Features
 
-- 1-inch 4K PTZ (discontinued, succeeded by R9-418F), 12X optical zoom
-- dual 6G/3G-SDI + dual HDMI 1.4 + IP; HDBaseT / optical modules optional
-- pan +/-175 continuous, tilt -30 to +90, image stabilizer + genlock
-- microSD edge storage up to 128 GB, ONVIF Profile S
+- 1-inch 4K PTZ, Zeiss Vario-Sonnar T 12X optical zoom (SRZ 18X 4K / 24X FHD)
+- dual 6G/3G-SDI + HDMI 1.4 + 4K IP; HDBaseT / optical SDI modules optional
+- 130 dB WDR, ND filter, image stabilizer, genlock
+- pan +/-175 continuous, tilt -30 to +90, 128 presets
+- ONVIF 2.4 Profile S, VISCA over IP, Pelco D, RTSP/RTMP/SRT
+- microSD edge storage up to 128 GB (beta)
 
 ## Sources
 

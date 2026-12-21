@@ -11,8 +11,8 @@
 | Resolution | 1080p (1920x1080) (2.07MP, 1920×1080) |
 | Sensor | 1/1.8" Sony STARVIS 2 CMOS |
 | Lens | 1× 6.5-162.5mm F1.6-F4.8 |
-| Field of view | 58.1-2.3 H° |
-| Night vision | color, 0.00008 lux, 0.009 lux color |
+| Field of view | 58.1-2.3° |
+| Night vision | color |
 | Power | PoE++ / DC 36V / AC 24V |
 | Protocols | onvif, rtsp, rtmp, http |
 | IP rating | IP67 |
@@ -22,14 +22,14 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 1920x1080 | 60 | H.265 |
+| main | 1920x1080 | 60 | — |
 
 ## Features
 
 - Low-light outdoor NDI HX3 PTZ, 30X optical zoom, IP67, NDAA compliant
 - 1/1.8" STARVIS 2, min illumination 0.009 lx
 - NDI HX3 / NDI 6 / embedded bridge, FreeD
-- dual 3G-SDI (12G via optical SFP), -40 to 60 C
+- 3G-SDI + optical SDI SFP (up to 12G-SDI), -40 to 60 C
 
 ## Sources
 

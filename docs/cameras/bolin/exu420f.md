@@ -11,7 +11,7 @@
 | Resolution | 4K (3840x2160) (8.29MP, 3840×2160) |
 | Sensor | 1/2.8" CMOS (Sony IMX715) |
 | Lens | 1× 3.55-71mm F2.0-F3.8 |
-| Field of view | 78.59-4.92 H° |
+| Field of view | 78.59-4.92° |
 | Night vision | color, 0.1 lux, 0.5 lux color |
 | Power | PoE++ / DC 36V / AC 24V |
 | Protocols | onvif, rtsp, rtmp, http |
@@ -22,13 +22,13 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 3840x2160 | 60 | H.265 |
+| main | 3840x2160 | 60 | — |
 
 ## Features
 
 - 4K60 outdoor live-production PTZ, 20X optical zoom, IP67
 - 12G-SDI + optical SDI (SFP), FPGA FAST HEVC
-- built-in heater/defroster + hidden rain wiper, image stabilization
+- built-in heater/defroster + hidden rain wiper
 - pan 340 deg, tilt 205 deg (-35 to +170), -40 to 60 C
 
 ## Sources
