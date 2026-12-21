@@ -24,12 +24,42 @@
   "field_of_view_deg": "187",
   "video": {
     "codecs": [
-      "H.264"
+      "H.264",
+      "MJPEG"
     ],
-    "max_fps": 30
-  },
-  "audio": {
-    "microphone": true
+    "max_fps": 12,
+    "streams": [
+      {
+        "name": "panoramic 1",
+        "resolution": "3840x1536",
+        "fps": 14,
+        "codec": "H.264"
+      },
+      {
+        "name": "panoramic 2",
+        "resolution": "1920x768",
+        "fps": 14,
+        "codec": "H.264"
+      },
+      {
+        "name": "fisheye 1",
+        "resolution": "3360x3000",
+        "fps": 12,
+        "codec": "H.264"
+      },
+      {
+        "name": "fisheye 2",
+        "resolution": "672x600",
+        "fps": 30,
+        "codec": "H.264"
+      },
+      {
+        "name": "fisheye 3",
+        "resolution": "672x600",
+        "fps": 30,
+        "codec": "MJPEG"
+      }
+    ]
   },
   "storage": {
     "onboard": true,
@@ -37,31 +67,37 @@
   },
   "protocols": [
     "rtsp",
-    "onvif"
+    "onvif",
+    "http"
   ],
   "network": {
     "ethernet_speed_mbps": 1000
   },
   "power": {
+    "method": "PoE (IEEE 802.3af) / 12 VDC",
     "consumption_w": 7.2
   },
   "environment": [
     "indoor"
   ],
   "dimensions_mm": "163 x 57 x 94",
-  "operating_temp_c": "0 to +40",
+  "operating_temp_c": "0 to 40",
   "weight_g": 550,
   "markets": [
     "global"
   ],
   "features": [
-    "180-degree panoramic",
-    "360-degree fisheye",
-    "3D dewarping",
-    "multi-stream (VCam regions)",
-    "wall/ceiling/table mount",
-    "0.1 lux min illumination",
-    "audio microphone input"
+    "indoor wall-mount enclosure (white), 0°/25°/45° mounting boxes supplied",
+    "187° F2.4 lens: 187° x 74° dewarped Panoramic+ stream, 187° x 162° fisheye stream",
+    "onboard 3D dewarping: panoramic streams up to 3840x1536 at 14 fps, up to 4 VCams at 1280x720",
+    "day/night IR cut filter, external IR filter control input",
+    "Angle Compensation Technology, scene offset angle control",
+    "electronic WDR 60 dB",
+    "8 polygonal motion detection regions, 10 privacy regions",
+    "alarm 1 in / 1 out",
+    "external audio input (G.711)",
+    "microSD up to 256 GB",
+    "ONVIF Profile S"
   ],
   "configs": {
     "frigate": {
@@ -74,9 +110,6 @@
     "https://www.oncamgrandeye.com/app/uploads/OG-006169-DS-2-EVO-180-Indoor-Datasheet.pdf",
     "https://support.oncamgrandeye.com/hc/en-gb/articles/360017724480-Evolution-180-Connecting-to-RTSP-Streams"
   ],
-  "last_verified": "2026-09-01",
-  "night_vision": {
-    "min_lux": 0.1
-  },
+  "last_verified": "2026-12-21",
   "cloud_dependency": "local"
 }
