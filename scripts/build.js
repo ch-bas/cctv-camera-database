@@ -63,12 +63,13 @@ function walk(dir) {
   });
 }
 
-function loadCameras() {
-  return walk(CAMERAS_DIR)
+function loadCameras(camerasDir = CAMERAS_DIR, root = ROOT, { exitOnError = true } = {}) {
+  return walk(camerasDir)
     .map((f) => {
       try {
-        return { file: path.relative(ROOT, f), cam: JSON.parse(fs.readFileSync(f, "utf8")) };
+        return { file: path.relative(root, f), cam: JSON.parse(fs.readFileSync(f, "utf8")) };
       } catch (err) {
+        if (!exitOnError) throw err;
         console.error(`Failed to parse ${f}: ${err.message}`);
         process.exit(1);
       }
@@ -79,15 +80,16 @@ function loadCameras() {
     .sort((a, b) => (a.cam.id || "").localeCompare(b.cam.id || ""));
 }
 
-function validate(cameras) {
+function validate(cameras, { schemaPath = SCHEMA_PATH, exitOnError = true } = {}) {
   // Schema is the source of truth: required fields, id slug pattern, enums,
   // types, and additionalProperties: false are all enforced by Ajv below.
-  const schema = JSON.parse(fs.readFileSync(SCHEMA_PATH, "utf8"));
+  const schema = JSON.parse(fs.readFileSync(schemaPath, "utf8"));
   const ajv = new Ajv({ allErrors: true, strict: false });
   addFormats(ajv);
   const validateSchema = ajv.compile(schema);
 
   const seen = new Set();
+  const errors = [];
   let ok = true;
 
   // Non-fatal warning collectors (printed as a summary at the end). These
@@ -145,12 +147,16 @@ function validate(cameras) {
         const extra = err.params && err.params.additionalProperty
           ? ` ("${err.params.additionalProperty}")`
           : "";
-        console.error(`✗ ${cam.id || "?"}: ${where} ${err.message}${extra}`);
+        const msg = `✗ ${cam.id || "?"}: ${where} ${err.message}${extra}`;
+        errors.push(msg);
+        if (exitOnError) console.error(msg);
       }
     }
     // Uniqueness can't be expressed in the schema, so check it here.
     if (cam.id && seen.has(cam.id)) {
-      console.error(`✗ duplicate id "${cam.id}"`);
+      const msg = `✗ duplicate id "${cam.id}"`;
+      errors.push(msg);
+      if (exitOnError) console.error(msg);
       ok = false;
     }
     seen.add(cam.id);
@@ -168,11 +174,12 @@ function validate(cameras) {
       (cam.features || []).some((f) => AUTOTRACK_TAG.test(f)) &&
       !cam.ptz?.autotracking
     ) {
-      console.error(
+      const msg =
         `✗ ${cam.id}: type "${cam.type}" advertises auto-tracking in features but ` +
         `does not set ptz.autotracking:true (add it, or reword the feature if the ` +
-        `tracking is digital/e-PTZ rather than onboard mechanical — see #124/#126).`
-      );
+        `tracking is digital/e-PTZ rather than onboard mechanical — see #124/#126).`;
+      errors.push(msg);
+      if (exitOnError) console.error(msg);
       ok = false;
     }
 
@@ -189,10 +196,11 @@ function validate(cameras) {
     ];
     for (const [field, value, isBad] of SENTINELS) {
       if (value != null && isBad(value)) {
-        console.error(
+        const msg =
           `✗ ${cam.id}: ${field} = ${JSON.stringify(value)} is a placeholder/sentinel, ` +
-          `not a real spec — leave the field undefined instead (see #180).`
-        );
+          `not a real spec — leave the field undefined instead (see #180).`;
+        errors.push(msg);
+        if (exitOnError) console.error(msg);
         ok = false;
       }
     }
@@ -203,12 +211,16 @@ function validate(cameras) {
     const r = cam.resolution || {};
     const hasW = r.max_width != null, hasH = r.max_height != null;
     if (hasW !== hasH) {
-      console.error(`✗ ${cam.id}: resolution has ${hasW ? "max_width" : "max_height"} but not the other — a pixel resolution needs both (see #169).`);
+      const msg = `✗ ${cam.id}: resolution has ${hasW ? "max_width" : "max_height"} but not the other — a pixel resolution needs both (see #169).`;
+      errors.push(msg);
+      if (exitOnError) console.error(msg);
       ok = false;
     }
     if ((hasW && (!Number.isInteger(r.max_width) || r.max_width <= 0)) ||
         (hasH && (!Number.isInteger(r.max_height) || r.max_height <= 0))) {
-      console.error(`✗ ${cam.id}: resolution.max_width/max_height must be positive integers (see #169).`);
+      const msg = `✗ ${cam.id}: resolution.max_width/max_height must be positive integers (see #169).`;
+      errors.push(msg);
+      if (exitOnError) console.error(msg);
       ok = false;
     }
     // WARNING part (non-fatal): megapixels vs pixel count. Skipped for
@@ -239,22 +251,26 @@ function validate(cameras) {
   }
 
   // ── Non-fatal warning summaries ──────────────────────────────────────────
-  if (warnResMissing.length) {
-    console.warn(`\n⚠  #169: ${warnResMissing.length} camera(s) have megapixels but no pixel resolution (max_width/max_height) — needs a resolution backfill:`);
-    console.warn("   " + warnResMissing.join(", "));
-  }
-  if (warnResMismatch.length) {
-    console.warn(`\n⚠  #169: ${warnResMismatch.length} single-sensor camera(s) where megapixels disagrees with max_width×max_height — likely one field is stale:`);
-    warnResMismatch.forEach((w) => console.warn("   " + w));
-  }
-  if (warnResellerOnly.length) {
-    console.warn(`\n⚠  #165: ${warnResellerOnly.length} camera(s) have no official OEM source (reseller/mirror only) — re-source under #164.`);
+  if (exitOnError) {
+    if (warnResMissing.length) {
+      console.warn(`\n⚠  #169: ${warnResMissing.length} camera(s) have megapixels but no pixel resolution (max_width/max_height) — needs a resolution backfill:`);
+      console.warn("   " + warnResMissing.join(", "));
+    }
+    if (warnResMismatch.length) {
+      console.warn(`\n⚠  #169: ${warnResMismatch.length} single-sensor camera(s) where megapixels disagrees with max_width×max_height — likely one field is stale:`);
+      warnResMismatch.forEach((w) => console.warn("   " + w));
+    }
+    if (warnResellerOnly.length) {
+      console.warn(`\n⚠  #165: ${warnResellerOnly.length} camera(s) have no official OEM source (reseller/mirror only) — re-source under #164.`);
+    }
+
+    if (!ok) {
+      console.error("\nValidation failed. See errors above.");
+      process.exit(1);
+    }
   }
 
-  if (!ok) {
-    console.error("\nValidation failed. See errors above.");
-    process.exit(1);
-  }
+  return { ok, errors, warnResMissing, warnResMismatch, warnResellerOnly };
 }
 
 function toCsv(cameras) {
@@ -547,4 +563,8 @@ function main() {
   if (updateReadme(cameras)) console.log("✓ Updated README.md");
 }
 
-main();
+if (require.main === module) {
+  main();
+}
+
+module.exports = { loadCameras, validate, sensorSizeInch, toCsv };
