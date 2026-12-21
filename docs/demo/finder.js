@@ -222,27 +222,34 @@ function applyFilters(keepPage) {
 
 /* ── Chips ─────────────────────────────────────────────────────── */
 const MS_LABELS = { 'ms-brand': 'Brand', 'ms-type': 'Type', 'ms-power': 'Power', 'ms-sensor': 'Sensor', 'ms-sensorfmt': 'Format', 'ms-env': 'Env', 'ms-ip': 'IP', 'ms-integration': 'Integration', 'ms-feature': 'Feature', 'ms-video': 'Video' };
-function renderChips() {
+const RES_LABELS = { '12+': '12MP+', '8': '4K (8MP)', '4': '4-5MP', '2': '1080p (2MP)' };
+function activeChips() {
   const chips = [];
   for (const [id, s] of Object.entries(ms)) for (const v of s) chips.push({ id, label: MS_LABELS[id], val: ($(id)._label || (x => x))(v), raw: v });
-  const resLabel = { '12+': '12MP+', '8': '4K (8MP)', '4': '4-5MP', '2': '1080p (2MP)' };
   if ($('filter-nv').value) chips.push({ id: 'filter-nv', label: 'Night', val: $('filter-nv').value });
-  if ($('filter-res').value) chips.push({ id: 'filter-res', label: 'Res', val: resLabel[$('filter-res').value] });
+  if ($('filter-res').value) chips.push({ id: 'filter-res', label: 'Res', val: RES_LABELS[$('filter-res').value] });
   if ($('filter-market').value) chips.push({ id: 'filter-market', label: 'Market', val: $('filter-market').value });
   if ($('filter-frigate').checked) chips.push({ id: 'filter-frigate', label: 'Frigate', val: 'compatible' });
   if ($('filter-current').checked) chips.push({ id: 'filter-current', label: 'Status', val: 'hide discontinued' });
   if ($('search').value.trim()) chips.push({ id: 'search', label: 'Search', val: $('search').value.trim() });
-  $('filter-chips').innerHTML = chips.map((c, i) => `<span class="chip">${esc(c.label)}: ${esc(c.val)} <span class="chip-close" role="button" tabindex="0" aria-label="Remove filter" data-idx="${i}">✕</span></span>`).join('')
+  return chips;
+}
+const chipHtml = (c, i) => `<span class="chip">${esc(c.label)}: ${esc(c.val)} <span class="chip-close" role="button" tabindex="0" aria-label="Remove filter" data-idx="${i}">✕</span></span>`;
+function removeChip(c) {
+  if (!c) return;
+  if (ms[c.id]) { ms[c.id].delete(c.raw); updateTrigger(c.id); }
+  else if (c.id === 'filter-frigate' || c.id === 'filter-current') $(c.id).checked = false;
+  else $(c.id).value = '';
+  applyFilters();
+}
+function renderChips() {
+  const chips = activeChips();
+  $('filter-chips').innerHTML = chips.map(chipHtml).join('')
     + (chips.length > 1 ? '<button class="btn btn-sm btn-reset" type="button" data-clear-all>Clear all</button>' : '');
   $('filter-chips').onclick = e => {
     if (e.target.closest('[data-clear-all]')) { resetAll(); return; }
     const x = e.target.closest('.chip-close');
-    if (!x) return;
-    const c = chips[+x.dataset.idx];
-    if (ms[c.id]) { ms[c.id].delete(c.raw); updateTrigger(c.id); }
-    else if (c.id === 'filter-frigate' || c.id === 'filter-current') $(c.id).checked = false;
-    else $(c.id).value = '';
-    applyFilters();
+    if (x) removeChip(chips[+x.dataset.idx]);
   };
 }
 function resetAll() {
@@ -261,11 +268,20 @@ function renderHead() {
     return `<th data-key="${col.key}" class="${on ? 'sorted' : ''}" style="width:${col.width}" scope="col" aria-sort="${on ? (sortDir === 'asc' ? 'ascending' : 'descending') : 'none'}">${col.label}<em class="sort-arrow">${on ? (sortDir === 'asc' ? ' ↑' : ' ↓') : ''}</em></th>`;
   }).join('');
 }
+function renderEmpty() {
+  const chips = activeChips();
+  return `<tr class="empty-row"><td colspan="${COLS.length}" class="empty"><div class="empty-inner">
+    <h3>No cameras found</h3>
+    <p>Try adjusting your search or filters.</p>
+    ${chips.length ? `<div class="empty-chips">${chips.map(chipHtml).join('')}</div>
+      <div class="empty-actions"><button class="btn btn-primary" type="button" data-reset-filters>Reset filters</button></div>` : ''}
+  </div></td></tr>`;
+}
 function renderRows() {
   const slice = filtered.slice(page * PAGE_SIZE, page * PAGE_SIZE + PAGE_SIZE);
   $('tbody').innerHTML = slice.length
     ? slice.map(c => `<tr data-id="${esc(c.id)}" class="${D.compare.includes(c.id) ? 'selected' : ''}">${COLS.map(col => renderCell(c, col)).join('')}</tr>`).join('')
-    : `<tr><td colspan="${COLS.length}" class="empty"><h3>No cameras found</h3><p>Try adjusting your search or filters.</p></td></tr>`;
+    : renderEmpty();
   updateCompareBtn();
 }
 function updateCompareBtn() {
@@ -365,6 +381,9 @@ function build() {
     applySort(); page = 0; renderHead(); renderRows(); renderPagination(); pushState();
   });
   $('tbody').addEventListener('click', e => {
+    if (e.target.closest('[data-reset-filters]')) { resetAll(); return; }
+    const x = e.target.closest('.chip-close');
+    if (x) { removeChip(activeChips()[+x.dataset.idx]); return; }
     const cb = e.target.closest('.row-check');
     if (cb) {
       e.stopPropagation();
@@ -378,6 +397,15 @@ function build() {
     const c = tr && D.byId.get(tr.dataset.id);
     if (c) D.openDrawer(c);
   });
+  const onChipKey = e => {
+    if (e.key !== 'Enter' && e.key !== ' ') return;
+    const x = e.target.closest('.chip-close');
+    if (!x) return;
+    e.preventDefault();
+    removeChip(activeChips()[+x.dataset.idx]);
+  };
+  $('filter-chips').addEventListener('keydown', onChipKey);
+  $('tbody').addEventListener('keydown', onChipKey);
   $('pagination').addEventListener('click', e => { const b = e.target.closest('[data-page]'); if (b && !b.disabled) goPage(+b.dataset.page); });
   document.addEventListener('compare-changed', () => { if (D.current && D.current.name === 'home') renderRows(); });
   document.addEventListener('keydown', e => {
