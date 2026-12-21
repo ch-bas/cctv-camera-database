@@ -11,7 +11,8 @@
     "ethernet"
   ],
   "power_source": [
-    "poe"
+    "poe",
+    "dc"
   ],
   "resolution": {
     "megapixels": 12,
@@ -24,17 +25,16 @@
       "H.264",
       "MJPEG"
     ],
-    "max_fps": 30,
+    "max_fps": 15,
     "streams": [
       {
         "name": "main",
         "resolution": "4000x3000",
-        "fps": 30,
-        "codec": "H.264"
+        "fps": 15
       }
     ]
   },
-  "field_of_view_deg": "110 H / 80 V",
+  "field_of_view_deg": "110-9.2",
   "sensor": "1/1.7\" CMOS",
   "lens": {
     "count": 1,
@@ -42,17 +42,15 @@
     "aperture": "F1.4 / F1.8",
     "varifocal": true
   },
-  "night_vision": {
-    "min_lux": 0.05
-  },
   "power": {
-    "method": "PoE",
+    "method": "PoE (IEEE 802.3af, Class 0) or 24 V DC",
     "consumption_w": 12,
-    "voltage": "24 V DC / PoE",
+    "voltage": "24 V DC",
     "poe_class": 0
   },
   "storage": {
-    "onboard": true
+    "onboard": true,
+    "max_microsd_gb": 64
   },
   "protocols": [
     "rtsp",
@@ -60,21 +58,21 @@
     "http"
   ],
   "ik_rating": "IK10",
-  "audio": {
-    "microphone": false,
-    "speaker": false,
-    "two_way": true
-  },
   "features": [
-    "Ultraline 12MP dome",
-    "Motor-driven varifocal P-Iris lens",
-    "Day/Night (removable IR cut filter)",
+    "Ultraline 12 MP dome",
+    "motor-driven varifocal P-Iris lens (4-10 mm F1.4 or 12-50 mm F1.8)",
+    "day/night (removable IR cut filter, ambient light sensor)",
     "WDR (92 dB)",
-    "4K/2160p @ 30 fps",
-    "VCA with object classification",
-    "EdgeStorage",
-    "Audio in/out (G.711)",
-    "ONVIF Profile S"
+    "12 MP @ 15 fps, 2160p @ 30 fps",
+    "VCA: intrusion detection, line crossing, tamper detection, object classification, face detection",
+    "EdgeStorage (RAM buffer)",
+    "digital image shift",
+    "3D-DNR",
+    "audio line in/out (G.711)",
+    "BNC (CVBS) + micro HDMI preview outputs",
+    "ONVIF Profile S",
+    "IEEE 802.1X",
+    "article 005101.411 / 005101.412 (IM), 005102.411 / 005102.412 (SM)"
   ],
   "environment": [
     "indoor"
@@ -87,13 +85,13 @@
   },
   "dimensions_mm": "Ø170 x H135",
   "weight_g": 1200,
-  "operating_temp_c": "-20 to +50",
+  "operating_temp_c": "-20 to 50",
   "status": "discontinued",
   "sources": [
     "https://www.dallmeier.com/api/1617455215/cloud?action=show&path=/Download_Centre_2.0/Product_History/02_Camera/01_Dome_Camera/DDF5400HDV-DN/01_Specification/ds_DDF5400HDV-DN_Ultraline_en.pdf",
     "https://www.dallmeier.com/"
   ],
-  "last_verified": "2026-09-22",
+  "last_verified": "2026-12-21",
   "configs": {
     "home_assistant": {
       "integration": "onvif",
@@ -111,5 +109,6 @@
       }
     }
   },
-  "cloud_dependency": "local"
+  "cloud_dependency": "local",
+  "release_notes": "Sheet covers in-ceiling (IM) and surface (SM) variants, each with a 4-10 mm or 12-50 mm lens; field_of_view_deg spans both lenses at 12 MP (approx. 110°-44° and 36°-9.2°). dimensions_mm and weight_g are the IM variant's; SM: Ø152 x H136 mm, 1100 g, IP67 (no IP rating stated for IM). 12 MP (4000 x 3000) at 12.5/15 fps; 2160p and below up to 30 fps."
 }

@@ -10,6 +10,7 @@
     "ethernet"
   ],
   "power_source": [
+    "dc",
     "poe"
   ],
   "resolution": {
@@ -29,12 +30,11 @@
       {
         "name": "main",
         "resolution": "2592x1944",
-        "fps": 60,
-        "codec": "H.265"
+        "fps": 60
       }
     ]
   },
-  "field_of_view_deg": "59.4 H / 46.1 V",
+  "field_of_view_deg": "59.4-2.4",
   "sensor": "CMOS",
   "lens": {
     "count": 1,
@@ -42,16 +42,10 @@
     "aperture": "F1.8",
     "varifocal": true
   },
-  "night_vision": {
-    "min_lux": 0.05
-  },
-  "ptz": {
-    "onvif_ptz": "continuous"
-  },
   "power": {
-    "method": "PoE+",
-    "consumption_w": 25,
-    "voltage": "24 V AC / 48 V DC / PoE+"
+    "method": "48 V DC or PoE+ (IEEE 802.3at, without heater); heater operation requires 48 V DC",
+    "consumption_w": 85,
+    "voltage": "48 V DC"
   },
   "storage": {
     "onboard": true
@@ -65,12 +59,20 @@
   "ik_rating": "IK10",
   "features": [
     "30x optical / 2.5x digital zoom with autofocus",
-    "High-speed pan/tilt (360° endless pan)",
-    "Mountera outdoor variant with integrated heater",
+    "pan 360° endless, tilt 0° to 180° (-10° to 190° optional)",
     "128 presets / 32 patrols",
     "WDR/HDR",
-    "EdgeRecording / EdgeStorage",
-    "ONVIF Profile G/M/S/T"
+    "digital image stabilization (EIS)",
+    "2 contact inputs / 2 relay outputs (outdoor variant)",
+    "audio line in/out (G.711, AAC, Opus)",
+    "EdgeRecording / EdgeStorage on optional microSDXC card",
+    "EdgeAnalytics AI Essentials Apps at stored PTZ positions (optional license)",
+    "Domera OS (hardened Linux)",
+    "ONVIF Profile S/T",
+    "MQTT",
+    "IEEE 802.1X",
+    "Mountera outdoor variant with integrated heater",
+    "variants: Indoor IM 009083, Indoor SM 009084, Outdoor 009085"
   ],
   "environment": [
     "indoor",
@@ -89,7 +91,7 @@
     "https://www.dallmeier.com/api/1617455215/cloud?action=show&path=/Download_Centre_2.0/Product_Documents/02_Camera/DDZ5530DN_Series/01_Specification/ds_Camera_Series_DDZ5530DN_en.pdf",
     "https://www.dallmeier.com/products/ptz-cameras/ddz5530dn-series"
   ],
-  "last_verified": "2026-09-22",
+  "last_verified": "2026-12-21",
   "configs": {
     "home_assistant": {
       "integration": "onvif",
@@ -107,5 +109,7 @@
       }
     }
   },
-  "cloud_dependency": "local"
+  "cloud_dependency": "local",
+  "operating_temp_c": "-40 to 50",
+  "release_notes": "Series sheet covers Indoor IM (in-ceiling), Indoor SM (surface) and Mountera Outdoor variants. Power, dimensions_mm, weight_g, operating_temp_c, ip_rating and ik_rating are the Outdoor variant's: indoor variants run on 24 V AC or PoE+ at max. 25 W, -25 to 50 °C, in-ceiling Ø212 x H263 mm 2.7 kg, surface Ø193 x H270 mm 3.2 kg, no IP/IK rating stated. Outdoor variant max. 25 W without heater, 85 W with heater. 60 fps only with WDR/HDR disabled."
 }

@@ -11,12 +11,13 @@
     "ethernet"
   ],
   "power_source": [
-    "poe"
+    "poe",
+    "dc"
   ],
   "resolution": {
     "megapixels": 12,
-    "max_width": 4000,
-    "max_height": 3000,
+    "max_width": 3520,
+    "max_height": 3520,
     "label": "12MP"
   },
   "video": {
@@ -25,17 +26,16 @@
       "H.264",
       "MJPEG"
     ],
-    "max_fps": 30,
+    "max_fps": 25,
     "streams": [
       {
         "name": "main",
-        "resolution": "4000x3000",
-        "fps": 30,
-        "codec": "H.265"
+        "resolution": "3520x3520",
+        "fps": 25
       }
     ]
   },
-  "field_of_view_deg": "360 H / 90 V",
+  "field_of_view_deg": "360",
   "sensor": "CMOS",
   "lens": {
     "count": 1,
@@ -45,12 +45,12 @@
   },
   "night_vision": {
     "type": "ir",
-    "range_m": 30,
-    "min_lux": 0.0005
+    "range_m": 30
   },
   "power": {
-    "method": "PoE",
+    "method": "PoE (IEEE 802.3af, Class 0) or 24-48 V DC via Domera Breakout Cable",
     "consumption_w": 12,
+    "voltage": "24-48 V DC",
     "poe_class": 0
   },
   "storage": {
@@ -63,17 +63,27 @@
   ],
   "ik_rating": "IK10",
   "features": [
-    "Fisheye (stereographic) lens, 360° panoramic view",
-    "Motorized fine alignment",
-    "Deep AI Object Classification / EdgeAnalytics AI Apps",
-    "WDR/HDR",
-    "Adaptive IR + white-light illumination (optional)",
-    "EdgeRecording / EdgeStorage",
+    "stereographic fisheye lens 1.7 mm F2.0, 360° x 90° field of view",
+    "on-camera dewarping",
+    "motorized fine alignment of the image sensor over the network",
+    "Deep AI object classification / VCA",
+    "EdgeAnalytics AI Essentials Apps (license included)",
+    "120 dB WDR/HDR",
+    "EdgeRecording / EdgeStorage on optional microSDXC card",
+    "integrated speaker",
+    "2 contact inputs / 2 contact outputs, audio line in/out (via optional breakout cable)",
+    "position sensor",
+    "optional Domera Dual Matrix LED Ring (IR and white light LEDs, integrated microphone)",
+    "in-ceiling housing UL 2043 plenum rated",
     "Domera OS (hardened Linux)",
-    "ONVIF Profile G/M/S/T"
+    "ONVIF Profile G/M/S/T",
+    "MQTT",
+    "IEEE 802.1X",
+    "article 009613"
   ],
   "environment": [
-    "indoor"
+    "indoor",
+    "outdoor"
   ],
   "markets": [
     "global"
@@ -88,7 +98,7 @@
     "https://www.dallmeier.com/api/1617455215/cloud?action=show&path=/Download_Centre_2.0/Product_Documents/02_Camera/SDF6900DN/01_Specification/ds_SDF6900DN_en.pdf",
     "https://www.dallmeier.com/products/domera-dome-cameras/fisheye-cameras/domera-sdf6900dn-fisheye"
   ],
-  "last_verified": "2026-09-22",
+  "last_verified": "2026-12-21",
   "configs": {
     "home_assistant": {
       "integration": "onvif",
@@ -106,5 +116,11 @@
       }
     }
   },
-  "cloud_dependency": "local"
+  "cloud_dependency": "local",
+  "ip_rating": "IP55",
+  "audio": {
+    "speaker": true
+  },
+  "operating_temp_c": "-40 to 50",
+  "release_notes": "IR illumination (up to approx. 30 m) requires the optional Domera Dual Matrix LED Ring. IP55 in-ceiling or with surface mount adapter; IP66 with Domera Wall Bracket or Surface Mount Adapter Vandalproof plus Housing Cover Vandalproof. 12 MP (3520x3520) at 25/15 fps; 10 MP and below up to 30 fps."
 }

@@ -10,13 +10,14 @@
     "ethernet"
   ],
   "power_source": [
+    "dc",
     "poe"
   ],
   "resolution": {
     "megapixels": 8,
     "max_width": 3840,
     "max_height": 2160,
-    "label": "4K"
+    "label": "8MP"
   },
   "video": {
     "codecs": [
@@ -28,11 +29,12 @@
       {
         "name": "main",
         "resolution": "3840x2160",
-        "codec": "H.265"
+        "fps": 30
       }
-    ]
+    ],
+    "max_fps": 30
   },
-  "field_of_view_deg": "62.7 H / 37.1 V",
+  "field_of_view_deg": "62.7-2.5",
   "sensor": "CMOS",
   "lens": {
     "count": 1,
@@ -42,16 +44,12 @@
   },
   "night_vision": {
     "type": "ir",
-    "range_m": 100,
-    "min_lux": 0.005
-  },
-  "ptz": {
-    "onvif_ptz": "continuous"
+    "range_m": 100
   },
   "power": {
-    "method": "PoE++",
+    "method": "48 V DC or PoE++ (IEEE 802.3bt Class 6)",
     "consumption_w": 51,
-    "voltage": "48 V DC / PoE++",
+    "voltage": "48 V DC",
     "poe_class": 6
   },
   "storage": {
@@ -62,20 +60,28 @@
     "onvif",
     "http"
   ],
-  "ip_rating": "IP66",
   "ik_rating": "IK10",
   "features": [
-    "30x optical zoom (with 1.33x digital) and autofocus",
-    "Integrated adaptive IR illumination up to 100 m",
-    "Integrated heater",
+    "30x optical zoom (4.5-135 mm) plus 1.33x digital, autofocus",
+    "integrated IR illumination up to approx. 100 m",
+    "integrated heater",
+    "pan 360° endless, tilt -10° to 190°",
     "128 presets / 32 patrols",
-    "EdgeAnalytics AI Apps",
+    "EdgeAnalytics AI Essentials Apps at stored PTZ positions (optional license)",
     "WDR/HDR",
+    "digital image stabilization (EIS)",
+    "audio line in/out (G.711, AAC, Opus)",
+    "2 contact inputs / 2 relay outputs",
+    "EdgeRecording on optional microSDXC card",
     "Mountera mounting system",
     "Domera OS (hardened Linux)",
-    "ONVIF Profile G/M/S/T"
+    "ONVIF Profile S/T",
+    "MQTT",
+    "IEEE 802.1X",
+    "article 009086"
   ],
   "environment": [
+    "indoor",
     "outdoor"
   ],
   "markets": [
@@ -91,7 +97,7 @@
     "https://www.dallmeier.com/api/1617455215/cloud?action=show&path=/Download_Centre_2.0/Product_Documents/02_Camera/DDZ5000DN-IR_Series/01_Specification/ds_Camera_Series_DDZ5000DN-IR_en.pdf",
     "https://www.dallmeier.com/products/ptz-cameras/ddz5000dn-ir-series"
   ],
-  "last_verified": "2026-09-22",
+  "last_verified": "2026-12-21",
   "configs": {
     "home_assistant": {
       "integration": "onvif",
@@ -109,5 +115,7 @@
       }
     }
   },
-  "cloud_dependency": "local"
+  "cloud_dependency": "local",
+  "operating_temp_c": "-40 to 50",
+  "release_notes": "ip_rating omitted: the datasheet's spec table states IP66 while its feature list says 'Weatherproof IP69 housing'."
 }

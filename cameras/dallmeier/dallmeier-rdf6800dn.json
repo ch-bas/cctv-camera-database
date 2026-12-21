@@ -11,13 +11,14 @@
     "ethernet"
   ],
   "power_source": [
-    "poe"
+    "poe",
+    "dc"
   ],
   "resolution": {
     "megapixels": 8,
     "max_width": 3840,
     "max_height": 2160,
-    "label": "4K"
+    "label": "8MP"
   },
   "video": {
     "codecs": [
@@ -27,38 +28,51 @@
     ],
     "max_fps": 30
   },
-  "field_of_view_deg": "110 H / 55.4 V",
+  "field_of_view_deg": "110-12.1",
   "lens": {
     "count": 1,
     "focal_length_mm": "4.5-9.7 / 12-40",
-    "aperture": "F1.3",
+    "aperture": "F1.3 / F1.8",
     "varifocal": true
   },
   "night_vision": {
-    "type": "ir"
+    "type": "ir",
+    "range_m": 30
   },
   "power": {
-    "method": "PoE"
+    "method": "PoE (IEEE 802.3af, Class 0) or 24-48 V DC via Domera Breakout Cable",
+    "consumption_w": 12,
+    "voltage": "24-48 V DC",
+    "poe_class": 0
   },
   "storage": {
     "onboard": true
   },
   "protocols": [
     "rtsp",
-    "onvif"
+    "onvif",
+    "http"
   ],
   "features": [
-    "Remote Positioning Dome (PTRZ motorized 3-axis)",
-    "P-Iris motorized varifocal",
+    "Remote Positioning Dome (RPoD/PTRZ, motorized 3-axis adjustment)",
+    "motor-driven varifocal lens with P-Iris (4.5-9.7 mm F1.3 or 12-40 mm F1.8)",
     "Deep AI object classification / VCA",
-    "EdgeAnalytics AI Apps",
-    "WDR/HDR",
-    "EdgeRecording",
+    "EdgeAnalytics AI Essentials Apps (license included)",
+    "120 dB WDR/HDR",
+    "EdgeRecording / EdgeStorage on optional microSDXC card",
+    "2 contact inputs / 2 contact outputs, audio line in/out (via optional breakout cable)",
+    "position sensor (automatic wall/ceiling orientation)",
+    "optional Domera Dual Matrix LED Ring (IR and white light LEDs, integrated microphone)",
+    "in-ceiling housing UL 2043 plenum rated",
     "Domera OS (hardened Linux)",
-    "ONVIF Profile G/M/S/T"
+    "ONVIF Profile G/M/S/T",
+    "MQTT",
+    "IEEE 802.1X",
+    "article 008298.401 / 008298.402"
   ],
   "environment": [
-    "indoor"
+    "indoor",
+    "outdoor"
   ],
   "markets": [
     "global"
@@ -73,7 +87,7 @@
     "https://www.dallmeier.com/api/1617455215/cloud?action=show&path=/Download_Centre_2.0/Product_Documents/02_Camera/RDF6000DN_Series/01_Specification/ds_Camera_Series_RDF6000DN_en.pdf",
     "https://www.dallmeier.com/"
   ],
-  "last_verified": "2026-09-01",
+  "last_verified": "2026-12-21",
   "configs": {
     "home_assistant": {
       "integration": "onvif",
@@ -91,5 +105,10 @@
       }
     }
   },
-  "cloud_dependency": "local"
+  "cloud_dependency": "local",
+  "ip_rating": "IP55",
+  "ik_rating": "IK10",
+  "sensor": "CMOS",
+  "operating_temp_c": "-40 to 50",
+  "release_notes": "Two lens versions are sold under this model (008298.401 / 008298.402); field_of_view_deg spans both (4.5-9.7 mm lens 110.0°-47.0°, 12-40 mm lens 35.2°-12.1°). IR illumination (up to approx. 30 m) requires the optional Domera Dual Matrix LED Ring. IP55 in-ceiling or with surface mount adapter; IP66 with Domera Wall Bracket or Surface Mount Adapter Vandalproof plus Housing Cover Vandalproof."
 }

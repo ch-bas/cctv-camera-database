@@ -12,7 +12,8 @@
     "ethernet"
   ],
   "power_source": [
-    "poe"
+    "poe",
+    "dc"
   ],
   "resolution": {
     "megapixels": 5,
@@ -26,17 +27,16 @@
       "H.264",
       "MJPEG"
     ],
-    "max_fps": 60,
+    "max_fps": 15,
     "streams": [
       {
         "name": "main",
         "resolution": "2592x1944",
-        "fps": 60,
-        "codec": "H.265"
+        "fps": 15
       }
     ]
   },
-  "field_of_view_deg": "111 H / 79 V",
+  "field_of_view_deg": "111-8.3",
   "sensor": "1/2.8\" CMOS",
   "lens": {
     "count": 1,
@@ -45,17 +45,13 @@
     "varifocal": true
   },
   "night_vision": {
-    "type": "ir",
-    "min_lux": 0.03
+    "type": "none"
   },
   "power": {
-    "method": "PoE",
+    "method": "PoE (IEEE 802.3af, Class 0) or 12 V DC",
     "consumption_w": 6,
-    "voltage": "12 V DC / PoE",
+    "voltage": "12 V DC",
     "poe_class": 0
-  },
-  "storage": {
-    "onboard": true
   },
   "protocols": [
     "rtsp",
@@ -64,12 +60,18 @@
   ],
   "features": [
     "Picoline box camera",
-    "Motor-driven varifocal P-Iris lens",
-    "Day/Night (removable IR cut filter)",
-    "WDR/HDR",
-    "VCA with AI object classification",
-    "EdgeStorage",
-    "ONVIF Profile S/T"
+    "motor-driven varifocal P-Iris lens (3-10 mm F1.4 or 12-40 mm F1.8)",
+    "day/night (removable IR cut filter, ambient light sensor)",
+    "WDR/HDR > 100 dB (function in preparation)",
+    "VCA: intrusion detection, line crossing, tamper detection, AI object classification, face detection",
+    "EdgeStorage (RAM buffer) with SmartBackfill",
+    "3D-DNR",
+    "corridor mode",
+    "digital image shift",
+    "CVBS video preview output (breakout cable)",
+    "ONVIF Profile S/T",
+    "IEEE 802.1X",
+    "article 008046.414 / 008046.415"
   ],
   "environment": [
     "indoor"
@@ -81,13 +83,13 @@
     "ethernet_speed_mbps": 100
   },
   "weight_g": 300,
-  "operating_temp_c": "-20 to +50",
+  "operating_temp_c": "-20 to 50",
   "status": "discontinued",
   "sources": [
     "https://www.dallmeier.com/api/1617455215/cloud?action=show&path=/Download_Centre_2.0/Product_History/02_Camera/01_Dome_Camera/DDF5050HD_Series/01_Specification/ds_Camera_Series_5050_Picoline_en.pdf",
     "https://www.dallmeier.com/"
   ],
-  "last_verified": "2026-09-22",
+  "last_verified": "2026-12-21",
   "configs": {
     "home_assistant": {
       "integration": "onvif",
@@ -105,5 +107,7 @@
       }
     }
   },
-  "cloud_dependency": "local"
+  "cloud_dependency": "local",
+  "dimensions_mm": "59 x 59 x 92",
+  "release_notes": "Two lens versions are sold under this model (008046.414 3-10 mm, 008046.415 12-40 mm); field_of_view_deg spans both (111.0°-31.9° and 23.8°-8.3°). dimensions_mm is the 3-10 mm version; with the 12-40 mm lens it is 59 x 59 x 108 mm. Full 5 MP runs at 15 fps; 1080p and below up to 60 fps (max. 25 fps with HDR). The sheet lists no IR illumination."
 }

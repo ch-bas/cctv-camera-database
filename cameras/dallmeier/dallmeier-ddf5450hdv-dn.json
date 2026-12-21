@@ -11,7 +11,8 @@
     "ethernet"
   ],
   "power_source": [
-    "poe"
+    "poe",
+    "dc"
   ],
   "resolution": {
     "megapixels": 12,
@@ -25,17 +26,16 @@
       "H.264",
       "MJPEG"
     ],
-    "max_fps": 30,
+    "max_fps": 15,
     "streams": [
       {
         "name": "main",
         "resolution": "4000x3000",
-        "fps": 30,
-        "codec": "H.265"
+        "fps": 15
       }
     ]
   },
-  "field_of_view_deg": "110 H / 80 V",
+  "field_of_view_deg": "110-9.2",
   "sensor": "1/1.7\" CMOS",
   "lens": {
     "count": 1,
@@ -43,17 +43,15 @@
     "aperture": "F1.4 / F1.8",
     "varifocal": true
   },
-  "night_vision": {
-    "min_lux": 0.05
-  },
   "power": {
-    "method": "PoE",
+    "method": "PoE (IEEE 802.3af, Class 0) or 24 V DC",
     "consumption_w": 12,
-    "voltage": "24 V DC / PoE",
+    "voltage": "24 V DC",
     "poe_class": 0
   },
   "storage": {
-    "onboard": true
+    "onboard": true,
+    "max_microsd_gb": 64
   },
   "protocols": [
     "rtsp",
@@ -61,22 +59,21 @@
     "http"
   ],
   "ik_rating": "IK10",
-  "audio": {
-    "microphone": false,
-    "speaker": false,
-    "two_way": true
-  },
   "features": [
-    "Ultraline 12MP dome",
-    "Motor-driven varifocal P-Iris lens",
-    "Day/Night (removable IR cut filter)",
-    "AI neural-network object classification",
-    "H.265",
-    "4K/2160p @ 30 fps",
-    "EdgeStorage",
-    "Audio in/out (G.711)",
-    "Corridor mode",
-    "ONVIF Profile S/T"
+    "Ultraline dome, in-ceiling variant",
+    "motor-driven varifocal P-Iris lens (4-10 mm F1.4 or 12-50 mm F1.8)",
+    "day/night (removable IR cut filter, ambient light sensor)",
+    "WDR (92 dB)",
+    "12 MP @ 15 fps, 2160p @ 30 fps",
+    "VCA: intrusion detection, line crossing, tamper detection, AI-supported object classification, face detection",
+    "EdgeStorage (RAM buffer)",
+    "digital image shift",
+    "corridor mode",
+    "audio line in/out (G.711)",
+    "BNC (CVBS) + micro HDMI preview outputs",
+    "ONVIF Profile S/T",
+    "IEEE 802.1X",
+    "article 007162.411 / 007162.412"
   ],
   "environment": [
     "indoor"
@@ -89,13 +86,13 @@
   },
   "dimensions_mm": "Ø170 x H135",
   "weight_g": 1200,
-  "operating_temp_c": "-20 to +50",
+  "operating_temp_c": "-20 to 50",
   "status": "discontinued",
   "sources": [
     "https://www.dallmeier.com/api/1617455215/cloud?action=show&path=/Download_Centre_2.0/Product_History/02_Camera/01_Dome_Camera/DDF5450HDV-DN/01_Specification/ds_DDF5450HDV-DN_Ultraline_en.pdf",
     "https://www.dallmeier.com/"
   ],
-  "last_verified": "2026-09-22",
+  "last_verified": "2026-12-21",
   "configs": {
     "home_assistant": {
       "integration": "onvif",
@@ -113,5 +110,6 @@
       }
     }
   },
-  "cloud_dependency": "local"
+  "cloud_dependency": "local",
+  "release_notes": "Two lens versions are sold under this model (007162.411 4-10 mm, 007162.412 12-50 mm); field_of_view_deg spans both at 12 MP (approx. 110°-44° and 36°-9.2°). The sheet's title calls the camera 8 MP (2160p/30) but its resolution table lists 12 MP (4000 x 3000) at 12.5/15 fps; the record follows the table."
 }
