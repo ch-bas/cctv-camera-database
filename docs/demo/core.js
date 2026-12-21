@@ -384,6 +384,7 @@ D.start = async () => {
   const toTop = D.$('to-top');
   window.addEventListener('scroll', () => { toTop.hidden = window.scrollY < 600; }, { passive: true });
   toTop.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+  setupShortcuts();
   try {
     await D.loadCameras();
   } catch (err) {
@@ -396,3 +397,61 @@ D.start = async () => {
   window.addEventListener('hashchange', D.dispatch);
   D.dispatch();
 };
+
+function setupShortcuts() {
+  const dlg = D.$('shortcuts-dialog');
+  const btn = D.$('shortcuts-btn');
+  const closeBtn = D.$('shortcuts-close');
+  if (!dlg || typeof dlg.showModal !== 'function') return;
+
+  let lastFocused = null;
+  let gPending = false;
+  let gTimer = 0;
+  const clearChord = () => { gPending = false; clearTimeout(gTimer); };
+
+  const openDialog = () => {
+    clearChord();
+    if (dlg.open) return;
+    lastFocused = document.activeElement instanceof HTMLElement ? document.activeElement : null;
+    dlg.showModal();
+  };
+
+  dlg.addEventListener('close', () => {
+    if (lastFocused && lastFocused.isConnected && typeof lastFocused.focus === 'function') {
+      lastFocused.focus();
+    }
+    lastFocused = null;
+  });
+  dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
+  if (btn) btn.addEventListener('click', openDialog);
+  if (closeBtn) closeBtn.addEventListener('click', () => dlg.close());
+
+  const navTargets = { c: '#/', b: '#/brands', r: '#/rtsp', f: '#/frigate', n: '#/nvrs' };
+  document.addEventListener('keydown', e => {
+    const el = document.activeElement;
+    const typing = el && (['INPUT', 'TEXTAREA', 'SELECT'].includes(el.tagName) || el.isContentEditable);
+    if (typing || e.ctrlKey || e.metaKey || e.altKey) { clearChord(); return; }
+
+    if (e.key === '?') {
+      e.preventDefault();
+      if (dlg.open) dlg.close();
+      else openDialog();
+      return;
+    }
+    if (dlg.open) return;
+
+    const k = e.key.toLowerCase();
+    if (gPending) {
+      clearChord();
+      if (navTargets[k]) {
+        e.preventDefault();
+        location.hash = navTargets[k];
+      }
+      return;
+    }
+    if (e.key === 'g' && !e.shiftKey) {
+      gPending = true;
+      gTimer = setTimeout(clearChord, 900);
+    }
+  });
+}
