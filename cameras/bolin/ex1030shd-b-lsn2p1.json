@@ -19,12 +19,11 @@
     "aperture": "F1.6-F4.7",
     "varifocal": true
   },
-  "field_of_view_deg": "63.7-2.3 H",
+  "field_of_view_deg": "63.7-2.3",
   "night_vision": {
-    "type": "hybrid",
+    "type": "ir",
     "range_m": 500,
-    "min_lux_color": 0.01,
-    "min_lux": 0.1
+    "min_lux_color": 0.01
   },
   "video": {
     "codecs": [
@@ -37,8 +36,7 @@
       {
         "name": "main",
         "resolution": "1920x1080",
-        "fps": 60,
-        "codec": "H.265"
+        "fps": 60
       }
     ]
   },
@@ -58,6 +56,10 @@
     "rtmp",
     "http"
   ],
+  "network": {
+    "ethernet_speed_mbps": 100,
+    "ethernet_ports": 1
+  },
   "ip_rating": "IP67",
   "environment": [
     "outdoor"
@@ -68,11 +70,14 @@
   "status": "discontinued",
   "cloud_dependency": "local",
   "features": [
-    "Pro outdoor SDI + IP dual-output PTZ Gen2 (discontinued, succeeded by EX1030H), 30X optical zoom, IP67",
-    "500 m IR laser illumination, 120 dB WDR, EIS",
-    "360 deg continuous pan, tilt -30 to +90",
-    "3G-SDI + IP, ONVIF Profile S, VISCA over IP"
+    "Dual-output PTZ: simultaneous 3G-SDI + IP, 30X optical + 12X digital zoom",
+    "adaptive IR laser illumination up to 500 m",
+    "image stabilizer, defog, privacy masking, motion detection, low latency mode",
+    "360 deg continuous pan, 255 presets",
+    "ONVIF 2.4 Profile S, VISCA / VISCA over IP, Pelco-D/P, RTSP/RTMP",
+    "IP67, nitrogen-filled corrosion-resistant housing, wind load 60 m/s"
   ],
+  "release_notes": "Checked against the 2020 EX1030SHD-B-LSN2P1 datasheet. The sheet contradicts itself on tilt range (+/-120 deg in the functionality list vs +90 to -30 deg in the spec table) and WDR (130 dB in key features vs 120 dB elsewhere), so neither is recorded. Both minimum-illumination figures are labelled colour (0.01 lux high-sensitivity, 0.1 lux normal), so only the colour value is kept.",
   "configs": {
     "frigate": {
       "rtsp_url_template": "rtsp://{user}:{pass}@{ip}:554/PSIA/Streaming/channels/0",
@@ -95,5 +100,5 @@
     "https://bolintechnology.com/wp-content/uploads/2023/03/EX1030SHD-B-LSN2P1-07052020-2.pdf",
     "https://knowledge.bolintechnology.com/bc7part2"
   ],
-  "last_verified": "2026-10-01"
+  "last_verified": "2026-12-21"
 }

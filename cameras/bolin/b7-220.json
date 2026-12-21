@@ -22,9 +22,8 @@
     "aperture": "F1.6-F3.0",
     "varifocal": true
   },
-  "field_of_view_deg": "55.8-3.2 H",
+  "field_of_view_deg": "55.8-3.2",
   "night_vision": {
-    "type": "color",
     "min_lux_color": 0.5,
     "min_lux": 0.1
   },
@@ -39,15 +38,18 @@
       {
         "name": "main",
         "resolution": "1920x1080",
-        "fps": 60,
-        "codec": "H.265"
+        "fps": 60
+      },
+      {
+        "name": "sub",
+        "resolution": "704x576",
+        "fps": 30
       }
     ]
   },
   "power": {
-    "method": "PoE+ / DC 12V",
+    "method": "PoE / DC 12V",
     "voltage": "DC 12V",
-    "poe_class": 4,
     "consumption_w": 13
   },
   "power_source": [
@@ -67,16 +69,18 @@
   "environment": [
     "indoor"
   ],
-  "operating_temp_c": "-10 to 50",
-  "dimensions_mm": "179 x 140 x 211 mm",
+  "dimensions_mm": "143 x 143 x 161 mm",
   "weight_g": 1500,
   "status": "available",
   "cloud_dependency": "local",
   "features": [
-    "Full HD ProAV PTZ, 20X optical zoom",
+    "Full HD ProAV PTZ, 20X optical + 16X digital zoom",
     "simultaneous 3G-SDI + HDMI 1.4 + USB-C (UVC/UAC) + IP",
-    "RTSP/RTMP(S)/SRT, ONVIF Profile S, VISCA over IP / serial"
+    "AI face-detection focus and auto exposure",
+    "pan +/-170 continuous, tilt -30 to +90, 255 presets",
+    "RTSP/RTMP(S)/SRT, ONVIF 2.4 Profile S, VISCA over IP / serial, Pelco P/D"
   ],
+  "release_notes": "Checked against the 2025 B7-220 datasheet. PoE class is omitted because the sheet contradicts itself (PoE+ IEEE 802.3at in the functionality text vs PoE IEEE 802.3af Type 1 Class 3 in the spec table). The operating-temperature cell reads \"#REF!\" (spreadsheet error), so no temperature range is recorded. Dimensions follow the spec table (143x143x161 mm).",
   "configs": {
     "frigate": {
       "onvif_port": 80,
@@ -96,5 +100,5 @@
     "https://bolintechnology.com/product/b7-220-full-hd-proav-ptz-for-live-streaming",
     "https://bolintechnology.com/wp-content/uploads/2023/08/B7-220-DATASHEET-02052025.pdf"
   ],
-  "last_verified": "2026-09-22"
+  "last_verified": "2026-12-21"
 }
