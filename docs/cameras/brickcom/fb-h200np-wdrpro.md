@@ -9,11 +9,11 @@
 | Type | box |
 | Connectivity | ethernet |
 | Resolution | 2MP (2MP, 1920×1080) |
-| Sensor | 1/2.8" Sony ExmorTM CMOS Sensor |
-| Lens | 1× F1.4 |
+| Sensor | 1/2.8" Sony Exmor CMOS |
+| Lens | 1× |
 | Night vision | 0.0008 lux, 0.001 lux color |
 | Power | DC12V / 802.3af PoE |
-| Storage | NVR |
+| Storage | microSD ≤ 128GB |
 | Protocols | onvif, rtsp |
 | Two-way audio | Yes |
 | Operating temp | -40 to 50°C |
@@ -22,7 +22,21 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 1920x1080 | 60 | H.264 |
+| main | 1920x1080 | 60 | — |
+
+## Features
+
+- Sony Exmor sensor
+- 120dB WDR (Brickcom WDRPro)
+- changeable CS-mount lens (P-Iris lens optional)
+- FocusEasy focus adjustment
+- i-Mode scene management
+- removable IR-cut filter
+- RS-485 for pan/tilt application
+- 1 DI/DO
+- TV out (NTSC/PAL)
+- up to 5 streams
+- two-way audio (line in/out)
 
 ## Sources
 

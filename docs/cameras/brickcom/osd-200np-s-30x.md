@@ -9,18 +9,37 @@
 | Resolution | 2MP (2MP, 1920×1080) |
 | Sensor | 1/2.8" progressive scan CMOS |
 | Lens | 1× 4.7-141mm F2.8 |
-| Night vision | 0.0005 lux, 0.006 lux color |
-| Power | Hi-PoE / 24V AC |
-| Storage | NVR |
+| Night vision | ir (180m), 0.0005 lux, 0.006 lux color |
+| Power | Hi-PoE (PSE module included) / 24V AC 3A (adapter included) |
+| Storage | microSD ≤ 128GB |
 | Protocols | onvif, rtsp |
 | IP rating | IP66 |
+| Two-way audio | Yes |
 | Operating temp | -40 to 70°C |
 
 ## Streams
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 1920x1080 | 30 | H.265 |
+| main | 1920x1080 | 30 | — |
+
+## Features
+
+- 30x optical zoom
+- starlight low-light
+- digital WDR
+- preset points: 256
+- 8 patrol schemes (up to 32 presets each)
+- 360° endless pan, -15° to 90° tilt (auto flip)
+- IR auto-adjusts to zoom ratio
+- 3D noise reduction
+- built-in O-sensor
+- ANR (Automatic Network Replenishment)
+- motion detection
+- tampering detection
+- line crossing (guard line)
+- intrusion (enter/exit area)
+- 2 alarm in / 1 alarm out
 
 ## Sources
 

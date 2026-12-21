@@ -11,11 +11,11 @@
 | Resolution | 2MP (2MP, 1920×1080) |
 | Sensor | 1/2.8" Sony Exmor CMOS Sensor |
 | Lens | 1× 2.8-12mm F1.4 |
-| Field of view | 98 to 34 horizontal / 52 to 19 vertical / 110 to 40 diagonal° |
+| Field of view | 98-34° |
 | Night vision | ir (60m), 0.0008 lux, 0.001 lux color |
-| Power | DC12V / 802.3af PoE / 802.3at PoE / 24V AC / DC48V |
-| Storage | NVR |
-| Protocols | onvif, rtsp |
+| Power | DC12V 1A / 802.3af PoE / 802.3at PoE / DC48V 0.8A / AC24V |
+| Storage | microSD ≤ 128GB |
+| Protocols | rtsp |
 | IP rating | IP67 |
 | IK rating | IK10 |
 | Two-way audio | Yes |
@@ -25,7 +25,21 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 1920x1080 | 60 | H.264 |
+| main | 1920x1080 | 60 | — |
+
+## Features
+
+- SmartFocus motorized zoom/focus
+- P-Iris
+- WDRPro (Brickcom WDR Enhancement, up to 120dB)
+- i-Mode scene management
+- Smart IR
+- removable IR-cut filter
+- 1 DI / 1 DO
+- TV out (NTSC/PAL)
+- motion and audio detection
+- built-in fan and heater
+- up to 5 streams
 
 ## Sources
 

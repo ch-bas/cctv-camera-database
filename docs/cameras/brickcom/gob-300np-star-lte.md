@@ -7,15 +7,15 @@
 | Brand | Brickcom |
 | Model | GOB-300Np Star-Lte |
 | Type | bullet |
-| Connectivity | ethernet |
+| Connectivity | ethernet, 4g |
 | Resolution | 3MP (3MP, 2048×1536) |
-| Sensor | 1/2.8" Sony Exmor CMOS Sensor |
+| Sensor | 1/2.8" Sony CMOS |
 | Lens | 1× 2.8-12mm F1.4 |
-| Field of view | 95 to 33 horizontal / 68 to 24 vertical / 116 to 41 diagonal° |
+| Field of view | 95-33° |
 | Night vision | ir (60m), 0.0005 lux, 0.0006 lux color |
 | Power | DC12V / 802.3af PoE / 802.3at PoE |
-| Storage | NVR |
-| Protocols | onvif, rtsp |
+| Storage | microSD ≤ 128GB |
+| Protocols | rtsp |
 | IP rating | IP67 |
 | IK rating | IK10 |
 | Two-way audio | Yes |
@@ -25,7 +25,24 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 2048x1536 | 30 | H.264 |
+| main | 2048x1536 | 30 | — |
+
+## Features
+
+- built-in LTE module and SIM slot (LTE FDD B1/B2/B3/B5/B7/B8/B20, WCDMA, GSM)
+- GPS/GLONASS L1
+- SmartFocus
+- motorized vari-focal lens with P-Iris
+- Smart IR
+- auto IR focus for day & night
+- D-WDR
+- i-Mode scene management
+- built-in fan and heater (18.2W max with heater and fan on)
+- IK10 excluding front glass
+- RS-485
+- 1 DI/DO
+- TV out
+- two-way audio (line in/out)
 
 ## Sources
 
