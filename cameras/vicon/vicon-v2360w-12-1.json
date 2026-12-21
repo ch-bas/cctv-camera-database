@@ -15,10 +15,9 @@
   "sensor": "1/2.3\" CMOS",
   "lens": {
     "focal_length_mm": "1.6",
-    "aperture": "f/2.0",
     "varifocal": false
   },
-  "field_of_view_deg": "195 (full resolution); 360 (surround view)",
+  "field_of_view_deg": "195",
   "connectivity": [
     "ethernet"
   ],
@@ -28,11 +27,15 @@
   ],
   "protocols": [
     "rtsp",
-    "onvif"
+    "onvif",
+    "http",
+    "rtmp"
   ],
   "night_vision": {
     "type": "ir",
-    "range_m": 15
+    "range_m": 15,
+    "min_lux": 0.1,
+    "min_lux_color": 0.007
   },
   "video": {
     "codecs": [
@@ -40,7 +43,24 @@
       "H.264",
       "MJPEG"
     ],
-    "max_fps": 30
+    "max_fps": 30,
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "2976x2976",
+        "fps": 30
+      },
+      {
+        "name": "sub",
+        "resolution": "960x960",
+        "fps": 30
+      },
+      {
+        "name": "third",
+        "resolution": "640x640",
+        "fps": 30
+      }
+    ]
   },
   "power": {
     "method": "PoE+ IEEE 802.3at Class 4; 24 VAC",
@@ -67,10 +87,12 @@
   ],
   "features": [
     "360 degree panoramic fisheye",
+    "digital PTZ",
     "True WDR 120 dB",
     "smart IR",
     "built-in microphone",
-    "3D dewarping in Valerus VMS",
+    "AI object classification (people, vehicles, animals)",
+    "client de-warping via Valerus VMS",
     "dual heater system",
     "NDAA-compliant"
   ],
@@ -79,7 +101,7 @@
     "global"
   ],
   "status": "available",
-  "last_verified": "2026-09-02",
+  "last_verified": "2026-12-21",
   "sources": [
     "https://www.vicon-security.com/",
     "https://info.vicon-security.com/hubfs/Product%20Resources/Vicon-RNAI-Fisheye-DS.pdf"
@@ -101,5 +123,6 @@
       }
     }
   },
-  "cloud_dependency": "local"
+  "cloud_dependency": "local",
+  "release_notes": "Aperture omitted: the specification table gives f/2.0 while the ordering information describes a fixed f/1.2 fisheye lens. The sheet also calls the sensor \"412 MP\" in its overview (12 MP in the specification table, which is what is recorded)."
 }

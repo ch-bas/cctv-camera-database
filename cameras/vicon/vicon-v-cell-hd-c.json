@@ -18,21 +18,25 @@
     "aperture": "f/2.1",
     "varifocal": false
   },
-  "field_of_view_deg": "H: 121; V: 93",
+  "field_of_view_deg": "121",
   "connectivity": [
     "ethernet"
   ],
   "power_source": [
     "poe",
-    "dc"
+    "dc",
+    "ac-mains"
   ],
   "protocols": [
     "rtsp",
-    "onvif"
+    "onvif",
+    "http"
   ],
   "night_vision": {
     "type": "ir",
-    "range_m": 30
+    "range_m": 30,
+    "min_lux": 0.001,
+    "min_lux_color": 0.003
   },
   "video": {
     "codecs": [
@@ -40,7 +44,24 @@
       "H.264",
       "MJPEG"
     ],
-    "max_fps": 30
+    "max_fps": 30,
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "2592x1944",
+        "fps": 30
+      },
+      {
+        "name": "sub",
+        "resolution": "1600x1200",
+        "fps": 30
+      },
+      {
+        "name": "third",
+        "resolution": "640x480",
+        "fps": 30
+      }
+    ]
   },
   "power": {
     "method": "PoE IEEE 802.3af Class 3; 12 VDC; 24 VAC",
@@ -78,7 +99,7 @@
     "global"
   ],
   "status": "available",
-  "last_verified": "2026-09-02",
+  "last_verified": "2026-12-21",
   "sources": [
     "https://www.vicon-security.com/",
     "https://info.vicon-security.com/hubfs/Product%20Resources/V-CELL-HD-C_Datasheet-3.pdf"

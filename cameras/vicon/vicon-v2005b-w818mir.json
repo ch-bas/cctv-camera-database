@@ -18,22 +18,26 @@
     "aperture": "f/1.6 - f/2.8",
     "varifocal": true
   },
-  "field_of_view_deg": "H: 19 (tele) - 40 (wide); V: 13 (tele) - 29 (wide)",
+  "field_of_view_deg": "40-19",
   "connectivity": [
     "ethernet"
   ],
   "power_source": [
     "poe",
-    "dc"
+    "dc",
+    "ac-mains"
   ],
   "protocols": [
     "rtsp",
-    "onvif"
+    "onvif",
+    "http",
+    "rtmp"
   ],
   "night_vision": {
     "type": "ir",
     "range_m": 40,
-    "min_lux_color": 0.02
+    "min_lux_color": 0.02,
+    "min_lux": 0.01
   },
   "video": {
     "codecs": [
@@ -41,7 +45,24 @@
       "H.264",
       "MJPEG"
     ],
-    "max_fps": 30
+    "max_fps": 30,
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "2592x1944",
+        "fps": 30
+      },
+      {
+        "name": "sub",
+        "resolution": "1600x1200",
+        "fps": 30
+      },
+      {
+        "name": "third",
+        "resolution": "640x480",
+        "fps": 30
+      }
+    ]
   },
   "power": {
     "method": "PoE+ IEEE 802.3at Class 4; 12 VDC; 24 VAC",
@@ -54,10 +75,6 @@
   "storage": {
     "onboard": true,
     "max_microsd_gb": 128
-  },
-  "audio": {
-    "microphone": false,
-    "speaker": false
   },
   "ip_rating": "IP67",
   "ik_rating": "IK10",
@@ -73,7 +90,6 @@
     "true day/night IR cut filter",
     "smart/adaptive IR",
     "motorized zoom and focus varifocal lens",
-    "P-iris",
     "AI object classification (people, vehicles, animals)",
     "triple streaming",
     "corridor mode",
@@ -86,7 +102,7 @@
     "global"
   ],
   "status": "available",
-  "last_verified": "2026-09-02",
+  "last_verified": "2026-12-21",
   "sources": [
     "https://www.vicon-security.com/",
     "https://info.vicon-security.com/hubfs/Product%20Resources/V2000B-Bullet-Series_Datasheet.pdf"

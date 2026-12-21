@@ -26,11 +26,15 @@
   ],
   "protocols": [
     "rtsp",
-    "onvif"
+    "onvif",
+    "http",
+    "rtmp"
   ],
   "night_vision": {
     "type": "ir",
-    "range_m": 15
+    "range_m": 15,
+    "min_lux": 0.01,
+    "min_lux_color": 0.03
   },
   "video": {
     "codecs": [
@@ -38,7 +42,24 @@
       "H.264",
       "MJPEG"
     ],
-    "max_fps": 30
+    "max_fps": 30,
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "2592x1944",
+        "fps": 30
+      },
+      {
+        "name": "sub",
+        "resolution": "1600x1200",
+        "fps": 30
+      },
+      {
+        "name": "third",
+        "resolution": "640x480",
+        "fps": 30
+      }
+    ]
   },
   "power": {
     "method": "PoE IEEE 802.3af Class 3",
@@ -65,8 +86,11 @@
   ],
   "features": [
     "low-profile micro-dome (2-inch)",
+    "True WDR 120 dB",
+    "Starlight low-light technology",
     "smart/adaptive IR",
     "built-in microphone",
+    "AI object classification (people, vehicles, animals)",
     "corridor mode",
     "NDAA-compliant"
   ],
@@ -75,7 +99,7 @@
     "global"
   ],
   "status": "available",
-  "last_verified": "2026-09-02",
+  "last_verified": "2026-12-21",
   "sources": [
     "https://www.vicon-security.com/",
     "https://info.vicon-security.com/hubfs/Product%20Resources/Vicon-RNAI-MicroDome-DS.pdf"
@@ -97,5 +121,6 @@
       }
     }
   },
-  "cloud_dependency": "local"
+  "cloud_dependency": "local",
+  "field_of_view_deg": "104"
 }

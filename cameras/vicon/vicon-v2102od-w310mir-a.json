@@ -24,7 +24,7 @@
     "aperture": "f/1.4-f/2.8",
     "varifocal": true
   },
-  "field_of_view_deg": "39-100 H / 22-55 V",
+  "field_of_view_deg": "100-39",
   "night_vision": {
     "type": "ir",
     "range_m": 25,
@@ -39,10 +39,14 @@
     "max_fps": 30,
     "streams": [
       {
+        "name": "main",
         "resolution": "1920x1080",
-        "fps": 30,
-        "codec": "H.265",
-        "name": "main"
+        "fps": 30
+      },
+      {
+        "name": "sub",
+        "resolution": "1920x1080",
+        "fps": 30
       }
     ]
   },
@@ -63,10 +67,10 @@
   ],
   "storage": {
     "onboard": true,
+    "max_microsd_gb": 512,
     "nvr_compatible": true
   },
   "audio": {
-    "microphone": false,
     "two_way": true
   },
   "environment": [
@@ -75,12 +79,14 @@
   "ip_rating": "IP66",
   "weight_g": 950,
   "features": [
-    "2MP Roughneck outdoor starlight dome camera (India market), 1/2.8\" CMOS, true WDR 120 dB",
+    "2MP Roughneck outdoor Starlight dome camera, 1/2.8\" CMOS, true WDR 120 dB",
     "motorized 3.1-10 mm 3.2x optical zoom P-iris lens with smart focus, 3-axis adjustment",
-    "Smart IR to 82 ft (25 m), true day/night ICR",
-    "quad streaming H.265/H.264/MJPEG at 30 fps, 2-way audio (G.711), 1 alarm in / 1 out",
-    "PoE 802.3af class 3 or 12 VDC (7.5 W), microSD to 512 GB, ONVIF Profile S/G/T",
-    "metal housing, IP66/IK10, NDAA compliant, STQC IoTSCS cyber-security certified"
+    "Smart IR to 82 ft (25 m), true day/night (IR cut filter)",
+    "quad streaming H.265/H.264/M-JPEG at 30 fps",
+    "two-way audio (line in/out, G.711), 1 alarm in / 1 out",
+    "VCA: motion detection, tamper detection",
+    "PoE 802.3af class 3 or 12 VDC (7.5 W), microSD up to 512 GB, ONVIF Profile S/G/T",
+    "metal housing, IP66, IK10, NDAA compliant, STQC IoTSCS cyber-security certified"
   ],
   "configs": {
     "frigate": {
@@ -102,13 +108,17 @@
   "sources": [
     "https://vicon-security.com/hubfs/Product%20Resources/V2102OD-W310-A_Datasheet2%204.pdf"
   ],
-  "last_verified": "2026-09-28",
+  "last_verified": "2026-12-21",
   "markets": [
     "in"
   ],
   "cloud_dependency": "local",
   "ik_rating": "IK10",
   "operating_temp_c": "-40 to 50",
-  "dimensions_mm": "Ø141 × 103.5 mm",
-  "ndaa_compliant": true
+  "dimensions_mm": "Ø141 x 103.5",
+  "ndaa_compliant": true,
+  "network": {
+    "ethernet_speed_mbps": 100
+  },
+  "release_notes": "Datasheet lists the low resolution as \"384 x 2164\" in the Resolution row but \"384 x 216\" for streams 3 and 4 in the Streaming row; streams 3 and 4 are omitted until the sheet is corrected."
 }

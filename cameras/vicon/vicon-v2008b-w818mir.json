@@ -18,22 +18,26 @@
     "aperture": "f/1.6 - f/2.8",
     "varifocal": true
   },
-  "field_of_view_deg": "H: 25 (tele) - 60 (wide); V: 12 (tele) - 33 (wide)",
+  "field_of_view_deg": "60-25",
   "connectivity": [
     "ethernet"
   ],
   "power_source": [
     "poe",
-    "dc"
+    "dc",
+    "ac-mains"
   ],
   "protocols": [
     "rtsp",
-    "onvif"
+    "onvif",
+    "http",
+    "rtmp"
   ],
   "night_vision": {
     "type": "ir",
     "range_m": 40,
-    "min_lux_color": 0.01
+    "min_lux_color": 0.01,
+    "min_lux": 0.01
   },
   "video": {
     "codecs": [
@@ -41,7 +45,24 @@
       "H.264",
       "MJPEG"
     ],
-    "max_fps": 30
+    "max_fps": 30,
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "3840x2160",
+        "fps": 30
+      },
+      {
+        "name": "sub",
+        "resolution": "640x480",
+        "fps": 30
+      },
+      {
+        "name": "third",
+        "resolution": "320x240",
+        "fps": 30
+      }
+    ]
   },
   "power": {
     "method": "PoE+ IEEE 802.3at Class 4; 12 VDC; 24 VAC",
@@ -54,10 +75,6 @@
   "storage": {
     "onboard": true,
     "max_microsd_gb": 128
-  },
-  "audio": {
-    "microphone": false,
-    "speaker": false
   },
   "ip_rating": "IP67",
   "ik_rating": "IK10",
@@ -86,7 +103,7 @@
     "global"
   ],
   "status": "available",
-  "last_verified": "2026-09-02",
+  "last_verified": "2026-12-21",
   "sources": [
     "https://www.vicon-security.com/",
     "https://info.vicon-security.com/hubfs/Product%20Resources/V2000B-Bullet-Series_Datasheet.pdf"
