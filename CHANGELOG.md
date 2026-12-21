@@ -8,9 +8,19 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 
 ## [2.41.0] — Unreleased
 
+**31,153 cameras / 238 brands** and **4,544 recorders**. This release is a structured-data cleanup driven by community contributors: values each record already stated in its feature list are now in the matching structured fields, so they work in search filters, the CSV and the API. No new values were introduced; every change follows text already in the record, which is backed by its existing sources.
+
 ### Changed
-- **Power consumption** filled on 31 cameras (ESCAM, Foscam, HOLOWITS, ZKTeco) from the figure already stated in each record's features, using the maximum stated value (#452 by kaanuunl, closes #449).
-- **IP rating** set on 3 Jovision cameras from the rating already stated in their features (#453 by kaanuunl, closes #451).
+- **Outdoor environment** set on 540 cameras with a weatherproof IP rating (IP65 to IP68). Five records whose notes document a deliberate indoor or unclear classification were left unchanged (#477 by ezherulutas, closes #462).
+- **Video codecs** filled on 232 cameras from the codecs named in their features. Two Bosch AUTODOME models were skipped because their H.264 belongs to an optional module (#476 by ezherulutas, closes #459).
+- **Two-way audio** set on 101 cameras. Built-in microphone and speaker are set only where the feature line says they are built in (#475 by ezherulutas, closes #461).
+- **Power consumption** filled on 31 cameras (ESCAM, Foscam, HOLOWITS, ZKTeco) using the maximum stated figure. Two ZKTeco records with an ambiguous heater figure were skipped (#452 by kaanuunl, closes #449).
+- **ONVIF** added to the protocols of 27 cameras (ACTi, IDIS, Motorola Solutions) whose features state ONVIF support (#474 by ezherulutas, closes #460).
+- **IR range** filled on 4 cameras (Arecont Vision, IDIS, Trassir, TVT) (#478 by ezherulutas, closes #463).
+- **IP rating** set on 3 Jovision cameras (#453 by kaanuunl, closes #451).
+
+### Contributors
+Thanks to **ezherulutas** and **kaanuunl** for their first contributions to the dataset.
 
 ---
 
