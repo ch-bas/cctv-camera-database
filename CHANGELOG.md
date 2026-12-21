@@ -21,6 +21,9 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 
 - **Turing Video: all 66 cameras re-checked against their official datasheets.** Field of view now holds the horizontal angle, as the schema specifies. Per-stream codecs and PoE classes the sheets don't state were removed, and sub and third streams, minimum illumination, voltage, microSD limits, HTTP/RTMP protocols and NVR compatibility were added where stated. Corrections include EVD5LP power draw (25 → 29.5 W). Values a sheet contradicts itself on were left out and explained in each record: sensor size on four HD-series models, operating temperature on TP-MED4M28C/TP-MED8M28C, EVC5ZB dimensions, lens aperture on TP-MPN5MV2/TP-X4D5AV2, and two garbled sub-stream entries.
 
+- **Avigilon**: `weight_g` filled on 12 H4A bullet records from their stated weights (#512 by ajayraho, closes #455).
+- **Jovision**: `dimensions_mm` filled on 30 records, plus 16 plain weights, from their stated sizes (#513 by ajayraho, closes #457).
+
 ### Added
 - **Uniview**: 12 EasyStar DL3 dual-light cameras (6MP and 8MP bullet, dome and turret models, fixed 2.8 mm and motorized 2.8–12 mm), each built from its official datasheet and listed on Uniview's NDAA compliance statement.
 - **Vicon**: 5 cameras built from Vicon's official datasheets: V2102B-W313MIR bullet, V2102D-W313MIR dome, V2002D-PTZ, and the V9520D-312MIR and V9540D-312MIR turrets.
@@ -35,8 +38,16 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 ### Offline viewer
 - **Empty search results** now show the active filter chips and a **Reset filters** button, so it's clear which filters exclude everything and one click restores the full list (#509 by m7wr, closes #504).
 
+- **Search** waits 150 ms after typing before filtering, and Enter applies it at once (#510 by Poonam146, closes #502).
+- **Compare picks** for cameras and recorders now survive reloads, and picks for records that no longer exist are dropped (#514 by m7wr, closes #503).
+- **Keyboard shortcuts**: press `?` for a help overlay, and `g` then `c`/`b`/`r`/`f`/`n` to jump between views (#517 by Poda204, closes #505).
+
+### Tooling
+- **Tests**: `npm test` runs an automated suite for the build and lint scripts, with fixtures for each validation rule (#511 by Poda204, closes #498).
+- **Citation**: `CITATION.cff` added, so GitHub shows a "Cite this repository" button (#515 by m7wr, closes #500).
+
 ### Contributors
-Thanks to **ezherulutas**, **kaanuunl** and **m7wr** for their first contributions.
+Thanks to **ezherulutas**, **kaanuunl**, **m7wr**, **ajayraho**, **Poonam146** and **Poda204** for their first contributions.
 
 ---
 
