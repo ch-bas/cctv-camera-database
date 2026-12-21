@@ -150,6 +150,11 @@ D.loadCameras = () => memo.cams || (memo.cams = getJson('cameras.json').then(dat
     D.byBrand.get(c.brand).push(c);
   }
   for (const b of D.byBrand.keys()) D.brandBySlug.set(D.slug(b), b);
+  const valid = D.compare.filter(id => D.byId.has(id));
+  if (valid.length !== D.compare.length) {
+    D.compare = valid;
+    try { localStorage.setItem('cmp', JSON.stringify(D.compare)); } catch (e) { /* storage blocked */ }
+  }
   return D.cams;
 }));
 
@@ -218,11 +223,16 @@ D.prepCamera = cam => {
 D.DERIVED = ['megapixels', 'nv_type', 'two_way', 'sensor_tier', 'sensor_format'];
 D.rawCamera = c => { const o = {}; for (const k of Object.keys(c)) if (!D.DERIVED.includes(k)) o[k] = c[k]; return o; };
 
-/* ── Compare picks (shared by every view; kept for the tab session) ── */
+/* ── Compare picks (shared by every view; persisted in localStorage) ── */
 D.MAX_COMPARE = 4;
-D.compare = (() => { try { const v = JSON.parse(sessionStorage.getItem('cmp') || '[]'); return Array.isArray(v) ? v.filter(x => typeof x === 'string').slice(0, 4) : []; } catch (e) { return []; } })();
+D.compare = (() => {
+  try {
+    const v = JSON.parse(localStorage.getItem('cmp') || '[]');
+    return Array.isArray(v) ? [...new Set(v.filter(x => typeof x === 'string'))].slice(0, D.MAX_COMPARE) : [];
+  } catch (e) { return []; }
+})();
 D.saveCompare = () => {
-  try { sessionStorage.setItem('cmp', JSON.stringify(D.compare)); } catch (e) { /* storage blocked */ }
+  try { localStorage.setItem('cmp', JSON.stringify(D.compare)); } catch (e) { /* storage blocked */ }
   D.renderTray();
   document.dispatchEvent(new CustomEvent('compare-changed'));
 };
