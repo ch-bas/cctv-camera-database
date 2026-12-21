@@ -301,3 +301,9 @@ Or run `npm run add-note -- --id hikvision-ds-2cd2387g2-lu`.
 Found a mistake? [Open a correction issue](../../issues/new?template=correction.yml) — no need to fork anything.
 
 Or fix it directly: edit the JSON file, run `npm run build`, and open a pull request.
+
+---
+
+## Releases (maintainers)
+
+When cutting a release, bump `version` and `date-released` in `CITATION.cff` alongside `package.json` and `CHANGELOG.md` so GitHub's **Cite this repository** metadata stays in sync.
