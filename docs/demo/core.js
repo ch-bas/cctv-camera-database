@@ -391,6 +391,11 @@ D.setTheme = theme => {
 D.start = async () => {
   D.$('theme-toggle').addEventListener('click', () => D.setTheme(document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark'));
   D.setTheme(document.documentElement.getAttribute('data-theme') || 'dark');
+  // The hash belongs to the router, so move focus here instead of following #main.
+  D.$('skip-link').addEventListener('click', e => {
+    e.preventDefault();
+    D.$('main').focus();
+  });
   const toTop = D.$('to-top');
   window.addEventListener('scroll', () => { toTop.hidden = window.scrollY < 600; }, { passive: true });
   toTop.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
