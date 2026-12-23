@@ -68,6 +68,10 @@ Cross-field invariants a JSON Schema can't express.
 **Warnings (advisory):**
 - a `sources[]` URL shared by more than one camera (often legitimate — shared
   manuals/asset pages — but catches an entry sourced from another model's page).
+- a spec stated in `features` / `power.method` while the structured field is
+  empty: IP6x rating, ONVIF, two-way audio, video codec, PoE (#495). Negated,
+  optional and accessory mentions are skipped. All are listed, with a count per
+  field.
 
 Run it locally before opening a PR:
 ```bash
