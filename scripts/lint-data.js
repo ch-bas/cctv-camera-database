@@ -21,6 +21,7 @@
 "use strict";
 const fs = require("fs");
 const path = require("path");
+const { lintPlaceholders } = require("./lint-placeholder-values");
 
 // Anchor to the repo root, not the cwd, so it lints correctly when run from
 // anywhere (CI, a subdir, an editor task) — matches build.js/gen-docs.js.
@@ -233,6 +234,7 @@ function lintCameras({ camDir = CAM_DIR, fix = FIX, exitOnError = true, silent =
 
 if (require.main === module) {
   lintCameras();
+  lintPlaceholders();
 }
 
 module.exports = { lintCameras };
