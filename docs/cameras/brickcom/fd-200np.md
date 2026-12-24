@@ -11,11 +11,11 @@
 | Resolution | 2MP (2MP, 1920×1080) |
 | Sensor | 1/2.8" Sony Exmor CMOS Sensor |
 | Lens | 1× 2.8-12mm F1.4 |
-| Field of view | 96 to 35 horizontal / 52 to 20 vertical / 106 to 40 diagonal° |
+| Field of view | 96-35° |
 | Night vision | ir (60m), 0.001 lux, 0.002 lux color |
-| Power | DC12V / 802.3af PoE / 24V AC |
-| Storage | NVR |
-| Protocols | onvif, rtsp |
+| Power | DC12V / 802.3af PoE / AC24V |
+| Storage | microSD ≤ 128GB |
+| Protocols | rtsp |
 | Two-way audio | Yes |
 | Operating temp | -40 to 50°C |
 
@@ -23,7 +23,23 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 1920x1080 | 30 | H.264 |
+| main | 1920x1080 | 30 | — |
+
+## Features
+
+- Sony Exmor sensor
+- motorized vari-focal lens
+- P-Iris
+- Smart IR
+- auto IR focus for day & night
+- SmartFocus
+- D-WDR (Brickcom WDR Enhancement)
+- i-Mode scene management
+- removable IR-cut filter with light sensor
+- 1 DI/DO
+- TV out (NTSC/PAL)
+- 3-axis design
+- two-way audio (line in/out)
 
 ## Sources
 

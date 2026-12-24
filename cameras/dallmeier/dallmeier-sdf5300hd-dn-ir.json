@@ -1,0 +1,121 @@
+{
+  "id": "dallmeier-sdf5300hd-dn-ir",
+  "brand": "Dallmeier",
+  "model": "SDF5300HD-DN/IR Fisheye",
+  "aliases": [
+    "Dallmeier SDF5300HD-DN/IR",
+    "Dallmeier SDF5300HD-DN-IR",
+    "Dallmeier SDF5300HD-DN Fisheye"
+  ],
+  "type": "fisheye",
+  "connectivity": [
+    "ethernet"
+  ],
+  "power_source": [
+    "poe",
+    "dc"
+  ],
+  "resolution": {
+    "megapixels": 6,
+    "max_width": 3072,
+    "max_height": 2048,
+    "label": "6MP"
+  },
+  "video": {
+    "codecs": [
+      "H.264",
+      "MJPEG"
+    ],
+    "max_fps": 25,
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "3072x2048",
+        "fps": 25
+      },
+      {
+        "name": "fisheye-square",
+        "resolution": "2048x2048",
+        "fps": 30
+      },
+      {
+        "name": "ptz",
+        "resolution": "1024x768",
+        "fps": 30
+      }
+    ]
+  },
+  "field_of_view_deg": "360",
+  "sensor": "1/1.8\" CMOS",
+  "lens": {
+    "count": 1,
+    "focal_length_mm": "1.27",
+    "aperture": "F2.8",
+    "varifocal": false
+  },
+  "night_vision": {
+    "type": "ir",
+    "range_m": 15
+  },
+  "power": {
+    "method": "PoE (IEEE 802.3af) or 12 V DC",
+    "consumption_w": 12,
+    "voltage": "12 V DC"
+  },
+  "protocols": [
+    "rtsp",
+    "onvif",
+    "http"
+  ],
+  "audio": {
+    "microphone": true,
+    "speaker": true
+  },
+  "features": [
+    "6 MP fisheye, 360° view",
+    "Day/night (removable IR cut filter)",
+    "3 IR LEDs, range up to 15 m",
+    "Dewarped streams: 1× 360°, 2× 180° panorama, up to 4× digital PTZ views",
+    "PTZ preset and tour functions",
+    "Digital WDR, HLC, 3D-DNR",
+    "SVC and ROI encoding",
+    "Built-in microphone and speaker (echo cancellation), audio line in/out (G.711)",
+    "1 alarm in / 1 alarm out, RS485 (Pelco-P/D)",
+    "IEEE 802.1X, IPv6",
+    "ONVIF",
+    "article 005249"
+  ],
+  "markets": [
+    "global"
+  ],
+  "network": {
+    "ethernet_speed_mbps": 1000
+  },
+  "dimensions_mm": "164 x 153 x 44",
+  "weight_g": 1400,
+  "operating_temp_c": "-30 to 60",
+  "sources": [
+    "https://web.archive.org/web/20221028120420/https://www.dallmeier.com/fileadmin/user_upload/Downloads/Product_History/02_Camera/03_Module_Camera/SDF5300HD-DN-IR/01_Specification/ds_SDF5300HD_DN-IR_Fisheye_en.pdf",
+    "https://www.dallmeier.com/"
+  ],
+  "last_verified": "2026-12-21",
+  "configs": {
+    "home_assistant": {
+      "integration": "onvif",
+      "notes": "Use the ONVIF integration (Profile S/T). Set the camera's ONVIF port and credentials."
+    },
+    "blue_iris": {
+      "profile": "Generic/ONVIF",
+      "notes": "Add as a Generic/ONVIF camera; Blue Iris auto-discovers the RTSP stream via ONVIF."
+    },
+    "frigate": {
+      "detect": {
+        "width": 1280,
+        "height": 720,
+        "fps": 5
+      }
+    }
+  },
+  "cloud_dependency": "local",
+  "release_notes": "Datasheet no longer served by dallmeier.com; source is the Internet Archive capture of the official Product_History PDF. Datasheet V1.0.0 (2014-12-18). max_fps is the full-resolution rate from the frame-rate table (3072 x 2048 at 25 fps in both 50 and 60 Hz modes); the feature list says up to 30 fps at full resolution. Multi-channel mode: 1280 x 1280 fisheye + 2048 x 1536 panorama + 3 PTZ views at 12.5/15 fps. Minimum illumination (0.05 lux at F1.2 / 0.3 lux at F2.8, AGC on) is not labelled colour or B/W, so it is not recorded."
+}

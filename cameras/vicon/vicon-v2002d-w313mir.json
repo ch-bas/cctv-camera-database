@@ -18,22 +18,26 @@
     "aperture": "f/1.4 - f/2.8",
     "varifocal": true
   },
-  "field_of_view_deg": "H: 34 (tele) - 110 (wide); V: 20 (tele) - 58 (wide)",
+  "field_of_view_deg": "110-34",
   "connectivity": [
     "ethernet"
   ],
   "power_source": [
     "poe",
-    "dc"
+    "dc",
+    "ac-mains"
   ],
   "protocols": [
     "rtsp",
-    "onvif"
+    "onvif",
+    "http",
+    "rtmp"
   ],
   "night_vision": {
     "type": "ir",
     "range_m": 40,
-    "min_lux_color": 0.007
+    "min_lux_color": 0.007,
+    "min_lux": 0.002
   },
   "video": {
     "codecs": [
@@ -41,7 +45,24 @@
       "H.264",
       "MJPEG"
     ],
-    "max_fps": 30
+    "max_fps": 30,
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "1920x1080",
+        "fps": 30
+      },
+      {
+        "name": "sub",
+        "resolution": "1280x720",
+        "fps": 30
+      },
+      {
+        "name": "third",
+        "resolution": "640x360",
+        "fps": 30
+      }
+    ]
   },
   "power": {
     "method": "PoE IEEE 802.3af Class 3; 12 VDC; 24 VAC",
@@ -54,10 +75,6 @@
   "storage": {
     "onboard": true,
     "max_microsd_gb": 128
-  },
-  "audio": {
-    "microphone": false,
-    "speaker": false
   },
   "ip_rating": "IP67",
   "ik_rating": "IK10",
@@ -85,7 +102,7 @@
     "global"
   ],
   "status": "available",
-  "last_verified": "2026-09-02",
+  "last_verified": "2026-12-21",
   "sources": [
     "https://www.vicon-security.com/",
     "https://info.vicon-security.com/hubfs/Product%20Resources/V2000D-Dome-Series_Datasheet1.pdf"

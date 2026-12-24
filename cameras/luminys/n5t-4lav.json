@@ -16,9 +16,9 @@
     "aperture": "F1.2",
     "varifocal": true
   },
-  "field_of_view_deg": "114 to 48 horizontal, 59 to 27 vertical, 143 to 56 diagonal",
+  "field_of_view_deg": "114-48",
   "night_vision": {
-    "type": "ir",
+    "type": "hybrid",
     "range_m": 40,
     "min_lux": 0.0003,
     "min_lux_color": 0.0006
@@ -29,7 +29,24 @@
       "H.264",
       "MJPEG"
     ],
-    "max_fps": 30
+    "max_fps": 30,
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "2688x1520",
+        "fps": 30
+      },
+      {
+        "name": "sub",
+        "resolution": "704x480",
+        "fps": 30
+      },
+      {
+        "name": "third",
+        "resolution": "1920x1080",
+        "fps": 30
+      }
+    ]
   },
   "audio": {
     "microphone": true
@@ -39,7 +56,9 @@
   ],
   "protocols": [
     "rtsp",
-    "onvif"
+    "onvif",
+    "http",
+    "rtmp"
   ],
   "network": {
     "ethernet_speed_mbps": 100,
@@ -56,7 +75,8 @@
   },
   "storage": {
     "onboard": true,
-    "max_microsd_gb": 512
+    "max_microsd_gb": 512,
+    "nvr_compatible": true
   },
   "environment": [
     "outdoor"
@@ -71,20 +91,22 @@
     "Wide Dynamic Range (130 dB)",
     "3D noise reduction",
     "Video Content Analytics+ (line crossing, intrusion, loitering, parking)",
+    "Intelligent Motion Detection (iMD)",
     "Face detection",
     "People counting",
     "Heat map",
     "LumiSearch+",
     "LumiPower long-distance PoE",
-    "NDAA compliant"
+    "ONVIF Profile S/G/T"
   ],
   "sources": [
     "https://www.luminyscorp.com/products/N5T-4LAV",
-    "https://datacenter.luminyscorp.com/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBcDRSIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--2ba6ce1cfb727868d54061db18e6a968b583f1f0/Datasheet_N5T-4LAV_Rev5_Final.pdf"
+    "https://datacenter.luminyscorp.com/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBdDRnIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--46d15a988946ee36cb223ca59d8e27496b5e9396/Datasheet_N5T-4LAV_Rev6_Final.pdf"
   ],
-  "last_verified": "2026-09-01",
+  "last_verified": "2026-12-21",
   "markets": [
     "us"
   ],
-  "cloud_dependency": "local"
+  "cloud_dependency": "local",
+  "ndaa_compliant": true
 }

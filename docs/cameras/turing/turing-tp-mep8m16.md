@@ -11,11 +11,11 @@
 | Resolution | 8MP (8MP, 3840×2160) |
 | Sensor | 1/2.7" 8MP Progressive Scan CMOS |
 | Lens | 1× 1.68mm F2.0 |
-| Field of view | H: 180° |
+| Field of view | 180° |
 | Night vision | ir (20m), 0.01 lux color |
 | Power | DC 12V / PoE (IEEE 802.3af) |
 | Storage | microSD ≤ 512GB |
-| Protocols | onvif, rtsp |
+| Protocols | onvif, rtsp, http, rtmp |
 | IP rating | IP67 |
 | IK rating | IK10 |
 | Two-way audio | No |
@@ -25,9 +25,9 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 3840x2160 | 30 | H.265 |
-| sub | 1280x720 | 30 | H.265 |
-| third | 720x576 | 30 | H.265 |
+| main | 3840x2160 | 30 | — |
+| sub | 1280x720 | 30 | — |
+| third | 720x576 | 30 | — |
 
 ## Features
 

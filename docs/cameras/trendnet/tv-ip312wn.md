@@ -11,7 +11,7 @@
 | Lens | 4.5mm F2.8 |
 | Night vision | ir (5m) |
 | Protocols | rtsp, http |
-| Two-way audio | No |
+| Two-way audio | Yes |
 | Operating temp | 0 to 45°C |
 
 ## Streams

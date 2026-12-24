@@ -8,9 +8,9 @@
 | Connectivity | ethernet |
 | Resolution | 8MP (3840x2160) (8MP, 3840×2160) |
 | Sensor | 1/2.7-in. 8MP Progressive CMOS |
-| Lens | 1× 2.8mmmm F1.6 |
-| Field of view | 111 horizontal, 59 vertical, 133 diagonal° |
-| Night vision | ir (30m), 0.18 lux color |
+| Lens | 1× 2.8mm F1.6 |
+| Field of view | 111° |
+| Night vision | ir (30m), 0.005 lux, 0.18 lux color |
 | Power | PoE (802.3af), DC 12V |
 | Storage | microSD ≤ 1000GB |
 | Protocols | rtsp, onvif |

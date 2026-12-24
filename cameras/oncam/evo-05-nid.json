@@ -25,12 +25,28 @@
   "field_of_view_deg": "180",
   "video": {
     "codecs": [
-      "H.264"
+      "H.264",
+      "MJPEG"
     ],
-    "max_fps": 30
-  },
-  "audio": {
-    "microphone": true
+    "max_fps": 10,
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "2144x1944",
+        "fps": 10
+      },
+      {
+        "name": "sub",
+        "resolution": "2144x1944",
+        "fps": 10
+      },
+      {
+        "name": "third",
+        "resolution": "528x480",
+        "fps": 30,
+        "codec": "MJPEG"
+      }
+    ]
   },
   "storage": {
     "onboard": true,
@@ -38,41 +54,41 @@
   },
   "protocols": [
     "rtsp",
-    "onvif"
+    "onvif",
+    "http"
   ],
   "network": {
     "ethernet_speed_mbps": 100
   },
   "power": {
+    "method": "PoE (IEEE 802.3af) / 12 VDC",
     "consumption_w": 4.05
   },
   "ip_rating": "IP40",
   "environment": [
     "indoor"
   ],
-  "dimensions_mm": "179 x 160 x 52",
-  "operating_temp_c": "0 to +40",
+  "operating_temp_c": "0 to 40",
   "weight_g": 560,
   "markets": [
     "global"
   ],
   "features": [
-    "360-degree fisheye",
-    "180-degree panoramic",
-    "3D dewarping",
-    "multi-stream (VCam regions)",
-    "10x digital zoom",
-    "electronic WDR",
-    "privacy regions",
-    "audio microphone input"
+    "indoor surface-mount polymer enclosure (white)",
+    "360-degree fisheye, 185° F2.0 lens",
+    "30 fps at 1MP and ¼MP, 15 fps at 2MP, 10 fps at 4MP",
+    "3D dewarping (live and retrospective)",
+    "10x digital zoom via client-side dewarping",
+    "electronic WDR 60 dB",
+    "8 motion detection regions, 10 privacy regions",
+    "alarm 1 in / 1 out",
+    "audio input via 3.5 mm jack (G.711)",
+    "ONVIF Profile S and G"
   ],
   "sources": [
     "https://oncamgrandeye.com/app/uploads/OG-003739-DS-7-EVO-05-Indoor-Datasheet.pdf"
   ],
-  "last_verified": "2026-09-01",
-  "night_vision": {
-    "type": "color",
-    "min_lux_color": 0.2
-  },
-  "cloud_dependency": "local"
+  "last_verified": "2026-12-21",
+  "cloud_dependency": "local",
+  "release_notes": "dimensions_mm omitted: the datasheet table gives 179 x 160 x 52 mm (L x W x H) but its dimension drawing shows a 57 mm height."
 }

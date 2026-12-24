@@ -9,13 +9,19 @@
 | Resolution | 1080p (2MP, 1920×1080) |
 | Sensor | 1/2.8-in. 2MP CMOS |
 | Lens | 1× 2.7-12.0mm F1.5 |
-| Field of view | 102-33 horizontal, 53-19 vertical, 123-38 diagonal° |
+| Field of view | 102-33° |
 | Night vision | hybrid (30m), 0.002 lux, 0.02 lux color |
 | Power | 12 VDC ±10%, 24 VAC ±25% |
 | Protocols | hdcvi |
 | IP rating | IP67 |
 | Two-way audio | No |
 | Operating temp | -30 to 60°C |
+
+## Streams
+
+| Stream | Resolution | FPS | Codec |
+|--------|-----------|-----|-------|
+| main | 1920x1080 | 30 | — |
 
 ## Features
 

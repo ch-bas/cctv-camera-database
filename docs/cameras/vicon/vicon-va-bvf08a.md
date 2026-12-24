@@ -11,12 +11,11 @@
 | Resolution | 8MP (3840x2160) (8MP, 3840×2160) |
 | Sensor | 1/1.8" CMOS |
 | Lens | 1× 3.6-10mm f/1.5-f/2.8 |
-| Field of view | 46-98 H / 26-54 V° |
-| Night vision | hybrid (40m), 0.01 lux, 0.02 lux color |
+| Field of view | 98-46° |
+| Night vision | ir (40m), 0.01 lux, 0.02 lux color |
 | Power | PoE 802.3at / 12 VDC / 24 VAC |
 | IP rating | IP67 |
 | IK rating | IK10 |
-| Two-way audio | No |
 | Operating temp | -40 to 60°C |
 
 ## Streams
@@ -24,6 +23,7 @@
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
 | main | 3840x2160 | 24 | H.264 |
+| sub | 1280x720 | 24 | H.264 |
 
 ## Features
 

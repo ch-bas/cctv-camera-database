@@ -11,23 +11,23 @@
 | Resolution | 4MP (4MP, 2688×1520) |
 | Sensor | 1/3" 4MP Progressive Scan CMOS |
 | Lens | 1× 2.7-13.5mm F1.2 |
-| Field of view | H: 98.26-31.35; V: 54.76-18.55; O: 127.74-36.99° |
+| Field of view | 31.35-98.26° |
 | Night vision | ir (40m), 0.002 lux color |
 | Power | DC 12V / PoE (IEEE 802.3af) |
 | Storage | microSD ≤ 256GB |
-| Protocols | onvif, rtsp |
+| Protocols | onvif, rtsp, http |
 | IP rating | IP67 |
 | IK rating | IK10 |
-| Two-way audio | No |
+| Two-way audio | Yes |
 | Operating temp | -30 to 60°C |
 
 ## Streams
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 2688x1520 | 30 | H.265 |
-| sub | 1280x720 | 30 | H.265 |
-| third | 720x576 | 30 | H.265 |
+| main | 2688x1520 | 30 | — |
+| sub | 1280x720 | 30 | — |
+| third | 720x576 | 30 | — |
 
 ## Features
 

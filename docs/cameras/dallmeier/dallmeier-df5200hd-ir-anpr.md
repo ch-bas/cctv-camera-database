@@ -13,23 +13,26 @@
 | Lens | 1× F1.6 |
 | Night vision | ir (18m) |
 | Power | PoE |
+| Storage | microSD ≤ 64GB |
 | Protocols | rtsp, onvif, http |
 | IP rating | IP66 |
-| Operating temp | -40 to +50°C |
+| Two-way audio | No |
+| Operating temp | -40 to 50°C |
 
 ## Streams
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 1920x1080 | 30 | H.264 |
+| main | 1920x1080 | 30 | — |
 
 ## Features
 
-- ANPR/LPR bullet for SEDOR ANPR Server
+- ANPR camera for SEDOR ANPR Server (box housing with wall mount bracket)
 - Always-on IR pass filter (monochrome)
 - Motor-driven varifocal P-Iris lens
-- Integrated 850 nm IR (capture up to 18 m, variant-dependent)
+- Integrated 850 nm IR (variants with capture ranges up to 8 m, 12 m and 18 m)
 - License plate capture up to 60 km/h
+- Digital Image Shift
 - 3D-DNR
 - EdgeStorage
 - ONVIF Profile S

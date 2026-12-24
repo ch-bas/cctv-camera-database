@@ -11,28 +11,32 @@
 | Resolution | 5MP (5MP, 2592×1944) |
 | Sensor | 1/2.8" CMOS |
 | Lens | 1× 2.5mm F2.0 |
-| Field of view | 130 H / 90 V° |
-| Night vision | none, 0.03 lux |
-| Power | PoE |
+| Field of view | 130° |
+| Night vision | none |
+| Power | PoE (IEEE 802.3af, Class 0) or 12 V DC |
 | Protocols | rtsp, onvif, http |
 | IK rating | IK10 |
-| Operating temp | -20 to +40°C |
+| Operating temp | -20 to 40°C |
 
 ## Streams
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 2592x1944 | 60 | H.265 |
+| main | 2592x1944 | 15 | — |
 
 ## Features
 
-- Compact Picoline dome
-- WDR/HDR (>100 dB)
-- VCA with AI object classification
-- EdgeStorage
+- compact Picoline dome (in-ceiling IM or surface SM variant)
+- fixed focus lens 2.5 mm F2.0
+- WDR/HDR > 100 dB (function in preparation)
+- VCA: intrusion detection, line crossing, tamper detection, AI object classification, face detection
+- EdgeStorage (RAM buffer) with SmartBackfill
 - 3D-DNR
-- Corridor mode
+- corridor mode
+- digital image shift
 - ONVIF Profile S/T
+- IEEE 802.1X
+- article 008044.401 (IM) / 008045.401 (SM)
 
 ## Sources
 

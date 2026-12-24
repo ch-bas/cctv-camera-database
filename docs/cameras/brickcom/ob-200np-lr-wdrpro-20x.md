@@ -9,17 +9,37 @@
 | Type | bullet |
 | Connectivity | ethernet |
 | Resolution | 2MP (2MP, 1920×1080) |
-| Sensor | 1/3" 2M CMOS Megapixel sensor |
-| Lens | 1× F1.6 |
-| Field of view | 55.4 to 2.9 horizontal / 32.6 to 1.6 vertical / 62.7 to 3.3 diagonal° |
+| Sensor | 1/3" CMOS |
+| Lens | 1× 4.7-94mm F1.6 |
+| Field of view | 55.4-2.9° |
 | Night vision | ir (150m), 0.001 lux, 0.002 lux color |
-| Power | DC12V / 802.3af PoE / 802.3at PoE |
-| Storage | NVR |
+| Power | PoE (802.3at) |
+| Storage | microSD ≤ 128GB |
 | Protocols | onvif, rtsp |
 | IP rating | IP67 |
 | IK rating | IK10 |
 | Two-way audio | Yes |
 | Operating temp | -70 to 60°C |
+
+## Streams
+
+| Stream | Resolution | FPS | Codec |
+|--------|-----------|-----|-------|
+| main | 1920x1080 | 30 | — |
+
+## Features
+
+- 20x optical zoom
+- 120dB WDR (Brickcom WDR Enhancement)
+- Smart IR
+- auto IR focus for day & night
+- electronic image stabilization (EIS)
+- built-in fan and heater (24W max with heater on)
+- IK10 metal casing (excluding front glass)
+- removable IR-cut filter with light sensor
+- RS-485
+- 1 DI/DO
+- two-way audio (line in/out)
 
 ## Sources
 

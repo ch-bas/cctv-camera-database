@@ -12,6 +12,7 @@
 | Sensor | 1/4" EXView HAD CCD |
 | Lens | 1× 3.4-122.4mm F1.6-F4.5 |
 | Field of view | 57.8-1.7 horizontal° |
+| Night vision | 0.01 lux, 1.4 lux color |
 | Power | AC, ordering options 230 / 24 / 120 VAC, 50/60 Hz |
 | Protocols | onvif, rtsp, http |
 | IP rating | IP66 |
@@ -29,7 +30,11 @@
 - Pan 360 continuous, tilt -90 to +90, up to 200 deg/s
 - Optional LED illuminator (850 nm, 940 nm, white)
 - 36x optical zoom, 12x digital zoom
-- ONVIF, Profile S
+- Up to 550 TV lines
+- ONVIF, Profile S (IP versions, 2 independent streams)
+- RS-485/RS-422 serial control (American Dynamics, Ernitec, Panasonic, Pelco D, Macro)
+- Power consumption 125 W peak without illuminator, 140 W peak with illuminator (heating on)
+- Optional integrated wiper
 
 ## Sources
 

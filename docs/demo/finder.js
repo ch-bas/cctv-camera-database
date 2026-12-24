@@ -103,20 +103,28 @@ const VIDEO = { 'IP': D.isIp, 'Analog (coax)': D.isCoax };
 
 /* ── Multi-select dropdown ─────────────────────────────────────── */
 const ms = {}; // id → Set
+// Every open/close goes through here so aria-expanded never gets out of step.
+function setDropdownOpen(wrap, on) {
+  wrap.classList.toggle('open', on);
+  wrap.querySelector('.ms-trigger').setAttribute('aria-expanded', String(on));
+}
+function closeDropdowns(except) {
+  document.querySelectorAll('.ms-wrap.open').forEach(w => { if (w !== except) setDropdownOpen(w, false); });
+}
 function createMultiSelect(id, options, labelFn) {
   const wrap = $(id);
   const placeholder = wrap.dataset.placeholder;
   const state = new Set();
   ms[id] = state;
-  wrap.innerHTML = `<div class="ms-trigger" tabindex="0" role="button" aria-haspopup="listbox"><span class="ms-text">${esc(placeholder)}</span><span class="ms-arrow">▾</span></div>
-    <div class="ms-dropdown">${options.length > 8 ? '<input type="text" class="ms-search" placeholder="Search..." aria-label="Filter options" />' : ''}
+  wrap.innerHTML = `<div class="ms-trigger" tabindex="0" role="button" aria-haspopup="true" aria-expanded="false" aria-controls="${id}-list"><span class="ms-text">${esc(placeholder)}</span><span class="ms-arrow">▾</span></div>
+    <div class="ms-dropdown" id="${id}-list">${options.length > 8 ? '<input type="text" class="ms-search" placeholder="Search..." aria-label="Filter options" />' : ''}
       <div class="ms-options">${options.map(([val, count]) => `<label class="ms-option"><input type="checkbox" value="${esc(val)}" /><span class="ms-label">${esc(labelFn ? labelFn(val) : val)}</span><span class="ms-opt-count">${D.n(count)}</span></label>`).join('')}</div>
     </div>`;
   const trigger = wrap.querySelector('.ms-trigger');
   const search = wrap.querySelector('.ms-search');
   const open = () => {
-    document.querySelectorAll('.ms-wrap.open').forEach(w => { if (w !== wrap) w.classList.remove('open'); });
-    wrap.classList.toggle('open');
+    closeDropdowns(wrap);
+    setDropdownOpen(wrap, !wrap.classList.contains('open'));
     if (wrap.classList.contains('open') && search) { search.value = ''; filterOpts(''); search.focus(); }
   };
   trigger.addEventListener('click', e => { e.stopPropagation(); open(); });
@@ -128,6 +136,14 @@ function createMultiSelect(id, options, labelFn) {
     cb.addEventListener('click', e => e.stopPropagation());
   });
   wrap.addEventListener('click', e => e.stopPropagation());
+  wrap.addEventListener('keydown', e => {
+    if (e.key !== 'Escape' || !wrap.classList.contains('open')) return;
+    e.stopPropagation(); // the page's Escape handler would blur the focused field
+    setDropdownOpen(wrap, false);
+    trigger.focus();
+  });
+  // Tabbing out closes the list. relatedTarget is null for clicks on plain text inside it.
+  wrap.addEventListener('focusout', e => { if (e.relatedTarget && !wrap.contains(e.relatedTarget)) setDropdownOpen(wrap, false); });
   wrap._label = labelFn;
 }
 function updateTrigger(id) {
@@ -142,7 +158,7 @@ function updateTrigger(id) {
   const b = document.createElement('span'); b.className = 'ms-count'; b.textContent = state.size;
   wrap.querySelector('.ms-trigger').insertBefore(b, wrap.querySelector('.ms-arrow'));
 }
-document.addEventListener('click', () => document.querySelectorAll('.ms-wrap.open').forEach(w => w.classList.remove('open')));
+document.addEventListener('click', () => closeDropdowns());
 
 /* ── URL state (#/?q=…&brand=a,b&page=2) ───────────────────────── */
 const SELECTS = ['nv', 'res', 'market'];
@@ -182,7 +198,9 @@ function restoreState(params) {
 }
 
 /* ── Filtering ─────────────────────────────────────────────────── */
+let searchTimer;
 function applyFilters(keepPage) {
+  clearTimeout(searchTimer);
   const q = $('search').value.trim().toLowerCase();
   const get = id => ms[id] || new Set();
   const brands = get('ms-brand'), types = get('ms-type'), powers = get('ms-power'), sensors = get('ms-sensor'),
@@ -222,27 +240,34 @@ function applyFilters(keepPage) {
 
 /* ── Chips ─────────────────────────────────────────────────────── */
 const MS_LABELS = { 'ms-brand': 'Brand', 'ms-type': 'Type', 'ms-power': 'Power', 'ms-sensor': 'Sensor', 'ms-sensorfmt': 'Format', 'ms-env': 'Env', 'ms-ip': 'IP', 'ms-integration': 'Integration', 'ms-feature': 'Feature', 'ms-video': 'Video' };
-function renderChips() {
+const RES_LABELS = { '12+': '12MP+', '8': '4K (8MP)', '4': '4-5MP', '2': '1080p (2MP)' };
+function activeChips() {
   const chips = [];
   for (const [id, s] of Object.entries(ms)) for (const v of s) chips.push({ id, label: MS_LABELS[id], val: ($(id)._label || (x => x))(v), raw: v });
-  const resLabel = { '12+': '12MP+', '8': '4K (8MP)', '4': '4-5MP', '2': '1080p (2MP)' };
   if ($('filter-nv').value) chips.push({ id: 'filter-nv', label: 'Night', val: $('filter-nv').value });
-  if ($('filter-res').value) chips.push({ id: 'filter-res', label: 'Res', val: resLabel[$('filter-res').value] });
+  if ($('filter-res').value) chips.push({ id: 'filter-res', label: 'Res', val: RES_LABELS[$('filter-res').value] });
   if ($('filter-market').value) chips.push({ id: 'filter-market', label: 'Market', val: $('filter-market').value });
   if ($('filter-frigate').checked) chips.push({ id: 'filter-frigate', label: 'Frigate', val: 'compatible' });
   if ($('filter-current').checked) chips.push({ id: 'filter-current', label: 'Status', val: 'hide discontinued' });
   if ($('search').value.trim()) chips.push({ id: 'search', label: 'Search', val: $('search').value.trim() });
-  $('filter-chips').innerHTML = chips.map((c, i) => `<span class="chip">${esc(c.label)}: ${esc(c.val)} <span class="chip-close" role="button" tabindex="0" aria-label="Remove filter" data-idx="${i}">✕</span></span>`).join('')
+  return chips;
+}
+const chipHtml = (c, i) => `<span class="chip">${esc(c.label)}: ${esc(c.val)} <span class="chip-close" role="button" tabindex="0" aria-label="Remove filter" data-idx="${i}">✕</span></span>`;
+function removeChip(c) {
+  if (!c) return;
+  if (ms[c.id]) { ms[c.id].delete(c.raw); updateTrigger(c.id); }
+  else if (c.id === 'filter-frigate' || c.id === 'filter-current') $(c.id).checked = false;
+  else $(c.id).value = '';
+  applyFilters();
+}
+function renderChips() {
+  const chips = activeChips();
+  $('filter-chips').innerHTML = chips.map(chipHtml).join('')
     + (chips.length > 1 ? '<button class="btn btn-sm btn-reset" type="button" data-clear-all>Clear all</button>' : '');
   $('filter-chips').onclick = e => {
     if (e.target.closest('[data-clear-all]')) { resetAll(); return; }
     const x = e.target.closest('.chip-close');
-    if (!x) return;
-    const c = chips[+x.dataset.idx];
-    if (ms[c.id]) { ms[c.id].delete(c.raw); updateTrigger(c.id); }
-    else if (c.id === 'filter-frigate' || c.id === 'filter-current') $(c.id).checked = false;
-    else $(c.id).value = '';
-    applyFilters();
+    if (x) removeChip(chips[+x.dataset.idx]);
   };
 }
 function resetAll() {
@@ -258,14 +283,23 @@ function renderHead() {
   $('thead-row').innerHTML = COLS.map(col => {
     if (col.check) return `<th style="width:${col.width}"></th>`;
     const on = sortKey === col.key;
-    return `<th data-key="${col.key}" class="${on ? 'sorted' : ''}" style="width:${col.width}" scope="col" aria-sort="${on ? (sortDir === 'asc' ? 'ascending' : 'descending') : 'none'}">${col.label}<em class="sort-arrow">${on ? (sortDir === 'asc' ? ' ↑' : ' ↓') : ''}</em></th>`;
+    return `<th data-key="${col.key}" class="${on ? 'sorted' : ''}" style="width:${col.width}" scope="col" aria-sort="${on ? (sortDir === 'asc' ? 'ascending' : 'descending') : 'none'}"><button type="button" class="th-sort">${col.label}<em class="sort-arrow" aria-hidden="true">${on ? (sortDir === 'asc' ? ' ↑' : ' ↓') : ''}</em></button></th>`;
   }).join('');
+}
+function renderEmpty() {
+  const chips = activeChips();
+  return `<tr class="empty-row"><td colspan="${COLS.length}" class="empty"><div class="empty-inner">
+    <h3>No cameras found</h3>
+    <p>Try adjusting your search or filters.</p>
+    ${chips.length ? `<div class="empty-chips">${chips.map(chipHtml).join('')}</div>
+      <div class="empty-actions"><button class="btn btn-primary" type="button" data-reset-filters>Reset filters</button></div>` : ''}
+  </div></td></tr>`;
 }
 function renderRows() {
   const slice = filtered.slice(page * PAGE_SIZE, page * PAGE_SIZE + PAGE_SIZE);
   $('tbody').innerHTML = slice.length
     ? slice.map(c => `<tr data-id="${esc(c.id)}" class="${D.compare.includes(c.id) ? 'selected' : ''}">${COLS.map(col => renderCell(c, col)).join('')}</tr>`).join('')
-    : `<tr><td colspan="${COLS.length}" class="empty"><h3>No cameras found</h3><p>Try adjusting your search or filters.</p></td></tr>`;
+    : renderEmpty();
   updateCompareBtn();
 }
 function updateCompareBtn() {
@@ -350,7 +384,16 @@ const exportJSON = () => D.download(JSON.stringify(filtered.map(D.rawCamera), nu
 function build() {
   renderStats();
   populateFilters();
-  ['search', 'filter-nv', 'filter-res', 'filter-market'].forEach(id => $(id).addEventListener(id === 'search' ? 'input' : 'change', () => applyFilters()));
+  $('search').addEventListener('input', () => {
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(() => {
+      if (D.current && D.current.name === 'home') applyFilters();
+    }, 150);
+  });
+  $('search').addEventListener('keydown', e => {
+    if (e.key === 'Enter' && !e.isComposing) applyFilters();
+  });
+  SELECTS.forEach(k => $('filter-' + k).addEventListener('change', () => applyFilters()));
   $('filter-frigate').addEventListener('change', () => applyFilters());
   $('filter-current').addEventListener('change', () => applyFilters());
   $('reset-filters').addEventListener('click', resetAll);
@@ -362,9 +405,15 @@ function build() {
     if (!th) return;
     if (sortKey === th.dataset.key) sortDir = sortDir === 'asc' ? 'desc' : 'asc';
     else { sortKey = th.dataset.key; sortDir = ['megapixels', 'sensor', 'two_way'].includes(sortKey) ? 'desc' : 'asc'; }
+    const hadFocus = th.contains(document.activeElement);
     applySort(); page = 0; renderHead(); renderRows(); renderPagination(); pushState();
+    // renderHead() replaces the header cells, so put focus back on the new button.
+    if (hadFocus) $('thead-row').querySelector(`th[data-key="${th.dataset.key}"] .th-sort`).focus();
   });
   $('tbody').addEventListener('click', e => {
+    if (e.target.closest('[data-reset-filters]')) { resetAll(); return; }
+    const x = e.target.closest('.chip-close');
+    if (x) { removeChip(activeChips()[+x.dataset.idx]); return; }
     const cb = e.target.closest('.row-check');
     if (cb) {
       e.stopPropagation();
@@ -378,6 +427,15 @@ function build() {
     const c = tr && D.byId.get(tr.dataset.id);
     if (c) D.openDrawer(c);
   });
+  const onChipKey = e => {
+    if (e.key !== 'Enter' && e.key !== ' ') return;
+    const x = e.target.closest('.chip-close');
+    if (!x) return;
+    e.preventDefault();
+    removeChip(activeChips()[+x.dataset.idx]);
+  };
+  $('filter-chips').addEventListener('keydown', onChipKey);
+  $('tbody').addEventListener('keydown', onChipKey);
   $('pagination').addEventListener('click', e => { const b = e.target.closest('[data-page]'); if (b && !b.disabled) goPage(+b.dataset.page); });
   document.addEventListener('compare-changed', () => { if (D.current && D.current.name === 'home') renderRows(); });
   document.addEventListener('keydown', e => {
@@ -395,7 +453,7 @@ D.route('home', /^\/$/, params => {
   D.setTitle('Camera finder');
   if (!built) build();
   const qs = params.toString();
-  if (qs !== lastQs) {
+  if (qs !== lastQs || $('search').value.trim() !== (params.get('q') || '')) {
     const p = restoreState(params);
     applyFilters();
     if (p) { page = Math.min(p, Math.max(0, Math.ceil(filtered.length / PAGE_SIZE) - 1)); renderRows(); renderPagination(); pushState(); }

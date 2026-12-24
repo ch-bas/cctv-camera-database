@@ -11,29 +11,33 @@
 | Resolution | 1080p (2MP, 1920×1080) |
 | Sensor | 1/1.9" CMOS |
 | Lens | 1× 4.5-10 / 12-40mm F1.6 |
-| Field of view | 87 H / 50 V° |
-| Night vision | 0.002 lux |
+| Field of view | 87-40 / 35-11° |
 | Power | PoE |
+| Storage | microSD ≤ 64GB |
 | Protocols | rtsp, onvif, http |
-| Two-way audio | Yes |
-| Operating temp | -20 to +50°C |
+| Operating temp | -20 to 50°C |
 
 ## Streams
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 1920x1080 | 120 | H.264 |
+| main | 1920x1080 | 60 | — |
+| 720p mode | 1280x720 | 120 | — |
 
 ## Features
 
 - Nightline box camera
-- Motor-driven varifocal P-Iris lens
+- Motor-driven varifocal P-Iris lens, one-push autofocus
+- 0.002 lux low-light sensitivity (F1.6, AGC on)
 - WDR (94 dB)
+- 3D-DNR
 - 720p @ up to 120 fps
-- VCA with object classification
+- Digital Image Shift
+- VCA with object classification and face detection
 - EdgeStorage
-- BNC + HDMI micro preview
+- BNC + HDMI micro preview output
 - Audio line in/out
+- Optional RS485 and contact I/O interface board
 - ONVIF Profile S
 
 ## Sources

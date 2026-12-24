@@ -150,6 +150,11 @@ D.loadCameras = () => memo.cams || (memo.cams = getJson('cameras.json').then(dat
     D.byBrand.get(c.brand).push(c);
   }
   for (const b of D.byBrand.keys()) D.brandBySlug.set(D.slug(b), b);
+  const valid = D.compare.filter(id => D.byId.has(id));
+  if (valid.length !== D.compare.length) {
+    D.compare = valid;
+    try { localStorage.setItem('cmp', JSON.stringify(D.compare)); } catch (e) { /* storage blocked */ }
+  }
   return D.cams;
 }));
 
@@ -218,11 +223,16 @@ D.prepCamera = cam => {
 D.DERIVED = ['megapixels', 'nv_type', 'two_way', 'sensor_tier', 'sensor_format'];
 D.rawCamera = c => { const o = {}; for (const k of Object.keys(c)) if (!D.DERIVED.includes(k)) o[k] = c[k]; return o; };
 
-/* ── Compare picks (shared by every view; kept for the tab session) ── */
+/* ── Compare picks (shared by every view; persisted in localStorage) ── */
 D.MAX_COMPARE = 4;
-D.compare = (() => { try { const v = JSON.parse(sessionStorage.getItem('cmp') || '[]'); return Array.isArray(v) ? v.filter(x => typeof x === 'string').slice(0, 4) : []; } catch (e) { return []; } })();
+D.compare = (() => {
+  try {
+    const v = JSON.parse(localStorage.getItem('cmp') || '[]');
+    return Array.isArray(v) ? [...new Set(v.filter(x => typeof x === 'string'))].slice(0, D.MAX_COMPARE) : [];
+  } catch (e) { return []; }
+})();
 D.saveCompare = () => {
-  try { sessionStorage.setItem('cmp', JSON.stringify(D.compare)); } catch (e) { /* storage blocked */ }
+  try { localStorage.setItem('cmp', JSON.stringify(D.compare)); } catch (e) { /* storage blocked */ }
   D.renderTray();
   document.dispatchEvent(new CustomEvent('compare-changed'));
 };
@@ -373,17 +383,51 @@ D.route('notfound', /^$/, el => {
 
 /* ── Theme, back-to-top, start-up ──────────────────────────────── */
 D.setTheme = theme => {
-  document.documentElement.setAttribute('data-theme', theme);
-  try { localStorage.setItem('theme', theme); } catch (e) { /* storage blocked */ }
-  D.$('theme-toggle').textContent = theme === 'dark' ? '🌙' : '☀️';
+  const next = theme === 'light' ? 'light' : 'dark';
+  document.documentElement.setAttribute('data-theme', next);
+  const btn = D.$('theme-toggle');
+  btn.textContent = next === 'dark' ? '🌙' : '☀️';
+  const label = next === 'dark' ? 'Switch to light mode' : 'Switch to dark mode';
+  btn.title = label;
+  btn.setAttribute('aria-label', label);
 };
 
+function setupTheme() {
+  const readSaved = () => {
+    try {
+      const t = localStorage.getItem('theme');
+      return t === 'light' || t === 'dark' ? t : null;
+    } catch (e) { return null; }
+  };
+  const lightScheme = typeof window.matchMedia === 'function'
+    ? window.matchMedia('(prefers-color-scheme: light)')
+    : null;
+  let themePinned = false;
+
+  D.$('theme-toggle').addEventListener('click', () => {
+    const theme = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+    D.setTheme(theme);
+    try { localStorage.setItem('theme', theme); } catch (e) { themePinned = true; }
+  });
+  if (lightScheme && typeof lightScheme.addEventListener === 'function') {
+    lightScheme.addEventListener('change', e => {
+      if (!themePinned && !readSaved()) D.setTheme(e.matches ? 'light' : 'dark');
+    });
+  }
+  D.setTheme(readSaved() || (lightScheme && lightScheme.matches ? 'light' : 'dark'));
+}
+
 D.start = async () => {
-  D.$('theme-toggle').addEventListener('click', () => D.setTheme(document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark'));
-  D.setTheme(document.documentElement.getAttribute('data-theme') || 'dark');
+  setupTheme();
+  // The hash belongs to the router, so move focus here instead of following #main.
+  D.$('skip-link').addEventListener('click', e => {
+    e.preventDefault();
+    D.$('main').focus();
+  });
   const toTop = D.$('to-top');
   window.addEventListener('scroll', () => { toTop.hidden = window.scrollY < 600; }, { passive: true });
   toTop.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+  setupShortcuts();
   try {
     await D.loadCameras();
   } catch (err) {
@@ -396,3 +440,61 @@ D.start = async () => {
   window.addEventListener('hashchange', D.dispatch);
   D.dispatch();
 };
+
+function setupShortcuts() {
+  const dlg = D.$('shortcuts-dialog');
+  const btn = D.$('shortcuts-btn');
+  const closeBtn = D.$('shortcuts-close');
+  if (!dlg || typeof dlg.showModal !== 'function') return;
+
+  let lastFocused = null;
+  let gPending = false;
+  let gTimer = 0;
+  const clearChord = () => { gPending = false; clearTimeout(gTimer); };
+
+  const openDialog = () => {
+    clearChord();
+    if (dlg.open) return;
+    lastFocused = document.activeElement instanceof HTMLElement ? document.activeElement : null;
+    dlg.showModal();
+  };
+
+  dlg.addEventListener('close', () => {
+    if (lastFocused && lastFocused.isConnected && typeof lastFocused.focus === 'function') {
+      lastFocused.focus();
+    }
+    lastFocused = null;
+  });
+  dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
+  if (btn) btn.addEventListener('click', openDialog);
+  if (closeBtn) closeBtn.addEventListener('click', () => dlg.close());
+
+  const navTargets = { c: '#/', b: '#/brands', r: '#/rtsp', f: '#/frigate', n: '#/nvrs' };
+  document.addEventListener('keydown', e => {
+    const el = document.activeElement;
+    const typing = el && (['INPUT', 'TEXTAREA', 'SELECT'].includes(el.tagName) || el.isContentEditable);
+    if (typing || e.ctrlKey || e.metaKey || e.altKey) { clearChord(); return; }
+
+    if (e.key === '?') {
+      e.preventDefault();
+      if (dlg.open) dlg.close();
+      else openDialog();
+      return;
+    }
+    if (dlg.open) return;
+
+    const k = e.key.toLowerCase();
+    if (gPending) {
+      clearChord();
+      if (navTargets[k]) {
+        e.preventDefault();
+        location.hash = navTargets[k];
+      }
+      return;
+    }
+    if (e.key === 'g' && !e.shiftKey) {
+      gPending = true;
+      gTimer = setTimeout(clearChord, 900);
+    }
+  });
+}

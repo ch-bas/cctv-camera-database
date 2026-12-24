@@ -14,7 +14,7 @@
 | Power | PoE (802.3af) / DC 12V |
 | Protocols | onvif, rtsp |
 | IP rating | IP67 |
-| Two-way audio | No |
+| Two-way audio | Yes |
 | Operating temp | -10 to 50°C |
 
 ## Streams

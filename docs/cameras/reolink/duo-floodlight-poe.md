@@ -26,7 +26,7 @@
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
 | main | 4608x1728 | 20 | H.265 |
-| sub | unknown | 10 | H.265 |
+| sub | — | 10 | H.265 |
 
 ## Features
 

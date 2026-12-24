@@ -7,6 +7,7 @@
 | Brand | Dahua |
 | Model | SD49216UE-HN |
 | Type | ptz |
+| Connectivity | ethernet |
 | Resolution | 2MP (2MP, 1920×1080) |
 | Sensor | 1/2.8" CMOS |
 | Lens | 1× 5-80mm F1.5-F2.7 |

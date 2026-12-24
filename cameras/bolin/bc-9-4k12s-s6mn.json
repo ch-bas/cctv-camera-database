@@ -20,11 +20,11 @@
   "sensor": "1\" Sony Exmor R back-illuminated CMOS",
   "lens": {
     "count": 1,
+    "focal_length_mm": "9.3-111.6",
     "varifocal": true
   },
-  "field_of_view_deg": "64.6-6.1 H",
+  "field_of_view_deg": "64.6-6.1",
   "night_vision": {
-    "type": "color",
     "min_lux_color": 0.5
   },
   "video": {
@@ -38,15 +38,15 @@
       {
         "name": "main",
         "resolution": "3840x2160",
-        "fps": 30,
-        "codec": "H.265"
+        "fps": 30
       }
     ]
   },
   "power": {
     "method": "PoE++ (IEEE 802.3bt) / DC 12V / PoH",
     "voltage": "DC 12V",
-    "consumption_w": 45
+    "consumption_w": 45,
+    "poe_class": 8
   },
   "power_source": [
     "poe",
@@ -58,6 +58,10 @@
     "rtmp",
     "http"
   ],
+  "network": {
+    "ethernet_speed_mbps": 1000,
+    "ethernet_ports": 1
+  },
   "storage": {
     "onboard": true,
     "max_microsd_gb": 128
@@ -71,11 +75,14 @@
   "status": "discontinued",
   "cloud_dependency": "local",
   "features": [
-    "1-inch 4K PTZ (discontinued, succeeded by R9-418F), 12X optical zoom",
-    "dual 6G/3G-SDI + dual HDMI 1.4 + IP; HDBaseT / optical modules optional",
-    "pan +/-175 continuous, tilt -30 to +90, image stabilizer + genlock",
-    "microSD edge storage up to 128 GB, ONVIF Profile S"
+    "1-inch 4K PTZ, Zeiss Vario-Sonnar T 12X optical zoom (SRZ 18X 4K / 24X FHD)",
+    "dual 6G/3G-SDI + HDMI 1.4 + 4K IP; HDBaseT / optical SDI modules optional",
+    "130 dB WDR, ND filter, image stabilizer, genlock",
+    "pan +/-175 continuous, tilt -30 to +90, 128 presets",
+    "ONVIF 2.4 Profile S, VISCA over IP, Pelco D, RTSP/RTMP/SRT",
+    "microSD edge storage up to 128 GB (beta)"
   ],
+  "release_notes": "Checked against the 2023 BC-9-4K12S-S6MN datasheet. Aperture is omitted because the sheet contradicts itself (\"F2.8 Constant\" in the Aperture row vs F2.8 wide / F4.5 tele in the Focal Length row); effective pixels are also inconsistent (20 MP in key features vs 14.2 MP in the spec table) but are not recorded. Minimum colour illumination is the 0.5 lx figure the sheet describes as colour.",
   "configs": {
     "frigate": {
       "rtsp_url_template": "rtsp://{user}:{pass}@{ip}:554/PSIA/Streaming/channels/0",
@@ -98,5 +105,5 @@
     "https://bolintechnology.com/wp-content/uploads/2023/05/BC-9-4K12S-S6MN-DATASHEET_05182023.pdf",
     "https://knowledge.bolintechnology.com/bc9part2"
   ],
-  "last_verified": "2026-10-01"
+  "last_verified": "2026-12-21"
 }

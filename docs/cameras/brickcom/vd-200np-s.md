@@ -7,21 +7,39 @@
 | Type | dome |
 | Connectivity | ethernet |
 | Resolution | 2MP (2MP, 1920×1080) |
-| Sensor | 1/2.8"progressive scan CMOS |
+| Sensor | 1/2.8" progressive scan CMOS |
 | Lens | 1× 2.7-12mm F1.6 |
-| Night vision | 0.0002 lux, 0.002 lux color |
+| Night vision | ir (40m), 0.0002 lux, 0.002 lux color |
 | Power | DC12V / 802.3af PoE |
-| Storage | NVR |
+| Storage | microSD ≤ 128GB |
 | Protocols | onvif, rtsp |
 | IP rating | IP67 |
 | IK rating | IK10 |
+| Two-way audio | Yes |
 | Operating temp | -40 to 70°C |
 
 ## Streams
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 1920x1080 | 30 | H.264 |
+| main | 1920x1080 | 30 | — |
+
+## Features
+
+- motorized varifocal lens
+- 120dB WDR
+- Smart IR
+- 90/180/270 image rotation
+- ANR (Automatic Network Replenishment)
+- 1 alarm in / 1 alarm out
+- RS485
+- BNC video out
+- motion detection
+- tampering detection
+- line crossing (guard line)
+- intrusion (enter/exit area)
+- defocus and scene change detection
+- object left/removed, gathering and audio surge detection
 
 ## Sources
 

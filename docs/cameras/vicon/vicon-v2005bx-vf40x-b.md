@@ -11,10 +11,10 @@
 | Resolution | 5MP (2592x1944) (5MP, 2592×1944) |
 | Sensor | 1/2.8" Progressive CMOS |
 | Lens | 1× 4.3-170mm F1.6 |
-| Field of view | 1.9-62.6 H / 1.4-48.8 V° |
+| Field of view | 62.6-1.9° |
 | Night vision | none, 0.08 lux color |
 | Power | PoE 802.3af / 12 VDC / 24 VAC |
-| Storage | NVR |
+| Storage | microSD ≤ 1500GB |
 | Protocols | onvif, rtsp, rtmp, http |
 | Two-way audio | Yes |
 | Operating temp | -30 to 60°C |
@@ -23,7 +23,7 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 2592x1944 | 30 | H.265 |
+| main | 2592x1944 | 30 | — |
 
 ## Features
 

@@ -10,7 +10,7 @@
 | Sensor | 1/2.3”Progressive Sony CMOS |
 | Lens | 1× |
 | Field of view | 180(H), 180(V), 180(D)° |
-| Night vision | ir, 0.1 lux color |
+| Night vision | ir (30m), 0.1 lux color |
 | Power | PoE (48V dc) |
 | Storage | NVR |
 | Protocols | onvif, rtsp |

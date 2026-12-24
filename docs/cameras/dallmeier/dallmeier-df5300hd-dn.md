@@ -11,29 +11,32 @@
 | Resolution | 3K (6MP, 3072×1728) |
 | Sensor | 1/1.8" CMOS |
 | Lens | 1× 4.5-10 / 12-40mm F1.6 |
-| Field of view | 88 H / 48 V° |
-| Night vision | 0.01 lux |
+| Field of view | 88-45 / 34-12° |
 | Power | PoE |
+| Storage | microSD ≤ 64GB |
 | Protocols | rtsp, onvif, http |
-| Two-way audio | Yes |
-| Operating temp | -20 to +50°C |
+| Operating temp | -20 to 50°C |
 
 ## Streams
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 3072x1728 | 120 | H.264 |
+| main | 3072x1728 | 30 | — |
+| 1080p mode | 1920x1080 | 60 | — |
 
 ## Features
 
 - Topline 3K/6MP box camera
-- Motor-driven varifocal P-Iris lens
+- Motor-driven varifocal P-Iris lens, one-push autofocus
+- 0.01 lux low-light sensitivity (F1.6, AGC on)
 - WDR (92 dB)
 - 3D-DNR
-- VCA with object classification
+- Digital Image Shift
+- VCA with object classification and face detection
 - EdgeStorage
-- BNC + HDMI micro preview
+- BNC + HDMI micro preview output
 - Audio line in/out
+- Optional RS485 and contact I/O interface board
 - ONVIF Profile S
 
 ## Sources

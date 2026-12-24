@@ -13,6 +13,7 @@
 | Night vision | ir (15m), 0.2 lux color |
 | Power | 12VDC, PoE (IEEE 802.3af Class 2) |
 | Storage | microSD ≤ 32GB, NVR |
+| Protocols | onvif |
 | IP rating | IP66 |
 | IK rating | IK10 |
 | Two-way audio | No |

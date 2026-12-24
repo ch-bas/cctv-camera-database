@@ -8,31 +8,43 @@
 | Model | SDF6900DN |
 | Type | fisheye |
 | Connectivity | ethernet |
-| Resolution | 12MP (12MP, 4000×3000) |
+| Resolution | 12MP (12MP, 3520×3520) |
 | Sensor | CMOS |
 | Lens | 1× 1.7mm F2.0 |
-| Field of view | 360 H / 90 V° |
-| Night vision | ir (30m), 0.0005 lux |
-| Power | PoE |
+| Field of view | 360° |
+| Night vision | ir (30m) |
+| Power | PoE (IEEE 802.3af, Class 0) or 24-48 V DC via Domera Breakout Cable |
 | Protocols | rtsp, onvif, http |
+| IP rating | IP55 |
 | IK rating | IK10 |
+| Two-way audio | No |
+| Operating temp | -40 to 50°C |
 
 ## Streams
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 4000x3000 | 30 | H.265 |
+| main | 3520x3520 | 25 | — |
 
 ## Features
 
-- Fisheye (stereographic) lens, 360° panoramic view
-- Motorized fine alignment
-- Deep AI Object Classification / EdgeAnalytics AI Apps
-- WDR/HDR
-- Adaptive IR + white-light illumination (optional)
-- EdgeRecording / EdgeStorage
+- stereographic fisheye lens 1.7 mm F2.0, 360° x 90° field of view
+- on-camera dewarping
+- motorized fine alignment of the image sensor over the network
+- Deep AI object classification / VCA
+- EdgeAnalytics AI Essentials Apps (license included)
+- 120 dB WDR/HDR
+- EdgeRecording / EdgeStorage on optional microSDXC card
+- integrated speaker
+- 2 contact inputs / 2 contact outputs, audio line in/out (via optional breakout cable)
+- position sensor
+- optional Domera Dual Matrix LED Ring (IR and white light LEDs, integrated microphone)
+- in-ceiling housing UL 2043 plenum rated
 - Domera OS (hardened Linux)
 - ONVIF Profile G/M/S/T
+- MQTT
+- IEEE 802.1X
+- article 009613
 
 ## Sources
 

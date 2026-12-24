@@ -11,7 +11,7 @@
 | Resolution | 5MP (5MP, 2880×1620) |
 | Sensor | 1/2.7" 5MP Progressive Scan CMOS |
 | Lens | 1× 4mm F1.6 |
-| Field of view | H: 78.7; V: 44.9; D: 89.2° |
+| Field of view | 78.7° |
 | Night vision | ir (30m), 0.003 lux color |
 | Power | DC 12V / PoE (IEEE 802.3af) |
 | Storage | microSD ≤ 256GB, NVR |
@@ -24,7 +24,18 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 2880x1620 | 30 | H.265 |
+| main | 2880x1620 | 30 | — |
+| sub | 1280x720 | 30 | — |
+| third | 720x576 | 30 | — |
+
+## Features
+
+- Turing SMART Series turret; to be used with SMART Series NVR with Turing Vision Cloud
+- 5MP (2880x1620) @ 30 fps; TwilightVision low-light performance
+- Smart IR up to 30 m (850 nm); True WDR 120 dB, 2D & 3D DNR
+- Basic detection (motion, tampering, audio); smart intrusion prevention (cross line, intrusion, enter area)
+- Built-in microphone (G.711)
+- ONVIF Profile S/G/T; API; IP67; 2KV surge protection
 
 ## Sources
 

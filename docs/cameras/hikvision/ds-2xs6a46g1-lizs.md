@@ -17,6 +17,7 @@
 | Storage | NVR |
 | Protocols | onvif, rtsp |
 | IP rating | IP66 |
+| Two-way audio | Yes |
 
 ## Streams
 

@@ -10,12 +10,12 @@
 | Connectivity | ethernet, wifi |
 | Resolution | 5MP (5MP, 2880×1620) |
 | Sensor | 1/2.7" 5.0 megapixel progressive scan CMOS |
-| Lens | 1× 2.7-13.5mm F1.2 |
-| Field of view | H: 106.9-30.6; V: 56.0-17.7; D: 131.5-39.8° |
+| Lens | 1× 2.7-13.5mm |
+| Field of view | 30.6-106.9° |
 | Night vision | ir (30m), 0.003 lux color |
 | Power | DC 12V±25% / PoE+ (IEEE 802.3at) |
 | Storage | microSD ≤ 256GB |
-| Protocols | onvif, rtsp |
+| Protocols | onvif, rtsp, http |
 | Two-way audio | Yes |
 | Operating temp | -10 to 50°C |
 

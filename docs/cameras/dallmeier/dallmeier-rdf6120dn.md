@@ -9,23 +9,39 @@
 | Type | dome |
 | Connectivity | ethernet |
 | Resolution | 2MP (2MP, 1920×1080) |
-| Lens | 1× 3-10 / 12-40mm F1.4 |
-| Field of view | 93.8 H / 50.8 V° |
-| Night vision | ir |
-| Power | PoE |
-| Protocols | rtsp, onvif |
+| Sensor | CMOS |
+| Lens | 1× 3-10 / 12-40mm F1.4 / F1.8 |
+| Field of view | 93.8-8.3° |
+| Night vision | ir (30m) |
+| Power | PoE (IEEE 802.3af, Class 0) |
+| Protocols | rtsp, onvif, http |
+| IP rating | IP55 |
+| IK rating | IK10 |
+| Operating temp | -20 to 50°C |
+
+## Streams
+
+| Stream | Resolution | FPS | Codec |
+|--------|-----------|-----|-------|
+| main | 1920x1080 | 60 | — |
 
 ## Features
 
-- Remote Positioning Dome (PTRZ motorized 3-axis)
-- P-Iris motorized varifocal
-- adaptive IR illumination
-- WDR/HDR
-- Basic AI EdgeAnalytics (optional)
-- EdgeRecording
+- Remote Positioning Dome (RPoD/PTRZ, motorized 3-axis adjustment)
+- motor-driven varifocal lens with P-Iris (3-10 mm F1.4 or 12-40 mm F1.8)
+- Basic AI EdgeAnalytics Apps (optional license)
+- VCA functions
+- > 100 dB WDR/HDR
+- EdgeRecording / EdgeStorage on optional microSDXC card
+- optional Domera Dual Matrix LED Ring (IR and white light LEDs, adaptive IR up to approx. 30 m)
+- position sensor
+- in-ceiling housing UL 2043 plenum rated
+- TPM 2.0, FIPS 140
 - Domera OS (hardened Linux)
 - ONVIF Profile G/M/S/T
-- position sensor auto-orientation
+- MQTT
+- IEEE 802.1X
+- article 009359.401 / 009359.402
 
 ## Sources
 

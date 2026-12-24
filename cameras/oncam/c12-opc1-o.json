@@ -30,10 +30,29 @@
       "H.265",
       "MJPEG"
     ],
-    "max_fps": 55
-  },
-  "audio": {
-    "microphone": true
+    "max_fps": 55,
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "2992x2992",
+        "fps": 55
+      },
+      {
+        "name": "sub",
+        "resolution": "2992x2992",
+        "fps": 15
+      },
+      {
+        "name": "third",
+        "resolution": "1920x1920",
+        "fps": 30
+      },
+      {
+        "name": "fourth",
+        "resolution": "512x512",
+        "fps": 10
+      }
+    ]
   },
   "storage": {
     "onboard": true,
@@ -41,12 +60,14 @@
   },
   "protocols": [
     "rtsp",
-    "onvif"
+    "onvif",
+    "http"
   ],
   "network": {
     "ethernet_speed_mbps": 1000
   },
   "power": {
+    "method": "PoE (IEEE 802.3af) / 8-28 VDC",
     "consumption_w": 12.95
   },
   "ip_rating": "IP69K",
@@ -55,18 +76,28 @@
     "outdoor"
   ],
   "dimensions_mm": "150 x 150 x 88",
-  "operating_temp_c": "-40 to +55",
+  "operating_temp_c": "-40 to 55",
   "weight_g": 1000,
   "markets": [
     "global"
   ],
   "features": [
-    "360-degree panoramic",
-    "3D dewarping",
-    "multi-stream",
-    "AI analytics",
-    "alarm I/O",
-    "audio input"
+    "360-degree fisheye, 180° 1.6 mm F2.0 fixed lens",
+    "up to 55 fps at full resolution (single stream), 30 fps primary when multi-streaming",
+    "up to 4 concurrent streams (H.264/H.265, MJPEG on low-res stream)",
+    "edge dewarping: Panoramic+, Corridor+, T Corridor+, up to 4 VCams",
+    "TrueDetail HDR (120 dB)",
+    "StreamLite / StreamLite+ compression",
+    "analytics: motion, tampering, loitering, line crossing/counting, region object detection, occupancy",
+    "16 polygonal motion detection regions, 5 privacy masks",
+    "microSD up to 512 GB with AES256 file encryption",
+    "3D client-side dewarping, 10x digital zoom",
+    "ONVIF Profile G, M, S, T",
+    "IP66, IP67, IP68, IP69K, IK10, NEMA Type 4 & 6",
+    "alarm 2 in / 1 out, 2 LED lamp outputs",
+    "audio input via screw terminal (G.711/AAC)",
+    "optional heater module for -40°C cold start",
+    "EN 45545-2 certified"
   ],
   "configs": {
     "frigate": {
@@ -80,9 +111,9 @@
     "https://oncamgrandeye.com/app/uploads/Oncam-C-12-Outdoor-Camera-Datasheet-V5.1.pdf",
     "https://support.oncamgrandeye.com/hc/en-gb/articles/14214670218386-C-Series-Connecting-to-RTSP-Streams"
   ],
-  "last_verified": "2026-09-01",
+  "last_verified": "2026-12-21",
   "night_vision": {
-    "type": "color",
+    "min_lux": 0.1,
     "min_lux_color": 0.1
   },
   "cloud_dependency": "local"

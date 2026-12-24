@@ -9,30 +9,39 @@
 | Type | dome |
 | Connectivity | ethernet |
 | Resolution | 5MP (5MP, 2592×1944) |
-| Sensor | 1/2.8" CMOS |
+| Sensor | CMOS |
 | Lens | 1× 3-10 / 12-40mm F1.4 / F1.8 |
-| Field of view | 93.8 H / 68.7 V° |
-| Night vision | ir (30m), 0.03 lux |
-| Power | PoE |
+| Field of view | 93.8-8.3° |
+| Night vision | ir (30m) |
+| Power | PoE (IEEE 802.3af, Class 0) |
 | Protocols | rtsp, onvif, http |
+| IP rating | IP55 |
 | IK rating | IK10 |
+| Operating temp | -20 to 50°C |
 
 ## Streams
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 2592x1944 | — | H.265 |
+| main | 2592x1944 | 15 | — |
 
 ## Features
 
-- Remote Positioning Dome (RPoD / PTRZ motorized 3-axis)
-- P-Iris motor-driven varifocal lens
-- Basic AI EdgeAnalytics (optional)
-- WDR/HDR
-- Multicast Package (optional)
-- EdgeRecording / EdgeStorage
+- Remote Positioning Dome (RPoD/PTRZ, motorized 3-axis adjustment)
+- motor-driven varifocal lens with P-Iris (3-10 mm F1.4 or 12-40 mm F1.8)
+- Basic AI EdgeAnalytics Apps (optional license)
+- VCA functions
+- > 100 dB WDR/HDR
+- Multicast Package (optional license)
+- EdgeRecording / EdgeStorage on optional microSDXC card
+- optional Domera IR LED Stripe (IR up to approx. 30 m)
+- in-ceiling housing UL 2043 plenum rated
+- TPM 2.0, FIPS 140
 - Domera OS (hardened Linux)
 - ONVIF Profile G/M/S/T
+- MQTT
+- IEEE 802.1X
+- article 009481.401 / 009481.402
 
 ## Sources
 

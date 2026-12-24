@@ -11,15 +11,22 @@
 | Resolution | 5MP (5MP, 2592×1944) |
 | Sensor | 1/2.8" CMOS |
 | Lens | 3.1-10mm f/1.4 - f/2.8 |
-| Field of view | H: 32 (tele) - 96 (wide); V: 24 (tele) - 69 (wide)° |
-| Night vision | ir (40m), 0.03 lux color |
+| Field of view | 96-32° |
+| Night vision | ir (40m), 0.01 lux, 0.03 lux color |
 | Power | PoE IEEE 802.3af Class 3; 12 VDC; 24 VAC |
 | Storage | microSD ≤ 128GB |
-| Protocols | rtsp, onvif |
+| Protocols | rtsp, onvif, http, rtmp |
 | IP rating | IP67 |
 | IK rating | IK10 |
-| Two-way audio | No |
 | Operating temp | -40 to 60°C |
+
+## Streams
+
+| Stream | Resolution | FPS | Codec |
+|--------|-----------|-----|-------|
+| main | 2592x1944 | 30 | — |
+| sub | 1600x1200 | 30 | — |
+| third | 640x480 | 30 | — |
 
 ## Features
 
@@ -28,7 +35,6 @@
 - true day/night IR cut filter
 - smart/adaptive IR
 - motorized zoom and focus varifocal lens
-- DC autoiris
 - AI object classification (people, vehicles, animals)
 - triple streaming
 - corridor mode

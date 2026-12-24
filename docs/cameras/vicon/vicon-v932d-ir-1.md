@@ -22,16 +22,18 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 1920x1080 | 30 | H.265 |
+| main | 1920x1080 | 30 | — |
 
 ## Features
 
-- fixed 3.6 mm lens
-- Smart IR (98 ft/30 m, 15 IR LEDs)
-- Digital WDR
+- fixed 3.6 mm f/2.1 lens, fixed iris
+- IR LEDs (15) up to 98 ft (30 m)
+- Digital WDR (D-WDR)
 - Smart Encoding
-- triple streaming
-- intelligent motion / intrusion detection
+- triple streaming (H.264/H.265 x2, M-JPEG x1)
+- VCA: tampering, intelligent video motion detection, intrusion detection, Museum Search
+- 3D DNR, privacy masking (4 masks)
+- 3-axis adjustment, aluminum housing
 
 ## Sources
 

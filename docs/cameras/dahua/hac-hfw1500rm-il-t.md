@@ -15,7 +15,7 @@
 | Night vision | hybrid (30m), 0.001 lux, 0.01 lux color |
 | Power | 12 VDC |
 | IP rating | IP67 |
-| Two-way audio | No |
+| Two-way audio | Yes |
 | Operating temp | -40 to +60°C |
 
 ## Features

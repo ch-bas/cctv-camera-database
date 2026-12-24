@@ -5,6 +5,7 @@
 | Brand | Hikvision |
 | Model | DS-2DF5425MXR-DY |
 | Type | ptz |
+| Connectivity | ethernet |
 | Resolution | (4MP, 2560×1440) |
 | Sensor | 1/2.8＂ progressive scan CMOS |
 | Lens | 4.8-120mm |

@@ -6,6 +6,65 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 
 ---
 
+## [2.41.0] — 2026-12-24
+
+**31,181 cameras / 238 brands** and **4,544 recorders**. This release brings 27 pull requests from 11 first-time contributors, 28 new cameras built from official datasheets, and nine brands (497 cameras) re-checked field by field against their manufacturers' datasheets.
+
+### Changed
+- **Outdoor environment** set on 540 cameras with a weatherproof IP rating (IP65 to IP68). Five records whose notes document a deliberate indoor or unclear classification were left unchanged (#477 by ezherulutas, closes #462).
+- **Video codecs** filled on 232 cameras from the codecs named in their features. Two Bosch AUTODOME models were skipped because their H.264 belongs to an optional module (#476 by ezherulutas, closes #459).
+- **Two-way audio** set on 101 cameras. Built-in microphone and speaker are set only where the feature line says they are built in (#475 by ezherulutas, closes #461).
+- **Power consumption** filled on 31 cameras (ESCAM, Foscam, HOLOWITS, ZKTeco) using the maximum stated figure. Two ZKTeco records with an ambiguous heater figure were skipped (#452 by kaanuunl, closes #449).
+- **ONVIF** added to the protocols of 27 cameras (ACTi, IDIS, Motorola Solutions) whose features state ONVIF support (#474 by ezherulutas, closes #460).
+- **IR range** filled on 4 cameras (Arecont Vision, IDIS, Trassir, TVT) (#478 by ezherulutas, closes #463).
+- **IP rating** set on 3 Jovision cameras (#453 by kaanuunl, closes #451).
+- **Avigilon**: `weight_g` filled on 12 H4A bullet records from their stated weights (#512 by ajayraho, closes #455).
+- **Jovision**: `dimensions_mm` filled on 30 records, plus 16 plain weights, from their stated sizes (#513 by ajayraho, closes #457).
+- **Connectivity**: `ethernet` added on 34 Dahua, Hikvision and TKH Security cameras that already state an Ethernet speed (#525 by fazal-bhinder, closes #491).
+- **Streams**: `"unknown"` placeholder resolutions removed from the sub-streams of 30 Reolink cameras and one SV3C; the real values are left for a datasheet check (#526 by fazal-bhinder, closes #492).
+
+### Added
+- **Uniview**: 12 EasyStar DL3 dual-light cameras (6MP and 8MP bullet, dome and turret models, fixed 2.8 mm and motorized 2.8–12 mm), each built from its official datasheet and listed on Uniview's NDAA compliance statement.
+- **Vicon**: 5 cameras built from Vicon's official datasheets: V2102B-W313MIR bullet, V2102D-W313MIR dome, V2002D-PTZ, and the V9520D-312MIR and V9540D-312MIR turrets.
+- **Dallmeier**: 10 legacy cameras built from Dallmeier's own datasheets (archived copies of dallmeier.com PDFs): DDF4320HD-DN, DDF4520HDV-DN, DDF4620HDV-DN, DDF4820HDV-DN and DDF4920HDV-DN domes, DDZ4020 DOMERA, DDZ4220HD and DDZ4230HD PTZs, and the SDF5300HD-DN/IR and SDF5400HD-DN/IR fisheyes.
+- **HiLook**: IPC-B129HAA-LUF/SL (alias -LUF/SRB) split out of the IPC-B129HAA-LU record. The datasheet gives these versions a microSD slot, two-way audio, a strobe light, 10.5 W max power, 450 g and a longer body, so they are not aliases of the -LU.
+
+### Checked against datasheets
+- **Videotec**: all 47 cameras re-checked against their official datasheets. Corrected the MAXIMUS MMX 3x and 10x (sensor, lens, aperture, field of view and minimum illumination all differed from the sheet), and power on the ULISSE RADICAL, ULISSE EVO and ULISSE COMPACT HD, which had counted optional illuminators as the camera's own draw; added minimum illumination, stream details, network speed and explosion-proof/marine certifications the sheets state; removed per-stream codecs, an NDAA claim and ONVIF Profile T the MMX sheet doesn't make.
+- **Oncam**: all 37 cameras re-checked against their official datasheets. Corrected max frame rate at full resolution (EVO-05 10 fps, EVO-12 and EVO-180 12 fps, previously 30), ExD power consumption and power sources, and field of view; added the stream resolutions, MJPEG and HTTP support, voltages and IP ratings the sheets state; removed min-lux values the sheets don't label as colour or B/W and built-in microphone claims (the sheets list an external mic input only).
+- **Bolin**: 37 of 38 cameras re-checked against their official datasheets. Corrected PoE class and method on the B2/D2/N2/N7 lines, dimensions on the B7-220/N7-220X and D412, night-vision type and IR range on the EX1030/SD530 PTZs, and power on the SD530SHD; added NDAA compliance where the sheets state it, dimensions, network and sub-stream details; added the official RTSP paths to the R9-L420N and RANGE; removed min-lux values the sheets don't label as colour or B/W. FEX30SHD-B-RSNP2 cites a sheet for a different model and is unchanged.
+- **Brickcom**: 34 of 37 cameras re-checked against their official datasheets. Corrected onboard storage and aperture on the OSD speed domes, max frame rate at full resolution on the 5 MP models, and lens and power details; added power consumption, IR range, microSD limits and network details; removed built-in microphone/speaker claims (the sheets list line-level audio only), ONVIF on sheets that don't list it, and weights the sheets give only as packaged weight. FD-130Np, VD-130Np and VD-202Ap have no datasheet for their exact model and are unchanged.
+- **Eagle Eye Networks**: all 44 cameras re-checked against their official datasheets. Corrected max frame rate on the Pro series (60 fps is 1080p only; full resolution is 30 fps) and the DF04 fisheye, night-vision type on the DT03, and power sources on the DZ06 and DD07; added operating temperatures, storage, streams and minimum illumination; removed release years, two-way audio, PTZ-protocol and per-stream codec claims the sheets don't make. Sheet self-contradictions are left out and noted in `release_notes`.
+- **Dallmeier**: all 78 cameras re-checked against their official datasheets. Corrected frame rates at full resolution (several records claimed the top rate of a lower resolution), resolution on the RDF6140DN and SDF6900DN, power on the outdoor DDZ5220/5232 PTZs, and weight on the MDF5400/5450; added sensor, power, IR range, IP/IK ratings, microSD limits and operating temperatures; removed unlabelled min-lux, audio and PTZ values the sheets don't support. Sheet self-contradictions are left out and noted in `release_notes`.
+- **Vicon**: all 77 cameras re-checked against their official datasheets (74) and product pages (3). Corrected power on 9 models, IR range, IP rating, temperature and colour min-lux on the V2102B-W310MIR-A, and aperture on the V942 XW models; added B/W and colour minimum illumination, stream tables and 24 VAC power; removed audio, iris, storage and PTZ values the sheets don't support. Sheet self-contradictions are left out and noted in `release_notes`.
+- **Luminys**: all 77 cameras re-checked against their current official datasheets. Replaced 54 datasheet links that now return 404, added NDAA compliance and the stream tables each sheet states, set night vision to hybrid where the camera has IR and white-light LEDs, corrected four values (power, operating temperature, frame rate, housing type), and removed audio, colour min-lux and stream values the sheets don't support. Where a sheet contradicts itself, the field is left out and the reason is in `release_notes`.
+- **Turing Video**: all 66 cameras re-checked against their official datasheets. Field of view now holds the horizontal angle, as the schema specifies. Per-stream codecs and PoE classes the sheets don't state were removed, and sub and third streams, minimum illumination, voltage, microSD limits, HTTP/RTMP protocols and NVR compatibility were added where stated. Corrections include EVD5LP power draw (25 → 29.5 W). Values a sheet contradicts itself on were left out and explained in each record: sensor size on four HD-series models, operating temperature on TP-MED4M28C/TP-MED8M28C, EVC5ZB dimensions, lens aperture on TP-MPN5MV2/TP-X4D5AV2, and two garbled sub-stream entries.
+
+### Offline viewer
+- **Empty search results** now show the active filter chips and a **Reset filters** button, so it's clear which filters exclude everything and one click restores the full list (#509 by m7wr, closes #504).
+- **Search** waits 150 ms after typing before filtering, and Enter applies it at once (#510 by Poonam146, closes #502).
+- **Compare picks** for cameras and recorders now survive reloads, and picks for records that no longer exist are dropped (#514 by m7wr, closes #503).
+- **Keyboard shortcuts**: press `?` for a help overlay, and `g` then `c`/`b`/`r`/`f`/`n` to jump between views (#517 by Poda204, closes #505).
+- **Theme** follows the system light/dark setting until you pick one with the toggle (#522 by SrivarsanK, closes #484).
+- **Sortable columns** in the camera finder work from the keyboard, and focus stays on the column after sorting (#523 by ezherulutas, closes #479).
+- **Multi-select filters** announce whether they're open, close with Escape or when you tab away, and return focus to the filter (#524 by ezherulutas, closes #480).
+- **Streams table** shows a dimmed dash instead of the word "unknown" for missing values (#527 by Aarpit688, closes #486).
+- **Skip to content** link and a `<main>` landmark for keyboard and screen-reader users (#529 by blazze-dev, closes #481).
+
+### Tooling
+- **Tests**: `npm test` runs an automated suite for the build and lint scripts, with fixtures for each validation rule (#511 by Poda204, closes #498).
+- **Citation**: `CITATION.cff` added, so GitHub shows a "Cite this repository" button (#515 by m7wr, closes #500).
+- **Node version**: `.editorconfig`, `.nvmrc` and `engines: node >=20`, matching CI (#518 by Poda204, closes #499).
+- **Dead-source issue form**: a dedicated template for broken or wrong manufacturer links (#519 by Poda204, closes #501).
+- **API docs**: `docs/api.md` documents the static JSON API with response shapes and examples (#520 by Poda204, closes #506).
+- **Lint**: new advisory warning when `features` or `power.method` states a spec (IP rating, ONVIF, two-way audio, codecs, PoE) that the structured field leaves empty (#528 by enezmeric, closes #495).
+- **README**: a Contributors section with everyone's avatars (#521 by Poda204, closes #507).
+
+### Contributors
+Thanks to **ezherulutas**, **kaanuunl**, **m7wr**, **ajayraho**, **Poonam146**, **Poda204**, **fazal-bhinder**, **SrivarsanK**, **Aarpit688**, **enezmeric** and **blazze-dev** for their first contributions.
+
+---
+
 ## [2.40.0] — 2026-12-19
 
 **31,153 cameras / 238 brands** (+834 net: 883 new models, 49 duplicate or non-existent records removed) and **4,544 recorders**. New models across 57 brands, each from the manufacturer's own product page or datasheet for that exact model; values a source doesn't state, or contradicts itself on, were left out.

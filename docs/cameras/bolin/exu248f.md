@@ -11,8 +11,7 @@
 | Resolution | 4K (3840x2160) (8.29MP, 3840×2160) |
 | Sensor | 1" Sony Exmor R back-illuminated CMOS |
 | Lens | 1× 9.3-111.6mm F2.8-F4.5 |
-| Field of view | 64.6-6.1 H° |
-| Night vision | color, 0.5 lux color |
+| Field of view | 64.6-6.1° |
 | Power | PoE++ / DC 36V / AC 24V |
 | Protocols | onvif, rtsp, rtmp, http |
 | IP rating | IP67 |
@@ -22,11 +21,11 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 3840x2160 | 30 | H.265 |
+| main | 3840x2160 | 30 | — |
 
 ## Features
 
-- Long-range outdoor PTZ, 18X (4K) / 48X (FHD) zoom, IP67
+- Long-range outdoor PTZ, 18X optical zoom at 4K, IP67
 - dual 6G-SDI (12G via optical SFP), FreeD AR/VR tracking
 - built-in heater/defroster + hidden wiper, image stabilization
 - pan 340 deg, tilt 205 deg, -40 to 60 C

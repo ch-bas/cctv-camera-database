@@ -11,20 +11,20 @@
 | Resolution | 4K (8MP, 3840×2160) |
 | Sensor | 2/3" CMOS |
 | Lens | 1× 7.5-270mm F1.5-F4.5 |
-| Field of view | 56.1 H / 33.4 V° |
-| Night vision | ir (200m), 0.005 lux |
+| Field of view | 56.1-2° |
+| Night vision | ir (200m) |
 | Power | Hi-PoE |
+| Storage | microSD ≤ 64GB |
 | Protocols | rtsp, onvif, http |
-| IP rating | IP66 |
+| IP rating | IP69 |
 | IK rating | IK10 |
-| Two-way audio | Yes |
-| Operating temp | -30 to +65°C |
+| Operating temp | -30 to 65°C |
 
 ## Streams
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 3840x2160 | — | H.265 |
+| main | 3840x2160 | 30 | — |
 
 ## Features
 
@@ -32,7 +32,10 @@
 - 36x optical / 16x digital zoom with autofocus
 - Integrated IR illumination up to 200 m
 - High-speed pan/tilt (360° endless pan, auto flip)
-- 300 presets / 8 tours
+- 300 presets / 8 tours / 4 patterns
+- Digital WDR, BLC, HLC
+- 3D-DNR
+- Audio line in/out, 2 contact in / 2 relay out
 - EdgeStorage + SmartBackfill
 - Mountera Quick-Lock mount
 - ONVIF Profile S/T

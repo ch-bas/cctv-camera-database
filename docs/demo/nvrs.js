@@ -22,8 +22,13 @@ const row = r => {
 };
 
 /* ── Compare picks for recorders ─────────────────────────────────── */
-let picks = (() => { try { const v = JSON.parse(sessionStorage.getItem('nvrcmp') || '[]'); return Array.isArray(v) ? v.slice(0, 4) : []; } catch (e) { return []; } })();
-const savePicks = () => { try { sessionStorage.setItem('nvrcmp', JSON.stringify(picks)); } catch (e) { /* blocked */ } };
+let picks = (() => {
+  try {
+    const v = JSON.parse(localStorage.getItem('nvrcmp') || '[]');
+    return Array.isArray(v) ? [...new Set(v.filter(x => typeof x === 'string'))].slice(0, 4) : [];
+  } catch (e) { return []; }
+})();
+const savePicks = () => { try { localStorage.setItem('nvrcmp', JSON.stringify(picks)); } catch (e) { /* blocked */ } };
 
 /* ── Finder ──────────────────────────────────────────────────────── */
 const COLS = [
@@ -188,7 +193,12 @@ function finder(el, params, lockBrand) {
   apply();
 }
 const needNvrs = async (el, alive) => {
-  try { await D.loadNvrs(); return alive(); } catch (e) {
+  try {
+    await D.loadNvrs();
+    const valid = picks.filter(id => D.nvrById.has(id));
+    if (valid.length !== picks.length) { picks = valid; savePicks(); }
+    return alive();
+  } catch (e) {
     el.innerHTML = `<div class="empty"><h3>Recorders unavailable</h3><p>nvrs.json could not be loaded (${esc(e.message)}).</p></div>`; return false;
   }
 };

@@ -10,10 +10,11 @@
 | Connectivity | ethernet |
 | Resolution | 20MP (4x 5MP) (20MP) |
 | Sensor | 4x 1/2.8" 5MP CMOS progressive scan Starlight |
-| Lens | 4× f/1.4 - f/2.8 |
-| Night vision | ir (40m) |
+| Lens | 4× 3.1-10mm f/1.4 - f/2.8 |
+| Field of view | 96-32° |
+| Night vision | ir (40m), 0.01 lux, 0.03 lux color |
 | Power | PoE++ IEEE 802.3bt Class 5; 24 VDC; 24 VAC |
-| Protocols | rtsp, onvif |
+| Protocols | rtsp, onvif, http |
 | IP rating | IP66 |
 | IK rating | IK10 |
 | Two-way audio | Yes |
@@ -21,10 +22,11 @@
 
 ## Features
 
-- multi-sensor panoramic (four repositionable sensors)
+- multi-sensor panoramic (four remotely repositionable sensors)
 - 180/270/360 degree preset views
 - True WDR 120 dB
 - Starlight low-light
+- AI object classification (people, vehicles, animals)
 - two-way audio
 - NDAA-compliant
 

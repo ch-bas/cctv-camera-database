@@ -5,6 +5,7 @@
 | Brand | Hikvision |
 | Model | iDS-2SE7C144IMX-D |
 | Type | ptz |
+| Connectivity | ethernet |
 | Resolution | (4MP, 2560×1440) |
 | Lens | 4mm |
 | Night vision | hybrid (150m) |

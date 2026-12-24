@@ -9,19 +9,13 @@
 | Type | ptz |
 | Connectivity | ethernet |
 | Resolution | 1080p (1920x1080) (2.13MP, 1920×1080) |
-| Sensor | 1/2.8" Exmor R CMOS, 2.13MP |
+| Sensor | 1/2.8" CMOS, 2.13MP |
 | Lens | 1× 4.3-129mm F1.6-F4.7 |
-| Field of view | 63.7-2.3 H° |
-| Night vision | none, 0.01 lux color |
+| Field of view | 63.7-2.3° |
+| Night vision | 0.01 lux color |
 | Power | PoE+ (IEEE 802.3at) / DC 12V |
 | Protocols | onvif, rtsp, rtmp, http |
 | Operating temp | -10 to 50°C |
-
-## Streams
-
-| Stream | Resolution | FPS | Codec |
-|--------|-----------|-----|-------|
-| main | 1920x1080 | 60 | — |
 
 ## Features
 
@@ -29,8 +23,8 @@
 - simultaneous 3G-SDI + HDMI + CVBS + IP output
 - image stabilizer, 130 dB WDR, defog
 - pan +/-350 continuous, tilt -30 to +90, 128 presets
-- ONVIF 2.4 Profile S, VISCA / VISCA over IP / Pelco D, RTSP/RTMP/SRT
-- 3.5 mm audio line in/out
+- ONVIF 2.4 Profile S, VISCA / VISCA over IP / Pelco D, RTSP/RTMP
+- 3.5 mm audio in/out
 
 ## Sources
 

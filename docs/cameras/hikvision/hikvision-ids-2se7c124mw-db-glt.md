@@ -5,6 +5,7 @@
 | Brand | Hikvision |
 | Model | iDS-2SE7C124MW-DB/GLT |
 | Type | ptz |
+| Connectivity | ethernet |
 | Resolution | (2MP, 2560×1440) |
 | Lens | 4mm |
 | Night vision | hybrid (30m) |

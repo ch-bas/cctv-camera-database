@@ -3,6 +3,7 @@
 
 /* ── Theme variables ──────────────────────────────────────── */
 :root, [data-theme="dark"] {
+  color-scheme: dark;
   --bg:          #0d1117;
   --bg-card:     #161b22;
   --bg-input:    #1c2128;
@@ -27,6 +28,7 @@
   --shadow:      0 1px 3px rgba(0,0,0,0.3), 0 8px 24px rgba(0,0,0,0.2);
 }
 [data-theme="light"] {
+  color-scheme: light;
   --bg:          #f6f8fa;
   --bg-card:     #ffffff;
   --bg-input:    #f0f2f5;
@@ -58,6 +60,18 @@ body {
   min-height: 100vh;
   transition: background 0.2s, color 0.2s;
 }
+
+/* ── Skip link ────────────────────────────────────────────── */
+.skip-link {
+  position: absolute; left: 16px; top: 0; z-index: 1000;
+  padding: 8px 16px; border-radius: 0 0 var(--radius) var(--radius);
+  background: var(--bg-card); color: var(--text);
+  border: 2px solid var(--accent); border-top: 0;
+  font-weight: 600; text-decoration: none;
+  transform: translateY(-110%);
+}
+.skip-link:focus { transform: none; }
+#main:focus { outline: none; }
 
 /* ── Layout ───────────────────────────────────────────────── */
 .page { max-width: 1400px; margin: 0 auto; padding: 0 20px 60px; }
@@ -264,6 +278,13 @@ th:first-child { padding-left: 14px; }
 th:hover { color: var(--text-muted); }
 th.sorted { color: var(--accent); }
 th .sort-arrow { margin-left: 4px; font-style: normal; }
+/* The sort control looks like the header text it wraps. */
+.th-sort {
+  background: none; border: 0; padding: 0; margin: 0;
+  font: inherit; color: inherit; text-transform: inherit; letter-spacing: inherit;
+  cursor: pointer;
+}
+.th-sort:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 3px; }
 tbody tr {
   border-bottom: 1px solid var(--border-soft);
   transition: background 0.1s; cursor: pointer;
@@ -339,9 +360,15 @@ td.check-cell { width: 36px; text-align: center; }
 .page-btn:disabled { opacity: 0.3; cursor: not-allowed; }
 
 /* Empty + loading */
-.empty { padding: 60px 20px; text-align: center; color: var(--text-muted); }
+.empty { padding: 60px 20px; text-align: center; color: var(--text-muted); white-space: normal; }
 .empty h3 { font-size: 16px; margin-bottom: 6px; color: var(--text); }
 .empty p { font-size: 13px; }
+tbody tr.empty-row { cursor: default; }
+tbody tr.empty-row:hover { background: transparent; }
+.empty-inner { position: sticky; left: 20px; right: 20px; max-width: min(560px, calc(100vw - 66px)); margin: 0 auto; }
+.empty-chips { display: flex; gap: 6px; flex-wrap: wrap; justify-content: center; margin-top: 14px; }
+.empty-chips .chip { max-width: 100%; overflow-wrap: anywhere; }
+.empty-actions { margin-top: 16px; }
 .loading { padding: 48px 20px; text-align: center; color: var(--text-muted); font-size: 13px; }
 
 /* ── Compare modal ────────────────────────────────────────── */
@@ -371,6 +398,34 @@ td.check-cell { width: 36px; text-align: center; }
 }
 .compare-table td:first-child { color: var(--text-muted); font-weight: 500; width: 140px; }
 .compare-close { float: right; }
+
+/* ── Keyboard shortcuts dialog ─────────────────────────────── */
+.shortcuts-dialog {
+  margin: auto; background: var(--bg-card); color: var(--text);
+  border: 1px solid var(--border); border-radius: 12px;
+  width: min(92vw, 580px); max-height: 85vh; overflow-y: auto;
+  padding: 24px; box-shadow: var(--shadow); font-family: var(--font-sans);
+}
+.shortcuts-dialog::backdrop { background: rgba(0,0,0,0.65); backdrop-filter: blur(2px); }
+.shortcuts-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 16px; }
+.shortcuts-head h2 { font-size: 16px; font-weight: 700; }
+.shortcuts-close { position: static; }
+.shortcuts-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+.shortcuts-group h3 {
+  font-size: 11px; font-weight: 700; text-transform: uppercase;
+  letter-spacing: 0.08em; color: var(--text-dim); margin-bottom: 8px;
+}
+.shortcut-row {
+  display: flex; align-items: center; justify-content: space-between; gap: 12px;
+  padding: 6px 0; border-bottom: 1px solid var(--border-soft); font-size: 13px;
+}
+.shortcut-row:last-child { border-bottom: none; }
+.shortcut-keys { display: inline-flex; align-items: center; gap: 4px; flex-shrink: 0; }
+.shortcuts-dialog kbd {
+  display: inline-block; min-width: 22px; padding: 2px 6px; text-align: center;
+  font-family: var(--font-mono); font-size: 11.5px; color: var(--text);
+  background: var(--bg-input); border: 1px solid var(--border); border-radius: 5px;
+}
 
 /* ── Detail drawer ────────────────────────────────────────── */
 .drawer-overlay {
@@ -434,6 +489,12 @@ footer {
 }
 footer a { color: var(--text-muted); text-decoration: none; }
 footer a:hover { color: var(--text); }
+.footer-link-btn {
+  background: none; border: none; padding: 0; font: inherit; color: var(--text-muted);
+  cursor: pointer; text-decoration: none;
+}
+.footer-link-btn:hover { color: var(--text); text-decoration: underline; }
+.footer-link-btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 3px; }
 .built-with { display: flex; align-items: center; gap: 6px; }
 .ff-badge {
   display: inline-flex; align-items: center; gap: 4px;
@@ -597,6 +658,8 @@ p + p { margin-top: 8px; }
   .controls + div { gap: 6px; }
   .ms-wrap { min-width: 0; flex: 1 1 140px; }
   .tray { left: 12px; right: 12px; transform: none; border-radius: 12px; }
+  .shortcuts-dialog { padding: 18px; }
+  .shortcuts-grid { grid-template-columns: 1fr; gap: 14px; }
 }
 @media print { .nav, .tray, .to-top, .header-actions { display: none !important; } }
 td.sensor-cell { max-width: 160px; overflow: hidden; text-overflow: ellipsis; }

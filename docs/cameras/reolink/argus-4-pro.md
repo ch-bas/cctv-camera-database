@@ -25,7 +25,7 @@
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
 | main | 5120x1440 | 15 | H.265 |
-| sub | unknown | 15 | H.265 |
+| sub | — | 15 | H.265 |
 
 ## Features
 

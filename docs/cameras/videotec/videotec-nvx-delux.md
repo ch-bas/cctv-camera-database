@@ -32,6 +32,9 @@
 - 30x optical zoom (480x with digital zoom)
 - Wide Dynamic Range 120 dB
 - ONVIF, Profile Q, Profile S and Profile T
+- Operating up to +60 C when powered by PoE+
+- Versions with integrated wiper or with polycarbonate window (no wiper)
+- Lloyd's Register Marine Type Approval
 
 ## Sources
 

@@ -31,6 +31,8 @@
 - 30x optical zoom (480x with digital zoom)
 - Wide Dynamic Range 120 dB
 - ONVIF, Profile Q, Profile S and Profile T
+- Integrated wiper
+- Lloyd's Register Marine Type Approval
 
 ## Sources
 

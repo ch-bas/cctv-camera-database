@@ -5,6 +5,7 @@
 | Brand | Hikvision |
 | Model | iDS-2DE7432MX-D |
 | Type | ptz |
+| Connectivity | ethernet |
 | Resolution | (4MP, 2688×1520) |
 | Sensor | 1/2.8" Progressive Scan CMOS |
 | Lens | 5.9-188.8mm |

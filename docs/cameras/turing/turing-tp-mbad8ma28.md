@@ -9,12 +9,12 @@
 | Type | bullet |
 | Connectivity | ethernet |
 | Resolution | 8MP (8MP, 3840×2160) |
-| Sensor | 1/2.8" 8MP 16:9 Progressive Scan CMOS |
 | Lens | 1× 2.8mm F1.0 |
+| Field of view | 106.5° |
 | Night vision | hybrid (40m), 0.001 lux color |
-| Power | DC 12V / PoE (IEEE 802.3af) |
-| Storage | NVR |
-| Protocols | onvif, rtsp, http |
+| Power | DC 12V±25% / PoE (IEEE 802.3af) |
+| Storage | microSD ≤ 512GB, NVR |
+| Protocols | onvif, rtsp, rtmp, http |
 | IP rating | IP67 |
 | IK rating | IK10 |
 | Two-way audio | Yes |
@@ -24,16 +24,18 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 3840x2160 | 30 | H.265 |
+| main | 3840x2160 | 30 | — |
+| sub | 1920x1080 | 30 | — |
+| third | 720x576 | 30 | — |
 
 ## Features
 
-- Dual-light: white light + IR LED (up to 40 m, 850 nm)
-- Active deterrence: blue/red strobe light + built-in speaker
-- 130 dB true WDR, 2D/3D DNR, HLC/BLC, Defog
-- Edge person & vehicle detection; cross line, intrusion, enter area
-- Two-way audio (G.711)
-- ONVIF Profile S/G/T/M
+- Turing SMART Series active-deterrence bullet; Turing Vision cloud VMS via SMART Series NVR & Bridge
+- White + IR LED (up to 40 m, 850 nm) plus blue/red strobe deterrence light
+- Built-in mic and speaker for audible deterrence; two-way audio (G.711/G.711A); 1 audio in / 1 audio out; 1 alarm in / 1 alarm out
+- 130 dB WDR (Intelligent WDR), 2D/3D DNR, defog, HLC/BLC
+- Motion detection, tampering, audio detection; cross line, intrusion, enter area with people, vehicle and non-motor vehicle classification; DORI detect 285 ft
+- ONVIF Profile S/G/T/M, API, SDK; IP67 / IK10; 4KV surge protection; NDAA compliant
 
 ## Sources
 

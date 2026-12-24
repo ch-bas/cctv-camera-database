@@ -11,28 +11,36 @@
 | Resolution | 5MP (5MP, 2592×1944) |
 | Sensor | CMOS |
 | Lens | 1× 4.5-135mm F1.8 |
-| Field of view | 59.4 H / 46.1 V° |
-| Night vision | 0.05 lux |
-| Power | PoE+ |
+| Field of view | 59.4-2.4° |
+| Power | 48 V DC or PoE+ (IEEE 802.3at, without heater); heater operation requires 48 V DC |
 | Protocols | rtsp, onvif, http |
 | IP rating | IP66 |
 | IK rating | IK10 |
+| Operating temp | -40 to 50°C |
 
 ## Streams
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 2592x1944 | 60 | H.265 |
+| main | 2592x1944 | 60 | — |
 
 ## Features
 
 - 30x optical / 2.5x digital zoom with autofocus
-- High-speed pan/tilt (360° endless pan)
-- Mountera outdoor variant with integrated heater
+- pan 360° endless, tilt 0° to 180° (-10° to 190° optional)
 - 128 presets / 32 patrols
 - WDR/HDR
-- EdgeRecording / EdgeStorage
-- ONVIF Profile G/M/S/T
+- digital image stabilization (EIS)
+- 2 contact inputs / 2 relay outputs (outdoor variant)
+- audio line in/out (G.711, AAC, Opus)
+- EdgeRecording / EdgeStorage on optional microSDXC card
+- EdgeAnalytics AI Essentials Apps at stored PTZ positions (optional license)
+- Domera OS (hardened Linux)
+- ONVIF Profile S/T
+- MQTT
+- IEEE 802.1X
+- Mountera outdoor variant with integrated heater
+- variants: Indoor IM 009083, Indoor SM 009084, Outdoor 009085
 
 ## Sources
 

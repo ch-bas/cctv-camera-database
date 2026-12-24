@@ -19,9 +19,9 @@
     "aperture": "F1.6-F4.7",
     "varifocal": true
   },
-  "field_of_view_deg": "63.7-2.3 H",
+  "field_of_view_deg": "63.7-2.3",
   "night_vision": {
-    "type": "color",
+    "type": "ir",
     "min_lux_color": 0.01
   },
   "video": {
@@ -35,15 +35,14 @@
       {
         "name": "main",
         "resolution": "1920x1080",
-        "fps": 60,
-        "codec": "H.265"
+        "fps": 60
       }
     ]
   },
   "power": {
     "method": "PoE++ (IEEE 802.3bt) / AC 24V / DC 24V",
     "voltage": "AC 24V / DC 24V",
-    "consumption_w": 48
+    "consumption_w": 55
   },
   "power_source": [
     "poe",
@@ -56,6 +55,10 @@
     "rtmp",
     "http"
   ],
+  "network": {
+    "ethernet_speed_mbps": 100,
+    "ethernet_ports": 1
+  },
   "ip_rating": "IP67",
   "environment": [
     "outdoor"
@@ -66,11 +69,14 @@
   "status": "discontinued",
   "cloud_dependency": "local",
   "features": [
-    "Pro outdoor dual-output SDI PTZ Gen2 (discontinued, succeeded by SD530H), 30X optical zoom, IP67",
-    "360 deg continuous pan, tilt -15 to +90",
-    "3G-SDI + IP, ONVIF Profile S, VISCA over IP",
-    "-40 to 60 C"
+    "Dual-output dome PTZ: simultaneous 3G-SDI + IP, 30X optical + 12X digital zoom",
+    "adaptive IR illumination",
+    "defog, privacy masking, motion detection, low latency mode",
+    "360 deg continuous pan, 255 presets",
+    "ONVIF 2.4 Profile S, VISCA / VISCA over IP, Pelco-D/P, RTSP/RTMP",
+    "IP67, corrosion-resistant housing, heater-blower, rain wiper"
   ],
+  "release_notes": "Checked against the 2020 SD530SHD-B-RSN2PW datasheet. The sheet contradicts itself on IR range (100 m in the functionality list vs 80 m in the spec table), tilt range (+/-105 deg vs +90 to -15 deg) and WDR (130 dB vs 120 dB), so none of these is recorded. Both minimum-illumination figures are labelled colour (0.01 lux high-sensitivity, 0.1 lux normal), so only the colour value is kept.",
   "configs": {
     "frigate": {
       "rtsp_url_template": "rtsp://{user}:{pass}@{ip}:554/PSIA/Streaming/channels/0",
@@ -93,5 +99,5 @@
     "https://bolintechnology.com/wp-content/uploads/2023/03/SD530SHD-B-RSN2PW-DATASHEET-07052020-3.1.pdf",
     "https://knowledge.bolintechnology.com/bc7part2"
   ],
-  "last_verified": "2026-10-01"
+  "last_verified": "2026-12-21"
 }

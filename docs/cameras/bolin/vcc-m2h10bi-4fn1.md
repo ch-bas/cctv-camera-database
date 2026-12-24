@@ -11,24 +11,17 @@
 | Resolution | 1080p (1920x1080) (2.07MP, 1920×1080) |
 | Sensor | 1/2.8" CMOS |
 | Lens | 1× 4.7-47mm F1.6-F3.0 |
-| Field of view | 60.9-6.43 H° |
-| Night vision | color, 0.1 lux, 0.5 lux color |
+| Field of view | 60.9-6.43° |
 | Power | PoE+ (IEEE 802.3at) / DC 12V |
 | Protocols | onvif, rtsp, rtmp, http |
 | Operating temp | -10 to 50°C |
 
-## Streams
-
-| Stream | Resolution | FPS | Codec |
-|--------|-----------|-----|-------|
-| main | 1920x1080 | 60 | H.265 |
-
 ## Features
 
-- Full HD video-conferencing ProAV PTZ (discontinued, succeeded by B2 series), 10X optical zoom
-- simultaneous 3G-SDI + HDMI 1.4 + IP + USB 2.0
-- pan +/-350 continuous, 128 presets
-- ONVIF, VISCA / VISCA over IP / Pelco D
+- Full HD triple-output PTZ, 10X optical + 2X digital zoom
+- simultaneous 3G-SDI + HDMI + IP + USB 2.0 (UVC)
+- pan +/-350 continuous, tilt -30 to +90, 128 presets
+- ONVIF, VISCA / VISCA over IP / Pelco D, RTSP/RTMP
 
 ## Sources
 

@@ -9,7 +9,7 @@
 | Resolution | PAL/NTSC analog, 550 TVL (0.44MP) |
 | Sensor | 1/4" EXView HAD CCD |
 | Lens | 1× 3.4-122.4mm F1.6-F4.5 |
-| Field of view | 57.8-1.7 horizontal° |
+| Field of view | 57.8-1.7° |
 | Night vision | none, 0.01 lux, 1.4 lux color |
 | Power | AC, ordering options 230 / 24 / 120 VAC, 50/60 Hz |
 | IP rating | IP66 |
@@ -27,6 +27,8 @@
 - Options: wiper, brackets for two UPTIRN LED illuminators (850 nm, 940 nm, white light), reinforced heater down to -30 C
 - cULus Listed TYPE 4X
 - Night range up to 120 m with two UPTIRN108A00 illuminators (auto slow shutter)
+- Power consumption 150-190 W max with LED illuminators (24 VAC)
+- Min. colour illumination 1.4 lux at 1/50 s, 0.1 lux at 1/3 s (PAL)
 
 ## Sources
 

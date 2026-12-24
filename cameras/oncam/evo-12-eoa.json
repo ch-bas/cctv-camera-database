@@ -14,8 +14,7 @@
     "ethernet"
   ],
   "power_source": [
-    "poe",
-    "dc"
+    "ac-mains"
   ],
   "lens": {
     "count": 1,
@@ -25,12 +24,28 @@
   "field_of_view_deg": "180",
   "video": {
     "codecs": [
-      "H.264"
+      "H.264",
+      "MJPEG"
     ],
-    "max_fps": 12
-  },
-  "audio": {
-    "microphone": true
+    "max_fps": 12,
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "3200x3000",
+        "fps": 12,
+        "codec": "H.264"
+      },
+      {
+        "name": "sub",
+        "resolution": "544x512",
+        "codec": "H.264"
+      },
+      {
+        "name": "third",
+        "resolution": "544x512",
+        "codec": "MJPEG"
+      }
+    ]
   },
   "storage": {
     "onboard": true,
@@ -38,35 +53,37 @@
   },
   "protocols": [
     "rtsp",
-    "onvif"
+    "onvif",
+    "http"
   ],
-  "network": {
-    "ethernet_speed_mbps": 1000
-  },
   "power": {
-    "consumption_w": 27
+    "consumption_w": 23,
+    "voltage": "115 VAC"
   },
   "ip_rating": "IP68",
   "environment": [
     "outdoor"
   ],
   "dimensions_mm": "253 x 158 diameter",
-  "operating_temp_c": "-20 to +55",
+  "operating_temp_c": "-20 to 55",
   "markets": [
     "global"
   ],
   "features": [
     "360-degree fisheye",
-    "180-degree panoramic",
-    "3D dewarping",
-    "multi-stream (4x onboard dewarped VCam regions)",
-    "10x digital zoom",
-    "electronic WDR",
-    "explosion-proof (ATEX / IECEx)",
+    "185-degree F2.0 lens",
+    "3D dewarping (client-side)",
+    "4x onboard dewarped VCam streams",
+    "10x digital zoom (client-side dewarping)",
+    "electronic WDR 60 dB",
+    "explosion-proof (ATEX Gas Zone 1/2, Dust Zone 21/22; IECEx)",
     "316L stainless steel housing",
-    "audio microphone input",
-    "privacy regions",
-    "thermostatically controlled heater"
+    "audio microphone input (3.5 mm jack)",
+    "1x alarm input / 1x alarm output",
+    "8 video motion detection regions",
+    "10 privacy regions",
+    "ONVIF Profile S",
+    "15 W thermostatically controlled heater"
   ],
   "configs": {
     "frigate": {
@@ -79,10 +96,7 @@
     "https://oncamgrandeye.com/app/uploads/EVO-05_12-ExD_2018-11-DataSheet.pdf",
     "https://support.oncamgrandeye.com/hc/en-gb/articles/360015457780-Evolution-12-Connecting-to-Camera-RTSP-Stream"
   ],
-  "last_verified": "2026-09-01",
-  "night_vision": {
-    "type": "color",
-    "min_lux_color": 0.1
-  },
-  "cloud_dependency": "local"
+  "last_verified": "2026-12-21",
+  "cloud_dependency": "local",
+  "release_notes": "ethernet_speed_mbps omitted: the datasheet lists the camera-module port as \"RJ45 for 100Base-TX\" but the EVO-12 network cable row says \"CAT5 or better for 1000Base-TX\". Minimum illumination (0.1 lux at 50 IRE, F2.0) is not labelled colour or B/W on the datasheet, so it is not recorded. Weight is given only as \"7 to 7.5 kg, model dependent\", so it is not recorded."
 }

@@ -12,27 +12,28 @@
 | Sensor | 1/1.7" CMOS |
 | Lens | 1× 1.6mm F2.8 |
 | Field of view | 360° |
-| Night vision | 0.05 lux |
 | Power | PoE |
+| Storage | microSD ≤ 64GB |
 | Protocols | rtsp, onvif, http |
-| Two-way audio | No |
-| Operating temp | -20 to +50°C |
+| Operating temp | -20 to 50°C |
 
 ## Streams
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 2880x2880 | 30 | H.264 |
+| main | 2880x2880 | 30 | — |
 
 ## Features
 
-- Fisheye module camera, 360° panoramic
-- Dewarped display with digital PTZ
-- WDR
+- Fisheye module camera, 360° panoramic view (12 MP sensor)
+- Dewarped display with digital PTZ (SMAVIA Viewing Client / SeMSy)
+- WDR (92 dB)
 - 3D-DNR
-- HDMI preview
+- VCA with object classification and face detection
+- HDMI micro preview output
 - Audio line in/out
 - EdgeStorage
+- ONVIF Profile S
 
 ## Sources
 

@@ -9,8 +9,8 @@
 | Resolution | 1080p (1920x1080) (2.07MP, 1920×1080) |
 | Sensor | 1/2.8" CMOS |
 | Lens | 1× 4.3-129mm F1.6-F4.7 |
-| Field of view | 63.7-2.3 H° |
-| Night vision | hybrid (500m), 0.1 lux, 0.01 lux color |
+| Field of view | 63.7-2.3° |
+| Night vision | ir (500m), 0.01 lux color |
 | Power | PoE++ (IEEE 802.3bt) / AC 24V / DC 24V |
 | Protocols | onvif, rtsp, rtmp, http |
 | IP rating | IP67 |
@@ -20,14 +20,16 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 1920x1080 | 60 | H.265 |
+| main | 1920x1080 | 60 | — |
 
 ## Features
 
-- Pro outdoor SDI + IP dual-output PTZ Gen2 (discontinued, succeeded by EX1030H), 30X optical zoom, IP67
-- 500 m IR laser illumination, 120 dB WDR, EIS
-- 360 deg continuous pan, tilt -30 to +90
-- 3G-SDI + IP, ONVIF Profile S, VISCA over IP
+- Dual-output PTZ: simultaneous 3G-SDI + IP, 30X optical + 12X digital zoom
+- adaptive IR laser illumination up to 500 m
+- image stabilizer, defog, privacy masking, motion detection, low latency mode
+- 360 deg continuous pan, 255 presets
+- ONVIF 2.4 Profile S, VISCA / VISCA over IP, Pelco-D/P, RTSP/RTMP
+- IP67, nitrogen-filled corrosion-resistant housing, wind load 60 m/s
 
 ## Sources
 

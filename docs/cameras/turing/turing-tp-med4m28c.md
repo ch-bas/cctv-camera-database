@@ -11,22 +11,21 @@
 | Resolution | 4MP (4MP, 2688×1520) |
 | Sensor | 1/1.8" 4MP Progressive Scan CMOS |
 | Lens | 1× 2.8mm F1.0 |
-| Field of view | H: 108.6; V: 81.3; D: 135.1° |
+| Field of view | 108.6° |
 | Night vision | color (30m), 0.0005 lux color |
 | Power | DC 12V / PoE (IEEE 802.3af) |
 | Storage | microSD ≤ 256GB |
 | Protocols | onvif, rtsp |
 | IP rating | IP67 |
-| Two-way audio | No |
-| Operating temp | -30 to 55°C |
+| Two-way audio | Yes |
 
 ## Streams
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 2688x1520 | 30 | H.265 |
-| sub | 1280x720 | 30 | H.265 |
-| third | 720x576 | 30 | H.265 |
+| main | 2688x1520 | 30 | — |
+| sub | 1280x720 | 30 | — |
+| third | 720x576 | 30 | — |
 
 ## Features
 
@@ -35,7 +34,7 @@
 - 120 dB WDR, 2D & 3D DNR, defog
 - Onboard people & vehicle detection/classification; cross line, intrusion, enter area
 - Onboard mic, two-way audio (G.711)
-- ONVIF Profile S/G/T; API; IP67; 4KV surge protection; NDAA compliant
+- ONVIF Profile S/G/T; IP67; 4KV surge protection; NDAA compliant
 
 ## Sources
 

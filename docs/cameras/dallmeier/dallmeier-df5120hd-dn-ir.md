@@ -10,29 +10,31 @@
 | Connectivity | ethernet |
 | Resolution | 1080p (2MP, 1920×1080) |
 | Sensor | 1/2.8" CMOS |
-| Lens | 1× 3-10 / 12-40mm F1.4 / F1.8 |
-| Field of view | 111 H / 59 V° |
-| Night vision | ir (30m), 0.03 lux |
+| Lens | 1× 3-10mm F1.4 |
+| Field of view | 111-31.9° |
+| Night vision | ir (30m) |
 | Power | PoE |
+| Storage | microSD ≤ 64GB |
 | Protocols | rtsp, onvif, http |
 | IP rating | IP66 |
 | Two-way audio | No |
-| Operating temp | -40 to +50°C |
+| Operating temp | -40 to 50°C |
 
 ## Streams
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 1920x1080 | 60 | H.265 |
+| main | 1920x1080 | 60 | — |
 
 ## Features
 
-- Primeline IR bullet
+- Primeline MK2 IR camera, box housing with wall mount bracket
 - Motor-driven varifocal P-Iris lens
 - Integrated 850 nm IR up to 30 m
 - HDR (>100 dB)
-- VCA with object classification
+- VCA with object classification and face detection
 - Digital Image Shift
+- Corridor mode
 - EdgeStorage
 - ONVIF Profile S/T
 

@@ -10,11 +10,11 @@
 | Connectivity | ethernet |
 | Resolution | 1080p (2MP, 1920×1080) |
 | Sensor | 1/2.8" Sony Exmor CMOS |
-| Lens | 1× CS-mount interchangeable (lens sold separately)mm |
-| Night vision | none, 0.002 lux color |
+| Lens | 1× |
+| Night vision | none, 0.001 lux, 0.002 lux color |
 | Power | PoE (802.3af) / DC 12V |
-| Storage | NVR |
-| Protocols | onvif, rtsp |
+| Storage | microSD ≤ 128GB |
+| Protocols | rtsp |
 | Two-way audio | Yes |
 | Operating temp | -40 to 50°C |
 
@@ -22,17 +22,20 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 1920x1080 | 30 | H.264 |
+| main | 1920x1080 | 30 | — |
 
 ## Features
 
 - Sony Exmor sensor
 - FocusEasy focus adjustment
-- changeable CS-mount lens
+- changeable CS-mount lens (DC-iris lens optional)
 - RS-485 for pan/tilt application
-- Brickcom WDR Enhancement (D-WDR)
+- D-WDR
 - removable IR-cut filter
-- two-way audio
+- i-Mode scene management
+- 1 DI/DO
+- TV out (NTSC/PAL)
+- two-way audio (line in/out)
 
 ## Sources
 

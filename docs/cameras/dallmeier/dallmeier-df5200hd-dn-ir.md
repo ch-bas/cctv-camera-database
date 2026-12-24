@@ -11,28 +11,31 @@
 | Resolution | 1080p (2MP, 1920×1080) |
 | Sensor | 1/1.9" CMOS |
 | Lens | 1× 4.5-10mm F1.6 |
-| Field of view | 87 H / 48 V° |
-| Night vision | ir (25m), 0.002 lux |
+| Field of view | 87-46° |
+| Night vision | ir (25m) |
 | Power | PoE |
+| Storage | microSD ≤ 32GB |
 | Protocols | rtsp, onvif, http |
 | IP rating | IP66 |
 | Two-way audio | No |
-| Operating temp | -40 to +50°C |
+| Operating temp | -40 to 50°C |
 
 ## Streams
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 1920x1080 | 120 | H.264 |
+| main | 1920x1080 | 60 | — |
+| 720p mode | 1280x720 | 120 | — |
 
 ## Features
 
-- Nightline IR bullet
+- Nightline IR camera with outdoor wall mount bracket
 - Motor-driven varifocal P-Iris lens, one-push autofocus
 - Integrated 850 nm IR up to 25 m
 - WDR (94 dB)
 - 3D-DNR
-- VCA with object classification
+- Digital Image Shift
+- VCA with object classification and face detection
 - EdgeStorage
 - ONVIF Profile S
 

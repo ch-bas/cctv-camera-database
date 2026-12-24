@@ -10,12 +10,12 @@
 | Connectivity | ethernet |
 | Resolution | 5MP (5MP, 2592×1944) |
 | Sensor | 1/2.5" CMOS Sensor |
-| Lens | 1× 3.3-10.5mm F1.4 |
-| Field of view | 86 to 36 horizontal / 64 to 26 vertical / 112 to 46 diagonal° |
+| Lens | 1× F1.4 |
+| Field of view | 86-36° |
 | Night vision | ir (30m), 0.01 lux, 0.02 lux color |
-| Power | DC12V / 802.3af PoE / 24V AC |
-| Storage | NVR |
-| Protocols | onvif, rtsp |
+| Power | DC12V / 802.3af PoE / AC24V |
+| Storage | microSD ≤ 128GB |
+| Protocols | rtsp |
 | Two-way audio | Yes |
 | Operating temp | -40 to 50°C |
 
@@ -23,7 +23,19 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 2592x1944 | 13 | H.264 |
+| main | 2592x1944 | 13 | — |
+
+## Features
+
+- motorized vari-focal lens
+- SmartFocus
+- D-WDR (Brickcom WDR Enhancement)
+- i-Mode scene management
+- removable IR-cut filter with light sensor
+- 1 DI/DO
+- TV out (NTSC/PAL)
+- 3-axis design
+- two-way audio (line in/out)
 
 ## Sources
 

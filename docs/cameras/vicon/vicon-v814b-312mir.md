@@ -11,7 +11,7 @@
 | Resolution | 4MP (4MP, 2592×1520) |
 | Sensor | 1/3" CMOS |
 | Lens | 1× 2.8-12mm f/1.4 |
-| Field of view | 35-95 H° |
+| Field of view | 95-35° |
 | Night vision | ir (30m), 0.1 lux color |
 | Power | PoE IEEE 802.3af; 12 VDC |
 | Protocols | rtsp, http |
@@ -22,18 +22,18 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 2592x1520 | 20 | H.265 |
+| main | 2592x1520 | 20 | — |
 
 ## Features
 
-- autoiris lens
-- IR LEDs (98 ft/30 m)
 - Digital WDR
+- IR LEDs (1 array / 24 SMD LEDs, 98 ft / 30 m)
 - Smart Encoding
-- triple streaming
-- Video Content Analysis (VCA)
-- Museum Search
-- motorized zoom and focus varifocal lens
+- triple streaming (H.264/H.265 x2, M-JPEG x1)
+- VCA: tampering, intelligent video motion detection, intrusion detection, Museum Search
+- 3D DNR, privacy masking (4 masks)
+- 2.8-12 mm motorized zoom and focus lens, autoiris
+- aluminum housing
 
 ## Sources
 

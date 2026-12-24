@@ -9,23 +9,30 @@
 | Type | panoramic |
 | Connectivity | ethernet |
 | Resolution | 45 MPe (45MP) |
+| Sensor | 4x CMOS |
 | Field of view | 180° |
 | Night vision | none |
-| Power | 48 V DC (Mountera PSU) / PoE |
-| Protocols | rtsp, onvif |
+| Power | 48 V DC |
+| Protocols | rtsp, onvif, http |
 | IP rating | IP69 |
+| IK rating | IK10 |
+| Operating temp | -40 to 55°C |
 
 ## Features
 
-- multifocal sensor system
-- Panomera Grand View
-- UWDR 130dB (effective)
-- Deep AI object classification (EdgeAnalytics, optional)
+- multifocal sensor system (4 sensors)
+- UWDR 130 dB (effective)
+- Deep AI object classification
+- EdgeAnalytics AI Apps (optional license)
+- day/night with removable IR-cut filter
 - integrated heater
 - Mountera mounting system
 - Domera OS (hardened Linux)
 - ONVIF Profile M/S/T
-- 45 MPe multifocal
+- MQTT
+- IEEE 802.1X
+- IK10
+- 45 MPe effective resolution
 - 180° x 90° field of view
 - 125 px/m up to 17 m
 - article 008805

@@ -16,7 +16,7 @@
 | Power | 5 VDC (USB Type-C) |
 | Storage | microSD ≤ 512GB |
 | Protocols | rtsp |
-| Two-way audio | No |
+| Two-way audio | Yes |
 | Operating temp | -10 to 40°C |
 
 ## Streams

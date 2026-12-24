@@ -9,21 +9,34 @@
 | Type | dome |
 | Connectivity | ethernet |
 | Resolution | 3MP (3MP, 2048×1536) |
-| Sensor | 1/2.8" Sony Exmor CMOS Sensor |
-| Lens | 1× F1.6 |
+| Sensor | 1/2.8" Sony CMOS |
+| Lens | 1× 4mm F1.6 |
+| Field of view | 76° |
 | Night vision | 0.008 lux, 0.01 lux color |
 | Power | DC12V / 802.3af PoE |
-| Storage | NVR |
-| Protocols | onvif, rtsp |
+| Storage | microSD ≤ 128GB |
+| Protocols | rtsp |
 | IP rating | IP67 |
 | IK rating | IK10 |
+| Two-way audio | No |
 | Operating temp | -40 to 55°C |
 
 ## Streams
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 2048x1536 | 30 | H.264 |
+| main | 2048x1536 | 30 | — |
+
+## Features
+
+- default 4mm lens; 3.6/6/8mm F1.6 lens options
+- D-WDR (Brickcom WDR Enhancement)
+- i-Mode scene management
+- pan 35°, tilt 0-90°, rotation 180° adjustment
+- EN50155 and E-Mark certified
+- M12 connector
+- TV out (NTSC/PAL)
+- built-in microphone (one-way audio)
 
 ## Sources
 

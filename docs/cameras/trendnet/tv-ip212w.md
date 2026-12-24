@@ -12,7 +12,7 @@
 | Field of view | 60h° |
 | Night vision | 0.5 lux |
 | Protocols | rtsp, http |
-| Two-way audio | No |
+| Two-way audio | Yes |
 
 ## Features
 

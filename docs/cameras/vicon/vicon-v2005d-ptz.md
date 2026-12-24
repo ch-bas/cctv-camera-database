@@ -11,10 +11,10 @@
 | Resolution | 5MP (5MP) |
 | Sensor | 1/2.8" Sony CMOS |
 | Lens | 5.2-148mm f/1.3 - f/4.8 |
-| Field of view | H: 2.14 (tele) - 58.1 (wide); V: 1.2 (tele) - 33.8 (wide)° |
-| Night vision | ir (150m) |
-| Power | PoE; 24 VAC |
-| Protocols | rtsp, onvif |
+| Field of view | 58.1-2.14° |
+| Night vision | ir (150m), 0.01 lux, 0.03 lux color |
+| Power | PoE++ IEEE 802.3bt Class 7; 24 VAC; 48 VDC |
+| Protocols | rtsp, onvif, http, rtmp |
 | IP rating | IP66 |
 | IK rating | IK10 |
 | Two-way audio | Yes |
@@ -24,7 +24,12 @@
 
 - 30X optical zoom (8X digital)
 - 360 continuous pan; tilt -15 to 90; 128 presets
+- True WDR 120 dB
+- Starlight low-light technology
+- electronic image stabilization
 - smart/adaptive IR
+- AI object classification (people, vehicles, animals)
+- heater/blower
 - two-way audio
 - motorized zoom and focus autoiris lens
 - NDAA-compliant

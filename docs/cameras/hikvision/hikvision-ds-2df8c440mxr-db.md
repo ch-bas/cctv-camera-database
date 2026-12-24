@@ -5,6 +5,7 @@
 | Brand | Hikvision |
 | Model | DS-2DF8C440MXR-DB |
 | Type | ptz |
+| Connectivity | ethernet |
 | Resolution | (4MP, 2688×1520) |
 | Sensor | 1/1.8" Progressive Scan CMOS |
 | Lens | 6.0-240mm |

@@ -9,13 +9,13 @@
 | Type | bullet |
 | Connectivity | ethernet |
 | Resolution | 3MP (3MP, 2048×1536) |
-| Sensor | 1/2.8" Sony Exmor STARVIS CMOS |
+| Sensor | 1/2.8" Sony CMOS |
 | Lens | 1× 2.8-12mm F1.4 |
-| Field of view | 95 to 33 horizontal / 68 to 24 vertical / 116 to 41 diagonal° |
-| Night vision | ir (30m), 0.0006 lux color |
+| Field of view | 95-33° |
+| Night vision | ir (30m), 0.0005 lux, 0.0006 lux color |
 | Power | PoE (802.3af/802.3at) / DC 12V |
-| Storage | NVR |
-| Protocols | onvif, rtsp |
+| Storage | microSD ≤ 128GB |
+| Protocols | rtsp |
 | IP rating | IP66 |
 | Two-way audio | Yes |
 | Operating temp | -40 to 50°C |
@@ -24,18 +24,20 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 2048x1536 | 30 | H.264 |
-| sub | 1920x1080 | 30 | H.264 |
+| main | 2048x1536 | 30 | — |
 
 ## Features
 
-- Sony STARVIS low-light imaging
-- SmartFocus remote focus
-- Brickcom WDR Enhancement (D-WDR)
-- removable IR-cut filter
+- SmartFocus
+- motorized vari-focal lens
+- D-WDR (Brickcom WDR Enhancement)
 - i-Mode scene management
+- removable IR-cut filter with light sensor
+- IP66 enclosure with cable management
+- RS-485
+- 1 DI/DO
 - TV-out connector
-- two-way audio
+- two-way audio (line in/out)
 
 ## Sources
 

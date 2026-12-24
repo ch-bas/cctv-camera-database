@@ -7,6 +7,7 @@
 | Brand | Dahua |
 | Model | TPC-SDT8621 |
 | Type | ptz |
+| Connectivity | ethernet |
 | Resolution | 640x512 (thermal) (0.33MP, 640×512) |
 | Sensor | Thermal: uncooled VOx microbolometer, 640x512, 17 um pixel pitch, 8-14 um, NETD < 40 mK; optical: 1/1.8" CMOS |
 | Lens | 2× 25 / 50 (thermal); 5.5-248 (optical)mm F1.0 (thermal) |

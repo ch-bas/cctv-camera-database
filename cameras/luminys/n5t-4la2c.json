@@ -16,9 +16,9 @@
     "aperture": "F1.0",
     "varifocal": false
   },
-  "field_of_view_deg": "111 horizontal, 60 vertical, 135 diagonal",
+  "field_of_view_deg": "111",
   "night_vision": {
-    "type": "ir",
+    "type": "hybrid",
     "range_m": 30,
     "min_lux": 0.0003,
     "min_lux_color": 0.0005
@@ -31,7 +31,24 @@
       "H.264",
       "MJPEG"
     ],
-    "max_fps": 30
+    "max_fps": 30,
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "2688x1520",
+        "fps": 30
+      },
+      {
+        "name": "sub",
+        "resolution": "704x480",
+        "fps": 30
+      },
+      {
+        "name": "third",
+        "resolution": "1920x1080",
+        "fps": 30
+      }
+    ]
   },
   "audio": {
     "microphone": true
@@ -41,7 +58,9 @@
   ],
   "protocols": [
     "rtsp",
-    "onvif"
+    "onvif",
+    "http",
+    "rtmp"
   ],
   "network": {
     "ethernet_speed_mbps": 100,
@@ -58,7 +77,9 @@
   },
   "storage": {
     "onboard": true,
-    "max_microsd_gb": 512
+    "max_microsd_gb": 512,
+    "cloud": true,
+    "nvr_compatible": true
   },
   "environment": [
     "outdoor"
@@ -71,18 +92,20 @@
     "LumiLuxSmart dual IR and white-light LEDs",
     "Wide Dynamic Range (130 dB)",
     "3D noise reduction",
-    "Video Content Analytics+ (line crossing, intrusion, loitering)",
+    "Video Content Analytics+ (line crossing, intrusion; loitering with NVR only)",
     "Intelligent Motion Detection (iMD)",
     "Direct-to-Cloud LumiCloud VSaaS",
-    "NDAA compliant"
+    "ONVIF Profile S/G/T",
+    "256 GB microSD card pre-installed"
   ],
   "sources": [
     "https://www.luminyscorp.com/products/N5T-4LA2C",
-    "https://datacenter.luminyscorp.com/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBdjBWIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--1e601d174b9b262c52e7c882930cdc080f8290a9/Datasheet_N5T-4LA2C_Rev3_Final.pdf"
+    "https://datacenter.luminyscorp.com/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBdXdoIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--50e1a8fd7f9c5738f88ecd0e7b60b3b8e565a04e/Datasheet_N5T-4LA2C_Rev3_Final.pdf"
   ],
-  "last_verified": "2026-09-01",
+  "last_verified": "2026-12-21",
   "markets": [
     "us"
   ],
-  "cloud_dependency": "local"
+  "cloud_dependency": "local",
+  "ndaa_compliant": true
 }

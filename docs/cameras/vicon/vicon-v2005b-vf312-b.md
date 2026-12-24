@@ -10,8 +10,8 @@
 | Connectivity | ethernet |
 | Resolution | 5MP (5MP, 2592×1944) |
 | Sensor | 1/2.7" Progressive CMOS |
-| Lens | 1× 2.7-12mm F1.6 (standard) / F1.4 (optional) |
-| Field of view | H: 31.5 (tele) - 102.1 (wide); V: 22.7 (tele) - 70.3 (wide)° |
+| Lens | 1× 2.7-12mm F1.6 |
+| Field of view | 102.1-31.5° |
 | Night vision | ir (50m), 0.1 lux color |
 | Power | PoE+ IEEE 802.3at (class 0); 12 VDC; 24 VAC |
 | Storage | microSD ≤ 1500GB |
@@ -19,7 +19,7 @@
 | IP rating | IP67 |
 | IK rating | IK10 |
 | Two-way audio | Yes |
-| Operating temp | -30 to 60 (without heater)°C |
+| Operating temp | -30 to 60°C |
 
 ## Streams
 
@@ -32,6 +32,7 @@
 - AI Engine Gen 2 (deep neural network accelerated) analytics incl. line crossing, loitering, face recognition, LPR, PPE detection
 - Multi-exposure HDR (Gen3), 120 dB WDR
 - Motorized zoom and smart focus, P-Iris / Auto-Iris
+- F1.4 lens optional
 - Smart/Adaptive IR up to 50 m
 - EIS
 - 3D MCTF noise reduction

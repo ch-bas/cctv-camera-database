@@ -5,6 +5,7 @@
 | Brand | Hikvision |
 | Model | DS-2CD7AC7FWDV3-IZS/JM |
 | Type | bullet |
+| Connectivity | ethernet |
 | Resolution | (12MP) |
 | Storage | microSD ≤ 512GB |
 | Protocols | onvif, rtsp |

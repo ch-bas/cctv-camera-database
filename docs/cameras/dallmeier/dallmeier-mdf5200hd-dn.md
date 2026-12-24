@@ -11,30 +11,33 @@
 | Resolution | 1080p (2MP, 1920×1080) |
 | Sensor | 1/1.9" CMOS |
 | Lens | 1× 4.5-10 / 12-40mm F1.6 |
-| Field of view | 87 H / 50 V° |
-| Night vision | 0.002 lux |
+| Field of view | 87-40 / 35-11° |
 | Power | PoE |
+| Storage | microSD ≤ 64GB |
 | Protocols | rtsp, onvif, http |
-| Two-way audio | No |
-| Operating temp | -20 to +45°C |
+| Operating temp | -20 to 45°C |
 
 ## Streams
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 1920x1080 | 120 | H.264 |
+| main | 1920x1080 | 60 | — |
+| 720p mode | 1280x720 | 120 | — |
 
 ## Features
 
 - Module camera (separate sensor + encoder housing)
-- Motor-driven varifocal P-Iris lens
-- 0.002 lux low-light
+- Motor-driven varifocal P-Iris lens, one-push autofocus
+- 0.002 lux low-light sensitivity (F1.6, AGC on)
 - 720p @ up to 120 fps
-- WDR
+- WDR (94 dB)
 - 3D-DNR
-- HDMI micro preview
+- Digital Image Shift
+- VCA with object classification and face detection
+- HDMI micro preview output
 - Audio line in/out
 - EdgeStorage
+- ONVIF Profile S
 
 ## Sources
 

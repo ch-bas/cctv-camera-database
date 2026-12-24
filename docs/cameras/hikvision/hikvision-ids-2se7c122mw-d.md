@@ -5,6 +5,7 @@
 | Brand | Hikvision |
 | Model | iDS-2SE7C122MW-D |
 | Type | ptz |
+| Connectivity | ethernet |
 | Resolution | (2MP, 1920×1080) |
 | Lens | 4mm |
 | Night vision | hybrid (150m) |

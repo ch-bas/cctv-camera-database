@@ -9,15 +9,23 @@
 | Resolution | 6MP (2560x2560) (6MP, 2560×2560) |
 | Sensor | 1/2.5-in. 6MP CMOS |
 | Lens | 1× 1.68mm F2.0 |
-| Field of view | 185 horizontal, 185 vertical, 185 diagonal° |
+| Field of view | 185° |
 | Night vision | ir (15m), 0.006 lux, 0.006 lux color |
 | Power | PoE (802.3af), 12 VDC |
 | Storage | microSD ≤ 1024GB |
-| Protocols | rtsp, rtmp, onvif |
+| Protocols | rtsp, rtmp, onvif, http, p2p |
 | IP rating | IP67 |
 | IK rating | IK10 |
 | Two-way audio | Yes |
 | Operating temp | -30 to 60°C |
+
+## Streams
+
+| Stream | Resolution | FPS | Codec |
+|--------|-----------|-----|-------|
+| main | 2560x2560 | 30 | — |
+| sub | 1440x1440 | 30 | — |
+| third | 1440x1440 | 30 | — |
 
 ## Features
 
@@ -28,7 +36,6 @@
 - LumiAnalytics: people counting, queue management, heat map
 - Built-in dual microphone and speaker (two-way audio)
 - ONVIF Profile S/G/T/M
-- NDAA compliant
 
 ## Sources
 

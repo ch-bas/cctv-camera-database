@@ -13,6 +13,7 @@
 | Night vision | ir (15m) |
 | Power | DC12V/1A |
 | Protocols | http, p2p |
+| IP rating | IP66 |
 | Two-way audio | Yes |
 | Operating temp | -30 to 60 C°C |
 

@@ -9,14 +9,20 @@
 | Resolution | 8MP (4864x1632) (8MP, 4864×1632) |
 | Sensor | Two (2) 1/2.7-in. 8MP Progressive CMOS |
 | Lens | 2× 2.8mm F1.2 |
-| Field of view | 180 horizontal, 50 vertical, 180 diagonal° |
+| Field of view | 180° |
 | Night vision | ir (20m), 0.01 lux, 0.018 lux color |
 | Power | PoE (802.3at Class 4) |
 | Storage | microSD ≤ 1024GB |
-| Protocols | rtsp, onvif |
+| Protocols | rtsp, onvif, http |
 | IP rating | IP66 |
 | IK rating | IK10 |
 | Two-way audio | No |
+
+## Streams
+
+| Stream | Resolution | FPS | Codec |
+|--------|-----------|-----|-------|
+| main | 4864x1632 | 30 | — |
 
 ## Features
 
@@ -26,7 +32,6 @@
 - Defog
 - Intelligent Motion Detection (iMD) with human/vehicle alarms
 - ONVIF Profile S/G/T
-- NDAA compliant
 
 ## Sources
 

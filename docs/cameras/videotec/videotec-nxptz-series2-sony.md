@@ -9,8 +9,8 @@
 | Resolution | 1080p (2MP, 1920×1080) |
 | Sensor | 1/2.8" Exmor R CMOS (Sony FCB-EV7520) |
 | Lens | 1× 4.3-129mm F1.6-F14 |
-| Field of view | 63.7-2.3 horizontal, 38.5-1.3 vertical° |
-| Night vision | none |
+| Field of view | 63.7-2.3° |
+| Night vision | none, 0.0008 lux, 0.0013 lux color |
 | Power | AC, ordering options 230 / 24 / 120 VAC, 50/60 Hz |
 | Protocols | onvif, rtsp, http |
 | IP rating | IP66/IP67/IP68/IP69 |
@@ -20,7 +20,7 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 1920x1080 | 60 | H.264 |
+| main | 1920x1080 | 60 | — |
 
 ## Features
 
@@ -31,6 +31,9 @@
 - 30x optical zoom (36x with Stable Zoom), 12x digital zoom
 - Wide Dynamic Range 120 dB
 - ONVIF, Profile Q, Profile S and Profile T
+- Integrated wiper
+- 3 independent Full HD video streams
+- cULus Listed, TYPE 4X (24 VAC version only); Lloyd's Register Marine Type Approval
 
 ## Sources
 

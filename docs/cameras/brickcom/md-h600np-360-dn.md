@@ -11,11 +11,11 @@
 | Resolution | 6MP (6MP, 2720×2040) |
 | Sensor | 1/1.8" Sony Exmor CMOS Sensor |
 | Lens | 1× 1.05mm F2.8 |
-| Field of view | 182 horizontal (180 panoramic / 360 surround)° |
+| Field of view | 182° |
 | Night vision | ir (10m), 0.005 lux, 0.006 lux color |
 | Power | 802.3af PoE |
-| Storage | NVR |
-| Protocols | onvif, rtsp |
+| Storage | microSD ≤ 128GB |
+| Protocols | rtsp |
 | IP rating | IP67 |
 | IK rating | IK10 |
 | Two-way audio | No |
@@ -25,14 +25,17 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 2720x2040 | 15 | H.264 |
+| main | 2720x2040 | 15 | — |
 
 ## Features
 
-- 180-degree panoramic and 360-degree surround view
+- 180° panoramic and 360° surround views
 - Brickcom WDR Enhancement (D-WDR)
-- Removable IR-cut filter
-- Built-in MIC
+- removable IR-cut filter with light sensor
+- fixed-iris board lens
+- DI/DO
+- TV out (NTSC/PAL)
+- built-in microphone (one-way audio)
 
 ## Sources
 

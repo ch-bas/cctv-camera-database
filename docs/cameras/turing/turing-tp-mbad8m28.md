@@ -11,10 +11,10 @@
 | Resolution | 8MP (8MP, 3840×2160) |
 | Sensor | 1/2.7" 8MP 16:9 Progressive Scan CMOS |
 | Lens | 1× 2.8mm F2.0 |
-| Field of view | H: 112.4; V: 60.1; D: 146.1° |
+| Field of view | 112.4° |
 | Night vision | hybrid (30m), 0.01 lux color |
 | Power | DC 12V±25% / PoE (IEEE 802.3af) |
-| Storage | microSD ≤ 256GB |
+| Storage | microSD ≤ 256GB, NVR |
 | Protocols | onvif |
 | IP rating | IP67 |
 | Two-way audio | No |
@@ -32,10 +32,11 @@
 
 - Turing SMART Series active-deterrence dual-light bullet; CORE AI cloud VSaaS-ready with SMART Series NVR & bridge
 - IR (850 nm) up to 30 m plus visible white light up to 10 m
-- On-board microphone and speaker for active audible deterrence (G.711)
+- On-board microphone and speaker for active audible deterrence (G.711, noise suppression)
 - 120 dB WDR, 2D & 3D DNR, defog
-- Onboard people, vehicle and non-motor vehicle classification; cross line, intrusion, enter area
-- ONVIF Profiles S/G/T; IP67; 4KV surge protection; NDAA compliant
+- Basic: motion detection, tampering alarm, audio detection; intelligent: cross line, intrusion, enter area with people, vehicle and non-motor vehicle classification
+- CORE AI: people & vehicle attribute search, license plate recognition with black/white lists, smart alerts
+- ONVIF Profiles S/G/T; FCC, UL, CE; IP67; 4KV surge protection; NDAA compliant
 
 ## Sources
 

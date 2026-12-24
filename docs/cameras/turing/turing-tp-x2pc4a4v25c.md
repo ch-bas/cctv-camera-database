@@ -11,20 +11,20 @@
 | Resolution | 4MP (4MP, 2688×1520) |
 | Sensor | Fixed: 1/1.8" 4MP; PTZ: 1/2.7" 4MP 16:9 Progressive Scan CMOS |
 | Lens | 2× 4 (fixed) / 4.8-120 (25X PTZ)mm F1.0 / F1.5~F3.8 |
-| Field of view | Fixed H: 94.9, V: 51.5, D: 112.3; PTZ H: 55.46-3.09, V: 32.94-1.73, D: 68.22-3.65° |
+| Field of view | 94.9 (fixed lens); 3.09-55.46 (PTZ)° |
 | Night vision | hybrid (100m), 0.0005 lux color |
 | Power | DC 12V / PoE (IEEE 802.3at) |
 | Storage | microSD ≤ 512GB |
-| Protocols | onvif, rtsp |
+| Protocols | onvif, rtsp, rtmp, http |
 | IP rating | IP66 |
-| Two-way audio | No |
+| Two-way audio | Yes |
 | Operating temp | -40 to 65°C |
 
 ## Streams
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 2688x1520 | 30 | H.265 |
+| main | 2688x1520 | 30 | — |
 
 ## Features
 
