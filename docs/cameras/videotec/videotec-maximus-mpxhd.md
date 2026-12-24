@@ -11,7 +11,7 @@
 | Resolution | 1080p (2MP, 1920×1080) |
 | Sensor | 1/2.8" Exmor CMOS |
 | Lens | 1× 4.3-129mm F1.6-F4.7 |
-| Field of view | 63.7-2.3 horizontal° |
+| Field of view | 63.7-2.3° |
 | Night vision | none, 0.05 lux, 1.4 lux color |
 | Power | AC, ordering options 230 / 24 / 120 VAC, 50/60 Hz |
 | Protocols | onvif, rtsp, http |
@@ -22,15 +22,19 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 1920x1080 | 60 | H.264 |
+| main | 1920x1080 | 60 | — |
 
 ## Features
 
-- Explosion-proof housing (ATEX, IECEx), AISI 316L stainless steel
+- Explosion-proof housing (ATEX, IECEx, EAC Ex, INMETRO, KCs; UL listed USA/Canada on 24 VAC), AISI 316L stainless steel
 - Pan 360 continuous, tilt -90 to +90, up to 100 deg/s
 - 30x optical zoom (360x with digital zoom)
 - Wide-D 130 dB
 - ONVIF, Profile S
+- Integrated wiper
+- Up to 4 simultaneous video streams
+- Min. illumination high-sensitivity mode: colour 0.35 lux (1/30 s), B/W 0.013 lux (1/30 s)
+- cULus Listed, TYPE 4X (24 VAC version only); Lloyd's Register Marine Type Approval
 
 ## Sources
 

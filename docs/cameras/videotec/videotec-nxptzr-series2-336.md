@@ -9,7 +9,7 @@
 | Resolution | 336x256 thermal (0.09MP, 336×256) |
 | Sensor | 336x256 uncooled VOx microbolometer, 17 um pixel, NETD <30/50 mK |
 | Lens | 1× 9, 13, 19, 25, 35, 50 (order option)mm |
-| Field of view | 6.5-35 horizontal, 5-27 vertical (by lens option)° |
+| Field of view | 35-6.5° |
 | Power | AC, ordering options 230 / 24 / 120 VAC, 50/60 Hz |
 | Protocols | onvif, rtsp, http |
 | IP rating | IP66/IP67/IP68/IP69 |
@@ -19,7 +19,7 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 720x480 | 30 | H.264 |
+| main | 720x480 | 30 | — |
 
 ## Features
 
@@ -29,6 +29,11 @@
 - SFP slot for fiber (100BASE-FX)
 - Thermal lens options: 9, 13, 19, 25, 35, 50 mm
 - ONVIF, Profile Q, Profile S and Profile T, ONVIF Thermal
+- Horizontal FOV by lens option: 35/25/17/13/9.3/6.5 deg (9/13/19/25/35/50 mm)
+- Digital zoom 2x, 4x
+- Image update frequency 7.5 Hz or 30 Hz (order option)
+- 3 independent video streams, 160x120 up to 720x480 (interpolated)
+- cULus Listed, TYPE 4X (24 VAC version only); Lloyd's Register Marine Type Approval
 
 ## Sources
 

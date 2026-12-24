@@ -9,7 +9,7 @@
 | Resolution | 336x256 thermal (0.09MP, 336×256) |
 | Sensor | 336x256 uncooled VOx microbolometer, 17 um pixel |
 | Lens | 1× 35-105mm F1.6 |
-| Field of view | 8.98-2.97 horizontal, 7.15-2.38 vertical° |
+| Field of view | 8.98-2.97° |
 | Power | AC, ordering options 230 / 24 / 120 VAC, 50/60 Hz |
 | Protocols | onvif, rtsp, http |
 | IP rating | IP66 |
@@ -19,12 +19,12 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 720x576 | — | H.264 |
+| main | 720x576 | — | — |
 
 ## Features
 
 - Analogue or IP version (order option), ONVIF Profile S on IP version
-- Pan 360 continuous, tilt -40 to +90, up to 100 deg/s
+- Pan 360 continuous (0.02-100 deg/s), tilt -40 to +90 (0.02-50 deg/s)
 - 3x optical thermal zoom, 4x digital zoom
 - Frame rate 7.5-8.3 Hz or 25-30 Hz (order option)
 - 2 independent video streams, Full D1 down to 352x240

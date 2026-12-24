@@ -17,7 +17,7 @@
 
 ## Features
 
-- Explosion-proof housing (ATEX, IECEx, INMETRO), AISI 316L stainless steel
+- Explosion-proof housing (ATEX, IECEx, INMETRO, EAC Ex; UL listed USA/Canada on MHX2...A-U), AISI 316L stainless steel
 - Integrated day/night camera, order codes B0 (PAL) and K0 (NTSC)
 - 10x optical zoom, 12x digital zoom
 - Auto ICR day/night
@@ -25,6 +25,8 @@
 - Optional wiper with RS-485 telemetry receiver (PELCO D, VIDEOTEC MACRO)
 - Sunshield and heater included
 - MHX2...A-U (24 VAC, UL Listed for USA and Canada): -40 to 54 C
+- Heater power: 60 W max (230 VAC), 40 W max (120 VAC), 30 W max (24 VAC)
+- cULus Listed TYPE 4X (MHX2...A-U versions only)
 
 ## Sources
 

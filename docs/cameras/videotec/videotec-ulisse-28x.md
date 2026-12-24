@@ -9,7 +9,7 @@
 | Resolution | PAL/NTSC analog, 550 TVL (0.44MP) |
 | Sensor | 1/4" Super HAD CCD II |
 | Lens | 1× 3.5-98mm F1.35-F3.7 |
-| Field of view | 55.8-2.1 horizontal° |
+| Field of view | 55.8-2.1° |
 | Night vision | none, 0.0015 lux, 0.25 lux color |
 | Power | AC, ordering options 230 / 24 / 120 VAC, 50/60 Hz |
 | IP rating | IP66 |
@@ -25,6 +25,8 @@
 - Auto ICR day/night, digital image stabilisation, 3D privacy masking (24 zones)
 - Options: wiper, brackets for two UPTIRN LED illuminators (850 nm, 940 nm, white light), reinforced heater down to -30 C
 - cULus Listed TYPE 4X
+- Power consumption 150-190 W max with LED illuminators (24 VAC)
+- Min. colour illumination 0.25 lux at 1/50 s, 0.16 lux at 1/3 s (PAL)
 
 ## Sources
 

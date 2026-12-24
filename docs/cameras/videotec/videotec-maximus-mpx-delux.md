@@ -26,11 +26,14 @@
 
 ## Features
 
-- Explosion-proof housing (ATEX, IECEx), AISI 316L stainless steel
+- Explosion-proof housing (ATEX, IECEx, EAC Ex, INMETRO, KCs; UL on 24 VAC version): Zone 1/2 IIC T6 (gas), Zone 21/22 IIIC T85°C (dust)
+- AISI 316L stainless steel construction
 - Pan 360 continuous, tilt -90 to +90, up to 100 deg/s
 - 30x optical zoom (480x with digital zoom)
 - Wide Dynamic Range 120 dB
 - ONVIF, Profile Q, Profile S and Profile T
+- Integrated wiper
+- Lloyd's Register Marine Type Approval
 
 ## Sources
 

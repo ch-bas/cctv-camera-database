@@ -31,6 +31,8 @@
 - 30x optical zoom (360x with digital zoom)
 - Wide-D 130 dB
 - ONVIF, Profile S
+- Integrated wiper
+- Lloyd's Register Marine Type Approval
 
 ## Sources
 

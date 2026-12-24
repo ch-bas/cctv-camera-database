@@ -8,8 +8,8 @@
 | Model | NTC 336x256 |
 | Type | box |
 | Connectivity | coax |
-| Resolution | 336x256 thermal, 320x256 PAL / 320x240 NTSC analog output (0.08MP, 320×256) |
-| Sensor | 336x256 uncooled VOx microbolometer, 17 um pixel, 7.5-13.5 um LWIR, NETD <50 mK at f/1.0 |
+| Resolution | 320x256 thermal (PAL), 320x240 (NTSC) (0.08MP, 320×256) |
+| Sensor | Uncooled VOx microbolometer, 17 um pixel, 7.5-13.5 um LWIR, NETD <50 mK at f/1.0 |
 | Lens | 1× 9, 13, 19, 25, 35, 50, 60 (order option)mm F1.1-F1.25 |
 | Field of view | 5.5-35 horizontal, 4.2-27 vertical (by lens option)° |
 | Power | 24 VAC |

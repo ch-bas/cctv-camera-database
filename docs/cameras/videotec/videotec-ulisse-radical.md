@@ -9,12 +9,18 @@
 | Resolution | 1080p (2MP, 1920×1080) |
 | Sensor | 1/2.8" CMOS |
 | Lens | 1× 15.2-500mm F3.0 |
-| Field of view | 20.51-0.65 horizontal, 11.58-0.36 vertical° |
+| Field of view | 20.51-0.65° |
 | Night vision | none, 0.005 lux, 0.041 lux color |
 | Power | AC, ordering options 230 / 120 / 24 VAC, 50/60 Hz |
 | Protocols | onvif, rtsp, http |
 | IP rating | IP66 |
 | Operating temp | -40 to 60°C |
+
+## Streams
+
+| Stream | Resolution | FPS | Codec |
+|--------|-----------|-----|-------|
+| main | 1920x1080 | 60 | H.264 |
 
 ## Features
 
@@ -22,6 +28,12 @@
 - Long-range PTZ
 - 33x optical zoom
 - HDR 110 dB WDR
+- Thermal compensation system and visible cut filter
+- Integrated wiper
+- Up to 250 presets
+- Power consumption 100 W max with illuminators off; 190 W with two optional UPTIRN LED illuminators at maximum power
+- Prearranged version for two UPTIRN LED illuminators (24 VAC only, illuminators not included)
+- ONVIF, Profile S
 
 ## Sources
 

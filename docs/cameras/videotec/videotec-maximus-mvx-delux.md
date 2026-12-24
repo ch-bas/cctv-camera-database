@@ -24,12 +24,14 @@
 
 ## Features
 
-- Explosion-proof housing (ATEX, IECEx), AISI 316L stainless steel
+- Explosion-proof housing (ATEX, IECEx, EAC Ex, INMETRO, UK Ex; ETL/KCs on cable tail versions): Ex db IIC T5/T6 Gb, Ex tb IIIC T100°C/T85°C Db
+- AISI 316L stainless steel construction
 - Integrated wiper
 - 30x optical zoom (480x with digital zoom)
 - Wide Dynamic Range 120 dB
 - ONVIF, Profile Q, Profile S and Profile T
 - Cold start from -40 to 65 C, running from -50 to 65 C
+- Lloyd's Register Marine Type Approval (with FM1010 filter)
 
 ## Sources
 

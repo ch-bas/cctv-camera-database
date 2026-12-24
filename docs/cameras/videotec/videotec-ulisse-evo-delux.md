@@ -32,6 +32,10 @@
 - 30x optical zoom (480x with digital zoom)
 - Wide Dynamic Range 120 dB
 - ONVIF, Profile Q, Profile S and Profile T
+- Integrated wiper
+- Optional LED illuminator (IR 850/940 nm or white light): 70 W peak with illuminator
+- Lloyd's Register Marine Type Approval
+- Black-painted versions rated to +50 C
 
 ## Sources
 

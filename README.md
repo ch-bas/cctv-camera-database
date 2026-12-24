@@ -251,7 +251,7 @@ A device type is only emitted when the camera has a known RJ45 link speed (`netw
 | 4–7MP | 12,108 |
 | Under 4MP | 13,151 |
 | With integration configs (Frigate / Home Assistant) | 24,335 |
-| With color-lux rating (`night_vision.min_lux_color`) | 20,993 |
+| With color-lux rating (`night_vision.min_lux_color`) | 21,005 |
 
 ### All 238 brands
 

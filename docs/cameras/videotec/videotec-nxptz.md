@@ -12,6 +12,7 @@
 | Sensor | 1/4" EXView HAD CCD |
 | Lens | 1× 3.4-122.4mm F1.6-F4.5 |
 | Field of view | 57.8-1.7 horizontal° |
+| Night vision | 0.01 lux, 1.4 lux color |
 | Power | AC, ordering options 230 / 24 / 120 VAC, 50/60 Hz |
 | IP rating | IP66/IP67/IP68/IP69 |
 | Operating temp | -40 to 60°C |
@@ -21,6 +22,8 @@
 - AISI 316L stainless steel construction
 - Pan 360 continuous, tilt -90 to +90, up to 100 deg/s
 - 36x optical zoom, 12x digital zoom
+- Integrated wiper
+- Lloyd's Register Marine Type Approval
 
 ## Sources
 
