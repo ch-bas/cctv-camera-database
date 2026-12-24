@@ -19,7 +19,7 @@ function lintPlaceholders({ camDir = CAM_DIR, silent = false, exitOnError = true
       const normalized = value.trim().toLowerCase();
       if (
         PLACEHOLDERS.has(normalized) &&
-        !FREE_TEXT_FIELDS.has(fieldPath.split(".").at(-1)) &&
+        !Array.from(FREE_TEXT_FIELDS).some((field) => fieldPath === field || fieldPath.startsWith(field + ".") || fieldPath.startsWith(field + "[")) &&
         !ENUM_PATHS.has(fieldPath)
       ) {
         errors.push(`${file}: ${fieldPath} has placeholder value ${JSON.stringify(value)}.`);
