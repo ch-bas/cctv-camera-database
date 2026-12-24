@@ -383,14 +383,42 @@ D.route('notfound', /^$/, el => {
 
 /* ── Theme, back-to-top, start-up ──────────────────────────────── */
 D.setTheme = theme => {
-  document.documentElement.setAttribute('data-theme', theme);
-  try { localStorage.setItem('theme', theme); } catch (e) { /* storage blocked */ }
-  D.$('theme-toggle').textContent = theme === 'dark' ? '🌙' : '☀️';
+  const next = theme === 'light' ? 'light' : 'dark';
+  document.documentElement.setAttribute('data-theme', next);
+  const btn = D.$('theme-toggle');
+  btn.textContent = next === 'dark' ? '🌙' : '☀️';
+  const label = next === 'dark' ? 'Switch to light mode' : 'Switch to dark mode';
+  btn.title = label;
+  btn.setAttribute('aria-label', label);
 };
 
+function setupTheme() {
+  const readSaved = () => {
+    try {
+      const t = localStorage.getItem('theme');
+      return t === 'light' || t === 'dark' ? t : null;
+    } catch (e) { return null; }
+  };
+  const lightScheme = typeof window.matchMedia === 'function'
+    ? window.matchMedia('(prefers-color-scheme: light)')
+    : null;
+  let themePinned = false;
+
+  D.$('theme-toggle').addEventListener('click', () => {
+    const theme = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+    D.setTheme(theme);
+    try { localStorage.setItem('theme', theme); } catch (e) { themePinned = true; }
+  });
+  if (lightScheme && typeof lightScheme.addEventListener === 'function') {
+    lightScheme.addEventListener('change', e => {
+      if (!themePinned && !readSaved()) D.setTheme(e.matches ? 'light' : 'dark');
+    });
+  }
+  D.setTheme(readSaved() || (lightScheme && lightScheme.matches ? 'light' : 'dark'));
+}
+
 D.start = async () => {
-  D.$('theme-toggle').addEventListener('click', () => D.setTheme(document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark'));
-  D.setTheme(document.documentElement.getAttribute('data-theme') || 'dark');
+  setupTheme();
   // The hash belongs to the router, so move focus here instead of following #main.
   D.$('skip-link').addEventListener('click', e => {
     e.preventDefault();

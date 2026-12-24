@@ -8,8 +8,15 @@
   <link rel="icon" href="data:," />
   <link rel="stylesheet" href="demo/demo.css" />
   <script>
-    // Apply the saved theme before first paint.
-    try { document.documentElement.setAttribute('data-theme', localStorage.getItem('theme') || 'dark'); } catch (e) {}
+    // Apply the saved theme before first paint; otherwise follow the OS setting.
+    (() => {
+      let saved = null;
+      try { saved = localStorage.getItem('theme'); } catch (e) {}
+      const theme = saved === 'light' || saved === 'dark'
+        ? saved
+        : (window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+      document.documentElement.setAttribute('data-theme', theme);
+    })();
   </script>
 </head>
 <body>
@@ -29,7 +36,7 @@
         <p class="subtitle">Open dataset of IP camera and recorder specifications. Runs entirely from local files.</p>
       </div>
       <div class="header-actions">
-        <button class="btn theme-toggle" id="theme-toggle" title="Toggle light/dark mode" aria-label="Toggle light/dark mode">🌙</button>
+        <button type="button" class="btn theme-toggle" id="theme-toggle" title="Toggle light/dark mode" aria-label="Toggle light/dark mode">🌙</button>
         <a class="btn" href="https://cctv-database.com" target="_blank" rel="noopener">Hosted site ↗</a>
         <a class="btn btn-primary" href="https://github.com/ch-bas/cctv-camera-database" target="_blank" rel="noopener">★ GitHub</a>
       </div>

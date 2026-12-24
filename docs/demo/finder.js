@@ -103,20 +103,28 @@ const VIDEO = { 'IP': D.isIp, 'Analog (coax)': D.isCoax };
 
 /* ── Multi-select dropdown ─────────────────────────────────────── */
 const ms = {}; // id → Set
+// Every open/close goes through here so aria-expanded never gets out of step.
+function setDropdownOpen(wrap, on) {
+  wrap.classList.toggle('open', on);
+  wrap.querySelector('.ms-trigger').setAttribute('aria-expanded', String(on));
+}
+function closeDropdowns(except) {
+  document.querySelectorAll('.ms-wrap.open').forEach(w => { if (w !== except) setDropdownOpen(w, false); });
+}
 function createMultiSelect(id, options, labelFn) {
   const wrap = $(id);
   const placeholder = wrap.dataset.placeholder;
   const state = new Set();
   ms[id] = state;
-  wrap.innerHTML = `<div class="ms-trigger" tabindex="0" role="button" aria-haspopup="listbox"><span class="ms-text">${esc(placeholder)}</span><span class="ms-arrow">▾</span></div>
-    <div class="ms-dropdown">${options.length > 8 ? '<input type="text" class="ms-search" placeholder="Search..." aria-label="Filter options" />' : ''}
+  wrap.innerHTML = `<div class="ms-trigger" tabindex="0" role="button" aria-haspopup="true" aria-expanded="false" aria-controls="${id}-list"><span class="ms-text">${esc(placeholder)}</span><span class="ms-arrow">▾</span></div>
+    <div class="ms-dropdown" id="${id}-list">${options.length > 8 ? '<input type="text" class="ms-search" placeholder="Search..." aria-label="Filter options" />' : ''}
       <div class="ms-options">${options.map(([val, count]) => `<label class="ms-option"><input type="checkbox" value="${esc(val)}" /><span class="ms-label">${esc(labelFn ? labelFn(val) : val)}</span><span class="ms-opt-count">${D.n(count)}</span></label>`).join('')}</div>
     </div>`;
   const trigger = wrap.querySelector('.ms-trigger');
   const search = wrap.querySelector('.ms-search');
   const open = () => {
-    document.querySelectorAll('.ms-wrap.open').forEach(w => { if (w !== wrap) w.classList.remove('open'); });
-    wrap.classList.toggle('open');
+    closeDropdowns(wrap);
+    setDropdownOpen(wrap, !wrap.classList.contains('open'));
     if (wrap.classList.contains('open') && search) { search.value = ''; filterOpts(''); search.focus(); }
   };
   trigger.addEventListener('click', e => { e.stopPropagation(); open(); });
@@ -128,6 +136,14 @@ function createMultiSelect(id, options, labelFn) {
     cb.addEventListener('click', e => e.stopPropagation());
   });
   wrap.addEventListener('click', e => e.stopPropagation());
+  wrap.addEventListener('keydown', e => {
+    if (e.key !== 'Escape' || !wrap.classList.contains('open')) return;
+    e.stopPropagation(); // the page's Escape handler would blur the focused field
+    setDropdownOpen(wrap, false);
+    trigger.focus();
+  });
+  // Tabbing out closes the list. relatedTarget is null for clicks on plain text inside it.
+  wrap.addEventListener('focusout', e => { if (e.relatedTarget && !wrap.contains(e.relatedTarget)) setDropdownOpen(wrap, false); });
   wrap._label = labelFn;
 }
 function updateTrigger(id) {
@@ -142,7 +158,7 @@ function updateTrigger(id) {
   const b = document.createElement('span'); b.className = 'ms-count'; b.textContent = state.size;
   wrap.querySelector('.ms-trigger').insertBefore(b, wrap.querySelector('.ms-arrow'));
 }
-document.addEventListener('click', () => document.querySelectorAll('.ms-wrap.open').forEach(w => w.classList.remove('open')));
+document.addEventListener('click', () => closeDropdowns());
 
 /* ── URL state (#/?q=…&brand=a,b&page=2) ───────────────────────── */
 const SELECTS = ['nv', 'res', 'market'];
@@ -267,7 +283,7 @@ function renderHead() {
   $('thead-row').innerHTML = COLS.map(col => {
     if (col.check) return `<th style="width:${col.width}"></th>`;
     const on = sortKey === col.key;
-    return `<th data-key="${col.key}" class="${on ? 'sorted' : ''}" style="width:${col.width}" scope="col" aria-sort="${on ? (sortDir === 'asc' ? 'ascending' : 'descending') : 'none'}">${col.label}<em class="sort-arrow">${on ? (sortDir === 'asc' ? ' ↑' : ' ↓') : ''}</em></th>`;
+    return `<th data-key="${col.key}" class="${on ? 'sorted' : ''}" style="width:${col.width}" scope="col" aria-sort="${on ? (sortDir === 'asc' ? 'ascending' : 'descending') : 'none'}"><button type="button" class="th-sort">${col.label}<em class="sort-arrow" aria-hidden="true">${on ? (sortDir === 'asc' ? ' ↑' : ' ↓') : ''}</em></button></th>`;
   }).join('');
 }
 function renderEmpty() {
@@ -389,7 +405,10 @@ function build() {
     if (!th) return;
     if (sortKey === th.dataset.key) sortDir = sortDir === 'asc' ? 'desc' : 'asc';
     else { sortKey = th.dataset.key; sortDir = ['megapixels', 'sensor', 'two_way'].includes(sortKey) ? 'desc' : 'asc'; }
+    const hadFocus = th.contains(document.activeElement);
     applySort(); page = 0; renderHead(); renderRows(); renderPagination(); pushState();
+    // renderHead() replaces the header cells, so put focus back on the new button.
+    if (hadFocus) $('thead-row').querySelector(`th[data-key="${th.dataset.key}"] .th-sort`).focus();
   });
   $('tbody').addEventListener('click', e => {
     if (e.target.closest('[data-reset-filters]')) { resetAll(); return; }

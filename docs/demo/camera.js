@@ -329,7 +329,9 @@ D.cameraSpecCards = c => {
 D.streamsTable = c => {
   const streams = ((c.video && c.video.streams) || []).filter(Boolean);
   if (!streams.length) return '';
-  const rows = streams.map(s => `<tr><td>${esc(s.name || '—')}</td><td>${esc(s.resolution ? String(s.resolution).replace(/\s*[x×]\s*/i, '×') : '—')}</td><td>${D.isNum(s.fps) ? esc(s.fps) : '—'}</td><td>${esc(s.codec || '—')}</td></tr>`).join('');
+  const dash = '<span class="dim">—</span>';
+  const known = v => v != null && String(v).trim() !== '' && String(v).trim().toLowerCase() !== 'unknown';
+  const rows = streams.map(s => `<tr><td>${known(s.name) ? esc(s.name) : dash}</td><td>${known(s.resolution) ? esc(String(s.resolution).replace(/\s*[x×]\s*/i, '×')) : dash}</td><td>${D.isNum(s.fps) ? esc(s.fps) : dash}</td><td>${known(s.codec) ? esc(s.codec) : dash}</td></tr>`).join('');
   return `<h3 class="sub">Streams</h3><div class="dt-wrap"><table class="dt"><thead><tr><th>Stream</th><th>Resolution</th><th>FPS</th><th>Codec</th></tr></thead><tbody>${rows}</tbody></table></div>`;
 };
 D.cameraBadges = c => {

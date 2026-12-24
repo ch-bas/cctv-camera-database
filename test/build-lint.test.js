@@ -100,4 +100,46 @@ describe("lint-data.js rules", () => {
       fs.rmSync(tmp, { recursive: true, force: true });
     }
   });
+
+  it("warns when the text states a spec the structured field lacks (#495)", () => {
+    const tmp = fs.mkdtempSync(path.join(os.tmpdir(), "cctv-lint-"));
+    try {
+      const brandDir = path.join(tmp, "acme");
+      fs.mkdirSync(brandDir, { recursive: true });
+      const write = (name, cam) =>
+        fs.writeFileSync(path.join(brandDir, `${name}.json`), JSON.stringify({ id: name, ...cam }, null, 2) + "\n");
+
+      write("gaps", {
+        features: ["IP66 weatherproof", "ONVIF Profile S", "two-way audio", "H.265 compression"],
+        power: { method: "PoE (802.3af)" },
+      });
+      write("negated", {
+        features: [
+          "IP68 housing",
+          "IP65 only with the power adapter",
+          "no ONVIF (proprietary MxPEG)",
+          "ONVIF optional",
+          "two-way audio via optional accessory",
+          "built-in microphone (no two-way audio)",
+        ],
+        power: { method: "non-PoE 12V DC" },
+      });
+      write("filled", {
+        features: ["IP66", "ONVIF", "two-way talk", "H.264"],
+        ip_rating: "IP66",
+        protocols: ["onvif"],
+        audio: { two_way: false },
+        video: { codecs: ["h264"] },
+        power: { method: "PoE" },
+        power_source: ["poe"],
+      });
+
+      const res = runLint(tmp);
+      assert.deepEqual(res.errors, []);
+      assert.equal(res.warnings.length, 5, res.warnings.join("\n"));
+      assert.ok(res.warnings.every((w) => w.startsWith(path.join("acme", "gaps.json"))));
+    } finally {
+      fs.rmSync(tmp, { recursive: true, force: true });
+    }
+  });
 });

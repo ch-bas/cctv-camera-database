@@ -580,6 +580,12 @@ Open — contributions very welcome:
 | 💬 Code of conduct | [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) |
 | 📋 Changelog | [CHANGELOG.md](CHANGELOG.md) |
 
+## Contributors
+
+Thanks to everyone helping expand and verify the dataset — see [CHANGELOG.md](CHANGELOG.md) for release credits.
+
+[![Contributors](https://contrib.rocks/image?repo=ch-bas/cctv-camera-database)](https://github.com/ch-bas/cctv-camera-database/graphs/contributors)
+
 ---
 
 ## Releases
