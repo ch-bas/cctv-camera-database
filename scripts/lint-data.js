@@ -47,6 +47,25 @@ const DATASHEET_DOMAINS = [
 const isDatasheetHost = (host) =>
   DATASHEET_DOMAINS.some((d) => host === d || host.endsWith("." + d));
 
+// W3 — a spec stated in free text (features / power.method) while the matching
+// structured field is empty (#495). Deliberately conservative: a mention that is
+// negated, optional or about an accessory is skipped, so some real gaps are too.
+const NOT_BUILT_IN = /\b(no|not|non|without|option(al)?|accessor(y|ies)|adapter|requires?|via|sold separately|variants?|models?|ready|unavailable)\b/i;
+const FEATURE_CHECKS = [
+  { field: "ip_rating", claim: /\bIP6[\dXK]/i, skip: /\b(housing|enclosure|case|mount|bracket|junction|box|panel)\b/i,
+    missing: (c) => !c.ip_rating },
+  { field: "protocols (onvif)", claim: /\bONVIF\b/i,
+    missing: (c) => !(c.protocols || []).includes("onvif") },
+  { field: "audio.two_way", claim: /\btwo[- ]way (audio|talk)\b/i,
+    missing: (c) => c.audio?.two_way == null },
+  { field: "video.codecs", claim: /\b(H\.?26[45]|MJPEG)/i,
+    missing: (c) => !c.video?.codecs?.length },
+  { field: "power_source (poe)", claim: /\bPoE|802\.3(af|at|bt)\b/i,
+    skip: /\bPoC\b/, // power over coax borrows the 802.3 class names
+    texts: (c) => [c.power?.method],
+    missing: (c) => !(c.power_source || []).includes("poe") },
+];
+
 // ── collect camera files ────────────────────────────────────────────────────
 function lintCameras({ camDir = CAM_DIR, fix = FIX, exitOnError = true, silent = false } = {}) {
   const files = [];
@@ -61,6 +80,8 @@ function lintCameras({ camDir = CAM_DIR, fix = FIX, exitOnError = true, silent =
   const errors = [];
   const warnings = [];
   const bySource = {}; // url -> [id, ...]
+  const featureWarnings = []; // W3, listed after the other warnings
+  const featureCounts = {}; // field -> number of W3 warnings
   let fixed = 0;
 
   for (const file of files) {
@@ -147,6 +168,15 @@ function lintCameras({ camDir = CAM_DIR, fix = FIX, exitOnError = true, silent =
       }
     }
 
+    // W3 — see FEATURE_CHECKS.
+    for (const { field, claim, skip, missing, texts = (c) => c.features || [] } of FEATURE_CHECKS) {
+      if (!missing(cam)) continue;
+      const text = texts(cam).find((t) => typeof t === "string" && claim.test(t) && !NOT_BUILT_IN.test(t) && !skip?.test(t));
+      if (!text) continue;
+      featureCounts[field] = (featureCounts[field] || 0) + 1;
+      featureWarnings.push(`${path.relative(camDir, file)}: ${field} is empty but the text says "${text}"`);
+    }
+
     // Collect for W2 (shared source URLs).
     for (const s of cam.sources || []) {
       const url = typeof s === "string" ? s : s && s.url;
@@ -181,18 +211,24 @@ function lintCameras({ camDir = CAM_DIR, fix = FIX, exitOnError = true, silent =
       if (warnings.length > 40) console.log(`   … and ${warnings.length - 40} more.`);
     }
 
+    if (featureWarnings.length) {
+      console.log(`\n⚠  ${featureWarnings.length} spec(s) stated in text but missing from the structured field:`);
+      for (const w of featureWarnings) console.log(`   • ${w}`);
+      for (const [field, n] of Object.entries(featureCounts)) console.log(`   ${field}: ${n}`);
+    }
+
     if (errors.length) {
       console.error(`\n✗ ${errors.length} error(s):`);
       for (const e of errors) console.error(`   • ${e}`);
       console.error(`\nData-consistency lint FAILED.`);
     } else {
-      console.log(`\n✓ Data-consistency lint passed (${warnings.length} advisory warning(s)).`);
+      console.log(`\n✓ Data-consistency lint passed (${warnings.length + featureWarnings.length} advisory warning(s)).`);
     }
   }
 
   if (errors.length && exitOnError) process.exit(1);
 
-  return { files, errors, warnings, fixed };
+  return { files, errors, warnings: [...warnings, ...featureWarnings], fixed };
 }
 
 if (require.main === module) {
