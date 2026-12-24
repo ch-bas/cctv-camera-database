@@ -8,7 +8,7 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 
 ## [2.41.0] — Unreleased
 
-**31,153 cameras / 238 brands** and **4,544 recorders**. This release is a structured-data cleanup driven by community contributors: values each record already stated in its feature list are now in the matching structured fields, so they work in search filters, the CSV and the API. No new values were introduced; every change follows text already in the record, which is backed by its existing sources.
+**31,181 cameras / 238 brands** and **4,544 recorders**. This release brings 27 pull requests from 11 first-time contributors, 28 new cameras built from official datasheets, and nine brands (497 cameras) re-checked field by field against their manufacturers' datasheets.
 
 ### Changed
 - **Outdoor environment** set on 540 cameras with a weatherproof IP rating (IP65 to IP68). Five records whose notes document a deliberate indoor or unclear classification were left unchanged (#477 by ezherulutas, closes #462).
@@ -18,9 +18,6 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 - **ONVIF** added to the protocols of 27 cameras (ACTi, IDIS, Motorola Solutions) whose features state ONVIF support (#474 by ezherulutas, closes #460).
 - **IR range** filled on 4 cameras (Arecont Vision, IDIS, Trassir, TVT) (#478 by ezherulutas, closes #463).
 - **IP rating** set on 3 Jovision cameras (#453 by kaanuunl, closes #451).
-
-- **Turing Video: all 66 cameras re-checked against their official datasheets.** Field of view now holds the horizontal angle, as the schema specifies. Per-stream codecs and PoE classes the sheets don't state were removed, and sub and third streams, minimum illumination, voltage, microSD limits, HTTP/RTMP protocols and NVR compatibility were added where stated. Corrections include EVD5LP power draw (25 → 29.5 W). Values a sheet contradicts itself on were left out and explained in each record: sensor size on four HD-series models, operating temperature on TP-MED4M28C/TP-MED8M28C, EVC5ZB dimensions, lens aperture on TP-MPN5MV2/TP-X4D5AV2, and two garbled sub-stream entries.
-
 - **Avigilon**: `weight_g` filled on 12 H4A bullet records from their stated weights (#512 by ajayraho, closes #455).
 - **Jovision**: `dimensions_mm` filled on 30 records, plus 16 plain weights, from their stated sizes (#513 by ajayraho, closes #457).
 - **Connectivity**: `ethernet` added on 34 Dahua, Hikvision and TKH Security cameras that already state an Ethernet speed (#525 by fazal-bhinder, closes #491).
@@ -41,10 +38,10 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 - **Dallmeier**: all 78 cameras re-checked against their official datasheets. Corrected frame rates at full resolution (several records claimed the top rate of a lower resolution), resolution on the RDF6140DN and SDF6900DN, power on the outdoor DDZ5220/5232 PTZs, and weight on the MDF5400/5450; added sensor, power, IR range, IP/IK ratings, microSD limits and operating temperatures; removed unlabelled min-lux, audio and PTZ values the sheets don't support. Sheet self-contradictions are left out and noted in `release_notes`.
 - **Vicon**: all 77 cameras re-checked against their official datasheets (74) and product pages (3). Corrected power on 9 models, IR range, IP rating, temperature and colour min-lux on the V2102B-W310MIR-A, and aperture on the V942 XW models; added B/W and colour minimum illumination, stream tables and 24 VAC power; removed audio, iris, storage and PTZ values the sheets don't support. Sheet self-contradictions are left out and noted in `release_notes`.
 - **Luminys**: all 77 cameras re-checked against their current official datasheets. Replaced 54 datasheet links that now return 404, added NDAA compliance and the stream tables each sheet states, set night vision to hybrid where the camera has IR and white-light LEDs, corrected four values (power, operating temperature, frame rate, housing type), and removed audio, colour min-lux and stream values the sheets don't support. Where a sheet contradicts itself, the field is left out and the reason is in `release_notes`.
+- **Turing Video**: all 66 cameras re-checked against their official datasheets. Field of view now holds the horizontal angle, as the schema specifies. Per-stream codecs and PoE classes the sheets don't state were removed, and sub and third streams, minimum illumination, voltage, microSD limits, HTTP/RTMP protocols and NVR compatibility were added where stated. Corrections include EVD5LP power draw (25 → 29.5 W). Values a sheet contradicts itself on were left out and explained in each record: sensor size on four HD-series models, operating temperature on TP-MED4M28C/TP-MED8M28C, EVC5ZB dimensions, lens aperture on TP-MPN5MV2/TP-X4D5AV2, and two garbled sub-stream entries.
 
 ### Offline viewer
 - **Empty search results** now show the active filter chips and a **Reset filters** button, so it's clear which filters exclude everything and one click restores the full list (#509 by m7wr, closes #504).
-
 - **Search** waits 150 ms after typing before filtering, and Enter applies it at once (#510 by Poonam146, closes #502).
 - **Compare picks** for cameras and recorders now survive reloads, and picks for records that no longer exist are dropped (#514 by m7wr, closes #503).
 - **Keyboard shortcuts**: press `?` for a help overlay, and `g` then `c`/`b`/`r`/`f`/`n` to jump between views (#517 by Poda204, closes #505).
