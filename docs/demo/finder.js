@@ -267,7 +267,7 @@ function renderHead() {
   $('thead-row').innerHTML = COLS.map(col => {
     if (col.check) return `<th style="width:${col.width}"></th>`;
     const on = sortKey === col.key;
-    return `<th data-key="${col.key}" class="${on ? 'sorted' : ''}" style="width:${col.width}" scope="col" aria-sort="${on ? (sortDir === 'asc' ? 'ascending' : 'descending') : 'none'}">${col.label}<em class="sort-arrow">${on ? (sortDir === 'asc' ? ' ↑' : ' ↓') : ''}</em></th>`;
+    return `<th data-key="${col.key}" class="${on ? 'sorted' : ''}" style="width:${col.width}" scope="col" aria-sort="${on ? (sortDir === 'asc' ? 'ascending' : 'descending') : 'none'}"><button type="button" class="th-sort">${col.label}<em class="sort-arrow" aria-hidden="true">${on ? (sortDir === 'asc' ? ' ↑' : ' ↓') : ''}</em></button></th>`;
   }).join('');
 }
 function renderEmpty() {
@@ -389,7 +389,10 @@ function build() {
     if (!th) return;
     if (sortKey === th.dataset.key) sortDir = sortDir === 'asc' ? 'desc' : 'asc';
     else { sortKey = th.dataset.key; sortDir = ['megapixels', 'sensor', 'two_way'].includes(sortKey) ? 'desc' : 'asc'; }
+    const hadFocus = th.contains(document.activeElement);
     applySort(); page = 0; renderHead(); renderRows(); renderPagination(); pushState();
+    // renderHead() replaces the header cells, so put focus back on the new button.
+    if (hadFocus) $('thead-row').querySelector(`th[data-key="${th.dataset.key}"] .th-sort`).focus();
   });
   $('tbody').addEventListener('click', e => {
     if (e.target.closest('[data-reset-filters]')) { resetAll(); return; }
