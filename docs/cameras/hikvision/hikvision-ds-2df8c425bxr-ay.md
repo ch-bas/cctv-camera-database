@@ -5,6 +5,7 @@
 | Brand | Hikvision |
 | Model | DS-2DF8C425BXR-AY |
 | Type | ptz |
+| Connectivity | ethernet |
 | Resolution | (4MP, 2688×1520) |
 | Sensor | 1/2.8" CMOS |
 | Lens | 4.8-120mm |

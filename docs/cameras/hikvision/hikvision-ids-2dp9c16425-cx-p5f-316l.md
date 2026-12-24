@@ -7,6 +7,7 @@
 | Brand | Hikvision |
 | Model | iDS-2DP9C16425-CX(P5F/316L) |
 | Type | panoramic |
+| Connectivity | ethernet |
 | Resolution | (16MP) |
 | Sensor | 1/1.8" CMOS |
 | Protocols | onvif, rtsp |

@@ -7,6 +7,7 @@
 | Brand | Dahua |
 | Model | PTZ85848-HNF-WA |
 | Type | ptz |
+| Connectivity | ethernet |
 | Resolution | 4MP (4MP, 2560×1440) |
 | Sensor | 1/1.8" STARVIS CMOS |
 | Lens | 1× 6.25-300mm F1.4-F4.5 |

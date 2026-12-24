@@ -23,6 +23,8 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 
 - **Avigilon**: `weight_g` filled on 12 H4A bullet records from their stated weights (#512 by ajayraho, closes #455).
 - **Jovision**: `dimensions_mm` filled on 30 records, plus 16 plain weights, from their stated sizes (#513 by ajayraho, closes #457).
+- **Connectivity**: `ethernet` added on 34 Dahua, Hikvision and TKH Security cameras that already state an Ethernet speed (#525 by fazal-bhinder, closes #491).
+- **Streams**: `"unknown"` placeholder resolutions removed from the sub-streams of 30 Reolink cameras and one SV3C; the real values are left for a datasheet check (#526 by fazal-bhinder, closes #492).
 
 ### Added
 - **Uniview**: 12 EasyStar DL3 dual-light cameras (6MP and 8MP bullet, dome and turret models, fixed 2.8 mm and motorized 2.8–12 mm), each built from its official datasheet and listed on Uniview's NDAA compliance statement.
@@ -45,6 +47,11 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 - **Search** waits 150 ms after typing before filtering, and Enter applies it at once (#510 by Poonam146, closes #502).
 - **Compare picks** for cameras and recorders now survive reloads, and picks for records that no longer exist are dropped (#514 by m7wr, closes #503).
 - **Keyboard shortcuts**: press `?` for a help overlay, and `g` then `c`/`b`/`r`/`f`/`n` to jump between views (#517 by Poda204, closes #505).
+- **Theme** follows the system light/dark setting until you pick one with the toggle (#522 by SrivarsanK, closes #484).
+- **Sortable columns** in the camera finder work from the keyboard, and focus stays on the column after sorting (#523 by ezherulutas, closes #479).
+- **Multi-select filters** announce whether they're open, close with Escape or when you tab away, and return focus to the filter (#524 by ezherulutas, closes #480).
+- **Streams table** shows a dimmed dash instead of the word "unknown" for missing values (#527 by Aarpit688, closes #486).
+- **Skip to content** link and a `<main>` landmark for keyboard and screen-reader users (#529 by blazze-dev, closes #481).
 
 ### Tooling
 - **Tests**: `npm test` runs an automated suite for the build and lint scripts, with fixtures for each validation rule (#511 by Poda204, closes #498).
@@ -52,9 +59,11 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 - **Node version**: `.editorconfig`, `.nvmrc` and `engines: node >=20`, matching CI (#518 by Poda204, closes #499).
 - **Dead-source issue form**: a dedicated template for broken or wrong manufacturer links (#519 by Poda204, closes #501).
 - **API docs**: `docs/api.md` documents the static JSON API with response shapes and examples (#520 by Poda204, closes #506).
+- **Lint**: new advisory warning when `features` or `power.method` states a spec (IP rating, ONVIF, two-way audio, codecs, PoE) that the structured field leaves empty (#528 by enezmeric, closes #495).
+- **README**: a Contributors section with everyone's avatars (#521 by Poda204, closes #507).
 
 ### Contributors
-Thanks to **ezherulutas**, **kaanuunl**, **m7wr**, **ajayraho**, **Poonam146** and **Poda204** for their first contributions.
+Thanks to **ezherulutas**, **kaanuunl**, **m7wr**, **ajayraho**, **Poonam146**, **Poda204**, **fazal-bhinder**, **SrivarsanK**, **Aarpit688**, **enezmeric** and **blazze-dev** for their first contributions.
 
 ---
 

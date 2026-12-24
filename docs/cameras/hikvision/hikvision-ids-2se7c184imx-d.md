@@ -5,6 +5,7 @@
 | Brand | Hikvision |
 | Model | iDS-2SE7C184IMX-D |
 | Type | ptz |
+| Connectivity | ethernet |
 | Resolution | (8MP, 3840×2160) |
 | Lens | 4mm |
 | Night vision | hybrid (150m) |

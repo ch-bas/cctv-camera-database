@@ -26,7 +26,7 @@
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
 | main | 2880x1620 | 15 | H.265 |
-| sub | unknown | 15 | H.264 |
+| sub | — | 15 | H.264 |
 
 ## Features
 
