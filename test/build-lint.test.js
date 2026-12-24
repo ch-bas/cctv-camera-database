@@ -50,6 +50,29 @@ describe("build.js validation", () => {
 });
 
 describe("lint-data.js rules", () => {
+  it("warns about records that share a model or alias once spelling is ignored (W4 / #496)", () => {
+    const tmp = fs.mkdtempSync(path.join(os.tmpdir(), "cctv-lint-"));
+    try {
+      const brandDir = path.join(tmp, "acme");
+      fs.mkdirSync(brandDir, { recursive: true });
+      const add = (id, model, aliases) =>
+        fs.writeFileSync(path.join(brandDir, `${id}.json`), JSON.stringify({ id, model, aliases }, null, 2) + "\n");
+      add("a", "DH-TPC-1(SU)");
+      add("b", "TPC-1SU");
+      add("c", "CAM-2K");
+      add("d", "CAM-2K+");
+      add("e", "OTHER", ["cam 2 k"]);
+      add("f", "F-1", ["Series X"]);
+      add("g", "G-1", ["Series X"]);
+      const dupes = runLint(tmp).warnings;
+      assert.equal(dupes.length, 2, dupes.join("\n"));
+      assert.ok(dupes.some((w) => w.includes("a.json") && w.includes("b.json")));
+      assert.ok(dupes.some((w) => w.includes("c.json") && w.includes('e.json (alias "cam 2 k")')));
+    } finally {
+      fs.rmSync(tmp, { recursive: true, force: true });
+    }
+  });
+
   it("passes on valid camera fixture", () => {
     const res = runLint(VALID_DIR);
     assert.equal(res.files.length, 1);
