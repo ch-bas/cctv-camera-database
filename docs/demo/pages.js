@@ -194,7 +194,7 @@ const CMP_ROWS = [
   ['Brand', c => c.brand], ['Type', c => D.typeWord(c.type)], ['Status', c => c.status],
   ['Resolution', c => D.resText(c)], ['Megapixels', c => c.megapixels || null], ['Sensor', c => c.sensor], ['SoC / chipset', c => c.soc],
   ['Lens', c => c.lens ? [D.mm(c.lens.focal_length_mm), c.lens.aperture, c.lens.varifocal === true ? 'varifocal' : null].filter(Boolean).join(' · ') : null],
-  ['Field of view', c => c.field_of_view_deg], ['Night vision', c => D.nightText(c.night_vision)],
+  ['Field of view', c => D.fovText(c.field_of_view_deg)], ['Night vision', c => D.nightText(c.night_vision)],
   ['PTZ autotracking', c => D.yesNo(c.ptz && c.ptz.autotracking)], ['ONVIF PTZ', c => D.yesNo(c.ptz && c.ptz.onvif_ptz)],
   ['Codecs', c => D.list(c.video && c.video.codecs)], ['Max fps', c => c.video && c.video.max_fps],
   ['Streams', c => ((c.video && c.video.streams) || []).filter(Boolean).map(s => [s.name, s.resolution, D.isNum(s.fps) ? s.fps + 'fps' : null, s.codec].filter(Boolean).join(' ')).join('; ')],
