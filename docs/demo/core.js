@@ -139,9 +139,37 @@ D.byId = new Map();
 D.byBrand = new Map();     // brand name → cameras
 D.brandBySlug = new Map(); // slug → brand name
 const memo = {};
-const getJson = url => fetch(url).then(r => { if (!r.ok) throw new Error(url + ': HTTP ' + r.status); return r.json(); });
+/** Parse a JSON response and call onProgress(received, total) in bytes as it
+ *  downloads. total is null when the final size is not known: there is no
+ *  Content-Length, or it counts compressed bytes while the reader sees decoded
+ *  ones. Without streaming support this is a plain response.json(). */
+D.readJson = (res, onProgress) => {
+  if (!onProgress || !res.body || typeof res.body.getReader !== 'function' || typeof ReadableStream !== 'function') return res.json();
+  const encoding = (res.headers.get('Content-Encoding') || 'identity').trim().toLowerCase();
+  const length = Number(res.headers.get('Content-Length'));
+  let total = encoding === 'identity' && length > 0 ? length : null;
+  let received = 0;
+  const reader = res.body.getReader();
+  const counted = new ReadableStream({
+    async pull(controller) {
+      const { done, value } = await reader.read();
+      if (done) { controller.close(); return; }
+      received += value.byteLength;
+      if (received > total) total = null; // the header was not the decoded size
+      onProgress(received, total);
+      controller.enqueue(value);
+    },
+    cancel: reason => reader.cancel(reason),
+  });
+  return new Response(counted).json();
+};
+D.progressText = (received, total) => {
+  const mb = bytes => (bytes / 1048576).toFixed(1);
+  return total ? `${Math.floor(received / total * 100)}% (${mb(received)} of ${mb(total)} MB)` : `${mb(received)} MB downloaded`;
+};
+const getJson = (url, onProgress) => fetch(url).then(r => { if (!r.ok) throw new Error(url + ': HTTP ' + r.status); return D.readJson(r, onProgress); });
 
-D.loadCameras = () => memo.cams || (memo.cams = getJson('cameras.json').then(data => {
+D.loadCameras = onProgress => memo.cams || (memo.cams = getJson('cameras.json', onProgress).then(data => {
   const list = Array.isArray(data) ? data : (data && data.cameras) || [];
   D.cams = list.filter(c => c && c.id).map(D.prepCamera);
   for (const c of D.cams) {
@@ -417,6 +445,13 @@ function setupTheme() {
   D.setTheme(readSaved() || (lightScheme && lightScheme.matches ? 'light' : 'dark'));
 }
 
+function showBootProgress(received, total) {
+  const text = D.progressText(received, total), status = D.$('boot-status'), bar = D.$('boot-progress');
+  if (status.textContent === text) return;
+  status.textContent = text;
+  if (total) { bar.max = total; bar.value = received; } else bar.removeAttribute('value');
+}
+
 D.start = async () => {
   setupTheme();
   // The hash belongs to the router, so move focus here instead of following #main.
@@ -429,7 +464,7 @@ D.start = async () => {
   toTop.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
   setupShortcuts();
   try {
-    await D.loadCameras();
+    await D.loadCameras(showBootProgress);
   } catch (err) {
     D.$('boot').innerHTML = `<div class="empty"><h3>Failed to load cameras.json</h3><p>${D.esc(err.message)}</p>
       <p>Serve this folder with a static server (for example <code>python3 -m http.server</code> inside <code>docs/</code>); browsers block <code>fetch()</code> from <code>file://</code> pages.</p></div>`;
