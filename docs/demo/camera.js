@@ -270,7 +270,7 @@ D.cameraSpecCards = c => {
     ['SoC / chipset', c.soc],
     ['Lens', lensText || null],
     ['Lens count', D.isNum(lens.count) && lens.count > 1 ? String(lens.count) : null],
-    ['Field of view', c.field_of_view_deg != null ? String(c.field_of_view_deg) : null],
+    ['Field of view', D.fovText(c.field_of_view_deg)],
     ['Night vision', D.nightText(c.night_vision)],
     ['PTZ autotracking', D.yesNo(ptz.autotracking)],
     ['ONVIF PTZ', D.yesNo(ptz.onvif_ptz)],
