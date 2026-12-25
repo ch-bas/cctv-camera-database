@@ -148,7 +148,7 @@ function finder(el, params, lockBrand) {
     D.$('nf-table').innerHTML = list.length ? `<div class="dt-wrap"><table class="dt"><thead><tr>${COLS.map(([k, l, s]) => `<th ${s ? `class="sortable${sortKey === k ? ' sorted' : ''}" data-sort="${k}"` : ''} scope="col">${l}${sortKey === k ? (dir > 0 ? ' ↑' : ' ↓') : ''}</th>`).join('')}</tr></thead>
       <tbody>${list.slice(0, shown).map(r => `<tr>${COLS.map(([k]) => cell(r, k)).join('')}</tr>`).join('')}</tbody></table>
       ${list.length > shown ? `<div class="more-row"><button class="btn btn-sm" type="button" data-more>Show ${D.n(Math.min(100, list.length - shown))} more</button></div>` : ''}</div>`
-      : '<div class="empty"><h3>No recorders match</h3><p>Loosen a filter.</p></div>';
+      : '<div class="empty"><h2>No recorders match</h2><p>Loosen a filter.</p></div>';
   };
   const chips = () => {
     const c = [];
@@ -199,7 +199,7 @@ const needNvrs = async (el, alive) => {
     if (valid.length !== picks.length) { picks = valid; savePicks(); }
     return alive();
   } catch (e) {
-    el.innerHTML = `<div class="empty"><h3>Recorders unavailable</h3><p>nvrs.json could not be loaded (${esc(e.message)}).</p></div>`; return false;
+    el.innerHTML = `<div class="empty"><h2>Recorders unavailable</h2><p>nvrs.json could not be loaded (${esc(e.message)}).</p></div>`; return false;
   }
 };
 
@@ -262,7 +262,7 @@ D.route('nvr-compare', /^\/nvrs\/compare$/, async (el, _m, params, alive) => {
 D.route('nvrs-brand', /^\/nvrs\/([^/]+)$/, async (el, [slug], params, alive) => {
   if (!await needNvrs(el, alive)) return;
   const name = [...new Set(D.nvrs.map(r => r.brand))].find(b => D.slug(b) === slug);
-  if (!name) { el.innerHTML = `<div class="empty"><h3>No recorders for “${esc(slug)}”</h3><p><a href="#/nvrs">All recorders</a></p></div>`; return; }
+  if (!name) { el.innerHTML = `<div class="empty"><h2>No recorders for “${esc(slug)}”</h2><p><a href="#/nvrs">All recorders</a></p></div>`; return; }
   D.setTitle(name + ' recorders');
   const recs = D.nvrs.filter(r => r.brand === name);
   const k = { nvr: 0, dvr: 0, hybrid: 0 }; for (const r of recs) if (r.kind in k) k[r.kind]++;
@@ -304,7 +304,7 @@ const camerasFor = r => {
 D.route('nvr', /^\/nvr\/(.+)$/, async (el, [id], params, alive) => {
   if (!await needNvrs(el, alive)) return;
   const r = D.nvrById.get(id);
-  if (!r) { el.innerHTML = `<div class="empty"><h3>Recorder not found</h3><p><a href="#/nvrs">Recorder finder</a></p></div>`; return; }
+  if (!r) { el.innerHTML = `<div class="empty"><h2>Recorder not found</h2><p><a href="#/nvrs">Recorder finder</a></p></div>`; return; }
   D.setTitle(r.brand + ' ' + r.model);
   const ch = r.channels || {}, st = r.storage || {}, v = r.video || {}, bw = r.bandwidth || {}, poe = r.poe || {}, net = r.network || {}, pw = r.power || {}, au = r.audio || {}, al = r.alarm || {};
   const picked = picks.includes(r.id);
@@ -342,10 +342,10 @@ D.route('nvr', /^\/nvr\/(.+)$/, async (el, [id], params, alive) => {
       ${card('Identity', kv([['Series', r.series], ['Aliases / SKUs', D.list(r.aliases)], ['Released', r.release_year != null ? String(r.release_year) : null], ['NDAA compliant', D.yesNo(r.ndaa_compliant)],
         ['Dataset id', r.id], ['Added to dataset', r.added], ['Last verified', r.last_verified]]))}
     </div>
-    ${(r.features || []).length ? `<div class="card" style="margin-top:14px"><h3>Features</h3><div class="features-list">${r.features.map(f => `<span class="feature-tag">${esc(f)}</span>`).join('')}</div></div>` : ''}
+    ${(r.features || []).length ? `<div class="card" style="margin-top:14px"><h2 class="card-title">Features</h2><div class="features-list">${r.features.map(f => `<span class="feature-tag">${esc(f)}</span>`).join('')}</div></div>` : ''}
     ${(r.notes || []).length ? card('Notes', `<ul style="margin-left:18px">${(Array.isArray(r.notes) ? r.notes : [r.notes]).map(n => `<li>${esc(n)}</li>`).join('')}</ul>`).replace('<div class="card">', '<div class="card" style="margin-top:14px">') : ''}
     <h2 class="sec">Cameras that should work</h2><div id="nv-cams"><p class="muted">Matching cameras…</p></div>
-    ${(r.sources || []).length ? `<div class="card" style="margin-top:14px"><h3>Sources</h3>${r.sources.map(s => `<div style="word-break:break-all">${D.ext(s)}</div>`).join('')}</div>` : ''}`;
+    ${(r.sources || []).length ? `<div class="card" style="margin-top:14px"><h2 class="card-title">Sources</h2>${r.sources.map(s => `<div style="word-break:break-all">${D.ext(s)}</div>`).join('')}</div>` : ''}`;
   D.$('nv-pick').onclick = () => {
     if (picks.includes(r.id)) picks = picks.filter(x => x !== r.id); else if (picks.length < 4) picks.push(r.id); else { D.flash('You can compare up to 4 recorders.'); return; }
     savePicks();

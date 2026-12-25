@@ -45,7 +45,7 @@ D.route('brands', /^\/brands$/, async (el, _m, params) => {
 /* ══ Brand page (#/brand/<slug>) ═══════════════════════════════ */
 D.route('brand', /^\/brand\/([^/]+)$/, async (el, [slug], params, alive) => {
   const name = D.brandBySlug.get(slug);
-  if (!name) { el.innerHTML = `<div class="empty"><h3>Brand not found</h3><p><a href="#/brands">All brands</a></p></div>`; return; }
+  if (!name) { el.innerHTML = `<div class="empty"><h2>Brand not found</h2><p><a href="#/brands">All brands</a></p></div>`; return; }
   await D.loadRtsp();
   if (!alive()) return;
   D.setTitle(name + ' cameras');
@@ -171,7 +171,7 @@ D.route('collections', /^\/collections$/, el => {
 }, { nav: 'collections' });
 D.route('collection', /^\/collections\/([^/]+)$/, (el, [slug]) => {
   const col = COLLECTIONS.find(c => c.slug === slug);
-  if (!col) { el.innerHTML = `<div class="empty"><h3>Collection not found</h3><p><a href="#/collections">All collections</a></p></div>`; return; }
+  if (!col) { el.innerHTML = `<div class="empty"><h2>Collection not found</h2><p><a href="#/collections">All collections</a></p></div>`; return; }
   D.setTitle(col.title);
   // Brand-balanced order, current models first, so one big brand doesn't fill the top.
   const cams = D.cams.filter(col.match);
@@ -237,7 +237,7 @@ D.route('compare', /^\/compare$/, (el, _m, params) => {
   };
   const draw = () => {
     const cams = ids.map(id => D.byId.get(id));
-    if (!cams.length) { D.$('cmp-out').innerHTML = '<div class="empty"><h3>Nothing to compare yet</h3><p>Add cameras with the search above, or tick cameras in the finder.</p></div>'; return; }
+    if (!cams.length) { D.$('cmp-out').innerHTML = '<div class="empty"><h2>Nothing to compare yet</h2><p>Add cameras with the search above, or tick cameras in the finder.</p></div>'; return; }
     const rows = CMP_ROWS.map(([label, fn]) => {
       const vals = cams.map(c => { const v = fn(c); return v == null || v === '' ? null : String(v); });
       if (vals.every(v => v == null)) return '';
@@ -320,7 +320,7 @@ D.route('rtsp-brand', /^\/rtsp\/([^/]+)$/, async (el, [id]) => {
   const camBrand = [...D.byBrand.keys()].find(b => D.guideIdFor(b) === id || D.slug(b) === id) || null;
   const derived = camBrand ? derivedPatterns(camBrand) : [];
   const title = (g && g.brand) || camBrand;
-  if (!title) { el.innerHTML = `<div class="empty"><h3>No RTSP data for “${esc(id)}”</h3><p><a href="#/rtsp">All brands</a></p></div>`; return; }
+  if (!title) { el.innerHTML = `<div class="empty"><h2>No RTSP data for “${esc(id)}”</h2><p><a href="#/rtsp">All brands</a></p></div>`; return; }
   D.setTitle(title + ' RTSP URL');
   const templates = (g && g.templates) || [];
   el.innerHTML = `${D.crumbs([['Cameras', '#/'], ['RTSP URLs', '#/rtsp'], [title]])}
@@ -330,7 +330,7 @@ D.route('rtsp-brand', /^\/rtsp\/([^/]+)$/, async (el, [id]) => {
       ${camBrand ? `<a class="badge badge-info" href="${D.brandHref(camBrand)}">${D.n(D.byBrand.get(camBrand).length)} ${esc(camBrand)} cameras</a>` : ''}</div>
     ${templates.length ? `<h2 class="sec">Stream paths</h2><div class="dt-wrap"><table class="dt"><thead><tr><th>Stream</th><th>Path</th><th>Port</th><th>Codec</th><th></th></tr></thead><tbody>
       ${templates.map(t => `<tr><td>${esc(t.stream || '—')}</td><td class="mono wrap">${esc(t.path)}</td><td>${esc(D.templatePort(t, g) != null ? D.templatePort(t, g) : '—')}</td><td>${esc(t.codec || '—')}</td><td>${t.verified === false ? badge('Not confirmed', 'badge-warn') : ''}</td></tr>`).join('')}</tbody></table></div>` : ''}
-    ${g && g.notes ? `<div class="card" style="margin-top:14px"><h3>Notes</h3><p>${linkify(g.notes)}</p></div>` : ''}
+    ${g && g.notes ? `<div class="card" style="margin-top:14px"><h2 class="card-title">Notes</h2><p>${linkify(g.notes)}</p></div>` : ''}
     ${templates.length ? `<h2 class="sec">URL builder</h2><div class="card">
       <div class="fields">
         <label class="field"><span>Stream</span><select id="rb-t">${templates.map((t, i) => `<option value="${i}">${esc(t.stream || 'stream ' + (i + 1))} — ${esc(t.path)}</option>`).join('')}</select></label>

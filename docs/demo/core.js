@@ -83,7 +83,8 @@ D.kv = rows => {
     .map(([k, v, raw]) => `<tr><th scope="row">${D.esc(k)}</th><td>${raw ? v : D.esc(v)}</td></tr>`).join('');
   return body ? `<table class="kv">${body}</table>` : '';
 };
-D.card = (title, inner) => inner ? `<div class="card">${title ? `<h3>${D.esc(title)}</h3>` : ''}${inner}</div>` : '';
+/** Card with a title. Pass the heading level when the card is not directly below an h1. */
+D.card = (title, inner, level = 2) => inner ? `<div class="card">${title ? `<h${level} class="card-title">${D.esc(title)}</h${level}>` : ''}${inner}</div>` : '';
 D.badge = (text, cls) => `<span class="badge ${cls || 'badge-plain'}">${D.esc(text)}</span>`;
 D.crumbs = parts => `<nav class="crumbs" aria-label="Breadcrumb">${parts.map(([t, h]) => h ? `<a href="${D.esc(h)}">${D.esc(t)}</a>` : `<span>${D.esc(t)}</span>`).join('<span class="sep">›</span>')}</nav>`;
 
@@ -367,7 +368,7 @@ D.dispatch = async () => {
     try {
       await route.render(page, match.slice(1).map(s => { try { return decodeURIComponent(s); } catch (e) { return s; } }), params, () => token === renderToken);
     } catch (err) {
-      if (token === renderToken) page.innerHTML = `<div class="empty"><h3>Could not render this view</h3><p>${D.esc(err && err.message || err)}</p></div>`;
+      if (token === renderToken) page.innerHTML = `<div class="empty"><h2>Could not render this view</h2><p>${D.esc(err && err.message || err)}</p></div>`;
       console.error(err);
     }
   }
@@ -378,7 +379,7 @@ D.dispatch = async () => {
 D.setTitle = t => { D.title = t + ' · CCTV Camera Database'; document.title = D.title + ' (offline)'; };
 
 D.route('notfound', /^$/, el => {
-  el.innerHTML = `<div class="empty"><h3>Page not found</h3><p><a href="#/">Back to the camera finder</a></p></div>`;
+  el.innerHTML = `<div class="empty"><h2>Page not found</h2><p><a href="#/">Back to the camera finder</a></p></div>`;
 });
 
 /* ── Theme, back-to-top, start-up ──────────────────────────────── */
@@ -431,7 +432,7 @@ D.start = async () => {
   try {
     await D.loadCameras();
   } catch (err) {
-    D.$('boot').innerHTML = `<div class="empty"><h3>Failed to load cameras.json</h3><p>${D.esc(err.message)}</p>
+    D.$('boot').innerHTML = `<div class="empty"><h2>Failed to load cameras.json</h2><p>${D.esc(err.message)}</p>
       <p>Serve this folder with a static server (for example <code>python3 -m http.server</code> inside <code>docs/</code>); browsers block <code>fetch()</code> from <code>file://</code> pages.</p></div>`;
     return;
   }
