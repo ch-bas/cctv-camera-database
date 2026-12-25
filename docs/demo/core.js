@@ -371,6 +371,16 @@ D.dispatch = async () => {
       console.error(err);
     }
   }
+  if (token === renderToken && prev && prev.path !== path) {
+    // The finder shares the site heading. Preserve its restored scroll position.
+    const heading = route.name === 'home'
+      ? document.querySelector('header h1')
+      : page.querySelector('h1') || page.querySelector('h2, h3, h4, h5, h6');
+    if (heading) {
+      heading.tabIndex = -1;
+      heading.focus({ preventScroll: true });
+    }
+  }
   D.renderTray();
   document.title = (D.title || 'CCTV Camera Database') + ' (offline)';
   D.title = null;
