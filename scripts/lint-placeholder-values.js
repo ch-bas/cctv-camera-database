@@ -9,7 +9,11 @@ const PLACEHOLDERS = new Set([
   "unknown", "n/a", "na", "tbd", "none", "-", "?", "null", "undefined",
 ]);
 const FREE_TEXT_FIELDS = new Set(["features", "release_notes", "community_notes"]);
-const ENUM_PATHS = new Set(["night_vision.type", "ptz.onvif_ptz"]);
+const ENUM_PATHS = new Set([
+  "night_vision.type",
+  "ptz.onvif_ptz",
+  "home_assistant.integration",
+]);
 
 function lintPlaceholders({ camDir = CAM_DIR, silent = false, exitOnError = true } = {}) {
   const errors = [];

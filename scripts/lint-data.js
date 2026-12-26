@@ -80,6 +80,14 @@ function lintCameras({ camDir = CAM_DIR, fix = FIX, exitOnError = true, silent =
 
   const errors = [];
   const warnings = [];
+
+  const placeholderResult = lintPlaceholders({
+    camDir,
+    silent,
+    exitOnError: false,
+  });
+
+  errors.push(...placeholderResult.errors);
   const bySource = {}; // url -> [id, ...]
   const featureWarnings = []; // W3, listed after the other warnings
   const featureCounts = {}; // field -> number of W3 warnings
