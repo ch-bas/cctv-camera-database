@@ -45,6 +45,19 @@ D.nvLabel = t => D.NV[t] || t;
 D.envLabel = e => e === 'indoor' ? 'Indoor' : e === 'outdoor' ? 'Outdoor' : e;
 D.envText = env => ['indoor', 'outdoor'].filter(e => (env || []).includes(e)).map(D.envLabel).join('/');
 D.list = (arr, fn) => (Array.isArray(arr) ? arr : []).map(fn || (x => x)).filter(x => x != null && x !== '').join(', ');
+/** Numbers in a field-of-view text that are not angles. */
+const FOV_NOT_ANGLE = [
+  /\b\d+:\d+\b/,                                             // aspect ratio: 16:9
+  /\b(?:ch|channels?|gen)\s*\d+(?:\/\d+)*/,                  // channel 2
+  /\b(?![hvd]\d)[a-z]+-?\d+(?:\.\d+)?/,                      // lens or model name: L12, but not H110
+  /\b\d+(?:x(?!\d)|f\b|-lens\b| repositionable\b)/,          // zoom or count: 30x, 4-lens
+  /\b[\d.]+(?:(?:[-–~\/+,]| (?:to|or|and) )[\d.]+)*\s*(?:mm|mp|k|px|p|hz|%)(?![a-z])/, // 2.8-12 mm, 1080p, ±5%
+  /\b[\d.]+(?: [-\/] [\d.]+)+\s*mm(?!\s*:)/,                 // 2.8 / 4 mm, but not "105 / 4mm: 89"
+].map(r => r.source).join('|');
+const FOV_NUMBER = new RegExp(`${FOV_NOT_ANGLE}|(\\d+(?:\\.\\d+)?)(?:\\s*(?:°|deg(?:rees?)?\\b))?`, 'gi');
+/** Field of view with degree signs (display only): "102-31" → "102°–31°". */
+D.fovText = v => v == null || v === '' ? null
+  : String(v).replace(FOV_NUMBER, (m, angle) => angle ? angle + '°' : m).replace(/°\s*-\s*(?=\d+(?:\.\d+)?°)/g, '°–');
 D.mp = c => (c.resolution && D.isNum(c.resolution.megapixels)) ? c.resolution.megapixels : 0;
 D.isCoax = c => (c.connectivity || []).includes('coax');
 D.isIp = c => (c.connectivity || []).some(x => x !== 'coax');
