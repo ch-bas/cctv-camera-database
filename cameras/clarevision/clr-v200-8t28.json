@@ -30,41 +30,34 @@
     "max_fps": 20,
     "streams": [
       {
-        "name": "main",
-        "resolution": "3840x2160",
-        "fps": 20
-      },
-      {
         "name": "sub",
-        "resolution": "720x480"
+        "resolution": "720x480",
+        "fps": 30
       },
       {
         "name": "third",
-        "resolution": "1280x720"
+        "resolution": "1280x720",
+        "fps": 15
       }
     ]
   },
-  "sensor": "Sony Starvis CMOS",
+  "sensor": "Sony Starvis",
   "lens": {
     "count": 1,
     "focal_length_mm": "2.8",
-    "aperture": "F1.6",
     "varifocal": false
   },
   "field_of_view_deg": "108",
   "night_vision": {
-    "type": "ir",
-    "range_m": 25,
-    "min_lux_color": 0.01
+    "type": "ir"
   },
   "power": {
-    "method": "PoE (IEEE 802.3af) or DC 12V"
+    "method": "PoE (IEEE 802.3af) / DC 12V",
+    "voltage": "DC 12V"
   },
   "storage": {
     "onboard": true,
-    "max_microsd_gb": 512,
-    "nvr_compatible": true,
-    "cloud": false
+    "max_microsd_gb": 512
   },
   "protocols": [
     "onvif",
@@ -75,15 +68,21 @@
     "microphone": true
   },
   "features": [
-    "WDR",
+    "True WDR",
+    "3D DNR",
+    "BLC",
     "line crossing detection",
     "loitering detection",
     "human body detection",
+    "intrusion detection",
+    "people gathering detection",
+    "alarm I/O (1/1)",
+    "Control4 driver",
     "NDAA compliant"
   ],
-  "operating_temp_c": "-30 to 60",
+  "operating_temp_c": "-20 to 60",
   "dimensions_mm": "114.3 x 93.98",
-  "weight_g": 1134,
+  "weight_g": 1133.98,
   "markets": [
     "us"
   ],
@@ -112,9 +111,10 @@
       "notes": "Add as Generic/ONVIF with the ClareVision RTSP paths /0 (main) and /1 (sub). The current CLR-V line does not use Hikvision /Streaming/Channels paths."
     }
   },
-  "last_verified": "2026-10-01",
+  "last_verified": "2026-12-28",
   "environment": [
     "outdoor"
   ],
-  "cloud_dependency": "local"
+  "cloud_dependency": "local",
+  "release_notes": "Self-contradictory sheet: IR range is 25 m in the spec table but 20 m in the highlights, so night-vision range is omitted; the Image sensor and Frame rate lines give 3840x2160 @ 20 FPS but the Streams line gives the main stream at max resolution and 30 FPS, so the main-stream entry is omitted."
 }
