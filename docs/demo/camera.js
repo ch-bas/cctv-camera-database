@@ -260,7 +260,7 @@ D.describeCamera = c => {
 };
 
 /* ── Spec cards (shared by the page and the drawer) ───────────── */
-D.cameraSpecCards = c => {
+D.cameraSpecCards = (c, level = 2) => {
   const lens = c.lens || {}, ptz = c.ptz || {}, v = c.video || {}, pw = c.power || {}, st = c.storage || {}, au = c.audio || {}, net = c.network || {};
   const lensText = [D.mm(lens.focal_length_mm), lens.aperture, lens.varifocal === true ? 'varifocal' : null].filter(Boolean).join(' · ');
   const imaging = kv([
@@ -321,18 +321,18 @@ D.cameraSpecCards = c => {
     ['Last verified', c.last_verified],
   ]);
   return `<div class="grid grid-2">
-    ${card('Imaging', imaging)}${card('Video', video + D.streamsTable(c))}
-    ${card('Connectivity & power', conn)}${card('Storage & audio', storage)}
-    ${card('Physical', physical)}${card('Lifecycle & identity', life)}
+    ${card('Imaging', imaging, level)}${card('Video', video + D.streamsTable(c, level + 1), level)}
+    ${card('Connectivity & power', conn, level)}${card('Storage & audio', storage, level)}
+    ${card('Physical', physical, level)}${card('Lifecycle & identity', life, level)}
   </div>`;
 };
-D.streamsTable = c => {
+D.streamsTable = (c, level = 3) => {
   const streams = ((c.video && c.video.streams) || []).filter(Boolean);
   if (!streams.length) return '';
   const dash = '<span class="dim">—</span>';
   const known = v => v != null && String(v).trim() !== '' && String(v).trim().toLowerCase() !== 'unknown';
   const rows = streams.map(s => `<tr><td>${known(s.name) ? esc(s.name) : dash}</td><td>${known(s.resolution) ? esc(String(s.resolution).replace(/\s*[x×]\s*/i, '×')) : dash}</td><td>${D.isNum(s.fps) ? esc(s.fps) : dash}</td><td>${known(s.codec) ? esc(s.codec) : dash}</td></tr>`).join('');
-  return `<h3 class="sub">Streams</h3><div class="dt-wrap"><table class="dt"><thead><tr><th>Stream</th><th>Resolution</th><th>FPS</th><th>Codec</th></tr></thead><tbody>${rows}</tbody></table></div>`;
+  return `<h${level} class="sub">Streams</h${level}><div class="dt-wrap"><table class="dt"><thead><tr><th>Stream</th><th>Resolution</th><th>FPS</th><th>Codec</th></tr></thead><tbody>${rows}</tbody></table></div>`;
 };
 D.cameraBadges = c => {
   const b = [];
@@ -361,7 +361,8 @@ const ACCESS_NOTE = {
 
 /* ── Integration section (RTSP builder + Frigate/HA/Blue Iris) ──── */
 D.creds = { ip: '', user: '', pass: '' };
-function integrationHtml(c) {
+function integrationHtml(c, level = 2) {
+  const subTag = `h${level + 1}`;
   const cfg = c.configs || {};
   const f = cfg.frigate;
   const acc = D.streamAccess(c);
@@ -369,7 +370,7 @@ function integrationHtml(c) {
   let out = '';
   if (ACCESS_NOTE[acc]) out += `<div class="notice info">${esc(ACCESS_NOTE[acc])}</div>`;
   if (fs && fs.main) {
-    out += `<h3 class="sub">RTSP URL builder</h3>
+    out += `<${subTag} class="sub">RTSP URL builder</${subTag}>
       <p class="muted small">Fill in your camera's address and login; the fields stay on this page and are never sent anywhere.</p>
       <div class="fields" style="margin:8px 0">
         <label class="field"><span>IP address / host</span><input data-cred="ip" value="${esc(D.creds.ip)}" placeholder="192.168.1.100" autocomplete="off"></label>
@@ -380,23 +381,23 @@ function integrationHtml(c) {
       ${fs.brandDefault ? `<p class="muted small">This record has no RTSP template of its own; the URLs above come from the <a href="#/rtsp/${esc(fs.guide.brand_id)}">${esc(fs.guide.brand)} RTSP guide</a>. Check them against your camera.</p>` : ''}`;
   }
   if (fs) {
-    out += `<h3 class="sub">Frigate${fs.verified ? ' ' + badge('Community-verified', 'badge-ok') : ''}</h3>
+    out += `<${subTag} class="sub">Frigate${fs.verified ? ' ' + badge('Community-verified', 'badge-ok') : ''}</${subTag}>
       ${fs.verified && f && (f.tested_by || f.tested_version) ? `<p class="muted small">Tested${f.tested_by ? ' by ' + esc(f.tested_by) : ''}${f.tested_version ? ' on Frigate ' + esc(f.tested_version) : ''}. Shown exactly as tested.</p>` : ''}
       <div id="frigate-out"></div>
       ${f && f.notes ? `<p class="config-note">${esc(f.notes)}</p>` : ''}
       ${D.kv([['Recommended stream type', f && f.recommended_stream_type], ['ONVIF port', f && D.isNum(f.onvif_port) ? String(f.onvif_port) : null], ['Frigate autotracking', D.yesNo(f && f.autotracking)], ['Two-way audio (go2rtc)', D.yesNo(f && f.two_way_audio)]])}`;
   } else if (f) {
-    out += `<h3 class="sub">Frigate</h3>${f.notes ? `<p class="config-note">${esc(f.notes)}</p>` : '<p class="muted small">No stream path is recorded for this camera.</p>'}`;
+    out += `<${subTag} class="sub">Frigate</${subTag}>${f.notes ? `<p class="config-note">${esc(f.notes)}</p>` : '<p class="muted small">No stream path is recorded for this camera.</p>'}`;
   }
   const ha = cfg.home_assistant;
   if (ha) {
-    out += `<h3 class="sub">Home Assistant</h3>${D.kv([
+    out += `<${subTag} class="sub">Home Assistant</${subTag}>${D.kv([
       ['Integration', ha.integration], ['Connection', ha.connection_type], ['Doorbell button event', D.yesNo(ha.doorbell_button)],
       ['Two-way audio', D.yesNo(ha.two_way_audio)], ['ONVIF events', D.yesNo(ha.onvif_events)]])}${ha.notes ? `<p class="config-note">${esc(ha.notes)}</p>` : ''}`;
   }
   const bi = cfg.blue_iris;
-  if (bi) out += `<h3 class="sub">Blue Iris</h3>${D.kv([['Camera profile', bi.profile]])}${bi.notes ? `<p class="config-note">${esc(bi.notes)}</p>` : ''}`;
-  return out ? card('Streams & integrations', out) : '';
+  if (bi) out += `<${subTag} class="sub">Blue Iris</${subTag}>${D.kv([['Camera profile', bi.profile]])}${bi.notes ? `<p class="config-note">${esc(bi.notes)}</p>` : ''}`;
+  return out ? card('Streams & integrations', out, level) : '';
 }
 function wireIntegration(root, c) {
   const fs = D.frigateSettings(c);
@@ -416,16 +417,16 @@ function wireIntegration(root, c) {
   draw();
 }
 
-function notesHtml(c) {
+function notesHtml(c, level = 2) {
   const notes = (c.community_notes || []).filter(n => n && n.note);
   if (!notes.length) return '';
   return card('Community notes', '<p class="muted small" style="margin-bottom:8px">Reported by users, kept separate from datasheet specs.</p>' + notes.map(n => `<div class="note-card">${esc(n.note)}
-    <div class="meta">${[n.category ? badge(n.category, 'badge-plain') : '', n.firmware ? 'Firmware ' + esc(n.firmware) : '', n.reported_by ? 'by ' + esc(n.reported_by) : '', n.date ? esc(n.date) : '', n.source ? D.ext(n.source, 'source') : ''].filter(Boolean).join(' · ')}</div></div>`).join(''));
+    <div class="meta">${[n.category ? badge(n.category, 'badge-plain') : '', n.firmware ? 'Firmware ' + esc(n.firmware) : '', n.reported_by ? 'by ' + esc(n.reported_by) : '', n.date ? esc(n.date) : '', n.source ? D.ext(n.source, 'source') : ''].filter(Boolean).join(' · ')}</div></div>`).join(''), level);
 }
-function sourcesHtml(c) {
+function sourcesHtml(c, level = 2) {
   const src = (c.sources || []).filter(Boolean);
   if (!src.length && !c.last_verified) return '';
-  return card('Sources', src.map(s => `<div style="word-break:break-all">${D.ext(s)}</div>`).join('') + (c.last_verified ? `<p class="muted small" style="margin-top:8px">Last verified ${esc(c.last_verified)}</p>` : ''));
+  return card('Sources', src.map(s => `<div style="word-break:break-all">${D.ext(s)}</div>`).join('') + (c.last_verified ? `<p class="muted small" style="margin-top:8px">Last verified ${esc(c.last_verified)}</p>` : ''), level);
 }
 
 /* ── Recorder compatibility (lazy: needs nvrs.json) ─────────────── */
@@ -518,7 +519,7 @@ async function compatInto(el, c, alive) {
 /* ── Camera page ───────────────────────────────────────────────── */
 D.route('camera', /^\/camera\/(.+)$/, async (el, [id], params, alive) => {
   const c = D.byId.get(id);
-  if (!c) { el.innerHTML = `<div class="empty"><h3>Camera not found</h3><p>No camera with id <code>${esc(id)}</code> in this cameras.json. <a href="#/">Search the finder</a>.</p></div>`; return; }
+  if (!c) { el.innerHTML = `<div class="empty"><h2>Camera not found</h2><p>No camera with id <code>${esc(id)}</code> in this cameras.json. <a href="#/">Search the finder</a>.</p></div>`; return; }
   await D.loadRtsp();
   if (!alive()) return;
   D.setTitle(D.camName(c));
@@ -538,10 +539,10 @@ D.route('camera', /^\/camera\/(.+)$/, async (el, [id], params, alive) => {
       <button class="btn btn-sm" id="cam-json" type="button">↓ JSON record</button>
     </div>
     ${D.cameraSpecCards(c)}
-    ${(c.features || []).length ? `<div class="card" style="margin-top:14px"><h3>Features</h3><div class="features-list">${c.features.map(f => `<span class="feature-tag">${esc(f)}</span>`).join('')}</div></div>` : ''}
+    ${(c.features || []).length ? `<div class="card" style="margin-top:14px"><h2 class="card-title">Features</h2><div class="features-list">${c.features.map(f => `<span class="feature-tag">${esc(f)}</span>`).join('')}</div></div>` : ''}
     <div style="margin-top:14px">${integrationHtml(c)}</div>
     <div style="margin-top:14px">${notesHtml(c)}</div>
-    <div style="margin-top:14px" id="cam-compat"><div class="card"><h3>Recorders</h3><p class="muted">Loading recorders…</p></div></div>
+    <div style="margin-top:14px" id="cam-compat"><div class="card"><h2 class="card-title">Recorders</h2><p class="muted">Loading recorders…</p></div></div>
     <div style="margin-top:14px">${sourcesHtml(c)}</div>
     ${same.length ? `<h2 class="sec">More ${esc(c.brand)} ${esc(D.typeWord(c.type))} cameras</h2><div class="grid grid-tiles">${same.map(x => `<a class="tile" href="${D.camHref(x)}"><div class="t-name">${esc(x.model)}</div><div class="t-meta">${esc([x.megapixels ? x.megapixels + ' MP' : null, x.nv_type !== 'unknown' ? D.nvLabel(x.nv_type) : null, x.status === 'discontinued' ? 'discontinued' : null].filter(Boolean).join(' · '))}</div></a>`).join('')}</div>
       <p style="margin-top:8px"><a href="${D.brandHref(c.brand)}">All ${esc(c.brand)} cameras →</a></p>` : ''}`;
@@ -564,10 +565,10 @@ D.openDrawer = c => {
       <div class="drawer-actions"><a class="btn btn-sm btn-primary" href="${D.camHref(c)}">Full spec page →</a></div>
       ${D.cameraBadges(c)}
       <p style="margin-bottom:14px">${esc(D.describeCamera(c))}</p>
-      ${D.cameraSpecCards(c).replace('grid grid-2', 'grid')}
-      <div style="margin-top:14px">${integrationHtml(c)}</div>
-      <div style="margin-top:14px">${notesHtml(c)}</div>
-      <div style="margin-top:14px">${sourcesHtml(c)}</div>`;
+      ${D.cameraSpecCards(c, 3).replace('grid grid-2', 'grid')}
+      <div style="margin-top:14px">${integrationHtml(c, 3)}</div>
+      <div style="margin-top:14px">${notesHtml(c, 3)}</div>
+      <div style="margin-top:14px">${sourcesHtml(c, 3)}</div>`;
     wireIntegration(D.$('drawer-content'), c);
     D.$('overlay').classList.add('open');
     D.$('drawer').classList.add('open');
