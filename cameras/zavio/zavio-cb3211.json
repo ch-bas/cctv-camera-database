@@ -19,12 +19,9 @@
     "aperture": "F1.8",
     "varifocal": false
   },
-  "field_of_view_deg": "96 / 82",
   "night_vision": {
     "type": "ir",
-    "range_m": 25,
-    "min_lux_color": 0.05,
-    "min_lux": 0.005
+    "range_m": 25
   },
   "video": {
     "codecs": [
@@ -37,14 +34,11 @@
       {
         "name": "main",
         "resolution": "1920x1080",
-        "fps": 25,
-        "codec": "H.265"
+        "fps": 25
       },
       {
         "name": "sub",
-        "resolution": "640x480",
-        "fps": 25,
-        "codec": "H.265"
+        "resolution": "640x480"
       }
     ]
   },
@@ -56,7 +50,8 @@
     "dc"
   ],
   "power": {
-    "method": "12 VDC / PoE 802.3af"
+    "method": "12V DC & PoE (802.3af)",
+    "voltage": "12 VDC"
   },
   "protocols": [
     "onvif",
@@ -68,8 +63,6 @@
     "nvr_compatible": true
   },
   "audio": {
-    "microphone": true,
-    "speaker": true,
     "two_way": true
   },
   "ip_rating": "IP66",
@@ -81,15 +74,16 @@
     "indoor"
   ],
   "features": [
-    "Smart Codec + H.265 (up to 80% bandwidth reduction)",
-    "Smart IR",
+    "Smart Codec + H.265",
+    "25m Smart IR range",
     "ROI (Region of Interest)",
     "Corridor mode",
     "D-WDR",
+    "Two-way audio (full duplex), line in/line out",
+    "2 alarm in / 1 alarm out",
     "ONVIF 2.4 & Profile S"
   ],
   "status": "discontinued",
-  "release_year": 2019,
   "markets": [
     "global"
   ],
@@ -97,7 +91,7 @@
   "sources": [
     "http://web.archive.org/web/20220124043059id_/http://www.zavio.com/downloads/product/150/datasheet_CB3211_20191001.pdf"
   ],
-  "last_verified": "2026-09-22",
+  "last_verified": "2026-12-28",
   "configs": {
     "frigate": {
       "recommended_stream_type": "go2rtc",
@@ -113,5 +107,9 @@
       "profile": "Generic/ONVIF",
       "notes": "Generic ONVIF/RTSP."
     }
-  }
+  },
+  "network": {
+    "ethernet_speed_mbps": 100
+  },
+  "release_notes": "Datasheet gives two horizontal view angles (96° / 82°) for its single 3.6mm F1.8 lens, without saying which applies, so field_of_view_deg is omitted. Its minimum-illumination figures are quoted at F2.0 although the lens is F1.8. Minimum illumination is left out: the shared datasheet quotes it at F2.0, the aperture of the 2.8 mm variant, not this model's 3.6 mm F1.8 lens."
 }
