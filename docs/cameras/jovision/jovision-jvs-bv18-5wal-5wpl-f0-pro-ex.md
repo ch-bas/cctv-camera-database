@@ -13,6 +13,7 @@
 | Night vision | color (65m), 0.0005 lux color |
 | Protocols | onvif, rtsp, http, p2p |
 | IP rating | IP67 |
+| Operating temp | -20 to 60°C |
 
 ## Features
 

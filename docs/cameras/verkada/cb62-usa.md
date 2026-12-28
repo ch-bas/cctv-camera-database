@@ -17,6 +17,7 @@
 | Protocols | http |
 | IP rating | IP66 |
 | Two-way audio | No |
+| Operating temp | -40 to 60°C |
 | Released | 2024 |
 
 ## Features

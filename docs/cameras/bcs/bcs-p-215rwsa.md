@@ -10,6 +10,7 @@
 | Sensor | 1/2.7" 5MP Starlight CMOS |
 | Lens | 1× 2.8 (fixed)mm F1.6 |
 | Night vision | ir (30m) |
+| Storage | microSD ≤ 128GB |
 | Protocols | rtsp, onvif |
 | IP rating | IP67 |
 | IK rating | IK10 |

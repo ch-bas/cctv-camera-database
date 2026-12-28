@@ -10,6 +10,7 @@
 | Sensor | 1/2.8" SONY CMOS |
 | Lens | 1× 3-10.5mm F1.4 |
 | Night vision | ir (30m) |
+| Storage | microSD ≤ 64GB |
 | Protocols | rtsp, onvif |
 | IP rating | IP66 |
 

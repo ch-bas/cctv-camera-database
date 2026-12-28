@@ -6,6 +6,34 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 
 ---
 
+## [2.42.0] — Unreleased
+
+**31,181 cameras / 238 brands** and **4,550 recorders / 98 brands**.
+
+### Added
+- **Intelbras recorders**: 6 hybrid DVRs and IP NVRs (MHDX 3108, MHDX 3116, iMHDX 3116, NVD 1316, NVD 3116 P and NVD 3308-P), each built from its official Intelbras datasheet. Intelbras is new to the recorder list (#542 by ismaelmcosta).
+
+### Changed
+- **Operating temperature** filled on 27 cameras from the range stated in their features (#536 by shihabulminhaz, closes #456).
+- **microSD capacity** filled on 30 BCS cameras from the size stated in their features (#540 by Kartikey22196, closes #458).
+
+### Offline viewer
+- **Download progress** bar and percentage while the 75 MB `cameras.json` loads (#535 by shihabulminhaz, closes #487).
+- **Field of view** shows degree signs, e.g. 102°–31° (#533 by shihabulminhaz, closes #485).
+- **Heading order** fixed on camera pages and every other view, so no level is skipped (#534 by shihabulminhaz, closes #483).
+- **Focus** moves to the new view's heading after navigation, for keyboard and screen-reader users (#537 by tapiwamakandigona, closes #482).
+- **Favicon** added and the remaining inline styles moved into `demo.css`; the offline banner now follows the light/dark theme (#532 by Dev-Linn, closes #488).
+
+### Tooling and docs
+- **Lint**: new advisory warning for likely duplicate records in a brand (same model once spacing, dashes and a `DH-` prefix are ignored), with an allow-list for real variants (#531 by enezmeric, closes #496).
+- **Schema**: descriptions for the 46 camera properties that had none (#539 by shihabulminhaz, closes #469).
+- **README**: tested pandas, jq and DuckDB examples for querying the dataset (#538 by tapiwamakandigona).
+
+### Contributors
+Thanks to **shihabulminhaz**, **Kartikey22196**, **ismaelmcosta**, **tapiwamakandigona** and **Dev-Linn** for their first contributions, and to **enezmeric** for another one.
+
+---
+
 ## [2.41.0] — 2026-12-24
 
 **31,181 cameras / 238 brands** and **4,544 recorders**. This release brings 27 pull requests from 11 first-time contributors, 28 new cameras built from official datasheets, and nine brands (497 cameras) re-checked field by field against their manufacturers' datasheets.

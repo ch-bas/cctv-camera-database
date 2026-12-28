@@ -10,6 +10,7 @@
 | Sensor | 1/2.8" 2MP CMOS |
 | Lens | 1× 2.8 (fixed)mm F2.0 |
 | Night vision | ir (15m) |
+| Storage | microSD ≤ 128GB |
 | Protocols | rtsp, onvif |
 | IP rating | IP66 |
 | IK rating | IK10 |

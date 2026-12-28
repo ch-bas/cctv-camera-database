@@ -11,6 +11,7 @@
 | Lens | 1× 1.6mm F1.6 |
 | Field of view | 185° |
 | Night vision | ir (10m) |
+| Storage | microSD ≤ 128GB |
 | Protocols | rtsp, onvif |
 | IP rating | IP66 |
 | IK rating | IK10 |

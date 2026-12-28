@@ -8,6 +8,7 @@
 | Connectivity | ethernet |
 | Resolution | 12MP (12MP, 4000×3000) |
 | Sensor | 1/1.7" CMOS |
+| Storage | microSD ≤ 128GB |
 | Protocols | rtsp, onvif |
 | Two-way audio | No |
 

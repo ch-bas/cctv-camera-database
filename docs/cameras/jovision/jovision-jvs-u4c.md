@@ -13,6 +13,7 @@
 | Night vision | ir (12m) |
 | Protocols | onvif, rtsp, http, p2p |
 | Two-way audio | Yes |
+| Operating temp | -10 to 55°C |
 
 ## Streams
 

@@ -18,6 +18,7 @@
 | Protocols | onvif, rtsp, http |
 | IP rating | IP66 |
 | Two-way audio | Yes |
+| Operating temp | -30 to 50°C |
 
 ## Features
 
