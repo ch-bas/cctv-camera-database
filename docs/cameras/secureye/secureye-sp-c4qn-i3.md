@@ -9,7 +9,7 @@
 | Resolution | 4MP (4MP, 2560×1440) |
 | Sensor | 1/3" CMOS |
 | Lens | 1× 4mm F1.6 |
-| Field of view | 77.6 H / 44.1 V / 89.3 D° |
+| Field of view | 77.6° |
 | Night vision | ir (30m), 0.02 lux color |
 | Power | PoE 802.3af |
 | Protocols | onvif, rtsp, http |
@@ -21,8 +21,8 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 2560x1440 | 20 | H.265 |
-| sub | 704x576 | 20 | H.265 |
+| main | 2560x1440 | 20 | — |
+| sub | 704x576 | 20 | — |
 
 ## Features
 

@@ -9,7 +9,7 @@
 | Resolution | 1080p (2MP, 1920×1080) |
 | Sensor | 1/3" CMOS |
 | Lens | 1× 4mm F2.2 |
-| Field of view | 76 H / 41.2 V / 87 D° |
+| Field of view | 76° |
 | Night vision | ir (30m), 0.04 lux color |
 | Power | PoE 802.3af |
 | Protocols | onvif, rtsp, http |
@@ -21,8 +21,8 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 1920x1080 | 30 | H.265 |
-| sub | 704x576 | 25 | H.265 |
+| main | 1920x1080 | 30 | — |
+| sub | 704x576 | 25 | — |
 
 ## Features
 

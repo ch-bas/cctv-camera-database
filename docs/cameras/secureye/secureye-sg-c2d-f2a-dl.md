@@ -9,7 +9,7 @@
 | Resolution | 2MP (1920x1080) (2MP, 1920×1080) |
 | Sensor | 1/2.9" Progressive Scan CMOS |
 | Lens | 1× 2.8mm F1.6 |
-| Field of view | 103 H / 56 V / 121 D (2.8mm)° |
+| Field of view | 103° |
 | Night vision | hybrid (30m), 0.005 lux color |
 | Power | DC 12V / PoE (IEEE 802.3af) |
 | Protocols | onvif, rtsp, http |
@@ -37,6 +37,7 @@
 ## Sources
 
 - https://www.secureye.com/product/sg-c2d-f2a-dl-2mp-dual-light-fixed-lens-dome-network-camera-with-built-in-mic
+- https://www.secureye.com/uploads/product/2MP%20Dual%20Light%20Fixed%20lens%20Dome%20Network%20Camera%20with%20built%20in%20mic_SG-C2D-F2A-DL.pdf
 
 ---
 *Auto-generated from secureye-sg-c2d-f2a-dl.json — do not edit by hand.*

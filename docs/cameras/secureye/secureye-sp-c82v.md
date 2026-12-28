@@ -9,8 +9,8 @@
 | Resolution | 8MP panoramic (8MP, 4640×1728) |
 | Sensor | 1/2.7" CMOS |
 | Lens | 1× 2.8mm F1.0 |
-| Field of view | 180 H / 65 V / 191 D° |
-| Night vision | hybrid (15m), 0.0001 lux color |
+| Field of view | 180° |
+| Night vision | color (15m), 0.0001 lux color |
 | Power | DC12V / PoE 802.3at |
 | Storage | microSD ≤ 512GB |
 | Protocols | onvif, rtsp, rtmp, http |
@@ -22,13 +22,13 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 4640x1728 | 25 | H.265 |
-| sub | 1408x528 | 25 | H.265 |
+| main | 4640x1728 | 25 | — |
+| sub | 1408x528 | 25 | — |
 
 ## Features
 
 - 180 degree panoramic
-- full-colour white-light
+- white-light illuminator (3 LEDs, 15m)
 - human/vehicle classification
 - 120dB WDR
 - 3D DNR

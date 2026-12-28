@@ -9,20 +9,20 @@
 | Resolution | 1080p (2MP, 1920×1080) |
 | Sensor | 1/2.8" CMOS |
 | Lens | 1× 2.8mm F2.0 |
-| Field of view | 101.1 H / 56.5 V / 117 D° |
-| Night vision | ir (30m), 0.01 lux |
+| Field of view | 101.1° |
+| Night vision | ir (30m), 0.01 lux color |
 | Power | DC 12V / PoE (IEEE 802.3af) |
 | Protocols | onvif, rtsp, rtmp, http |
 | IP rating | IP67 |
 | IK rating | IK10 |
-| Operating temp | -30°C to +60°C°C |
+| Operating temp | -30 to 60°C |
 
 ## Streams
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 1920x1080 | 30 | H.265 |
-| sub | 720x576 | 30 | H.265 |
+| main | 1920x1080 | 30 | — |
+| sub | 720x576 | 30 | — |
 
 ## Features
 

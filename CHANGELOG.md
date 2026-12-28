@@ -17,6 +17,9 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 - **Operating temperature** filled on 27 cameras from the range stated in their features (#536 by shihabulminhaz, closes #456).
 - **microSD capacity** filled on 30 BCS cameras from the size stated in their features (#540 by Kartikey22196, closes #458).
 
+### Checked against datasheets
+- **Secureye**: all 86 cameras re-checked against their official datasheets, including nine scanned sheets read page by page. Field of view now holds the horizontal angle; night-vision type corrected on white-light-only models (colour, not hybrid); max frame rates at full resolution and PTZ stream tables corrected; datasheets added to 10 records that cited only a product page, and one dead datasheet link replaced; removed packaged weights, unlabelled minimum illumination, wattages worked out from current ratings, CVI output on sheets that don't list it, and built-in microphone claims the sheets don't make. Values a sheet contradicts itself on are left out and explained in each record.
+
 ### Offline viewer
 - **Download progress** bar and percentage while the 75 MB `cameras.json` loads (#535 by shihabulminhaz, closes #487).
 - **Field of view** shows degree signs, e.g. 102°–31° (#533 by shihabulminhaz, closes #485).

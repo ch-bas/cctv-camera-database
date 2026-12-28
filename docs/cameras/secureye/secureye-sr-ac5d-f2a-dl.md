@@ -7,10 +7,9 @@
 | Type | turret |
 | Connectivity | coax |
 | Resolution | 5MP (2880x1620) (5MP, 2880×1620) |
-| Sensor | 1/2.7" CMOS |
 | Lens | 1× 2.8mm F1.6 |
-| Field of view | 90.0 H / 48.0 V / 109.1 D° |
-| Night vision | hybrid (20m), 0.005 lux |
+| Field of view | 90° |
+| Night vision | hybrid (20m) |
 | Power | DC 12V |
 | Protocols | hdcvi |
 | IP rating | IP67 |

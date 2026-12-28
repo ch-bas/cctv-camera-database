@@ -9,7 +9,7 @@
 | Resolution | 4MP (2560x1440) (4MP, 2560×1440) |
 | Sensor | 1/3" Progressive Scan CMOS |
 | Lens | 1× 2.8mm F1.6 |
-| Field of view | 98 H / 54 V / 114 D (2.8mm)° |
+| Field of view | 98° |
 | Night vision | ir (30m), 0.005 lux color |
 | Power | DC 12V / PoE (IEEE 802.3af) |
 | Protocols | onvif, rtsp, http |
@@ -35,6 +35,7 @@
 ## Sources
 
 - https://www.secureye.com/product/sg-c4b-f2-ir-4mp-fixed-bullet-network-camera-eco-
+- https://www.secureye.com/uploads/product/4MP%20Fixed%20Bullet%20Network%20Camera%20%28Eco%29_SG-C4B-F2-IR.pdf
 
 ---
 *Auto-generated from secureye-sg-c4b-f2-ir.json — do not edit by hand.*

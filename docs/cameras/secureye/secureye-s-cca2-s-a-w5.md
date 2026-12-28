@@ -11,17 +11,16 @@
 | Resolution | 5MP (2560x1960) (5MP, 2560×1960) |
 | Sensor | 1/3" CMOS |
 | Lens | 1× 3.6mm |
-| Night vision | ir (20m) |
+| Night vision | ir |
 | Power | DC12V |
-| Protocols | hdcvi |
 | IP rating | IP66 |
 | Operating temp | -10 to 60°C |
 
 ## Features
 
-- 5MP 4-in-1 (AHD/CVBS) IR bullet, Falcon series, 1-ch BNC output
-- 12 micro IR LED, IR range 20 m, auto ICR day/night
-- 3.6 mm lens, BLC/AWB auto, internal sync
+- 5MP IR bullet, Falcon series, AHD/TVI output, 1-channel BNC HDAHD/CVBS
+- 12 micro IR LED, Auto (ICR)/Color/B&W day/night
+- 3.6 mm lens, BLC auto, AWB auto, internal sync
 
 ## Sources
 
