@@ -72,6 +72,11 @@ Cross-field invariants a JSON Schema can't express.
   empty: IP6x rating, ONVIF, two-way audio, video codec, PoE (#495). Negated,
   optional and accessory mentions are skipped. All are listed, with a count per
   field.
+- two records in one brand folder with the same model (or one's alias equal to
+  the other's model) once case, a leading `DH-`, spaces and punctuation other
+  than `+` and `.` are ignored (#496). Put confirmed variants in
+  `scripts/duplicate-model-allowlist.json` as a list of ids, e.g.
+  `[["id-a", "id-b"]]`.
 
 Run it locally before opening a PR:
 ```bash

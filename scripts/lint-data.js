@@ -66,6 +66,32 @@ const FEATURE_CHECKS = [
     missing: (c) => !(c.power_source || []).includes("poe") },
 ];
 
+// W4 — two records in one brand folder whose model (or alias) is the same once
+// spelling is ignored (#496). `+` and `.` are meaningful and are kept.
+const modelKey = (model) => String(model).toLowerCase().replace(/^dh-/, "").replace(/[\s\-_()[\]{}/]/g, "");
+// Groups of ids that are confirmed to be different products.
+const DISTINCT = require("./duplicate-model-allowlist.json");
+
+function duplicateModelWarnings(records) {
+  const byKey = new Map(); // brand/key -> [{ id, file, model, isModel }]
+  for (const { cam, file, brand } of records) {
+    for (const [i, name] of [cam.model, ...(cam.aliases || [])].entries()) {
+      if (typeof name !== "string") continue;
+      const key = `${brand}/${modelKey(name)}`;
+      const group = byKey.get(key) || [];
+      if (!group.some((r) => r.file === file)) byKey.set(key, [...group, { id: cam.id, file, model: name, isModel: i === 0 }]);
+    }
+  }
+  const out = new Set();
+  for (const group of byKey.values()) {
+    // Two records that only share an alias (a family name) are not flagged.
+    if (group.length < 2 || !group.some((r) => r.isModel)) continue;
+    if (DISTINCT.some((ids) => group.every((r) => ids.includes(r.id)))) continue;
+    out.add(group.map((r) => `${r.file} (${r.isModel ? "" : "alias "}"${r.model}")`).join("  ↔  "));
+  }
+  return [...out];
+}
+
 // ── collect camera files ────────────────────────────────────────────────────
 function lintCameras({ camDir = CAM_DIR, fix = FIX, exitOnError = true, silent = false } = {}) {
   const files = [];
@@ -82,6 +108,7 @@ function lintCameras({ camDir = CAM_DIR, fix = FIX, exitOnError = true, silent =
   const bySource = {}; // url -> [id, ...]
   const featureWarnings = []; // W3, listed after the other warnings
   const featureCounts = {}; // field -> number of W3 warnings
+  const records = []; // parsed cameras, for W4
   let fixed = 0;
 
   for (const file of files) {
@@ -168,6 +195,8 @@ function lintCameras({ camDir = CAM_DIR, fix = FIX, exitOnError = true, silent =
       }
     }
 
+    records.push({ cam, file: path.relative(camDir, file), brand: path.basename(path.dirname(file)) });
+
     // W3 — see FEATURE_CHECKS.
     for (const { field, claim, skip, missing, texts = (c) => c.features || [] } of FEATURE_CHECKS) {
       if (!missing(cam)) continue;
@@ -200,6 +229,8 @@ function lintCameras({ camDir = CAM_DIR, fix = FIX, exitOnError = true, silent =
     warnings.push(`source shared across ${ids.length} distinct models — verify it covers each: ${url}  → ${ids.slice(0, 4).join(", ")}${ids.length > 4 ? " …" : ""}`);
   }
 
+  const duplicateWarnings = duplicateModelWarnings(records);
+
   // ── report ──────────────────────────────────────────────────────────────────
   if (!silent) {
     console.log(`Linted ${files.length} camera files.`);
@@ -217,18 +248,23 @@ function lintCameras({ camDir = CAM_DIR, fix = FIX, exitOnError = true, silent =
       for (const [field, n] of Object.entries(featureCounts)) console.log(`   ${field}: ${n}`);
     }
 
+    if (duplicateWarnings.length) {
+      console.log(`\n⚠  ${duplicateWarnings.length} likely duplicate record(s) (allow real variants in scripts/duplicate-model-allowlist.json):`);
+      for (const w of duplicateWarnings) console.log(`   • ${w}`);
+    }
+
     if (errors.length) {
       console.error(`\n✗ ${errors.length} error(s):`);
       for (const e of errors) console.error(`   • ${e}`);
       console.error(`\nData-consistency lint FAILED.`);
     } else {
-      console.log(`\n✓ Data-consistency lint passed (${warnings.length + featureWarnings.length} advisory warning(s)).`);
+      console.log(`\n✓ Data-consistency lint passed (${warnings.length + featureWarnings.length + duplicateWarnings.length} advisory warning(s)).`);
     }
   }
 
   if (errors.length && exitOnError) process.exit(1);
 
-  return { files, errors, warnings: [...warnings, ...featureWarnings], fixed };
+  return { files, errors, warnings: [...warnings, ...featureWarnings, ...duplicateWarnings], fixed };
 }
 
 if (require.main === module) {
