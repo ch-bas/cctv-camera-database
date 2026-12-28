@@ -62,7 +62,7 @@ The whole dataset is committed and ready to use — **no build step, no API key,
 ```js
 const cameras = require('./data/cameras.json');
 
-// All 4K PoE outdoor cameras
+// All 4K PoE cameras
 const poe4k = cameras.filter(c =>
   c.power_source?.includes('poe') &&
   c.resolution.megapixels >= 8
@@ -78,9 +78,9 @@ const uk = cameras.filter(c =>
   c.markets?.includes('UK')
 );
 
-// All cameras with no subscription fee
+// Cameras that can run without relying on the cloud
 const noSub = cameras.filter(c =>
-  c.features?.some(f => f.toLowerCase().includes('no subscription'))
+  ['local', 'cloud-optional'].includes(c.cloud_dependency)
 );
 
 // Only NDAA (Section 889) compliant cameras — manufacturer-stated
@@ -88,6 +88,57 @@ const ndaa = cameras.filter(c => c.ndaa_compliant === true);
 ```
 
 Or open `data/cameras.csv` in any spreadsheet for a quick browse.
+
+Run these examples from the repository root. The CSV has a subset of fields, so use JSON for power sources, markets and NDAA status.
+
+<details>
+<summary>Python with pandas</summary>
+
+```python
+import json
+import pandas as pd
+
+csv = pd.read_csv("data/cameras.csv")
+with open("data/cameras.json", encoding="utf-8") as f:
+    cams = pd.json_normalize(json.load(f))
+
+# The CSV flattens night_vision.type to night_vision_type.
+print(csv.loc[csv["night_vision_type"] == "color", "id"].head())
+print(cams.loc[cams["night_vision.type"] == "color", "id"].head())
+
+poe = cams["power_source"].apply(lambda v: isinstance(v, list) and "poe" in v)
+print(cams.loc[poe & (cams["resolution.megapixels"] >= 8), "id"].head())
+```
+
+</details>
+
+<details>
+<summary>jq (shell)</summary>
+
+```sh
+# Count 4K PoE models, then list US models with manufacturer-stated NDAA compliance.
+jq '[.[] | select(.resolution.megapixels >= 8 and ((.power_source // []) | index("poe")))] | length' data/cameras.json
+jq -r '.[] | select(.ndaa_compliant == true and ((.markets // []) | index("us"))) | .id' data/cameras.json
+```
+
+</details>
+
+<details>
+<summary>DuckDB (SQL)</summary>
+
+```sql
+SELECT brand, count(*) AS color_models
+FROM read_csv_auto('data/cameras.csv')
+WHERE night_vision_type = 'color'
+GROUP BY brand ORDER BY color_models DESC, brand;
+
+SELECT id, brand, model
+FROM read_json_auto('data/cameras.json', sample_size = -1)
+WHERE ndaa_compliant AND list_contains(markets, 'us')
+ORDER BY id;
+```
+
+</details>
 
 ---
 
