@@ -19,10 +19,12 @@
       "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
     },
     "brand": {
-      "type": "string"
+      "type": "string",
+      "description": "Brand name, e.g. 'Hikvision'. Use the same spelling as the other records of that brand."
     },
     "model": {
-      "type": "string"
+      "type": "string",
+      "description": "Model number as the manufacturer writes it, e.g. 'RLC-823A'."
     },
     "aliases": {
       "type": "array",
@@ -33,6 +35,7 @@
     },
     "type": {
       "type": "string",
+      "description": "Camera form factor or class. Pick the closest value.",
       "enum": [
         "bullet",
         "dome",
@@ -78,19 +81,23 @@
     },
     "resolution": {
       "type": "object",
+      "description": "Image resolution. 'megapixels' is required; give 'max_width' and 'max_height' together.",
       "required": [
         "megapixels"
       ],
       "additionalProperties": false,
       "properties": {
         "megapixels": {
-          "type": "number"
+          "type": "number",
+          "description": "Resolution in megapixels as the manufacturer rates it, e.g. 8 for 4K. On some multi-sensor cameras this is the combined total of all sensors."
         },
         "max_width": {
-          "type": "integer"
+          "type": "integer",
+          "description": "Largest image width in pixels, e.g. 3840. Give it together with max_height."
         },
         "max_height": {
-          "type": "integer"
+          "type": "integer",
+          "description": "Largest image height in pixels, e.g. 2160. Give it together with max_width."
         },
         "label": {
           "type": "string",
@@ -129,10 +136,12 @@
                 "description": "e.g. '3840x2160'."
               },
               "fps": {
-                "type": "integer"
+                "type": "integer",
+                "description": "Frame rate of this stream in frames per second, as listed in the datasheet, e.g. 25 or 30."
               },
               "codec": {
                 "type": "string",
+                "description": "Video codec of this stream. Uses the same values as video.codecs.",
                 "enum": ["H.264", "H.264+", "H.265", "H.265+", "MJPEG", "JPEG", "AV1", "Ultra265", "MPEG-4"]
               }
             }
@@ -147,31 +156,39 @@
     },
     "lens": {
       "type": "object",
+      "description": "Lens specifications.",
       "additionalProperties": false,
       "properties": {
         "count": {
-          "type": "integer"
+          "type": "integer",
+          "description": "Number of lenses, e.g. 2 for a dual-lens camera."
         },
         "focal_length_mm": {
-          "type": "string"
+          "type": "string",
+          "description": "Focal length in millimetres, without the 'mm' suffix: a fixed value such as '2.8' or a range such as '2.7-13.5'."
         },
         "aperture": {
-          "type": "string"
+          "type": "string",
+          "description": "Lens aperture as an F-number, e.g. 'F1.6', or a range for zoom lenses, e.g. 'F1.6-F4.7'."
         },
         "varifocal": {
-          "type": "boolean"
+          "type": "boolean",
+          "description": "True if the focal length can be changed (varifocal or zoom lens), false for a fixed lens."
         }
       }
     },
     "field_of_view_deg": {
-      "type": "string"
+      "type": "string",
+      "description": "Field of view in degrees without the degree sign. Horizontal value, e.g. '110', or a range for varifocal and zoom lenses, e.g. '102-31'. Some records list horizontal, vertical and diagonal, e.g. '101.34 H / 54.46 V / 119.72 D'."
     },
     "night_vision": {
       "type": "object",
+      "description": "Night vision specifications.",
       "additionalProperties": false,
       "properties": {
         "type": {
           "type": "string",
+          "description": "'ir' is infrared (black and white image), 'color' keeps a colour image at night (white light or low-light sensor), 'hybrid' has both IR and white light, 'none' has no night vision.",
           "enum": [
             "ir",
             "color",
@@ -180,7 +197,8 @@
           ]
         },
         "range_m": {
-          "type": "integer"
+          "type": "integer",
+          "description": "Night vision range in metres as stated by the manufacturer. If a range is given, use the maximum."
         },
         "min_lux": {
           "type": "number",
@@ -217,16 +235,20 @@
     },
     "power": {
       "type": "object",
+      "description": "Power requirements.",
       "additionalProperties": false,
       "properties": {
         "method": {
-          "type": "string"
+          "type": "string",
+          "description": "How the camera is powered, as stated by the manufacturer, e.g. 'PoE (802.3af) / DC 12V'."
         },
         "consumption_w": {
-          "type": "number"
+          "type": "number",
+          "description": "Maximum power draw in watts."
         },
         "voltage": {
-          "type": "string"
+          "type": "string",
+          "description": "Supply voltage as stated by the manufacturer, e.g. '12 VDC' or '24 VAC'."
         },
         "poe_class": {
           "type": "integer",
@@ -237,16 +259,20 @@
     },
     "storage": {
       "type": "object",
+      "description": "Recording and storage options.",
       "additionalProperties": false,
       "properties": {
         "onboard": {
-          "type": "boolean"
+          "type": "boolean",
+          "description": "True if the camera has a microSD card slot."
         },
         "max_microsd_gb": {
-          "type": "integer"
+          "type": "integer",
+          "description": "Largest supported microSD card in gigabytes, e.g. 256, or 1024 for 1 TB."
         },
         "nvr_compatible": {
-          "type": "boolean"
+          "type": "boolean",
+          "description": "True if the camera works with third-party NVRs."
         },
         "compatible_recorders": {
           "type": "array",
@@ -256,7 +282,8 @@
           "description": "Recorder ids (from /nvrs) the maker names for this camera. They are always matched to it. For a camera with no RTSP/ONVIF of its own, these plus the hubs whose compatible_cameras list it are its only matches."
         },
         "cloud": {
-          "type": "boolean"
+          "type": "boolean",
+          "description": "True if the camera has a cloud storage option."
         },
         "notes": {
           "type": "string",
@@ -266,6 +293,7 @@
     },
     "protocols": {
       "type": "array",
+      "description": "Protocols the camera supports, e.g. ['onvif', 'rtsp'].",
       "items": {
         "type": "string",
         "enum": [
@@ -290,16 +318,20 @@
     },
     "audio": {
       "type": "object",
+      "description": "Audio capabilities.",
       "additionalProperties": false,
       "properties": {
         "microphone": {
-          "type": "boolean"
+          "type": "boolean",
+          "description": "True if the camera has a microphone."
         },
         "speaker": {
-          "type": "boolean"
+          "type": "boolean",
+          "description": "True if the camera has a speaker."
         },
         "two_way": {
-          "type": "boolean"
+          "type": "boolean",
+          "description": "True if the camera supports two-way audio (listen and talk)."
         }
       }
     },
@@ -311,22 +343,28 @@
       "description": "e.g. 'person detection', 'vehicle detection', 'auto-tracking'."
     },
     "operating_temp_c": {
-      "type": "string"
+      "type": "string",
+      "description": "Operating temperature range in degrees Celsius, e.g. '-30 to 60'."
     },
     "dimensions_mm": {
-      "type": "string"
+      "type": "string",
+      "description": "Dimensions in millimetres as stated by the manufacturer, e.g. '167.5 x 74.5 x 74.5' or 'Ø121.5 x 97.6'."
     },
     "weight_g": {
-      "type": "number"
+      "type": "number",
+      "description": "Net weight in grams."
     },
     "release_year": {
-      "type": "integer"
+      "type": "integer",
+      "description": "Year the camera was first sold, e.g. 2023."
     },
     "end_of_sale_year": {
-      "type": "integer"
+      "type": "integer",
+      "description": "Year the manufacturer stopped selling the camera. Omit if not stated."
     },
     "end_of_support_year": {
-      "type": "integer"
+      "type": "integer",
+      "description": "Year the manufacturer's support for the camera ends or ended. Omit if not stated."
     },
     "environment": {
       "type": "array",
@@ -433,15 +471,19 @@
           "properties": {
             "detect": {
               "type": "object",
+              "description": "Frigate detect settings. Set the size to the stream used for detection, usually the sub-stream.",
               "properties": {
                 "width": {
-                  "type": "integer"
+                  "type": "integer",
+                  "description": "Width in pixels of the stream Frigate runs detection on, e.g. 640."
                 },
                 "height": {
-                  "type": "integer"
+                  "type": "integer",
+                  "description": "Height in pixels of the stream Frigate runs detection on, e.g. 480."
                 },
                 "fps": {
-                  "type": "integer"
+                  "type": "integer",
+                  "description": "Frames per second Frigate runs detection at, usually 5."
                 }
               }
             },
@@ -454,7 +496,8 @@
               "description": "Recommended sub-stream RTSP URL for Frigate's detect role (the URL to use). Distinct from video.streams[], which describes stream capabilities."
             },
             "notes": {
-              "type": "string"
+              "type": "string",
+              "description": "Free-text notes on using this camera with Frigate."
             },
             "verified": {
               "type": "boolean",
@@ -496,7 +539,8 @@
               "description": "e.g. 'onvif', 'reolink', 'frigate'"
             },
             "notes": {
-              "type": "string"
+              "type": "string",
+              "description": "Free-text notes on using this camera with Home Assistant."
             },
             "connection_type": {
               "type": "string",
@@ -526,7 +570,8 @@
               "description": "Camera type profile in Blue Iris."
             },
             "notes": {
-              "type": "string"
+              "type": "string",
+              "description": "Free-text notes on using this camera with Blue Iris."
             }
           }
         }
@@ -559,6 +604,7 @@
         },
         "ethernet_ports": {
           "type": "integer",
+          "description": "Number of Ethernet ports, e.g. 1.",
           "minimum": 1
         }
       }
