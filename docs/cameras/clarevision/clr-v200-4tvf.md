@@ -8,7 +8,7 @@
 | Model | CLR-V200-4TVF |
 | Type | turret |
 | Connectivity | ethernet |
-| Resolution | 4MP (4MP) |
+| Resolution | 4MP (4MP, 2560×1536) |
 | Sensor | Sony Starvis |
 | Lens | 1× 2.7-13.5mm |
 | Night vision | ir (25m) |
@@ -23,6 +23,7 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
+| main | 2560x1536 | 30 | — |
 | sub | 720x480 | 30 | — |
 | third | 1280x720 | 15 | — |
 

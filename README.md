@@ -615,7 +615,7 @@ Shipped: JSON Schema CI, the [web frontend](https://cctv-database.com) (search /
 Open — contributions very welcome:
 
 - [ ] **Re-source ~1,051 reseller-only cameras** to official OEM datasheets (#164 / #165)
-- [ ] **Backfill pixel resolution** for the ~2,768 entries that state megapixels but no width×height (#169)
+- [ ] **Backfill pixel resolution** for the ~2,754 entries that state megapixels but no width×height (#169)
 - [ ] **Frigate verification drive** — only 43 of 23,963 shipped configs are community-verified; [confirm one you run](../../issues/new?template=verify-frigate-config.yml)
 - [ ] **Grow `community_notes`** — the per-camera quirks/behaviors layer (#297)
 

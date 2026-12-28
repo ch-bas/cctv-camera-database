@@ -8,7 +8,7 @@
 | Model | CLR-V100-4B36WF |
 | Type | bullet |
 | Connectivity | ethernet, wifi |
-| Resolution | 4MP (4MP) |
+| Resolution | 4MP (4MP, 2560×1440) |
 | Sensor | 1/2.5" CMOS |
 | Lens | 1× 3.6mm F1.6 |
 | Field of view | 90° |
@@ -23,6 +23,7 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
+| main | 2560x1440 | 30 | — |
 | sub | 720x480 | 30 | — |
 
 ## Features

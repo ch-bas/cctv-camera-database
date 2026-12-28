@@ -8,7 +8,7 @@
 | Model | CLR-V300-4B28CN |
 | Type | bullet |
 | Connectivity | ethernet |
-| Resolution | 4MP (4MP) |
+| Resolution | 4MP (4MP, 2560×1440) |
 | Sensor | Sony Starvis |
 | Lens | 1× 2.8mm F1.0 |
 | Night vision | color (25m) |
@@ -23,6 +23,7 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
+| main | 2560x1440 | 30 | — |
 | sub | 1280x720 | 30 | — |
 | third | 352x288 | 15 | — |
 
