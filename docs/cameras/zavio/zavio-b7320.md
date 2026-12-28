@@ -11,21 +11,20 @@
 | Resolution | 3MP (3MP, 2048×1536) |
 | Sensor | 1/3" WDR CMOS |
 | Lens | 1× 3-9mm F1.3 |
-| Field of view | 30-87 horizontal, 22-64 vertical° |
+| Field of view | 87-30° |
 | Night vision | ir (30m), 0.001 lux, 0.05 lux color |
 | Power | 12 VDC / PoE 802.3af/at |
 | Storage | NVR |
-| Protocols | onvif, rtsp |
+| Protocols | onvif, rtsp, http |
 | IP rating | IP66 |
 | Two-way audio | Yes |
 | Operating temp | -40 to 60°C |
-| Released | 2011 |
 
 ## Streams
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 2048x1536 | 20 | H.264 |
+| main | 2048x1536 | 20 | — |
 
 ## Features
 

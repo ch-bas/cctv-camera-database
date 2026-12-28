@@ -6,25 +6,25 @@
 | Model | IT7-LCS |
 | Type | bullet |
 | Connectivity | ethernet |
-| Resolution | 4MP 2K (4MP, 2560×1440) |
-| Sensor | Progressive Scan CMOS sensor |
-| Lens | 1× 4mm/6mmmm F2.2 (4mm) / F2.0 (6mm) |
+| Resolution | 4MP (4MP, 2560×1440) |
+| Lens | 1× 4/6mm F2.2 (4mm) / F2.0 (6mm) |
 | Night vision | hybrid (30m) |
 | Power | DC 12V 1A |
 | Storage | NVR |
-| Protocols | onvif, rtsp |
+| Protocols | onvif, rtsp, http |
 | IP rating | IP67 |
 | Two-way audio | No |
 | Operating temp | -30 to 60°C |
 
 ## Features
 
-- 4MP 2K resolution
-- full-color + IR night vision up to 30 m
-- human & motion detection with custom-area alarm
-- DC 12V power
-- IP67 weatherproof
-- ONVIF / RTSP for NVR integration
+- full-color night vision with white light; IR night vision up to 30 m
+- motion, human-shape and custom-area detection
+- built-in microphone
+- DWDR, backlight compensation, 3D DNR, ROI
+- IP67
+- 4 mm or 6 mm lens versions
+- ONVIF / RTSP for third-party NVRs
 
 ## Sources
 

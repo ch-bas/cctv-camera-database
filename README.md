@@ -302,7 +302,7 @@ A device type is only emitted when the camera has a known RJ45 link speed (`netw
 | 4–7MP | 12,108 |
 | Under 4MP | 13,151 |
 | With integration configs (Frigate / Home Assistant) | 24,335 |
-| With color-lux rating (`night_vision.min_lux_color`) | 21,010 |
+| With color-lux rating (`night_vision.min_lux_color`) | 20,973 |
 
 ### All 238 brands
 
@@ -615,7 +615,7 @@ Shipped: JSON Schema CI, the [web frontend](https://cctv-database.com) (search /
 Open — contributions very welcome:
 
 - [ ] **Re-source ~1,051 reseller-only cameras** to official OEM datasheets (#164 / #165)
-- [ ] **Backfill pixel resolution** for the ~2,752 entries that state megapixels but no width×height (#169)
+- [ ] **Backfill pixel resolution** for the ~2,768 entries that state megapixels but no width×height (#169)
 - [ ] **Frigate verification drive** — only 43 of 23,963 shipped configs are community-verified; [confirm one you run](../../issues/new?template=verify-frigate-config.yml)
 - [ ] **Grow `community_notes`** — the per-camera quirks/behaviors layer (#297)
 

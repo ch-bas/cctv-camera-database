@@ -9,14 +9,14 @@
 | Type | turret |
 | Connectivity | ethernet |
 | Resolution | 4K/8MP (8MP, 3840×2160) |
-| Sensor | Sony Starvis CMOS |
-| Lens | 1× 2.7-13.5mm F1.6-F3.3 |
-| Night vision | ir (25m), 0.01 lux color |
-| Power | PoE (IEEE 802.3af) or DC 12V |
-| Storage | NVR |
+| Sensor | 1/2.8" Sony Starvis |
+| Lens | 1× 2.7-13.5mm |
+| Night vision | ir (25m) |
+| Power | PoE (IEEE 802.3af) / DC 12V ±10% |
+| Storage | microSD ≤ 512GB |
 | Protocols | onvif, rtsp |
 | IP rating | IP67 |
-| Two-way audio | Yes |
+| Operating temp | -30 to 55°C |
 
 ## Streams
 
@@ -28,13 +28,18 @@
 
 ## Features
 
-- motorized varifocal
-- autofocus
+- motorized varifocal lens with autofocus
 - True WDR
-- human body detection
+- 3D DNR
+- BLC
 - line crossing detection
-- intrusion detection
 - loitering detection
+- human body detection
+- intrusion detection
+- people gathering detection
+- audio I/O (1/1)
+- alarm I/O (1/1)
+- Control4 driver
 - NDAA compliant
 
 ## Sources

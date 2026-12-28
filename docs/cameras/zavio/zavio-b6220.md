@@ -11,21 +11,19 @@
 | Resolution | 2MP (2MP, 1920×1080) |
 | Sensor | 1/2.8" CMOS |
 | Lens | 1× 2.8-12mm F1.6 |
-| Field of view | 98 H° |
+| Field of view | 98° |
 | Night vision | ir (40m), 0.005 lux, 0.05 lux color |
-| Power | 12 VDC / PoE 802.3af |
+| Power | 12V DC / PoE IEEE 802.3af |
 | Storage | NVR |
 | Protocols | onvif, rtsp |
 | IP rating | IP66 |
-| Two-way audio | No |
 | Operating temp | -30 to 50°C |
-| Released | 2015 |
 
 ## Streams
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 1920x1080 | 30 | H.264 |
+| main | 1920x1080 | 30 | — |
 
 ## Features
 
@@ -33,6 +31,9 @@
 - Region of Interest (ROI)
 - WDR enhanced
 - IR 40m range
+- Micro SD card slot
+- Audio in/out
+- 2 alarm in, 1 alarm out
 - ONVIF 2.4 and Profile S compliant
 - Screwless 3-axis angle adjustment
 

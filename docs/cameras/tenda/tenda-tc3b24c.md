@@ -9,13 +9,13 @@
 | Type | bullet |
 | Connectivity | ethernet |
 | Resolution | 4MP 2K (4MP, 2560×1440) |
-| Sensor | 1/3" Progressive Scan CMOS sensor |
-| Lens | 1× 4mm / 6mmmm F1.6 |
-| Field of view | 79.1° |
+| Sensor | 1/3" Progressive Scan CMOS |
+| Lens | 1× 4/6mm F1.6 |
+| Field of view | 79.1/49.9° |
 | Night vision | hybrid (30m) |
 | Power | 12 V DC, 1A, Ø5.5mm&Ø2.1mm Power Plug, POE: IEEE 802.3af |
 | Storage | NVR |
-| Protocols | onvif, rtsp |
+| Protocols | onvif, rtsp, http |
 | IP rating | IP67 |
 | Two-way audio | No |
 | Operating temp | -40 to 60°C |
@@ -24,14 +24,18 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 2560x1440 | 30 | H.265+ |
-| sub | 640x360 | 30 | H.265 |
+| main | 2560x1440 | 30 | — |
+| sub | 640x360 | — | — |
 
 ## Features
 
-- full-color + IR night vision up to 30 m
-- smart detection: motion detection, human detection, vehicle detection, line crossing detection, intrusion detection
-- ONVIF / RTSP for NVR & third-party integration
+- smart hybrid light: full-color (white light) + IR night vision up to 30 m
+- motion, human, vehicle, line-crossing and intrusion detection
+- built-in microphone
+- DWDR, BLC, HLC, 3D DNR
+- IP67 metal housing
+- PoE (802.3af) or DC 12V power
+- ONVIF / RTSP for third-party NVRs
 
 ## Sources
 

@@ -8,33 +8,34 @@
 | Model | CLR-V100-4B36WF |
 | Type | bullet |
 | Connectivity | ethernet, wifi |
-| Resolution | 4MP (4MP, 2560×1440) |
+| Resolution | 4MP (4MP) |
 | Sensor | 1/2.5" CMOS |
-| Lens | 1× 3.6mm F2.0 |
+| Lens | 1× 3.6mm F1.6 |
 | Field of view | 90° |
-| Night vision | ir (25m), 0.01 lux color |
-| Power | DC 12V (500mA) |
-| Storage | microSD ≤ 256GB, NVR |
+| Night vision | ir (25m) |
+| Power | DC 12V ±10%, 500 mA (no PoE) |
+| Storage | microSD ≤ 256GB |
 | Protocols | onvif, rtsp |
 | IP rating | IP67 |
-| Two-way audio | Yes |
+| Operating temp | -30 to 60°C |
 
 ## Streams
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 2560x1440 | 30 | H.265+ |
-| sub | 720x480 | 30 | H.265 |
+| sub | 720x480 | 30 | — |
 
 ## Features
 
-- WiFi (2.4 GHz)
+- Wi-Fi 802.11b/g/n 2.4 GHz
+- no PoE
 - DWDR
 - 3D DNR
-- Smart IR
+- BLC
 - human body detection
 - intrusion detection
-- Control4 integration
+- audio in/out (3.5 mm)
+- Control4 driver
 - NDAA compliant
 
 ## Sources

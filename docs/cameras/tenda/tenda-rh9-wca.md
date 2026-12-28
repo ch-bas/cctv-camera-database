@@ -9,13 +9,13 @@
 | Type | dual-lens |
 | Connectivity | wifi, ethernet |
 | Resolution | 6MP dual-lens (6MP, 2304×1296) |
-| Sensor | 1/3 Progressive Scan CMOS sensor |
-| Lens | 2× Fixed Lens: 4mm, PT Lens: 6mmmm Fixed Lens: F1.6, PT Lens: F1.6 |
-| Field of view | 79.8° |
+| Sensor | 1/3" Progressive Scan CMOS |
+| Lens | 2× 4/6mm F1.6 |
+| Field of view | 82.3/51.8° |
 | Night vision | hybrid (30m) |
 | Power | 12V DC,1A,Ø5.5mm&Ø2.1mm Power Plug |
 | Storage | microSD ≤ 512GB, NVR |
-| Protocols | onvif, rtsp |
+| Protocols | onvif, rtsp, http |
 | IP rating | IP65 |
 | Two-way audio | Yes |
 | Operating temp | -30 to 60°C |
@@ -24,17 +24,21 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 2304x1296 | 18 | H.265 |
-| sub | 640x360 | 25 | H.265 |
+| main | 2304x1296 | 18 | — |
+| sub | 640x360 | 25 | — |
 
 ## Features
 
-- pan 0°--355° / tilt 0°--90° with auto-tracking
-- dual-lens (fixed + pan/tilt lens) with linkage tracking
-- full-color + IR night vision up to 30 m
-- smart detection: both fixed lens and pt lens are supported motion detection, human detection, vehicle detection, line crossing detection, intrusion detection
+- fixed 4 mm lens + 6 mm pan/tilt lens (3MP each)
+- pan 0-355° / tilt 0-90°, 6 presets, patrol
+- dual-lens linkage tracking and 3D positioning
+- smart full-color night vision (spotlights + IR) up to 30 m
+- motion, human, vehicle, line-crossing and intrusion detection on both lenses
+- sound & light alert
+- Wi-Fi 6 (802.11ax, 2.4 GHz)
 - two-way audio
-- ONVIF / RTSP for NVR & third-party integration
+- microSD up to 512 GB, cloud and NVR/NAS storage
+- ONVIF / RTSP
 
 ## Sources
 

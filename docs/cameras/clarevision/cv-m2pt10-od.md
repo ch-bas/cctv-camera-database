@@ -11,9 +11,9 @@
 | Resolution | 1080p (2MP, 1920×1080) |
 | Sensor | 1/2.8" Progressive Scan CMOS |
 | Lens | 1× 2.8-12mm |
-| Night vision | none, 0.05 lux color |
+| Night vision | none, 0.01 lux, 0.05 lux color |
 | Power | PoE+ (IEEE 802.3at) |
-| Storage | microSD ≤ 32GB, NVR |
+| Storage | microSD ≤ 32GB |
 | Protocols | onvif, rtsp, http |
 | IP rating | IP66 |
 | Operating temp | -30 to 65°C |
@@ -22,7 +22,7 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 1920x1080 | 30 | H.264 |
+| main | 1920x1080 | 30 | — |
 
 ## Features
 
@@ -33,6 +33,8 @@
 - auto-flip
 - digital WDR
 - IR cut filter (external IR source)
+- 3D DNR
+- 256 presets
 
 ## Sources
 

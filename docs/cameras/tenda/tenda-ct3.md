@@ -9,30 +9,32 @@
 | Type | bullet |
 | Connectivity | wifi, ethernet |
 | Resolution | 1080p (2MP, 1920×1080) |
-| Sensor | 1/2.9 Progressive Scan CMOS sensor |
-| Lens | 1× 4 mmmm F1.6 |
-| Field of view | 85.6° |
+| Lens | 1× 4mm F1.6 |
 | Night vision | hybrid (30m) |
 | Power | 12 V DC, 1A, Ø5.5mm&Ø2.1mm Power Plug |
-| Storage | microSD ≤ 256GB, NVR |
-| Protocols | onvif, rtsp |
+| Storage | microSD ≤ 256GB |
+| Protocols | onvif |
 | IP rating | IP66 |
 | Two-way audio | Yes |
-| Operating temp | -30 to 60°C |
+| Operating temp | -30 to 50°C |
 
 ## Streams
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 1920x1080 | 15 | H.264 |
+| main | 1920x1080 | 15 | — |
 
 ## Features
 
-- full-color + IR night vision up to 30 m
-- smart detection: motion detection, human detection
-- two-way audio
-- ONVIF / RTSP for NVR & third-party integration
-- microSD storage up to 256 GB
+- full-color / IR night vision up to 30 m (2 IR + 2 spotlights)
+- smart detection: motion, human
+- sound & light alarm, 3 DIY audio messages
+- full-duplex two-way audio
+- dual external Wi-Fi antennas (2.4 GHz) or Ethernet
+- IP66
+- ONVIF
+- microSD up to 256 GB + cloud storage
+- Amazon Alexa
 
 ## Sources
 

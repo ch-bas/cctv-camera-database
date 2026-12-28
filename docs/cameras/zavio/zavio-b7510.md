@@ -11,20 +11,20 @@
 | Resolution | 5MP (5MP, 2560×1920) |
 | Sensor | 1/3.2" CMOS |
 | Lens | 1× 3-9mm F1.3 |
-| Field of view | 30 - 87 H / 23 - 64 V° |
+| Field of view | 87-30° |
 | Night vision | ir (30m), 0.001 lux, 0.05 lux color |
 | Power | 12 VDC / PoE 802.3af/at |
 | Storage | NVR |
-| Protocols | onvif, rtsp |
+| Protocols | onvif, rtsp, http |
 | IP rating | IP66 |
+| Two-way audio | Yes |
 | Operating temp | -40 to 60°C |
-| Released | 2011 |
 
 ## Streams
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 2560x1920 | 15 | H.264 |
+| main | 2560x1920 | 15 | — |
 
 ## Features
 

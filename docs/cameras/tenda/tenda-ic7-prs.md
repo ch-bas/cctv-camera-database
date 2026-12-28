@@ -6,23 +6,24 @@
 | Model | IC7-PRS |
 | Type | turret |
 | Connectivity | ethernet |
-| Resolution | 4MP 2K (4MP, 2560×1440) |
-| Sensor | Progressive Scan CMOS sensor |
-| Lens | 1× 4mm/2.8mmmm F2.2 |
+| Resolution | 4MP (4MP, 2560×1440) |
+| Sensor | CMOS |
+| Lens | 1× 4 / 2.8mm F2.2 |
 | Night vision | ir (30m) |
 | Power | DC 12V 1A; PoE IEEE 802.3af |
 | Storage | NVR |
-| Protocols | onvif, rtsp |
+| Protocols | onvif, rtsp, http |
 | Two-way audio | No |
 | Operating temp | -10 to 50°C |
 
 ## Features
 
-- 4MP 2K resolution
+- 4MP (2560x1440)
+- starlight low-light performance
 - IR night vision up to 30 m
-- human & motion detection with custom-area alarm
-- built-in microphone (5 m audio pickup)
-- PoE (802.3af) or DC power
+- motion, human & custom-area detection
+- built-in microphone (audio pickup over 5 m)
+- PoE (802.3af) or DC 12V
 - ONVIF / RTSP for NVR integration
 
 ## Sources

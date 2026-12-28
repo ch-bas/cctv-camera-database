@@ -11,22 +11,21 @@
 | Resolution | 2MP (2MP, 1920×1080) |
 | Sensor | 1/2.8" CMOS |
 | Lens | 1× 2.8mm F2.0 |
-| Field of view | 96 H° |
+| Field of view | 96° |
 | Night vision | ir (30m), 0.005 lux, 0.05 lux color |
-| Power | 12 VDC / PoE 802.3af |
+| Power | 12V DC & PoE (802.3af) |
 | Storage | microSD ≤ 128GB, NVR |
 | Protocols | onvif, rtsp |
 | IP rating | IP66 |
 | Two-way audio | Yes |
 | Operating temp | -30 to 60°C |
-| Released | 2017 |
 
 ## Streams
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 1920x1080 | 25 | H.265 |
-| sub | 640x480 | 25 | H.265 |
+| main | 1920x1080 | 25 | — |
+| sub | 640x480 | — | — |
 
 ## Features
 
@@ -35,6 +34,9 @@
 - Corridor Mode
 - Region of Interest (ROI)
 - D-WDR
+- Two-way audio (full duplex), line in/line out
+- 2 alarm in / 1 alarm out
+- Micro SD/SDHC/SDXC up to 128GB
 - ONVIF 2.4 and Profile S compliant
 
 ## Sources

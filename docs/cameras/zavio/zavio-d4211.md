@@ -11,9 +11,9 @@
 | Resolution | 1080p Full HD (2MP, 1920×1080) |
 | Sensor | 1/2.8" CMOS |
 | Lens | 1× 3.6mm F1.8 |
-| Field of view | 81 H° |
+| Field of view | 81° |
 | Night vision | ir (10m), 0.001 lux, 0.05 lux color |
-| Power | 12 VDC / PoE 802.3af class 1 |
+| Power | 12V DC or PoE IEEE 802.3af class 1 |
 | Storage | NVR |
 | Protocols | onvif, rtsp |
 | IP rating | IP66 |
@@ -25,8 +25,8 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 1920x1080 | 30 | H.264 |
-| sub | 640x480 | 30 | H.264 |
+| main | 1920x1080 | 30 | — |
+| sub | 640x480 | — | — |
 
 ## Features
 

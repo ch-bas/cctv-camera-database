@@ -8,24 +8,26 @@
 | Model | RT6 |
 | Type | bullet |
 | Connectivity | wifi, ethernet |
-| Resolution | 3MP 2K (3MP, 2304×1296) |
+| Resolution | 2K (3MP, 2304×1296) |
 | Lens | 1× 4mmmm F1.6 |
 | Night vision | hybrid (30m) |
 | Power | DC 12V |
 | Storage | microSD ≤ 256GB, NVR |
-| Protocols | onvif, rtsp |
+| Protocols | onvif |
 | IP rating | IP66 |
 | Two-way audio | Yes |
 | Operating temp | -30 to 50°C |
 
 ## Features
 
-- full-color + IR night vision up to 30 m (2 spotlights + 2 IR)
-- dual external Wi-Fi antennas
-- human-shape (S-motion) detection with tracking
-- two-way audio + sound & light alarm
-- ONVIF for NVR integration
-- microSD (up to 256 GB) + cloud storage
+- full-color night vision (2 spotlights + 2 IR) up to 30 m
+- motion tracking and S-motion (human-shape) detection
+- sound & light alarm
+- two-way audio
+- dual external Wi-Fi antennas (802.11b/g/n, 2.4 GHz)
+- DWDR, BLC, 3D DNR, ROI
+- microSD up to 256 GB and cloud storage
+- ONVIF for third-party NVRs
 
 ## Sources
 

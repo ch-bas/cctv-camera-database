@@ -8,10 +8,10 @@
 | Model | TC2 |
 | Type | turret |
 | Connectivity | ethernet |
-| Resolution | 1080p (2MP, 1920×1080) |
-| Sensor | 1/3" Progressive Scan CMOS sensor |
-| Lens | 1× 4mm / 2.8mmmm F1.6 |
-| Field of view | 98.3° |
+| Resolution | 2MP (2MP, 1920×1080) |
+| Sensor | 1/3" Progressive Scan CMOS |
+| Lens | 1× 2.8 / 4mm F1.6 |
+| Field of view | 82.91 / 79.1° |
 | Night vision | hybrid (30m) |
 | Power | 12 V DC, 1A, Ø5.5mm&Ø2.1mm Power Plug, PoE: IEEE 802.3af |
 | Storage | NVR |
@@ -23,14 +23,16 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 1920x1080 | 30 | H.265+ |
-| sub | 768x432 | 30 | H.265 |
+| main | 1920x1080 | 30 | — |
+| sub | 768x432 | 30 | — |
 
 ## Features
 
-- full-color + IR night vision up to 30 m
-- smart detection: motion detection, human detection, vehicle detection, line crossing detection, intrusion detection
-- ONVIF / RTSP for NVR & third-party integration
+- smart hybrid light: full-color / IR night vision up to 30 m
+- smart detection: motion, human, vehicle, line crossing, intrusion
+- built-in microphone
+- PoE (802.3af) or DC 12V
+- ONVIF / RTSP for NVR integration
 
 ## Sources
 

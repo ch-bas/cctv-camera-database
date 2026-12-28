@@ -10,20 +10,13 @@
 | Connectivity | ethernet |
 | Resolution | 3MP (3MP, 2048×1536) |
 | Sensor | 1/2.5" CMOS |
-| Lens | 1× 2.7-9mm F1.6 |
-| Night vision | ir (30m), 0.17 lux |
+| Lens | 1× F1.6 |
+| Night vision | ir (30m) |
 | Power | PoE (IEEE 802.3at) |
-| Storage | microSD ≤ 32GB, NVR |
+| Storage | microSD ≤ 32GB |
 | Protocols | onvif, rtsp, http |
 | IP rating | IP66 |
 | Operating temp | -40 to 60°C |
-
-## Streams
-
-| Stream | Resolution | FPS | Codec |
-|--------|-----------|-----|-------|
-| main | 2048x1536 | 15 | H.264 |
-| sub | 1920x1080 | 30 | H.264 |
 
 ## Features
 

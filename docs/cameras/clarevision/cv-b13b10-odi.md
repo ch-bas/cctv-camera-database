@@ -11,17 +11,11 @@
 | Resolution | 1.3MP (1.3MP, 1280×960) |
 | Sensor | 1/3" CMOS |
 | Lens | 1× 4mm F1.2 |
-| Night vision | ir (30m), 0.01 lux |
+| Night vision | ir (30m) |
 | Power | PoE (IEEE 802.3af) |
 | Protocols | onvif, rtsp, http |
 | IP rating | IP66 |
 | Operating temp | -30 to 60°C |
-
-## Streams
-
-| Stream | Resolution | FPS | Codec |
-|--------|-----------|-----|-------|
-| main | 1280x960 | 30 | H.264 |
 
 ## Features
 

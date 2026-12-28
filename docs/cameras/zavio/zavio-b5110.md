@@ -11,11 +11,10 @@
 | Resolution | 1.3MP (1.3MP, 1280×1024) |
 | Sensor | 1/4" progressive scan CMOS 1.3MP |
 | Lens | 1× 4.0mm F1.5 |
-| Field of view | 48 H° |
+| Field of view | 48° |
 | Night vision | ir (15m), 0.001 lux, 0.1 lux color |
 | Power | 12V DC / PoE 802.3af |
-| Storage | NVR |
-| Protocols | rtsp |
+| Protocols | rtsp, http |
 | IP rating | IP66 |
 | Two-way audio | Yes |
 | Operating temp | -30 to 50°C |
@@ -24,8 +23,8 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 1280x1024 | 15 | H.264 |
-| sub | 640x480 | 30 | H.264 |
+| main | 1280x1024 | 15 | — |
+| sub | 640x480 | 30 | — |
 
 ## Features
 

@@ -9,9 +9,9 @@
 | Resolution | 2MP (2MP, 1920×1080) |
 | Sensor | 1/2.8" CMOS |
 | Lens | 1× 4mm F1.2 |
-| Night vision | ir (30m), 0.01 lux color |
+| Night vision | ir (30m) |
 | Power | PoE (IEEE 802.3af) |
-| Storage | microSD ≤ 128GB, NVR |
+| Storage | microSD ≤ 128GB |
 | Protocols | onvif, rtsp, http |
 | IP rating | IP67 |
 | Operating temp | -30 to 60°C |
@@ -20,7 +20,7 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 1920x1080 | 30 | H.264+ |
+| main | 1920x1080 | 30 | — |
 
 ## Features
 

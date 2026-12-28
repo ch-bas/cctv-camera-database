@@ -11,21 +11,20 @@
 | Resolution | 1080p (2MP, 1920×1080) |
 | Sensor | 1/2.8" SONY Exmor CMOS |
 | Lens | 1× 3.6mm F1.8 |
-| Field of view | 81 H° |
+| Field of view | 81° |
 | Night vision | ir (10m), 0.001 lux, 0.05 lux color |
 | Power | 12 VDC / PoE 802.3af |
 | Storage | NVR |
-| Protocols | onvif, rtsp |
+| Protocols | onvif, rtsp, http |
 | IK rating | IK08 |
 | Two-way audio | Yes |
 | Operating temp | 0 to 50°C |
-| Released | 2011 |
 
 ## Streams
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 1920x1080 | 30 | H.264 |
+| main | 1920x1080 | 30 | — |
 
 ## Features
 

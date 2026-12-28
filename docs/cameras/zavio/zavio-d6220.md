@@ -11,9 +11,9 @@
 | Resolution | 1080p (2MP, 1920×1080) |
 | Sensor | 1/2.8" 2MP CMOS |
 | Lens | 1× 2.8-12mm F1.6 |
-| Field of view | 105-35 H° |
+| Field of view | 105-35° |
 | Night vision | ir (25m), 0.001 lux, 0.01 lux color |
-| Power | 12 VDC / PoE 802.3af |
+| Power | 12V DC / PoE IEEE 802.3af |
 | Storage | microSD ≤ 32GB, NVR |
 | Protocols | onvif, rtsp |
 | IP rating | IP66 |
@@ -25,15 +25,16 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 1920x1080 | 30 | H.264 |
-| sub | 640x480 | 30 | H.264 |
+| main | 1920x1080 | 30 | — |
+| sub | 640x480 | — | — |
 
 ## Features
 
-- 2.8-12mm motorized varifocal
+- 2.8-12mm varifocal lens
 - 25m IR range
 - D-WDR
-- corridor mode
+- ROI and corridor mode
+- Two-way audio, line in/line out
 - IP66 / IK10 vandalproof housing
 - ONVIF 2.4 & Profile S
 

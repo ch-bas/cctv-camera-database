@@ -11,23 +11,22 @@
 | Resolution | 1080p (2MP, 1920×1080) |
 | Sensor | 1/2.8" SONY Exmor CMOS |
 | Lens | 1× 2.8-12mm F1.6 |
-| Field of view | 33-107 H° |
+| Field of view | 107-33° |
 | Night vision | ir (20m), 0.001 lux, 0.05 lux color |
-| Power | 12 VDC / PoE 802.3af/at (Class 0) |
+| Power | 12V DC / PoE IEEE 802.3af/at (class 0) |
 | Storage | NVR |
 | Protocols | onvif, rtsp |
 | IP rating | IP66 |
 | IK rating | IK10 |
 | Two-way audio | Yes |
 | Operating temp | -40 to 60°C |
-| Released | 2016 |
 
 ## Streams
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 1920x1080 | 30 | H.264 |
-| sub | 640x480 | — | H.264 |
+| main | 1920x1080 | 30 | — |
+| sub | 640x480 | — | — |
 
 ## Features
 

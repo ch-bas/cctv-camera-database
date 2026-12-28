@@ -12,28 +12,30 @@
 | Sensor | 1/2.8" Sony Starvis |
 | Lens | 1× 1.1mm |
 | Field of view | 360° |
-| Night vision | ir (15m), 0.01 lux color |
-| Power | PoE or DC 12V |
-| Storage | microSD ≤ 512GB, NVR |
+| Night vision | ir (15m) |
+| Power | PoE (IEEE 802.3af) / DC 12V ±10% |
+| Storage | microSD ≤ 512GB |
 | Protocols | onvif, rtsp |
-| Two-way audio | Yes |
+| Two-way audio | No |
 | Operating temp | -20 to 50°C |
 
 ## Streams
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 1920x1920 | 30 | — |
-| sub | 720x480 | 30 | — |
-| third | 1280x720 | 15 | — |
+| sub | 720x720 | — | — |
 
 ## Features
 
-- 360° panoramic / de-warp view modes
-- True WDR
+- fisheye 360° view
+- Wi-Fi 802.11b/g/n 2.4 GHz
+- DWDR
 - 3D DNR
-- two-way audio
-- Control4 integration
+- BLC
+- basic motion detection
+- audio in/out (3.5 mm)
+- alarm I/O (1/1)
+- Control4 driver
 - NDAA compliant
 
 ## Sources

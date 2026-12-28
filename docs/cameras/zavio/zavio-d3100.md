@@ -11,11 +11,10 @@
 | Resolution | 720p HD (1MP, 1280×800) |
 | Sensor | 1/4" CMOS |
 | Lens | 1× 4.0mm F1.8 |
-| Field of view | 53 H° |
-| Night vision | none, 0.2 lux |
+| Field of view | 53° |
+| Night vision | none |
 | Power | PoE IEEE 802.3af class 1 |
-| Storage | NVR |
-| Protocols | rtsp |
+| Protocols | rtsp, http |
 | Two-way audio | Yes |
 | Operating temp | 0 to 50°C |
 
@@ -23,7 +22,7 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 1280x800 | 30 | H.264 |
+| main | 1280x800 | 30 | — |
 
 ## Features
 

@@ -8,14 +8,14 @@
 | Model | CH10 |
 | Type | dual-lens |
 | Connectivity | wifi, ethernet |
-| Resolution | 10MP dual-lens (10MP, 2880×1620) |
-| Sensor | 1/3" Progressive Scan CMOS sensor |
-| Lens | 2× Fixed Lens: 4mm, PT Lens: 6mmmm Fixed Lens: F1.6, PT Lens: F1.6 |
-| Field of view | 83.2° |
+| Resolution | 10MP dual-lens (5MP+5MP) (10MP) |
+| Sensor | 1/3" Progressive Scan CMOS |
+| Lens | 2× 4 / 6mm F1.6 |
+| Field of view | 82.3 / 51.8° |
 | Night vision | hybrid (30m) |
 | Power | 12V DC,1A,Ø5.5mm&Ø2.1mm Power Plug |
 | Storage | microSD ≤ 512GB, NVR |
-| Protocols | onvif, rtsp |
+| Protocols | onvif, rtsp, http |
 | IP rating | IP65 |
 | Two-way audio | Yes |
 | Operating temp | -30 to 60°C |
@@ -24,17 +24,22 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 2304x1296 | 18 | H.265 |
-| sub | 640x360 | 25 | H.265 |
+| main | 2304x1296 | 18 | — |
+| sub | 640x360 | 25 | — |
 
 ## Features
 
-- pan 0°--355° / tilt 0°--90° with auto-tracking
-- dual-lens (fixed + pan/tilt lens) with linkage tracking
-- full-color + IR night vision up to 30 m
-- smart detection: both fixed lens and pt lens are supported human detection, vehicle detection, non-motor vehicle detection, line crossing detection, intrusion detection
+- dual-lens: fixed 4 mm + pan/tilt 6 mm lens
+- pan 0-355° / tilt 0-90°, 6 presets, panoramic & preset patrol
+- dual-lens linkage tracking, 3D positioning
+- smart full-color / IR night vision up to 30 m
+- smart detection on both lenses: motion, human, vehicle, line crossing, intrusion
+- sound & light alert
 - two-way audio
-- ONVIF / RTSP for NVR & third-party integration
+- Wi-Fi 6 (802.11ax, 2.4 GHz) or Ethernet
+- IP65
+- ONVIF / RTSP
+- microSD up to 512 GB, cloud and NVR/NAS storage
 
 ## Sources
 

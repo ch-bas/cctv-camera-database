@@ -10,21 +10,20 @@
 | Connectivity | ethernet |
 | Resolution | 1080p (2MP, 1920×1080) |
 | Sensor | 1/2.7" progressive scan megapixel CMOS |
-| Lens | 1× 4.0 (fixed)mm F1.8 |
-| Field of view | 77 H / 45 V / 88 D° |
-| Night vision | none, 0.2 lux |
+| Lens | 1× 4.0mm F1.8 |
+| Field of view | 77° |
+| Night vision | none |
 | Power | PoE 802.3af (Class 1) |
 | Storage | NVR |
-| Protocols | onvif, rtsp |
+| Protocols | onvif, rtsp, http |
 | Two-way audio | Yes |
 | Operating temp | 0 to 50°C |
-| Released | 2011 |
 
 ## Streams
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 1920x1080 | 30 | H.264 |
+| main | 1920x1080 | 30 | — |
 
 ## Features
 
