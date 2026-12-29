@@ -1,6 +1,6 @@
 # Hikvision DS-2CD2346G2P-ISU/SL
 
-*Also known as: AcuSense 4MP 180deg Panoramic Turret*
+*Also known as: 4 MP Panoramic AcuSense Fixed Turret Network Camera*
 
 | Field | Spec |
 |-------|------|
@@ -10,11 +10,11 @@
 | Connectivity | ethernet |
 | Resolution | 4MP Panoramic (4MP, 3040×1368) |
 | Sensor | Dual 1/2.5" Progressive Scan CMOS |
-| Lens | 2× 2.8 (fixed)mm |
-| Field of view | 180 horizontal° |
+| Lens | 2× 2.8mm F1.6 |
+| Field of view | 180° |
 | Night vision | ir (30m), 0.003 lux color |
 | Power | PoE (802.3af) / DC 12V |
-| Storage | microSD ≤ 512GB, NVR |
+| Storage | microSD ≤ 512GB |
 | Protocols | onvif, rtsp |
 | IP rating | IP67 |
 | Two-way audio | Yes |
@@ -30,7 +30,7 @@
 
 ## Sources
 
-- https://www.bhphotovideo.com/c/product/1838800-REG/hikvision_ds_2cd2346g2p_isu_sl_2_8mm_acusense_ds_2cd2346g2p_isu_sl_4mp_outdoor.html
+- https://www.hikvision.com/content/dam/hikvision/usa/data-sheet/acusense-series/DS-2CD2346G2P-ISU-SL_Datasheet_20240327.pdf
 
 ---
 *Auto-generated from hikvision-ds-2cd2346g2p-isu-sl.json — do not edit by hand.*
