@@ -13,7 +13,7 @@ All scripts live in `scripts/` and are runnable locally via `npm run <name>`.
 
 | Workflow | Trigger | What it does | Gate? |
 |---|---|---|---|
-| **build.yml** | every PR + push to `main` | Schema-validates every camera (AJV) and runs the consistency lint; on `main`, regenerates & commits `data/`, `docs/`, `COVERAGE.md`, and deploys GitHub Pages | ✅ PR gate |
+| **build.yml** | every PR + push to `main` | Schema-validates every camera (AJV) and runs the consistency lint; on PRs, also checks the source URLs the PR adds or changes; on `main`, regenerates & commits `data/`, `docs/`, `COVERAGE.md`, and deploys GitHub Pages | ✅ PR gate |
 | **archive-sources.yml** | push to `main` (`cameras/**`) + manual | Submits changed cameras' `sources[]` to the Wayback Machine | advisory |
 | **check-sources.yml** | weekly (Mon 07:00 UTC) + manual | Probes every `sources[]` URL for dead/moved links → tracking issue #222 | advisory |
 | **check-staleness.yml** | monthly (1st, 08:00 UTC) + manual | Flags entries with an old / missing `last_verified` → tracking issue | advisory |
@@ -41,7 +41,7 @@ RELEASE_VERSION=2.0.0 npm run package-release
 
 ## The PR gate — what fails a pull request
 
-A PR fails only on **structural / correctness** problems, via two steps in
+A PR fails only on **structural / correctness** problems, via three checks in
 `build.yml`:
 
 ### 1. Schema validation — `scripts/build.js`
@@ -83,6 +83,13 @@ Run it locally before opening a PR:
 npm run lint            # report
 npm run lint -- --fix   # auto-fix JSON formatting
 ```
+
+### 3. New source URLs — `scripts/check-sources.js --changed <base>`
+Checks only the `sources` URLs that the PR adds or changes, two at a time. A dead
+URL (404/410, a redirect to the homepage, or a domain that doesn't resolve) fails
+the PR and is shown on the file. Bot blocks, timeouts, 5xx and pages that
+robots.txt disallows are warnings. A PR that changes no source finishes without a
+request.
 
 ---
 

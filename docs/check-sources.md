@@ -32,6 +32,9 @@ npm run check-sources -- "dahua/*g3*"
 
 # Check a specific model range across vendors
 npm run check-sources -- "*823*"
+
+# Check only the URLs you added or changed since the base branch (committed changes; pull requests run this)
+npm run check-sources -- --changed origin/release/2.42.0
 ```
 
 ### Example Output

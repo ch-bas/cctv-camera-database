@@ -10,15 +10,21 @@
  *   node scripts/check-sources.js            # check every brand
  *   node scripts/check-sources.js hikvision  # scope to a brand folder
  *   node scripts/check-sources.js "reolink/*823*"  # glob by path
+ *   node scripts/check-sources.js --changed main   # only URLs added or changed since `main`
  *
  * Run weekly in CI via .github/workflows/check-sources.yml (results land in a
- * self-updating tracking issue).
+ * self-updating tracking issue). Pull requests run the `--changed` mode in
+ * .github/workflows/build.yml.
  */
+const { execFileSync } = require('node:child_process');
 const fs = require('node:fs/promises');
 const path = require('node:path');
 
 const TIMEOUT_MS = 8000;
 const BATCH_SIZE = 5; // Concurrency per vendor batch
+const CHANGED_BATCH_SIZE = 2; // Concurrency of the `--changed` mode
+const USER_AGENT = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) CCTV-Database-Validator/1.0';
+const ROBOTS_NAME = 'cctv-database-validator'; // Our name in robots.txt, lowercase
 
 /**
  * Simple glob matcher to convert patterns like "reolink/*823*" into RegExp.
@@ -83,9 +89,7 @@ async function checkUrl(url) {
   const controller = new AbortController();
   const timer = setTimeout(() => controller.abort(), TIMEOUT_MS);
 
-  const headers = {
-    'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) CCTV-Database-Validator/1.0',
-  };
+  const headers = { 'User-Agent': USER_AGENT };
 
   try {
     let response = await fetch(url, {
@@ -158,6 +162,125 @@ async function processInBatches(items, batchSize, fn) {
     results.push(...chunkResults);
   }
   return results;
+}
+
+/**
+ * Whether robots.txt lets us fetch this path (RFC 9309): the group that names
+ * us, or else `*`; in it the longest matching rule, and `Allow` on a tie.
+ */
+function robotsAllows(robotsTxt, urlPath) {
+  const groups = new Map(); // agent name -> its rules
+  let agents = [];
+  let inRules = false;
+  for (const line of robotsTxt.split(/\r?\n/)) {
+    const match = line.replace(/#.*/, '').match(/^\s*(user-agent|allow|disallow)\s*:\s*(.*?)\s*$/i);
+    if (!match) continue;
+    const key = match[1].toLowerCase();
+    if (key === 'user-agent') {
+      if (inRules) agents = [];
+      inRules = false;
+      agents.push(match[2].toLowerCase());
+      if (!groups.has(agents.at(-1))) groups.set(agents.at(-1), []);
+    } else {
+      inRules = true;
+      if (match[2]) for (const agent of agents) groups.get(agent).push({ allow: key === 'allow', pattern: match[2] });
+    }
+  }
+
+  let best = { allow: true, pattern: '' };
+  for (const rule of groups.get(ROBOTS_NAME) || groups.get('*') || []) {
+    const prefix = rule.pattern.replace(/\$$/, '').replace(/[.+?^${}()|[\]\\]/g, '\\$&').replace(/\*/g, '.*');
+    if (!new RegExp(`^${prefix}${rule.pattern.endsWith('$') ? '$' : ''}`).test(urlPath)) continue;
+    const longer = rule.pattern.length - best.pattern.length;
+    if (longer > 0 || (longer === 0 && rule.allow)) best = rule;
+  }
+  return best.allow;
+}
+
+/** Text of a site's robots.txt, or '' when there is none or it can't be read. */
+async function fetchRobots(origin) {
+  try {
+    const response = await fetch(`${origin}/robots.txt`, {
+      headers: { 'User-Agent': USER_AGENT },
+      signal: AbortSignal.timeout(TIMEOUT_MS),
+    });
+    return response.ok ? await response.text() : '';
+  } catch {
+    return '';
+  }
+}
+
+/**
+ * Source URLs that the camera files changed since `base` have now and did not
+ * have before, as [{ file, url }]. A URL that only moved to another changed
+ * file (a renamed record) is not new.
+ */
+function changedSources(base, cwd) {
+  const git = (...args) => execFileSync('git', args, { cwd, encoding: 'utf8', maxBuffer: 1 << 28 });
+  const urlsAt = (ref, file) => {
+    try {
+      const { sources } = JSON.parse(git('show', `${ref}:${file}`));
+      return Array.isArray(sources) ? sources.filter((url) => typeof url === 'string') : [];
+    } catch {
+      return []; // Invalid JSON is reported by build.js
+    }
+  };
+
+  const fork = git('merge-base', base, 'HEAD').trim();
+  const changes = git('diff', '--name-status', '--no-renames', '-z', fork, 'HEAD', '--', 'cameras').split('\0');
+  const known = new Set();
+  const current = [];
+  for (let i = 0; i + 1 < changes.length; i += 2) {
+    const [status, file] = [changes[i], changes[i + 1]];
+    if (!file.endsWith('.json')) continue;
+    if (status !== 'A') for (const url of urlsAt(fork, file)) known.add(url);
+    if (status !== 'D') for (const url of urlsAt('HEAD', file)) current.push({ file, url });
+  }
+  return current.filter(({ url }) => !known.has(url));
+}
+
+/** Checks the URLs of `changedSources` and returns the exit status. */
+async function runChanged(base, cwd = process.cwd()) {
+  const changed = changedSources(base, cwd);
+  const filesByUrl = new Map();
+  for (const { file, url } of changed) filesByUrl.set(url, [...(filesByUrl.get(url) || []), file]);
+  if (filesByUrl.size === 0) {
+    console.log('No source URLs were added or changed.');
+    return 0;
+  }
+
+  console.log(`Checking ${filesByUrl.size} added or changed source URL(s):`);
+  const robots = new Map(); // origin -> promise of its robots.txt
+  const results = await processInBatches([...filesByUrl.keys()], CHANGED_BATCH_SIZE, async (url) => {
+    if (!URL.canParse(url)) return { url, ok: false, status: 0, error: 'Invalid URL' };
+    const { origin, pathname, search } = new URL(url);
+    if (!robots.has(origin)) robots.set(origin, fetchRobots(origin));
+    if (!robotsAllows(await robots.get(origin), pathname + search)) {
+      return { url, ok: false, status: 0, error: 'not checked, robots.txt disallows it' };
+    }
+    return checkUrl(url);
+  });
+
+  // In GitHub Actions, also show each finding on the file in the pull request.
+  const report = (level, file, text) => {
+    console.log(`${level === 'error' ? '✗' : '⚠'} ${file}: ${text}`);
+    if (process.env.GITHUB_ACTIONS === 'true') console.log(`::${level} file=${file}::${text.replace(/%/g, '%25')}`);
+  };
+  let dead = 0;
+  for (const res of results) {
+    const gone = isDead(res) || res.error === 'Invalid URL';
+    if (res.ok && !gone) {
+      console.log(`✓ ${res.url}`);
+      continue;
+    }
+    if (gone) dead++;
+    const reason = res.moved
+      ? `redirects to the homepage ${res.finalUrl}`
+      : res.error || `${res.status} ${res.statusText}`.trim();
+    for (const file of filesByUrl.get(res.url)) report(gone ? 'error' : 'warning', file, `${res.url} (${reason})`);
+  }
+  console.log(dead ? `\n❌ ${dead} dead source URL(s).` : '\n🎉 No dead source URLs found.');
+  return dead ? 1 : 0;
 }
 
 async function run() {
@@ -325,7 +448,17 @@ async function run() {
   process.exit(1);
 }
 
-run().catch((err) => {
-  console.error('Script failed:', err);
-  process.exit(1);
-});
+async function main() {
+  if (process.argv[2] !== '--changed') return run();
+  if (!process.argv[3]) throw new Error('Usage: check-sources.js --changed <base ref>');
+  process.exitCode = await runChanged(process.argv[3]);
+}
+
+if (require.main === module) {
+  main().catch((err) => {
+    console.error('Script failed:', err);
+    process.exit(1);
+  });
+}
+
+module.exports = { robotsAllows };
