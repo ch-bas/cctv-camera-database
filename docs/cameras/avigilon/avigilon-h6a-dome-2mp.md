@@ -9,7 +9,7 @@
 | Resolution | 2MP (2MP, 1920×1080) |
 | Sensor | 1/2.8" progressive scan CMOS |
 | Lens | 1× 2.8-12mm F1.4 |
-| Field of view | 27-119 horizontal, 15-64 vertical (16:9)° |
+| Field of view | 119-27 horizontal° |
 | Night vision | ir (50m), 0.003 lux, 0.01 lux color |
 | Power | PoE (802.3af Class 3) / PoE+ (802.3at Class 4) |
 | Storage | microSD ≤ 1500GB, NVR |
@@ -29,7 +29,7 @@
 
 - Built-in mic with audio analytics (breaking glass, screaming) and physical disable switch
 - Dynamic Privacy Masking (separate license required)
-- FIPS 140-2 Level 3 onboard TPM, Secure Boot, CC EAL6+
+- FIPS 140-3 Level 3 onboard TPM, Secure Boot, CC EAL6+
 - ONVIF Profile S/T/M/G
 - Electronic Image Stabilization; adjustable Digital Defog
 - 60 fps High Frame Rate mode disables analytics; otherwise 30 fps max
@@ -45,6 +45,7 @@
 ## Sources
 
 - https://docs.avigilon.com/bundle/h6-a-dome-camera-datasheet/resource/h6-a-dome-camera-datasheet.pdf
+- https://docs-be.avigilon.com/bundle/h6-a-dome-camera-datasheet/raw/resource/enus/h6-a-dome-camera-datasheet.pdf
 
 ---
 *Auto-generated from avigilon-h6a-dome-2mp.json — do not edit by hand.*

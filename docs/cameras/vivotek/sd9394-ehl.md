@@ -8,11 +8,11 @@
 | Connectivity | ethernet |
 | Resolution | 8MP (8MP, 3840×2160) |
 | Sensor | 1/1.8" progressive CMOS |
-| Lens | 1× 6.5~212mm F1.4 |
-| Field of view | 63.5~2.0° |
+| Lens | 1× 6.5-212mm F1.4-F4.9 |
+| Field of view | 63.5-2.0° |
 | Night vision | ir (250m), 0.02 lux color |
 | Power | PoE / DC 48V / AC 24V |
-| Storage | microSD ≤ 1024GB, NVR |
+| Storage | NVR |
 | Protocols | onvif, rtsp |
 | IP rating | IP66 |
 | IK rating | IK10 |
@@ -38,6 +38,7 @@
 ## Sources
 
 - https://www.vivotek.com/resource/download-center/product/download/71154
+- https://download.vivotek.com/downloadfile/downloads/datasheets/sd9394-ehldatasheet_en.pdf
 
 ---
 *Auto-generated from vivotek-sd9394-ehl.json — do not edit by hand.*

@@ -19,7 +19,7 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 1280x960 | 60 | H.264 |
+| main | 1280x960 | 30 | H.264 |
 
 ## Sources
 

@@ -9,7 +9,7 @@
 | Resolution | 8MP (8MP, 5120×1520) |
 | Sensor | Dual 1/1.8" Progressive Scan CMOS |
 | Lens | 2× 4mm F1.0 |
-| Field of view | H180/V58° |
+| Field of view | 180° |
 | Night vision | hybrid (30m), 0.0005 lux color |
 | Power | PoE+ (802.3at) / DC 12V |
 | Storage | microSD ≤ 1024GB |
@@ -23,7 +23,9 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 5120x1520 | 30 | H.265 |
+| main | 5120x1520 | 30 | — |
+| sub | 1280x380 | 30 | — |
+| third | 1920x576 | 30 | — |
 
 ## Features
 
@@ -33,7 +35,7 @@
 - line crossing
 - loitering
 - region entrance
-- ePTZ tracking (digital)
+- ePTZ stream
 - TrueColor night vision
 - white light deterrence
 - helmet detection

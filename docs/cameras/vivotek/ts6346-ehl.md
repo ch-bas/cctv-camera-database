@@ -9,7 +9,7 @@
 | Resolution | 1080p (2MP, 1920×1080) |
 | Sensor | 1/3" Progressive CMOS |
 | Lens | 1× 4.3-129mm F1.6-F4.7 |
-| Field of view | 2.3-64 H / 1.3-36 V / 2.6-73 D° |
+| Field of view | 64-2.3° |
 | Night vision | ir (150m), 0.001 lux, 0.42 lux color |
 | Power | 95W PoH/PoE / DC 48V / AC 24V |
 | Storage | NVR |

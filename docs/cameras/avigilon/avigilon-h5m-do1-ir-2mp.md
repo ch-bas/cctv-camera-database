@@ -11,7 +11,7 @@
 | Resolution | 2MP (2MP, 1920×1080) |
 | Sensor | 1/2.8" progressive scan CMOS |
 | Lens | 1× 2.8mm F1.2 |
-| Field of view | 112 (16:9) / 82 (4:3) horizontal; 62 (16:9) / 61 (4:3) vertical° |
+| Field of view | 112° |
 | Night vision | ir (15m), 0.005 lux, 0.01 lux color |
 | Power | PoE (802.3af Class 0) |
 | Protocols | onvif, rtsp |
@@ -23,7 +23,7 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 1920x1080 | 30 | H.265 |
+| main | 1920x1080 | 30 | — |
 
 ## Features
 

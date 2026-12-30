@@ -4,7 +4,7 @@
   "model": "MS-C8266-RFIPG1",
   "aliases": [],
   "ndaa_compliant": true,
-  "type": "ptz",
+  "type": "bullet",
   "connectivity": [
     "ethernet"
   ],
@@ -23,7 +23,29 @@
       "H.265+",
       "MJPEG"
     ],
-    "max_fps": 60
+    "max_fps": 60,
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "3840x2160",
+        "fps": 60
+      },
+      {
+        "name": "sub",
+        "resolution": "704x576",
+        "fps": 60
+      },
+      {
+        "name": "third",
+        "resolution": "1920x1080",
+        "fps": 30
+      },
+      {
+        "name": "fourth",
+        "resolution": "1280x720",
+        "fps": 10
+      }
+    ]
   },
   "lens": {
     "count": 1,
@@ -31,7 +53,7 @@
     "aperture": "F1.2",
     "varifocal": true
   },
-  "field_of_view_deg": "H105.3 to H46.8",
+  "field_of_view_deg": "105.3-46.8",
   "night_vision": {
     "type": "ir",
     "range_m": 80,
@@ -54,10 +76,6 @@
     "onboard": true,
     "max_microsd_gb": 1024
   },
-  "audio": {
-    "microphone": true,
-    "speaker": true
-  },
   "protocols": [
     "onvif",
     "rtsp"
@@ -68,7 +86,7 @@
   "sources": [
     "https://resource.milesight.com/milesight/security/document/datasheet/ipc/series-g1/milesight-ai-motorized-pro-bullet-plus-network-camera-ndaa-g1-datasheet-en.pdf"
   ],
-  "last_verified": "2026-09-03",
+  "last_verified": "2026-12-30",
   "configs": {
     "frigate": {
       "rtsp_url_template": "rtsp://{user}:{pass}@{ip}:554/main",

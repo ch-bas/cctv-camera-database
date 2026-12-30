@@ -9,10 +9,10 @@
 | Resolution | 8MP (3840x2160) (8MP, 3840×2160) |
 | Sensor | 1/2.8" CMOS |
 | Lens | 1× 2.8mm F1.6 |
-| Field of view | 104.9 H / 56.5 V / 119.2 D° |
+| Field of view | 104.9° |
 | Night vision | ir (30m), 0.002 lux color |
 | Power | DC 12V / PoE 802.3af |
-| Storage | microSD ≤ 512GB, NVR |
+| Storage | microSD ≤ 512GB |
 | Protocols | onvif, rtsp, http, rtmp |
 | IP rating | IP66 |
 | Two-way audio | No |
@@ -22,8 +22,9 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 3840x2160 | 20 | H.265 |
-| sub | 640x360 | 30 | H.265 |
+| main | 3840x2160 | 20 | — |
+| sub | 640x360 | 30 | — |
+| third | 704x576 | 25 | — |
 
 ## Features
 

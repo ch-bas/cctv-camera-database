@@ -19,7 +19,7 @@
     "aperture": "F1.5",
     "varifocal": true
   },
-  "field_of_view_deg": "38-88 horizontal",
+  "field_of_view_deg": "88-38",
   "night_vision": {
     "type": "ir",
     "range_m": 20,
@@ -29,22 +29,18 @@
   "video": {
     "codecs": [
       "H.265",
-      "H.264",
-      "MJPEG"
+      "H.264"
     ],
-    "max_fps": 60,
+    "max_fps": 30,
     "streams": [
       {
         "name": "main",
         "resolution": "2560x1920",
-        "fps": 30,
-        "codec": "H.265"
+        "fps": 30
       },
       {
         "name": "sub",
-        "resolution": "640x480",
-        "fps": 30,
-        "codec": "H.265"
+        "resolution": "640x480"
       }
     ]
   },
@@ -56,9 +52,10 @@
     "dc"
   ],
   "power": {
-    "method": "12 VDC / PoE 802.3af/at (Class 0)",
+    "method": "12V DC / PoE IEEE 802.3af/at (class 0)",
     "consumption_w": 14,
-    "poe_class": 0
+    "poe_class": 0,
+    "voltage": "12 VDC"
   },
   "protocols": [
     "onvif",
@@ -69,8 +66,6 @@
     "nvr_compatible": true
   },
   "audio": {
-    "microphone": true,
-    "speaker": true,
     "two_way": true
   },
   "ip_rating": "IP66",
@@ -83,15 +78,17 @@
     "indoor"
   ],
   "features": [
+    "5MP at 30 fps, 2MP mode up to 60 fps",
     "WDR",
+    "Adaptive IR 20m",
     "Corridor mode and ROI",
     "Defog",
-    "Motorized P-iris lens",
+    "Motorized 3.6-10mm P-iris lens",
     "IVS: tampering detection, tripwire, perimeter",
+    "Two-way audio, line in/line out",
     "ONVIF 2.4, IK10 vandal-proof"
   ],
   "status": "discontinued",
-  "release_year": 2015,
   "markets": [
     "global"
   ],
@@ -99,7 +96,7 @@
   "sources": [
     "http://web.archive.org/web/20160519085452id_/http://www.zavio.com:80/downloads/product/119/datasheet_D8520_20151022.pdf"
   ],
-  "last_verified": "2026-09-22",
+  "last_verified": "2026-12-28",
   "configs": {
     "frigate": {
       "recommended_stream_type": "go2rtc",
@@ -115,5 +112,9 @@
       "profile": "Generic/ONVIF",
       "notes": "Generic ONVIF/RTSP."
     }
-  }
+  },
+  "network": {
+    "ethernet_speed_mbps": 1000
+  },
+  "release_notes": "Datasheet is inconsistent on MJPEG: 'Video compression' lists only H.264 and H.265, while 'Video streaming' says simultaneous Motion JPEG, H.264, H.265; MJPEG is therefore omitted from video.codecs."
 }

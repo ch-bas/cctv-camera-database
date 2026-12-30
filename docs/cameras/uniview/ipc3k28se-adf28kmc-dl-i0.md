@@ -8,11 +8,11 @@
 | Connectivity | ethernet |
 | Resolution | 8MP (8MP, 4096×1860) |
 | Sensor | 1/2.5" CMOS |
-| Lens | 1× 2.8mm F1.0 |
-| Field of view | 180 horizontal, 65 vertical, 180 diagonal° |
+| Lens | 2× 2.8mm F1.0 |
+| Field of view | 180° |
 | Night vision | hybrid (30m), 0.002 lux color |
 | Power | PoE (IEEE 802.3af) / DC 12V |
-| Storage | microSD ≤ 512GB, NVR |
+| Storage | microSD ≤ 1024GB, NVR |
 | Protocols | onvif, rtsp |
 | IP rating | IP67 |
 | IK rating | IK10 |
@@ -23,8 +23,8 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 4096x1860 | 20 | H.265 |
-| sub | 2048x936 | 20 | H.265 |
+| main | 4096x1860 | 20 | — |
+| sub | 2048x936 | 20 | — |
 
 ## Features
 
@@ -33,10 +33,12 @@
 - Smart Intrusion Prevention (human/vehicle/non-motor vehicle classification)
 - Ultra 265 (U-code) smart encoding
 - IK10 vandal-resistant
+- red and blue warning light
 
 ## Sources
 
 - https://www.uniview.com/Products/Network_Cameras/Prime_Series/PRIMEIII_Series/IPC3K28SE-ADF28KMC-DL-I0/
+- https://ubox-eu.oss-eu-central-1.aliyuncs.com/datacenter/doc/a675ed61-2ec4-443a-8298-bc5149134594/8773ddcf-94df-47fd-a63e-1270683274e3.pdf
 
 ---
 *Auto-generated from uniview-ipc3k28se-adf28kmc-dl-i0.json — do not edit by hand.*

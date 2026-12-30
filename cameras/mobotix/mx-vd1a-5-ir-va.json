@@ -12,7 +12,8 @@
   ],
   "power_source": [
     "poe",
-    "dc"
+    "dc",
+    "ac-mains"
   ],
   "resolution": {
     "megapixels": 5,
@@ -31,13 +32,11 @@
       {
         "name": "main",
         "resolution": "2688x1944",
-        "codec": "H.265",
         "fps": 30
       },
       {
         "name": "sub",
         "resolution": "1024x768",
-        "codec": "H.265",
         "fps": 30
       }
     ]
@@ -49,37 +48,43 @@
     "aperture": "F1.6-F2.9",
     "varifocal": true
   },
-  "field_of_view_deg": "34.13-96.76 (H), 19.24-52.21 (V)",
+  "field_of_view_deg": "96.76-34.13",
   "protocols": [
     "onvif",
-    "rtsp"
+    "rtsp",
+    "http"
   ],
   "audio": {
+    "microphone": false,
+    "speaker": false,
     "two_way": true
   },
   "power": {
-    "method": "PoE (IEEE 802.3af) / 12VDC / 24VAC, Zero-Down-Time switching",
-    "consumption_w": 13,
+    "method": "PoE (IEEE 802.3af, class 0) / 12 V DC / 24 V AC, zero-down-time switching",
+    "consumption_w": 14,
     "poe_class": 0
   },
   "features": [
     "MOBOTIX MOVE series",
-    "video analytics",
-    "EverClear dome coating",
-    "motorized vari-focal lens with remote zoom/focus & one-push autofocus",
+    "embedded video analytics (intrusion, loitering, object count, abandoned/removed object, wrong direction, stopped vehicle, sabotage)",
+    "EverClear self-cleaning dome coating",
+    "motorized vari-focal lens with remote zoom/focus & one-push autofocus (4.4x optical, 10x digital)",
+    "3-axis gimbal",
     "WDR up to 130 dB",
     "MxMessageSystem",
-    "extended temperature range",
+    "extended temperature range (-40 to 60 C, cold start -30 C)",
     "triple power (PoE/12VDC/24VAC)",
     "ONVIF Profile S/G/T",
     "IR up to 40 m",
+    "line-level audio in/out (2-way)",
+    "microSD edge storage",
     "IP66 / IK10"
   ],
   "sources": [
     "https://www.mobotix.com/en/support/download-center/documentation/technical-data-sheets",
     "https://www.mobotix.com/sites/default/files/2022-10/Mx_TS_MOVE_Mx-VD1A-5-IR-VA_V1.13_EN_20221018.pdf"
   ],
-  "last_verified": "2026-10-01",
+  "last_verified": "2026-12-30",
   "environment": [
     "outdoor"
   ],
@@ -88,7 +93,9 @@
   ],
   "night_vision": {
     "type": "ir",
-    "range_m": 40
+    "range_m": 40,
+    "min_lux": 0.002,
+    "min_lux_color": 0.04
   },
   "ip_rating": "IP66",
   "ik_rating": "IK10",
@@ -113,5 +120,12 @@
       "notes": "Add as a generic ONVIF/RTSP camera."
     }
   },
-  "cloud_dependency": "local"
+  "cloud_dependency": "local",
+  "storage": {
+    "onboard": true,
+    "notes": "microSD/microSDHC/microSDXC; recording to NAS or MOBOTIX MOVE NVR"
+  },
+  "network": {
+    "ethernet_speed_mbps": 100
+  }
 }

@@ -11,18 +11,20 @@
 | Resolution | 6MP (6MP, 3200×1800) |
 | Sensor | 1/2.5" CMOS |
 | Lens | 1× 2.8mm |
-| Field of view | 104 horizontal, 55 vertical, 128 diagonal° |
-| Night vision | ir (30m), 0.008 lux color |
+| Field of view | 104° |
+| Night vision | hybrid (30m) |
 | Power | 12VDC / PoE |
-| Storage | NVR |
+| Storage | microSD ≤ 256GB |
 | Protocols | onvif, rtsp |
+| IP rating | IP67 |
 | Two-way audio | No |
+| Operating temp | -30 to 60°C |
 
 ## Streams
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 3200x1800 | 20 | H.265 |
+| main | 3200x1800 | 20 | — |
 
 ## Features
 
@@ -37,6 +39,7 @@
 - Line Crossing
 - Region Intrusion Detection
 - Human/Vehicle Classification
+- XD-DNR
 
 ## Sources
 

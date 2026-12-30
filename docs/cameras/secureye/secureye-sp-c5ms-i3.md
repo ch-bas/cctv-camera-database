@@ -9,10 +9,10 @@
 | Resolution | 5MP (2592x1944) (5MP, 2592×1944) |
 | Sensor | 1/2.8" CMOS |
 | Lens | 1× 2.8-12mm F1.6 |
-| Field of view | 96.8-32.7 H / 71.3-24.5 V / 120.2-40.9 D° |
+| Field of view | 96.8-32.7° |
 | Night vision | ir (30m), 0.002 lux color |
 | Power | DC 12V / PoE (IEEE 802.3af) |
-| Storage | microSD ≤ 512GB, NVR |
+| Storage | microSD ≤ 512GB |
 | Protocols | onvif, rtsp, http, p2p |
 | IP rating | IP66 |
 | IK rating | IK10 |
@@ -23,8 +23,8 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 2592x1944 | 20 | H.265+ |
-| sub | 704x480 | 30 | H.265 |
+| main | 2592x1944 | 20 | — |
+| sub | 704x480 | 30 | — |
 
 ## Features
 

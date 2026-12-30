@@ -9,9 +9,9 @@
 | Type | dome |
 | Connectivity | ethernet |
 | Resolution | 2MP (2MP, 1920×1080) |
-| Sensor | WDR 1/3" progressive scan CMOS |
+| Sensor | 1/2.7" progressive scan CMOS |
 | Lens | 1× 3-9mm F1.2 |
-| Field of view | 28-84 horizontal° |
+| Field of view | 98-35° |
 | Night vision | none, 0.02 lux, 0.2 lux color |
 | Power | PoE (802.3af Class 3), 24 VAC, or 12 VDC |
 | Storage | NVR |
@@ -30,7 +30,7 @@
 ## Features
 
 - P-Iris lens with remote focus and zoom
-- 100 dB Wide Dynamic Range (WDR)
+- 69 dB dynamic range
 - ONVIF compliant (v1.02, 2.00, Profile S)
 - 360° pan, 180° tilt, 180° azimuth adjustment
 - Analog video output (NTSC/PAL)

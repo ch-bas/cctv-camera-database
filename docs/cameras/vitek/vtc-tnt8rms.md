@@ -23,20 +23,29 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 3840x2160 | 30 | H.265 |
+| main | 3840x2160 | 30 | — |
 
 ## Features
 
 - Transcendent Series
 - 3.3-12mm motorized varifocal lens
-- 2 high power IR LEDs (160')
+- 2 high power IR LEDs (up to 160 ft)
 - 120dB Super WDR
-- XD-DNR
+- true day/night (ICR)
+- XD-DNR (2D-DNR + 3D-DNR)
+- H.265/H.264/MJPEG triple streaming
 - secondary CVBS video output
+- built-in microphone + 1 audio in
+- RS485
+- 1 alarm input / 1 alarm output
 - Face Detection
-- People Counting
+- Object Removal / Museum Search
 - Line Crossing
-- Area Intrusion Detection
+- Smart Intrusion / People Intrusion
+- People Counting
+- Crowd Density
+- ROI (up to 8 areas)
+- ONVIF compliant
 
 ## Sources
 

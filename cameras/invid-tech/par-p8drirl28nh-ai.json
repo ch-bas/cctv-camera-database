@@ -2,17 +2,7 @@
   "id": "invid-tech-par-p8drirl28nh-ai",
   "brand": "InVid Tech",
   "model": "PAR-P8DRIRL28NH-AI",
-  "ndaa_compliant": true,
   "type": "dome",
-  "resolution": {
-    "megapixels": 8,
-    "label": "8MP"
-  },
-  "lens": {
-    "count": 1,
-    "focal_length_mm": "2.8",
-    "varifocal": false
-  },
   "connectivity": [
     "ethernet"
   ],
@@ -20,23 +10,98 @@
     "poe",
     "dc"
   ],
-  "protocols": [
-    "rtsp",
-    "onvif"
-  ],
+  "resolution": {
+    "megapixels": 8,
+    "label": "8MP",
+    "max_width": 3840,
+    "max_height": 2160
+  },
+  "video": {
+    "codecs": [
+      "H.265+",
+      "H.265",
+      "H.264+",
+      "H.264",
+      "MJPEG"
+    ],
+    "max_fps": 30,
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "3840x2160",
+        "fps": 30
+      },
+      {
+        "name": "sub",
+        "resolution": "1920x1080",
+        "fps": 15
+      },
+      {
+        "name": "third",
+        "resolution": "1280x720",
+        "fps": 30
+      }
+    ]
+  },
+  "sensor": "1/1.8\" CMOS",
+  "lens": {
+    "count": 1,
+    "focal_length_mm": "2.8",
+    "aperture": "F1.0",
+    "varifocal": false
+  },
+  "field_of_view_deg": "110",
   "night_vision": {
-    "type": "ir"
+    "type": "color"
   },
   "power": {
-    "voltage": "12VDC"
+    "method": "PoE (802.3af) / DC 12V",
+    "voltage": "12VDC",
+    "consumption_w": 5.5
   },
+  "storage": {
+    "onboard": true,
+    "max_microsd_gb": 1024
+  },
+  "protocols": [
+    "onvif",
+    "rtsp",
+    "rtmp",
+    "http",
+    "p2p"
+  ],
   "ip_rating": "IP67",
+  "ik_rating": "IK10",
+  "audio": {
+    "microphone": true
+  },
+  "features": [
+    "AI human & vehicle classification (line crossing, intrusion)",
+    "24/7 full-color day & night (InVid Tech Illuminate), white light off by default",
+    "Face detection, capture and comparison",
+    "EIS",
+    "True WDR 120dB",
+    "1 alarm in / 1 alarm out"
+  ],
+  "operating_temp_c": "-30 to 60",
+  "dimensions_mm": "Ø119 x 87.8",
+  "weight_g": 640,
   "environment": [
     "outdoor"
   ],
-  "features": [
-    "AI human & vehicle detection"
+  "ndaa_compliant": true,
+  "cloud_dependency": "local",
+  "markets": [
+    "us",
+    "latam",
+    "af"
   ],
+  "release_notes": "Spec sheet states the white light range as 65 ft in the spec table but 98 ft in the feature list, so night_vision.range_m is omitted.",
+  "sources": [
+    "https://info.invidtech.com/hubfs/Brochures/ParamontProductGuide2026_vs1.2.pdf",
+    "https://info.invidtech.com/hubfs/AAA_SpecSheets/Paramont/IP/P8/PAR-P8DRIRL28NH-AI.pdf"
+  ],
+  "last_verified": "2026-12-30",
   "configs": {
     "frigate": {
       "rtsp_url_template": "rtsp://{user}:{pass}@{ip}:554/ch01/0",
@@ -53,15 +118,5 @@
       "profile": "Generic/ONVIF",
       "notes": "InVid Tech Paramont RTSP/ONVIF."
     }
-  },
-  "cloud_dependency": "local",
-  "sources": [
-    "https://info.invidtech.com/hubfs/Brochures/ParamontProductGuide2026_vs1.2.pdf"
-  ],
-  "last_verified": "2026-09-25",
-  "markets": [
-    "us",
-    "latam",
-    "af"
-  ]
+  }
 }

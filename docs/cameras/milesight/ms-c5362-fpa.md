@@ -7,29 +7,35 @@
 | Type | bullet |
 | Connectivity | ethernet |
 | Resolution | 5MP (5MP, 2592×1944) |
-| Sensor | 1/2.7" Progressive Scan CMOS |
-| Lens | 1× 2.8mm |
-| Field of view | 101 horizontal° |
-| Night vision | ir (30m) |
-| Power | PoE (IEEE 802.3af) / DC 12V |
-| Storage | microSD ≤ 256GB, NVR |
+| Sensor | 1/2.8" Progressive Scan CMOS |
+| Lens | 1× 2.7-13.5mm F1.4 |
+| Field of view | 89-30° |
+| Night vision | ir (60m), 0.008 lux color |
+| Power | PoE (802.3af) / DC 12V |
+| Storage | microSD ≤ 256GB |
 | Protocols | onvif, rtsp |
 | IP rating | IP67 |
-| IK rating | IK10 |
-| Two-way audio | No |
-| Released | 2022 |
+| Two-way audio | Yes |
+| Operating temp | -40 to 60°C |
+
+## Streams
+
+| Stream | Resolution | FPS | Codec |
+|--------|-----------|-----|-------|
+| main | 2592x1944 | 30 | — |
+| sub | 704x576 | 30 | — |
+| third | 1280x720 | 30 | — |
 
 ## Features
 
-- smart IR
 - H.265+ compression
 - WDR 120dB
-- vandal-resistant IK10
 - 3D DNR
+- Motorized varifocal lens
 
 ## Sources
 
-- https://www.milesight.com/product/ms-c5362-fpa
+- https://resource.milesight.com/milesight/security/document/datasheet/ipc/series-a/milesight-ai-motorized-pro-bullet-network-camera-ndaa-datasheet-en.pdf
 
 ---
 *Auto-generated from milesight-ms-c5362-fpa.json — do not edit by hand.*

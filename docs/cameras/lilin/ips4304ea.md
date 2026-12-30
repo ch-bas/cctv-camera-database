@@ -11,7 +11,7 @@
 | Resolution | 1080p (2MP, 1920×1080) |
 | Sensor | 1/2.8" CMOS |
 | Lens | 1× 4.3-129mm F1.6 |
-| Night vision | 0.5 lux color |
+| Field of view | 64.45-2.41° |
 | Power | PoE+ (IEEE 802.3at compliant) / AC24V ±10% |
 | Protocols | rtsp, onvif, http |
 | IP rating | IP66 |

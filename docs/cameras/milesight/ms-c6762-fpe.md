@@ -9,13 +9,11 @@
 | Resolution | 6MP (6MP, 3200×1800) |
 | Sensor | 1/2.4" Progressive Scan CMOS |
 | Lens | 1× 2.7-13.5mm F1.6 |
-| Field of view | H112 to H38° |
+| Field of view | 112-38° |
 | Night vision | ir (60m), 0.005 lux color |
 | Power | PoE (802.3af) / DC 12V±10% |
 | Storage | microSD ≤ 1024GB |
 | Protocols | onvif, rtsp |
-| IP rating | IP67 |
-| Two-way audio | No |
 | Operating temp | -40 to 60°C |
 
 ## Streams
@@ -23,6 +21,8 @@
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
 | main | 3200x1800 | 30 | H.265 |
+| sub | 1280x720 | 30 | — |
+| third | 1280x720 | 30 | — |
 
 ## Sources
 

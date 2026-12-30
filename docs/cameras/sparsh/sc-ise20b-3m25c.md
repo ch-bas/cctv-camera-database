@@ -12,7 +12,7 @@
 | Sensor | 1/3" progressive CMOS |
 | Lens | 1× 3.6mm F2.0 |
 | Field of view | 89.6° |
-| Night vision | ir (25m), 0.01 lux color |
+| Night vision | ir (25m), 0.001 lux, 0.01 lux color |
 | Power | 12VDC / PoE (IEEE 802.3af, Class 3) |
 | Protocols | onvif, rtsp |
 | IP rating | IP67 |
@@ -22,15 +22,15 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 1920x1080 | 25 | H.265 |
-| sub | 720x576 | 25 | H.265 |
+| main | 1920x1080 | 25 | — |
+| sub | 720x576 | 25 | — |
 
 ## Features
 
 - WDR up to 80dB
 - 3D DNR
 - BLC/HLC
-- Smart IR (18 IR smart LEDs)
+- 18 IR smart LEDs
 - human detection
 - motion detection
 - tampering detection
@@ -40,11 +40,12 @@
 - optional lenses: 2.8mm, 6mm
 - cyber security (secure boot, encrypted firmware, HTTPS/RTSPS)
 - NDAA compliant
-- Make in India, BIS registered
+- BIS registered
 
 ## Sources
 
-- https://www.sparshsecuritech.com/
+- https://sparshsecuritech.com/products/x-series/2mp-bullet-ip-camera-sc-ise20b-3m25c
+- https://b2b.sparshsecuritech.com/ajax/download?file=NGY1ZTBmNzg1NjgyMjk2OTQwMzk0LTNjYTJmNw%2C%2C
 
 ---
 *Auto-generated from sparsh-sc-ise20b-3m25c.json — do not edit by hand.*

@@ -11,10 +11,10 @@
 | Resolution | 2MP (2MP, 1920×1080) |
 | Sensor | 1/2.8" progressive scan CMOS |
 | Lens | 1× 2.8-12mm F1.4 |
-| Field of view | 27-119 horizontal° |
+| Field of view | 119-27° |
 | Night vision | none, 0.003 lux, 0.01 lux color |
 | Power | PoE (802.3af/at) |
-| Storage | microSD ≤ 1500GB, NVR |
+| Storage | microSD ≤ 1500GB |
 | Protocols | onvif, rtsp |
 | IP rating | IP54 |
 | IK rating | IK11 |
@@ -25,7 +25,7 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 1920x1080 | 30 | H.265 |
+| main | 1920x1080 | 60 | H.265 |
 
 ## Features
 
@@ -34,16 +34,18 @@
 - LightCatcher Technology
 - HDSM SmartCodec (H.264/H.265)
 - Dynamic Privacy Masking
-- Onboard FIPS 140-2 Level 3 certified TPM, Secure Boot, signed/encrypted firmware
+- Onboard FIPS 140-3 Level 3 certified TPM, Secure Boot, signed/encrypted firmware
 - ONVIF Profile S/T/M/G compliant
 - Electronic Image Stabilization
 - Dual microSD/SDHC/SDXC slots (tested max 1.5TB)
 - IK11 impact rated dome, IP54
 - Built-in microphone with audio analytics (scream, glass break, car alarm, smoke alarm, dog bark, metal crash, tire screech, loud noise, ultrasonic panic alarm)
+- 60fps in High Frame Rate Mode (disables analytics)
 
 ## Sources
 
 - https://docs.avigilon.com/bundle/h6-a-dome-camera-datasheet/resource/h6-a-dome-camera-datasheet.pdf
+- https://docs-be.avigilon.com/bundle/h6-a-dome-camera-datasheet/raw/resource/enus/h6-a-dome-camera-datasheet.pdf
 
 ---
 *Auto-generated from avigilon-h6a-d1-2mp.json — do not edit by hand.*

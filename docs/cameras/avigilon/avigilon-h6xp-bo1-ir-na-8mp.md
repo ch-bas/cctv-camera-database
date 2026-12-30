@@ -11,7 +11,7 @@
 | Resolution | 8MP (4K Ultra HD) (8MP, 3840×2160) |
 | Sensor | 1/1.8" progressive scan CMOS |
 | Lens | 1× 4.4-9.3mm F1.3 |
-| Field of view | 47-109 horizontal (16:9), 26-57 vertical° |
+| Field of view | 109-47° |
 | Night vision | ir (70m), 0.006 lux, 0.02 lux color |
 | Power | PoE (802.3af Class 3) / PoE+ (802.3at Class 4) or 12-24 VDC external |
 | Storage | microSD ≤ 1500GB |

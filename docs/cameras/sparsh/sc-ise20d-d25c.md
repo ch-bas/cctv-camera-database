@@ -12,7 +12,7 @@
 | Sensor | 1/3" progressive CMOS |
 | Lens | 1× 3.6mm F2.0 |
 | Field of view | 89.6° |
-| Night vision | hybrid (20m), 0.01 lux color |
+| Night vision | hybrid (20m), 0.001 lux, 0.01 lux color |
 | Power | 12VDC / PoE (IEEE 802.3af, Class 3) |
 | Storage | microSD ≤ 256GB |
 | Protocols | onvif, rtsp |
@@ -22,9 +22,9 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 1920x1080 | 25 | H.265 |
-| sub | 720x576 | 15 | H.265 |
-| third | 640x480 | 15 | H.265 |
+| main | 1920x1080 | 25 | — |
+| sub | 720x576 | 15 | — |
+| third | 640x480 | 15 | — |
 
 ## Features
 
@@ -42,11 +42,12 @@
 - alarm I/O (optional)
 - optional lens: 2.8mm
 - cyber security (secure boot, encrypted firmware, HTTPS/RTSPS)
-- Make in India, BIS registered
+- BIS registered
 
 ## Sources
 
-- https://www.sparshsecuritech.com/
+- https://sparshsecuritech.com/products/network-dome-cameras/2mp-dual-light-dome-ip-camera
+- https://b2b.sparshsecuritech.com/ajax/download?file=MDg0ZjRmOGQ4NDUyMDU4NjAzMDcyLTNjYTJmNw%2C%2C
 
 ---
 *Auto-generated from sparsh-sc-ise20d-d25c.json — do not edit by hand.*

@@ -11,10 +11,10 @@
 | Resolution | 4MP (4MP, 2688×1520) |
 | Sensor | 1/3" CMOS x 2 |
 | Lens | 2× 2.8mm F1.6 |
-| Field of view | 101 horizontal, 55 vertical, 122 diagonal° |
-| Night vision | ir (30m), 0.005 lux color |
+| Field of view | 101° |
+| Night vision | ir (30m) |
 | Power | 12VDC / PoE |
-| Storage | NVR |
+| Storage | microSD ≤ 512GB, NVR |
 | Protocols | onvif, rtsp |
 | IP rating | IP66 |
 | IK rating | IK10 |
@@ -25,13 +25,13 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 2688x1520 | 30 | H.265 |
+| main | 2688x1520 | 30 | — |
 
 ## Features
 
 - Transcendent dual-sensor dome
 - 2 x 2.8mm lenses
-- IR up to 100ft
+- Smart IR up to 100ft
 - 120dB WDR
 - 3D DNR
 - Face Detection and Capture

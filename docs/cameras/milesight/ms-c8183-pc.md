@@ -20,12 +20,12 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 3840x2160 | 30 | H.265 |
+| main | 3840x2160 | 30 | — |
+| sub | 704x576 | 30 | — |
+| third | 1920x1080 | 30 | — |
 
 ## Features
 
-- person detection
-- vehicle detection
 - face detection
 - line crossing
 - loitering

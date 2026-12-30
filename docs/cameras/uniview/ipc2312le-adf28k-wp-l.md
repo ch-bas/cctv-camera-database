@@ -9,7 +9,7 @@
 | Resolution | 1080p (2MP, 1920×1080) |
 | Sensor | 1/2.7" CMOS |
 | Lens | 1× 2.8mm F1.0 |
-| Field of view | 99.0 horizontal, 53.0 vertical, 118.0 diagonal° |
+| Field of view | 99.0° |
 | Night vision | color (30m), 0.0003 lux color |
 | Power | PoE (IEEE 802.3af) / DC 12V |
 | Storage | microSD ≤ 512GB, NVR |
@@ -22,16 +22,14 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 1920x1080 | 30 | H.265 |
-| sub | 1920x1080 | 30 | H.265 |
+| main | 1920x1080 | 30 | — |
+| sub | 1280x720 | 30 | — |
 
 ## Features
 
-- ColorHunter 24/7 full-color (warm light 30m)
-- Wise-ISP
-- 130 dB WDR
-- Smart Intrusion Prevention (human/vehicle classification)
-- people flow counting
+- ColorHunter with Wise-ISP (warm light 30m)
+- 120 dB WDR
+- ultra motion detection (human/vehicle classification)
 - Ultra 265 (U-code) smart encoding
 - 9:16 corridor mode
 

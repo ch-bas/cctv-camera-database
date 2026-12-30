@@ -11,31 +11,36 @@
 | Resolution | 4MP (4MP, 2560×1440) |
 | Sensor | Sony Starvis |
 | Lens | 1× 2.8mm F1.0 |
-| Night vision | color (30m), 0.01 lux color |
-| Power | DC 12V / PoE (IEEE 802.3af) |
-| Storage | microSD ≤ 512GB, NVR |
+| Night vision | color (30m) |
+| Power | PoE (IEEE 802.3af) / DC 12V ±10% |
+| Storage | microSD ≤ 512GB |
 | Protocols | onvif, rtsp |
 | IP rating | IP67 |
-| Two-way audio | Yes |
+| Two-way audio | No |
 | Operating temp | -30 to 60°C |
 
 ## Streams
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 2560x1440 | 30 | H.265+ |
+| main | 2560x1440 | 30 | — |
 | sub | 1280x720 | 30 | — |
 | third | 352x288 | 15 | — |
 
 ## Features
 
-- 24/7 full-color (Color at Night)
-- warm white LED supplemental light (4000K)
+- Color at Night (warm white light, 4000K)
 - True WDR
 - 3D DNR
-- person/vehicle detection
-- line crossing / intrusion / loitering detection
-- Control4 integration
+- BLC
+- line crossing detection
+- loitering detection
+- human body detection
+- intrusion detection
+- people gathering detection
+- audio I/O (1/1)
+- alarm I/O (1/1)
+- Control4 driver
 - NDAA compliant
 
 ## Sources

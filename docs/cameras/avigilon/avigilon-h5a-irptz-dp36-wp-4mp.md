@@ -11,7 +11,7 @@
 | Resolution | 4.0MP (4MP, 2688×1512) |
 | Sensor | 1/2.5" Type "Exmor R" CMOS Sensor |
 | Lens | 1× 4.4-88mm F2.0-F3.8 |
-| Field of view | 69.7-2.2 horizontal° |
+| Field of view | 69.7-2.2° |
 | Night vision | ir (150m), 0.09 lux, 0.3 lux color |
 | Power | PoE (IEEE 802.3bt Class 8, 90W) or 24VDC/24VAC auxiliary power |
 | Storage | NVR |

@@ -9,7 +9,7 @@
 | Resolution | 5MP (5MP, 2880×1620) |
 | Sensor | 1/2.7" CMOS |
 | Lens | 1× 2.8mm F1.6 |
-| Field of view | 110.0 horizontal° |
+| Field of view | 110.0° |
 | Night vision | ir (30m), 0.003 lux color |
 | Power | PoE (IEEE 802.3af) / DC 12V |
 | Storage | microSD ≤ 512GB, NVR |

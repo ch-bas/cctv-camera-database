@@ -26,7 +26,7 @@
     "varifocal": true,
     "aperture": "F1.6"
   },
-  "field_of_view_deg": "101-31 horizontal, 53-17 vertical",
+  "field_of_view_deg": "101-31",
   "night_vision": {
     "type": "ir",
     "range_m": 50,
@@ -38,12 +38,29 @@
       "H.264",
       "MJPEG"
     ],
-    "max_fps": 30,
     "streams": [
       {
         "name": "main",
         "resolution": "1920x1080",
-        "fps": 30,
+        "fps": 15,
+        "codec": "H.264"
+      },
+      {
+        "name": "sub",
+        "resolution": "1280x720",
+        "fps": 15,
+        "codec": "H.264"
+      },
+      {
+        "name": "third",
+        "resolution": "848x480",
+        "fps": 15,
+        "codec": "H.264"
+      },
+      {
+        "name": "fourth",
+        "resolution": "640x360",
+        "fps": 10,
         "codec": "H.264"
       }
     ]
@@ -51,7 +68,8 @@
   "power": {
     "method": "PoE (IEEE 802.3af, Class 3) or 12VDC Aux",
     "consumption_w": 13,
-    "poe_class": 3
+    "poe_class": 3,
+    "voltage": "12 VDC (Aux)"
   },
   "power_source": [
     "poe",
@@ -63,7 +81,6 @@
     "http"
   ],
   "storage": {
-    "onboard": false,
     "cloud": true,
     "nvr_compatible": true,
     "notes": "Cloud storage plan options: 30/60/120/365 days"
@@ -79,7 +96,7 @@
     "outdoor"
   ],
   "operating_temp_c": "-40 to 60",
-  "dimensions_mm": "296 x 126 x 106 mm (L x W x H, with junction box)",
+  "dimensions_mm": "296 x 126 x 106 (with junction box)",
   "network": {
     "ethernet_speed_mbps": 100
   },
@@ -100,7 +117,8 @@
   "sources": [
     "https://docs.avigilon.com/bundle/alta-h6SL-camera/resource/alta-h6SL-camera.pdf"
   ],
-  "last_verified": "2026-09-20",
+  "last_verified": "2026-12-30",
+  "release_notes": "The datasheet states a 30 fps maximum frame rate but lists the maximum 1920x1080 stream at 15 fps, so max_fps is left out.",
   "markets": [
     "global"
   ],

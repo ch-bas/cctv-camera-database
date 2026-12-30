@@ -9,12 +9,11 @@
 | Resolution | 2MP (2MP, 1920×1080) |
 | Sensor | 1/2.8" CMOS |
 | Lens | 1× 2.0mm F1.6 |
-| Field of view | 126 horizontal, 71.0 vertical, 144.6 diagonal° |
-| Night vision | hybrid (10m), 0.003 lux color |
+| Field of view | 126° |
+| Night vision | ir (10m), 0.003 lux color |
 | Power | PoE (IEEE 802.3af) / DC 12V |
 | Storage | microSD ≤ 512GB, NVR |
 | Protocols | onvif, rtsp |
-| IP rating | IP67 |
 | Two-way audio | Yes |
 | Operating temp | -10 to 40°C |
 
@@ -22,12 +21,12 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 1920x1080 | 30 | H.265 |
-| sub | 1280x720 | 30 | H.265 |
+| main | 1920x1080 | 30 | — |
+| sub | 1280x720 | 30 | — |
 
 ## Features
 
-- dual-light (IR 10m + white light) active deterrence
+- active deterrence (sound alarm + white warning light), IR up to 10 m
 - elevator entrance detection (electric moped / bicycle target classification)
 - elevator floor display on OSD
 - TOF tampering detection

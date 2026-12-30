@@ -11,7 +11,7 @@
 | Resolution | 5MP (2944x1656) (5MP, 2944×1656) |
 | Sensor | 1/2.5" CMOS |
 | Lens | 1× 2.8mm |
-| Night vision | hybrid (30m), 0.005 lux color |
+| Night vision | hybrid (30m) |
 | Power | DC12V ( ± 10% ) |
 | Storage | NVR |
 | IP rating | IP67 |
@@ -21,8 +21,12 @@
 ## Features
 
 - 5MP Dual Illumination Analog Turret Camera
-- WDR 120dB
-- IR/supplement range up to 30m
+- AHD / TVI / CVI / CVBS output
+- Up to 1500 TVL
+- IR range 20 ~ 30 m; white light range up to 20 m
+- Digital WDR, 2D DNR, BLC
+- OSD (COC control)
+- Coaxial audio transmission (TVI mode)
 
 ## Sources
 

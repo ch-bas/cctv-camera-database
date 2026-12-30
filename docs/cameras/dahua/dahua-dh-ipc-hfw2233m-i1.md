@@ -17,6 +17,7 @@
 | Storage | microSD ≤ 256GB, NVR |
 | Protocols | onvif, rtsp, rtmp, http |
 | IP rating | IP67 |
+| Operating temp | -40 to 60°C |
 
 ## Streams
 

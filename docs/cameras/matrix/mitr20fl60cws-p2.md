@@ -24,9 +24,7 @@
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
 | main | 1920x1080 | 30 | H.265 |
-| stream2 | 720x576 | 30 | H.265 |
 | stream3 | 1920x1080 | 5 | MJPEG |
-| stream4 | 1280x720 | 30 | H.265 |
 
 ## Features
 
@@ -45,7 +43,8 @@
 
 ## Sources
 
-- https://www.matrixcomsec.com
+- https://drive.google.com/file/d/1JXGplQDkDbf7sqOxTf5-mKo77mwee9NQ/view
+- https://www.matrixcomsec.com/resources/technical-specifications/
 
 ---
 *Auto-generated from matrix-mitr20fl60cws-p2.json — do not edit by hand.*

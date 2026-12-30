@@ -9,8 +9,8 @@
 | Resolution | 8MP (8MP) |
 | Lens | 1× 2.8mm |
 | Night vision | ir (20m) |
-| Protocols | hdcvi |
 | IP rating | IP66 |
+| Two-way audio | No |
 
 ## Sources
 

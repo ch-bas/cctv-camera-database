@@ -12,7 +12,7 @@
 | Power | PoE (IEEE 802.3af Type 1) |
 | Storage | NVR |
 | Protocols | onvif, rtsp |
-| Two-way audio | No |
+| IP rating | IP40 |
 | Operating temp | 0 to 50°C |
 
 ## Streams

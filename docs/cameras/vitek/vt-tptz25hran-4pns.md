@@ -11,20 +11,21 @@
 | Resolution | 4MP (4MP, 2560×1440) |
 | Sensor | 1/2.5" Progressive Scan Starlight CMOS |
 | Lens | 1× 4.8-120mm F1.65-F3.8 |
-| Field of view | 55-2.4 horizontal, 35-1.4 vertical, 61.5-2.8 diagonal° |
-| Night vision | ir (100m), 0.01 lux color |
+| Field of view | 55-2.4° |
+| Night vision | ir (100m), 0.002 lux |
 | Power | DC24V / 24VAC / PoE++ |
 | Storage | microSD ≤ 256GB, NVR |
 | Protocols | onvif, rtsp |
 | IP rating | IP66 |
-| Two-way audio | No |
 | Operating temp | -30 to 60°C |
 
 ## Streams
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 2560x1440 | 30 | H.265 |
+| main | 2560x1440 | 30 | — |
+| sub | 1280x720 | 30 | — |
+| third | 704x480 | 30 | — |
 
 ## Features
 
@@ -37,6 +38,10 @@
 - Smart IR (up to 330')
 - 120dB WDR
 - Starlight technology
+- Internal heater and fan
+- BLC / HLC / Electronic Defog
+- Alarm In/Out
+- Audio In/Out
 
 ## Sources
 

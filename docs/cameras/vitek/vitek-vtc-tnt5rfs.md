@@ -10,7 +10,7 @@
 | Connectivity | ethernet |
 | Resolution | 5MP (5MP, 2592×1944) |
 | Sensor | 1/2.5" 5.0 Megapixel Progressive Scan CMOS |
-| Lens | 1× 3.6mm |
+| Lens | 1× |
 | Night vision | ir (30m) |
 | Power | 12VDC / PoE |
 | Storage | NVR |
@@ -23,22 +23,27 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 2592x1944 | 30 | H.265 |
+| main | 2592x1944 | 30 | — |
 
 ## Features
 
-- 2.8mm or 3.6mm fixed lens options
-- 1 Matrix Style IR LED up to 100ft
+- 2.8mm or 3.6mm fixed lens options (sheet does not say which suffix carries which)
+- 1 Matrix Style IR LED (up to 100 ft)
 - 120dB Super WDR
-- True Day/Night by ICR
-- XD-DNR
+- true day/night (ICR)
+- XD-DNR (2D-DNR + 3D-DNR)
+- H.265/H.264/MJPEG triple streaming
 - Face Detection
 - Object Removal/Museum Search
 - Line Crossing
+- Smart Intrusion / People Intrusion
 - People Counting
 - Crowd Density
-- Built-in Microphone
-- Secondary CVBS output
+- ROI (up to 8 areas)
+- built-in microphone + 1 audio in
+- RS485
+- secondary CVBS output
+- ONVIF compliant
 
 ## Sources
 

@@ -12,9 +12,9 @@
 | Sensor | 1/1.8" CMOS Progressive Scan |
 | Lens | 1× 2.8mm F1.0 |
 | Field of view | 112° |
-| Night vision | color (30m), 0.0005 lux color |
+| Night vision | color (30m) |
 | Power | 12VDC / PoE |
-| Storage | microSD ≤ 1000GB, NVR |
+| Storage | microSD ≤ 1024GB, NVR |
 | Protocols | onvif, rtsp |
 | IP rating | IP67 |
 | Two-way audio | No |
@@ -24,7 +24,7 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 3840x2160 | 20 | H.265 |
+| main | 3840x2160 | 20 | — |
 
 ## Features
 

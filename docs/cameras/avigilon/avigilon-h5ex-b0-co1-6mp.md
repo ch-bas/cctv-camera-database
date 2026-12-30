@@ -11,19 +11,19 @@
 | Resolution | 6MP (6MP, 3200×1800) |
 | Sensor | 1/1.8" progressive scan CMOS |
 | Lens | 1× 4.9-8mm F1.8 |
-| Field of view | 50-91 horizontal (16:9); 47-72 horizontal (3:2)° |
+| Field of view | 91-50° |
 | Night vision | none, 0.028 lux, 0.055 lux color |
 | Power | 24 VDC ±10%, 24 VAC ±10%, or PoE+ (IEEE802.3at) |
 | Storage | NVR |
 | Protocols | onvif, rtsp |
-| IP rating | IP66/IP67/IP68/IP69 |
+| IP rating | IP68 |
 | Operating temp | -40 to 60°C |
 
 ## Streams
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 3200x1800 | 30 | H.265 |
+| main | 3200x1800 | 30 | — |
 
 ## Features
 
@@ -39,9 +39,11 @@
 - Privacy Zones (up to 64 zones)
 - Digital Zoom up to 100x with ACC Client for Windows
 - Preinstalled 4m armored cable with barrier gland
+- IP66/IP67/IP68/IP69 (EN/IEC 60529); UL50E 4X, 6P
 
 ## Sources
 
+- https://docs-be.avigilon.com/bundle/h5-a-explosion-protected-compact-bullet-camera-datasheet/raw/resource/enus/h5-a-explosion-protected-compact-bullet-camera-datasheet.pdf
 - https://docs.avigilon.com/bundle/h5-a-explosion-protected-compact-bullet-camera-datasheet/resource/h5-a-explosion-protected-compact-bullet-camera-datasheet.pdf
 
 ---

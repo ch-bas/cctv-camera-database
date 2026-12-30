@@ -7,11 +7,10 @@
 | Type | dome |
 | Connectivity | ethernet |
 | Resolution | 2MP (2MP, 1920×1080) |
-| Sensor | 1/2.7" CMOS |
 | Lens | 1× 2.8mm F1.0 |
-| Field of view | 99.0 horizontal, 53.0 vertical, 118.0 diagonal° |
+| Field of view | 99° |
 | Night vision | color (30m), 0.0003 lux color |
-| Power | PoE (IEEE 802.3af) / DC 12V |
+| Power | DC 12 V±25%, PoE (IEEE 802.3af) |
 | Storage | microSD ≤ 512GB, NVR |
 | Protocols | onvif, rtsp |
 | IP rating | IP67 |
@@ -23,8 +22,8 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 1920x1080 | 30 | H.265 |
-| sub | 640x360 | 30 | H.265 |
+| main | 1920x1080 | 30 | — |
+| sub | 1280x720 | 30 | — |
 
 ## Features
 

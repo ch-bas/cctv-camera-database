@@ -26,6 +26,8 @@
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
 | main | 2048x2048 | 30 | H.265 |
+| sub | 512x512 | — | — |
+| third | 320x320 | — | — |
 
 ## Features
 

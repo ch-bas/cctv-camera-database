@@ -19,6 +19,14 @@
 | Two-way audio | No |
 | Operating temp | -40 to 60°C |
 
+## Streams
+
+| Stream | Resolution | FPS | Codec |
+|--------|-----------|-----|-------|
+| main | 3840x2160 | 30 | — |
+| sub | 704x576 | 30 | — |
+| third | 1280x720 | 30 | — |
+
 ## Sources
 
 - https://resource.milesight.com/milesight/security/document/datasheet/ipc/series-a/milesight-ai-ir-mini-dome-network-camera-ndaa-datasheet-en.pdf

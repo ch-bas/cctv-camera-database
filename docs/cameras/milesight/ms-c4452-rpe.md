@@ -8,7 +8,7 @@
 | Connectivity | ethernet |
 | Resolution | 4MP (4MP, 2688×1520) |
 | Sensor | 1/1.8" Progressive Scan CMOS |
-| Night vision | 0.001 lux color |
+| Night vision | 0.0005 lux, 0.001 lux color |
 | Power | PoE (802.3af) / DC 12V |
 | Storage | microSD ≤ 1024GB |
 | Protocols | onvif, rtsp |
@@ -20,10 +20,14 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 2688x1520 | 60 | H.265 |
+| main | 2688x1520 | 60 | — |
+| sub | 704x576 | 60 | — |
+| third | 1920x1080 | 15 | — |
 
 ## Features
 
+- 140dB Super WDR
+- P-Iris/DC-Iris, C/CS mount
 - person detection
 - vehicle detection
 - face detection

@@ -11,10 +11,10 @@
 | Resolution | 6MP (6MP, 3328×1872) |
 | Sensor | 1/1.8" progressive scan CMOS |
 | Lens | 1× 10.9-29mm F1.7 |
-| Field of view | 15-42 horizontal° |
+| Field of view | 42-15° |
 | Night vision | none, 0.008 lux, 0.03 lux color |
 | Power | PoE (802.3af/at) |
-| Storage | microSD ≤ 1500GB, NVR |
+| Storage | microSD ≤ 1500GB |
 | Protocols | onvif, rtsp |
 | IP rating | IP54 |
 | IK rating | IK11 |
@@ -34,7 +34,7 @@
 - LightCatcher Technology
 - HDSM SmartCodec (H.264/H.265)
 - Dynamic Privacy Masking
-- Onboard FIPS 140-2 Level 3 certified TPM, Secure Boot, signed/encrypted firmware
+- Onboard FIPS 140-3 Level 3 certified TPM, Secure Boot, signed/encrypted firmware
 - ONVIF Profile S/T/M/G compliant
 - Electronic Image Stabilization
 - Dual microSD/SDHC/SDXC slots (tested max 1.5TB)
@@ -44,6 +44,7 @@
 ## Sources
 
 - https://docs.avigilon.com/bundle/h6-a-dome-camera-datasheet/resource/h6-a-dome-camera-datasheet.pdf
+- https://docs-be.avigilon.com/bundle/h6-a-dome-camera-datasheet/raw/resource/enus/h6-a-dome-camera-datasheet.pdf
 
 ---
 *Auto-generated from avigilon-h6a-d2-6mp.json — do not edit by hand.*

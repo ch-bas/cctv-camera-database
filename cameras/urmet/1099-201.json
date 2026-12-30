@@ -16,7 +16,7 @@
     "max_height": 1080,
     "label": "1080P"
   },
-  "sensor": "1/2.8\" Progressive CMOS",
+  "sensor": "1/2.8\" Progressive CMOS (Sony IMX290), Starlight",
   "lens": {
     "focal_length_mm": "3.6",
     "count": 1
@@ -25,39 +25,64 @@
   "video": {
     "codecs": [
       "H.265",
-      "H.264"
+      "H.264",
+      "MJPEG"
     ],
-    "max_fps": 30
+    "max_fps": 30,
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "1920x1080",
+        "fps": 30
+      },
+      {
+        "name": "sub",
+        "resolution": "704x480",
+        "fps": 30
+      },
+      {
+        "name": "mobile",
+        "resolution": "640x480",
+        "fps": 30
+      }
+    ]
   },
   "night_vision": {
     "type": "ir",
-    "range_m": 30,
-    "min_lux_color": 0.01
+    "range_m": 30
+  },
+  "power": {
+    "method": "12 V DC / PoE (IEEE 802.3af)",
+    "voltage": "12 V DC ± 10%"
+  },
+  "storage": {
+    "onboard": false
   },
   "ip_rating": "IP66",
   "environment": [
     "outdoor"
   ],
+  "operating_temp_c": "-30 to 55",
   "features": [
     "Starlight",
+    "intelligent analysis (perimeter intrusion, line crossing, object detection)",
     "ROI",
-    "video analysis",
     "3D-DNR",
-    "BLC",
     "WDR 120 dB",
     "1 IR LED array",
+    "triple stream",
     "ONVIF 2.6"
   ],
-  "dimensions_mm": "150 x 76.5 x 76",
-  "weight_g": 463,
   "protocols": [
     "rtsp",
-    "onvif"
+    "onvif",
+    "p2p"
   ],
   "sources": [
-    "https://www.urmet.de/"
+    "https://www.urmet.de/1080p-IP-Bullet-Kamera-VK-1099-201/1099-201",
+    "https://www.urmet.fr/schemalibrary/product/download/doc_ref/NOT1099_202_2"
   ],
-  "last_verified": "2026-08-31",
+  "last_verified": "2026-12-30",
   "configs": {
     "frigate": {
       "detect": {
@@ -81,5 +106,6 @@
   "markets": [
     "eu"
   ],
-  "cloud_dependency": "local"
+  "cloud_dependency": "local",
+  "release_notes": "Colour minimum illumination, power consumption, dimensions and weight omitted: the urmet.de product page (0.1 lux, 4 W, 74 (D) x 152 mm, 472 g) and the Urmet DS1099-015 manual (0.01 lux, 3.8 W, 150.5 x 76.5 x 76 mm, 455 g) disagree."
 }

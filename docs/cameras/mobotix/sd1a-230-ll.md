@@ -11,11 +11,11 @@
 | Resolution | 1080p (2MP, 1920×1080) |
 | Sensor | 1/2.8" 2MP Progressive CMOS |
 | Lens | 1× 4.3-129mm F1.6-F4.7 |
-| Field of view | 2.4-59 horizontal° |
+| Field of view | 59-2.4° |
 | Night vision | color, 0.001 lux, 0.02 lux color |
-| Power | PoE+ (IEEE 802.3at) / AC24V |
+| Power | PoE+ (IEEE 802.3at, class 4) / AC24V |
 | Storage | microSD ≤ 1024GB, NVR |
-| Protocols | onvif, rtsp |
+| Protocols | onvif, rtsp, http |
 | IP rating | IP66 |
 | IK rating | IK10 |
 | Operating temp | -40 to 55°C |
@@ -24,7 +24,7 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 1920x1080 | 30 | H.265 |
+| main | 1920x1080 | 30 | — |
 
 ## Features
 
@@ -40,6 +40,10 @@
 - triple stream H.265/H.264/MJPEG
 - RS485 (Pelco-D/P)
 - IK10 vandal
+- 360-degree endless pan, tilt -10 to +100 deg
+- 256 presets, 8 sequences, 8 cruise paths
+- 3D motion-compensated noise reduction (MCTF)
+- built-in heater
 
 ## Sources
 

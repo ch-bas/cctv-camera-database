@@ -10,22 +10,23 @@
 | Connectivity | ethernet |
 | Resolution | 4K (8MP, 3840×2160) |
 | Sensor | 1/2.8" Sony STARVIS Progressive Scan Starlight CMOS |
-| Lens | 1× 4.8-154mm F1.2 |
-| Field of view | 61.3° |
-| Night vision | ir (200m), 0.01 lux color |
-| Power | 24VDC / 24VAC / PoE++ |
-| Storage | microSD ≤ 256GB, NVR |
-| Protocols | onvif, rtsp |
+| Lens | 1× 4.8-154mm F1.2-F4.4 |
+| Field of view | 61.3-2.18° |
+| Night vision | ir (200m), 0.002 lux, 0.01 lux color |
+| Power | DC24V / 24VAC / PoE++ (802.3bt) |
+| Storage | microSD ≤ 256GB |
+| Protocols | onvif, rtsp, http |
 | IP rating | IP66 |
 | IK rating | IK10 |
-| Two-way audio | Yes |
 | Operating temp | -40 to 65°C |
 
 ## Streams
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 3840x2160 | 30 | H.265 |
+| main | 3840x2160 | 30 | — |
+| sub | 704x480 | 30 | — |
+| third | 1920x1080 | 30 | — |
 
 ## Features
 

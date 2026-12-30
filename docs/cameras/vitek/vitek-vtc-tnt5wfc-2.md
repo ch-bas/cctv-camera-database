@@ -14,7 +14,7 @@
 | Night vision | color (30m) |
 | Power | 12VDC / PoE |
 | Storage | microSD ≤ 256GB, NVR |
-| Protocols | onvif, rtsp |
+| Protocols | onvif |
 | IP rating | IP67 |
 | Two-way audio | No |
 | Operating temp | -30 to 60°C |
@@ -23,7 +23,7 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 2592x1944 | 30 | H.265 |
+| main | 2592x1944 | 30 | — |
 
 ## Features
 
@@ -40,6 +40,8 @@
 - Target Counting
 - Human/Vehicle Classification
 - Built-in Microphone
+- Scene Change / Video Blur / Color Cast Detection
+- HLC / BLC / Defog
 
 ## Sources
 

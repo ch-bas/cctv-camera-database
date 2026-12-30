@@ -24,6 +24,8 @@
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
 | main | 2592x1944 | 30 | H.265 |
+| sub | 704x576 | 30 | — |
+| third | 1280x720 | 30 | — |
 
 ## Sources
 

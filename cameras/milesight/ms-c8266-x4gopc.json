@@ -3,11 +3,14 @@
   "brand": "Milesight",
   "model": "MS-C8266-X4GOPC",
   "aliases": [],
-  "type": "ptz",
+  "type": "bullet",
   "connectivity": [
     "5g",
     "ethernet"
   ],
+  "network": {
+    "ethernet_speed_mbps": 100
+  },
   "resolution": {
     "megapixels": 8,
     "max_width": 3840,
@@ -23,18 +26,32 @@
       "H.264",
       "MJPEG"
     ],
-    "max_fps": 30
+    "max_fps": 30,
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "3840x2160",
+        "fps": 30
+      },
+      {
+        "name": "sub",
+        "resolution": "704x576",
+        "fps": 30
+      },
+      {
+        "name": "third",
+        "resolution": "1920x1080",
+        "fps": 30
+      }
+    ]
   },
   "lens": {
     "count": 1,
-    "focal_length_mm": "8 to 32",
-    "aperture": "F1.6 to F1.7",
+    "focal_length_mm": "8-32",
+    "aperture": "F1.6-F1.7",
     "varifocal": true
   },
-  "ptz": {
-    "onvif_ptz": "continuous"
-  },
-  "field_of_view_deg": "44 to 13 horizontal",
+  "field_of_view_deg": "44-13",
   "night_vision": {
     "type": "ir",
     "range_m": 180,
@@ -46,8 +63,7 @@
   ],
   "power": {
     "method": "PoE (802.3at) / DC 12V±10%",
-    "voltage": "DC 12V±10%",
-    "consumption_w": 18
+    "voltage": "DC 12V±10%"
   },
   "power_source": [
     "poe",
@@ -75,10 +91,11 @@
   "operating_temp_c": "-40 to 60",
   "dimensions_mm": "320 x 134 x 126",
   "weight_g": 1636,
+  "release_notes": "The datasheet lists two different maximum power consumption figures (16 W and 18 W with IR on) for this single model, so consumption is omitted.",
   "sources": [
     "https://resource.milesight.com/milesight/security/document/datasheet/ipc/milesight-5g-aiot-4xand12x-pro-bullet-plus-network-camera-datasheet-en.pdf"
   ],
-  "last_verified": "2026-09-03",
+  "last_verified": "2026-12-30",
   "configs": {
     "frigate": {
       "rtsp_url_template": "rtsp://{user}:{pass}@{ip}:554/main",

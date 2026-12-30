@@ -9,8 +9,8 @@
 | Resolution | 4MP (4MP, 2688×1520) |
 | Sensor | 1/2.7" 4MP CMOS |
 | Lens | 1× 2.8mm F1.0 |
-| Field of view | 103(H), 53(V)° |
-| Night vision | color, 0.003 lux color |
+| Field of view | 101° |
+| Night vision | hybrid (30m), 0.0003 lux, 0.003 lux color |
 | Storage | microSD ≤ 256GB |
 | Protocols | rtsp, onvif |
 | IP rating | IP67 |
@@ -22,7 +22,7 @@
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
 | main | 2688x1520 | 30 | — |
-| sub | 704x576 | 30 | — |
+| sub | 704x576 | 25 | — |
 | third | 1920x1080 | 30 | — |
 
 ## Features
@@ -37,7 +37,7 @@
 
 ## Sources
 
-- https://www.icrealtime.com/
+- https://icr-eb-bucket.s3.amazonaws.com/storage/docs/datasheet/Dat_IPMX-B40F-ADW2.pdf
 
 ---
 *Auto-generated from ic-realtime-ipmx-b40f-adw2.json — do not edit by hand.*

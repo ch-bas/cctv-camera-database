@@ -24,7 +24,7 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 3000x3000 | 30 | H.264 |
+| main | 3000x3000 | 30 | — |
 
 ## Features
 

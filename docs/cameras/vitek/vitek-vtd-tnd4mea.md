@@ -11,18 +11,21 @@
 | Resolution | 4MP (4MP, 2560×1440) |
 | Sensor | 1/3" CMOS |
 | Lens | 1× 2.8-12mm F1.4 |
-| Field of view | 92-31 horizontal, 48-17.2 vertical, 112-35.6 diagonal° |
-| Night vision | ir (50m), 0.004 lux color |
-| Power | 12VDC / PoE |
-| Storage | NVR |
+| Field of view | 92-31° |
+| Night vision | ir (50m) |
+| Power | DC12V / PoE (IEEE802.3af) |
+| Storage | microSD ≤ 256GB, NVR |
 | Protocols | onvif, rtsp |
+| IP rating | IP67 |
+| IK rating | IK10 |
 | Two-way audio | No |
+| Operating temp | -30 to 60°C |
 
 ## Streams
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 2560x1440 | 30 | H.265 |
+| main | 2560x1440 | 30 | — |
 
 ## Features
 
@@ -34,6 +37,7 @@
 - Line Crossing
 - Region Intrusion
 - Human/Vehicle Classification
+- Object Abandoned / Missing
 
 ## Sources
 

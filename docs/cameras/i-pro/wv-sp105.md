@@ -9,7 +9,7 @@
 | Resolution | (1.2MP, 1280×960) |
 | Sensor | 1/3 type MOS Sensor |
 | Lens | 1× 3.54mm F2.2 |
-| Field of view | 70.3 H / 55.4 V° |
+| Field of view | 70.3° |
 | Night vision | 0.4 lux, 0.8 lux color |
 | Power | PoE (IEEE 802.3af) / DC12V |
 | Protocols | onvif, rtsp |

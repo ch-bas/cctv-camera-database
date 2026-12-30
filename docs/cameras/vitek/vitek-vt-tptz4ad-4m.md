@@ -8,33 +8,47 @@
 | Model | VT-TPTZ4AD-4M |
 | Type | ptz |
 | Connectivity | ethernet |
-| Resolution | 4MP (4MP) |
+| Resolution | 4MP (4MP, 2560×1440) |
 | Sensor | 1/2.7" STARVIS Progressive Scan CMOS (BSI / NIR) |
 | Lens | 1× 2.8-12mm F1.6-F2.7 |
-| Field of view | 97-31 horizontal, 51-18 vertical, 115-36 diagonal° |
+| Field of view | 97-31° |
 | Night vision | hybrid (50m), 0.002 lux, 0.01 lux color |
-| Power | PoE / DC |
-| Storage | NVR |
+| Power | DC12V / PoE+ (802.3at, class 3) |
+| Storage | microSD ≤ 256GB, NVR |
 | Protocols | onvif, rtsp |
-| Two-way audio | No |
+| IP rating | IP66 |
+| IK rating | IK10 |
+| Two-way audio | Yes |
+| Operating temp | -40 to 70°C |
 
 ## Streams
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 2560x1440 | 30 | H.265 |
+| main | 2560x1440 | 30 | — |
+| sub | 704x480 | 30 | — |
+| third | 1280x720 | 30 | — |
 
 ## Features
 
-- Transcendent mini PTZ
+- Transcendent Gen IV mini PTZ
 - 4x optical zoom
 - auto-tracking
-- active deterrence (white light strobe)
-- face detection
-- IR up to 165ft
+- active deterrence (white light flash + audio warnings)
+- face detection / capture
+- Smart IR up to 165ft
+- White light up to 100ft
+- 120dB WDR
+- 3D-DNR
+- BLC / HLC
+- 4 privacy masks
 - 300 presets
 - 8 cruises
+- 4 tracks
 - 3D positioning
+- Intrusion / line crossing / region entrance-exit / target counting with human-vehicle classification
+- Built-in heater (cold start)
+- Alarm In/Out
 
 ## Sources
 

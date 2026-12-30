@@ -6,11 +6,11 @@
 | Model | WV-SPW311AL |
 | Type | bullet |
 | Connectivity | ethernet |
-| Resolution | (1.3MP, 1280×960) |
+| Resolution | (2.1MP, 1920×1080) |
 | Sensor | Approx. 1/3 type MOS image sensor |
-| Lens | 1× 2.8-10mm F1.6 |
-| Field of view | 102° |
-| Night vision | ir, 0.006 lux, 0.02 lux color |
+| Lens | 1× 2.8-10mm F1.6-F3.4 |
+| Field of view | 102-28° |
+| Night vision | ir (30m), 0.006 lux, 0.02 lux color |
 | Power | PoE (IEEE 802.3af) / DC12V |
 | Storage | microSD ≤ 128GB, NVR |
 | Protocols | onvif, rtsp |
@@ -22,7 +22,7 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 1280x720 | 60 | H.264 |
+| main | 1920x1080 | 30 | H.264 |
 
 ## Features
 

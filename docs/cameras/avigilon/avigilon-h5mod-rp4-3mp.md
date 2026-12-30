@@ -11,8 +11,8 @@
 | Resolution | 3MP (3MP, 2128×1368) |
 | Sensor | 1/2.7" progressive scan CMOS |
 | Lens | 1× 3.7mm F2.5 |
-| Field of view | 92 horizontal / 53 vertical° |
-| Night vision | none, 0.1 lux |
+| Field of view | 92° |
+| Night vision | none |
 | Power | PoE (802.3af Class 3) or 12VDC, 11.5W min |
 | Protocols | onvif, rtsp, http |
 | Two-way audio | No |
@@ -41,6 +41,7 @@
 
 ## Sources
 
+- https://docs-be.avigilon.com/bundle/alta-h5a-modular-camera/raw/resource/enus/alta-h5a-modular-camera.pdf
 - https://docs.avigilon.com/bundle/alta-h5a-modular-camera/resource/alta-h5a-modular-camera.pdf
 
 ---

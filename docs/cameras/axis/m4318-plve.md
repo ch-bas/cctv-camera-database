@@ -12,8 +12,8 @@
 | Sensor | 1/2.3" CMOS |
 | Lens | 1× 1.2mm F2.2 |
 | Field of view | 182° |
-| Night vision | ir (15m), 0.19 lux color |
-| Power | High PoE (802.3at) |
+| Night vision | ir (15m), 0.04 lux, 0.19 lux color |
+| Power | PoE IEEE 802.3af/802.3at Type 1 Class 3 |
 | Storage | NVR |
 | Protocols | onvif, rtsp |
 | IP rating | IP66 |
@@ -31,17 +31,18 @@
 ## Features
 
 - ARTPEC-8 DLPU
-- Lightfinder 2.0
+- Lightfinder
 - Forensic WDR
 - OptimizedIR
 - AXIS Object Analytics
 - Zipstream H.265/H.264
-- built-in mic
 - IK10
+- NEMA 4X
 
 ## Sources
 
 - https://www.axis.com/products/axis-m4318-plve
+- https://www.axis.com/dam/public/permalink/175182/datasheet-axis-m4318-plve-panoramic-camera-en-US_175182.pdf
 
 ---
 *Auto-generated from axis-m4318-plve.json — do not edit by hand.*

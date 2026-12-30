@@ -18,22 +18,23 @@
   "lens": {
     "count": 1,
     "focal_length_mm": "11 (L11 hemispheric); optional 22 (L22, 90x67)",
-    "aperture": "F2.0",
+    "aperture": "F2.0 (L22)",
     "varifocal": false
   },
-  "field_of_view_deg": "360 (ceiling) / 180 (wall) hemispheric",
+  "field_of_view_deg": "360",
   "connectivity": [
     "ethernet"
   ],
   "protocols": [
-    "onvif",
-    "rtsp"
+    "http",
+    "mxpeg"
   ],
   "power_source": [
     "poe"
   ],
   "power": {
-    "method": "PoE (IEEE 802.3af), class 1/2/3; typ. 4.5 W"
+    "method": "PoE (IEEE 802.3af), class 1/2/3; typ. 4.5 W",
+    "consumption_w": 4.5
   },
   "audio": {
     "microphone": true,
@@ -42,13 +43,13 @@
   },
   "night_vision": {
     "type": "color",
-    "min_lux": 0.05
+    "min_lux_color": 0.05
   },
   "video": {
     "codecs": [
       "MJPEG"
     ],
-    "max_fps": 4,
+    "max_fps": 20,
     "streams": [
       {
         "name": "main",
@@ -83,14 +84,15 @@
     "in-camera recording to microSD (up to 32 GB)",
     "integrated microphone + speaker (two-way audio)",
     "SIP/VoIP telephony",
-    "weatherproof housing (fiber-reinforced PBT)"
+    "weatherproof housing (fiber-reinforced PBT)",
+    "H.263 video for VoIP/SIP telephony",
+    "integrated 4 W loudspeaker"
   ],
   "sources": [
     "https://www.mobotix.com/en/support/download-center/documentation/technical-data-sheets",
     "https://www.mobotix.com/sites/default/files/2017-10/Mx_TS_q24sec_en_090615.pdf"
   ],
-  "release_year": 2013,
-  "last_verified": "2026-09-08",
+  "last_verified": "2026-12-30",
   "configs": {
     "frigate": {
       "detect": {
@@ -109,5 +111,13 @@
   "markets": [
     "global"
   ],
-  "cloud_dependency": "local"
+  "cloud_dependency": "local",
+  "network": {
+    "ethernet_speed_mbps": 100
+  },
+  "storage": {
+    "onboard": true,
+    "max_microsd_gb": 32,
+    "notes": "4 GB microSD included; up to 32 GB; external NAS/PC recording"
+  }
 }

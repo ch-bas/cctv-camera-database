@@ -12,18 +12,17 @@
 | Sensor | 1/2.8" 8.0 Megapixel [4K] Progressive Scan CMOS |
 | Lens | 1× 2.8-12mm |
 | Night vision | ir (50m), 0.01 lux, 0.02 lux color |
-| Power | 12VDC / PoE (IEEE 802.3af) |
-| Storage | NVR |
-| Protocols | onvif, rtsp |
+| Power | 12VDC / PoE |
+| Storage | microSD ≤ 256GB, NVR |
+| Protocols | onvif |
 | IP rating | IP67 |
-| Two-way audio | No |
 | Operating temp | -30 to 60°C |
 
 ## Streams
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 3840x2160 | 20 | H.265 |
+| main | 3840x2160 | 20 | — |
 
 ## Features
 

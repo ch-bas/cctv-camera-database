@@ -9,10 +9,9 @@
 | Resolution | (8.3MP, 3840×2160) |
 | Sensor | 1/1.8 type CMOS image sensor |
 | Lens | 1× 4.3-8.6mm F1.5 |
-| Field of view | 104° |
+| Field of view | 104-53° |
 | Night vision | ir (40m), 0.05 lux, 0.09 lux color |
 | Power | PoE (IEEE 802.3af) / DC12V |
-| Storage | microSD ≤ 256GB, NVR |
 | Protocols | onvif, rtsp |
 | IP rating | IP66 |
 | IK rating | IK10 |

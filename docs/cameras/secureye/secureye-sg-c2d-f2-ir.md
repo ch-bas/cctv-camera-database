@@ -9,7 +9,7 @@
 | Resolution | 2MP (1920x1080) (2MP, 1920×1080) |
 | Sensor | 1/2.9" Progressive Scan CMOS |
 | Lens | 1× 2.8mm F1.6 |
-| Field of view | 103 H / 56 V / 121 D (2.8mm)° |
+| Field of view | 103° |
 | Night vision | ir (30m), 0.005 lux color |
 | Power | DC 12V / PoE (IEEE 802.3af) |
 | Protocols | onvif, rtsp, http |
@@ -35,6 +35,7 @@
 ## Sources
 
 - https://www.secureye.com/product/sg-c2d-f2-ir-2mp-fixed-dome-network-camera-eco
+- https://www.secureye.com/uploads/product/2MP%20Fixed%20Dome%20Network%20Camera%20%28Eco%29_SG-C2D-F2-IR.pdf
 
 ---
 *Auto-generated from secureye-sg-c2d-f2-ir.json — do not edit by hand.*

@@ -21,16 +21,16 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 2304x1296 | 15 | H.265 |
-| sub | 640x360 | — | H.265 |
+| main | 2304x1296 | 15 | — |
+| sub | 640x360 | — | — |
 
 ## Features
 
-- 3MP Wi-Fi/4G pan-tilt camera (pan 0-260, tilt 90), 6 preset cruise positions
-- auto human tracking, humanoid-centric
+- 3MP Wi-Fi/4G pan-tilt camera (tilt 90 at 10/s), 6 preset cruise positions
+- auto human tracking
 - smart dual-light (white light + IR) full-color and B/W night vision, IR 20-30 m, spotlight 15-20 m
 - two-way audio (built-in mic and speaker), AAC/G711A
-- 4000V lightning protection, hotspot playback, QR-code Wi-Fi setup
+- IP66, 4000V lightning protection, hotspot playback, QR-code Wi-Fi setup
 - ONVIF (LAN only), RTSP, RTMP, cloud storage optional
 
 ## Sources

@@ -11,7 +11,7 @@
 | Resolution | 4K (8MP, 3840×2160) |
 | Sensor | 1/2.7" 8.0 Megapixel [4K] Progressive Scan CMOS |
 | Lens | 1× 2.8mm |
-| Night vision | ir (30m), 0.11 lux color |
+| Night vision | ir (30m) |
 | Power | 12VDC / PoE |
 | Storage | microSD ≤ 128GB, NVR |
 | Protocols | onvif, rtsp |
@@ -23,18 +23,24 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 3840x2160 | 20 | H.265 |
+| main | 3840x2160 | 20 | — |
+| sub | 1280x720 | 20 | — |
+| third | 480x240 | 20 | — |
 
 ## Features
 
 - Transcendent Series
 - 2.8mm fixed iris lens
-- Matrix IR
+- 1 Matrix IR (up to 100 ft)
 - D-WDR
+- true day/night (ICR)
 - 3D-DNR
+- BLC/HLC, defog
+- built-in microphone + 1 channel audio in
 - Regional Intrusion Detection
 - Line Crossing
 - Scene Change Detection
+- ONVIF compliant
 
 ## Sources
 

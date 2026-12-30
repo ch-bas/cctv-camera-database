@@ -6,28 +6,25 @@
 | Model | WIBCAMA04FB |
 | Type | bullet |
 | Connectivity | wifi, ethernet |
-| Resolution | 4MP (4MP, 2688×1520) |
-| Sensor | 1/2.7" CMOS |
+| Resolution | 4MP (4MP) |
 | Lens | 2.8mm |
-| Night vision | ir (20m), 0.01 lux color |
+| Night vision | ir (30m) |
+| Power | 12 VDC / PoE |
 | Storage | microSD ≤ 256GB |
 | Protocols | rtsp, onvif |
 | IP rating | IP67 |
-| IK rating | IK10 |
-| Operating temp | -30 to 60°C |
 
 ## Features
 
 - WiFi
-- Smart IR
-- D-WDR (100 dB)
-- 3D DNR
-- BLC
-- HLC
+- ONVIF Profile S and Profile G
+- scene change detection
+- line crossing detection
+- area intrusion detection
 
 ## Sources
 
-- https://www.comelitgroup.com/
+- https://pro.comelitgroup.com/product/wibcama04fb
 
 ---
 *Auto-generated from comelit-wibcama04fb.json — do not edit by hand.*

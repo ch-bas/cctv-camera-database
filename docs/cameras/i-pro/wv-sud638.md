@@ -8,14 +8,15 @@
 | Connectivity | ethernet |
 | Resolution | (2MP, 1920×1080) |
 | Sensor | Approx. 1/3 type MOS image sensor |
-| Lens | 1× 4.3-129mm |
-| Field of view | 64° |
-| Night vision | ir (150m), 0.02 lux, 0.06 lux color |
-| Power | PoE (IEEE 802.3af) / AC24V |
+| Lens | 1× 4.3-129mm F1.6-F4.7 |
+| Field of view | 64-2.3° |
+| Night vision | 0.02 lux, 0.06 lux color |
+| Power | AC100 to 240 V / tested PoE injector (60 W) |
 | Protocols | onvif, rtsp |
 | IP rating | IP66 |
 | IK rating | IK10 |
 | Two-way audio | No |
+| Operating temp | -50 to 60°C |
 
 ## Streams
 
@@ -26,8 +27,12 @@
 ## Features
 
 - varifocal
-- ir-illuminator
 - auto-tracking
+- wiper
+- auto defroster
+- image stabilization
+- optional IR LED unit (150 m)
+- NEMA 4X
 
 ## Sources
 

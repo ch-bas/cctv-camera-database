@@ -11,7 +11,7 @@
 | Resolution | 2MP (2MP, 1937×1097) |
 | Sensor | 1/2.8" progressive scan CMOS |
 | Lens | 1× 4.25-170mm F1.6-F4.95 |
-| Field of view | 66.35-1.9 horizontal, 38.5-1.1 vertical° |
+| Field of view | 66.35-1.9° |
 | Night vision | none, 0.02 lux, 0.03 lux color |
 | Power | 24 VDC or 24 VAC external power, or 90 W PoE (802.3bt) |
 | Storage | NVR |
@@ -29,7 +29,7 @@
 
 ## Features
 
-- 36x optical zoom (30x with Image Stabilization on)
+- 36x optical zoom
 - Tested to MIL-STD-167-1A and 810G for shock/vibration
 - Wind resistance up to 230 kph (143 mph) with PTZ moving at max speed
 - NEMA TS2 compliant for traffic monitoring

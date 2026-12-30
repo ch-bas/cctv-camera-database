@@ -11,8 +11,8 @@
 | Resolution | 4MP (4MP, 2688×1520) |
 | Sensor | 1/1.8" Progressive Scan CMOS |
 | Lens | 1× 8-32mm F1.6-F1.7 |
-| Field of view | H44-H13 / D51-D15 / V25-V7° |
-| Night vision | ir (180m), 0.005 lux color |
+| Field of view | 44-13° |
+| Night vision | ir (50m), 0.005 lux color |
 | Power | PoE (802.3at) / DC 12V |
 | Storage | microSD ≤ 1024GB |
 | Protocols | onvif, rtsp |
@@ -24,16 +24,19 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 2688x1520 | 60 | H.265 |
+| main | 2688x1520 | 60 | — |
+| sub | 704x576 | 60 | — |
+| third | 1280x720 | 30 | — |
 
 ## Features
 
-- License Plate Recognition (ANPR/LPR)
+- License Plate Recognition (ANPR/LPR) up to 30m
 - 5G cellular connectivity
-- No-plate / Specific Lane / Parking Violation / Reverse Driving detection
+- No-plate vehicle capture, Specific Lane Management
 - Evidence Camera Linkage
-- Super WDR 120dB
+- Vehicle Classification & Counting
 - White/Black List (20,000 records)
+- SIP/VoIP support
 
 ## Sources
 

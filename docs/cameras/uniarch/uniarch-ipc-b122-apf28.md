@@ -7,35 +7,41 @@
 | Type | bullet |
 | Connectivity | ethernet |
 | Resolution | 1080p/2MP (2MP, 1920×1080) |
-| Sensor | CMOS |
-| Lens | 1× 2.8mm |
-| Field of view | Horizontal 106.7° |
-| Night vision | ir (30m) |
-| Power | PoE or DC power adapter |
-| Storage | NVR |
-| Protocols | onvif, rtsp |
+| Sensor | 1/2.8" CMOS |
+| Lens | 1× 2.8mm F2.1 |
+| Field of view | 106.7° |
+| Night vision | ir (30m), 0.02 lux color |
+| Power | DC 12V ±25% or PoE |
+| Protocols | onvif, rtsp, rtmp, http |
 | IP rating | IP67 |
 | Two-way audio | No |
+| Operating temp | -30 to 60°C |
 
 ## Streams
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 1920x1080 | 25 | H.265 |
+| main | 1920x1080 | 25 | — |
+| sub | 720x576 | 25 | — |
 
 ## Features
 
-- Digital WDR
-- optical glass IR anti-reflection window for improved IR transmittance
+- Smart IR, up to 30 m
+- DWDR (digital wide dynamic range)
 - 2D/3D DNR (digital noise reduction)
-- ROI (Region of Interest) encoding
-- wide temperature range -30C to 60C (-22F to 140F)
-- free Uniarch and Uniview mobile apps
+- Digital defog
+- HLC and BLC
+- ROI encoding (up to 8 areas)
+- Motion detection (up to 4 areas)
+- ONVIF Profile S and Profile T
+- optical glass window with IR anti-reflection coating
+- Built-in microphone (G.711)
+- 4 kV surge protection
+- wide voltage range ±25%
 
 ## Sources
 
-- https://nellyssecurity.com/products/uniarch-by-uniview-1080p-smart-ir-ndaa-compliant-weatherproof-bullet-camera-with-a-2-8mm-lens-ipc-b122-apf28
-- https://www.uma-tech.com/en/products/uniarch-ipc-b122-apf28-full-hd-2mp-buiten-bullet-camera-met-2-8-mm-lens-30m-smart-ir-wdr-poe-ingebouwde-microfoon-en-gratis-applicatie-1
+- https://www.uniarch.cn/res/202209/29/20220929_1859186_Uniarch%20IPC-B122-APF28(40)%202MP%20Mini%20Fixed%20Bullet%20Network%20Camera%20V1.1_954840_575359_0.pdf
 - https://www.uniarch.cn/Support/FAQ/202209/951565_575360_0.htm
 
 ---

@@ -12,8 +12,8 @@
 | Sensor | 4 x 1/1.8" 4.0 MegaPixel Progressive Scan CMOS |
 | Lens | 4× 4.5mm |
 | Field of view | 180° |
-| Night vision | ir (23m), 0.008 lux color |
-| Power | 12VDC / PoE+ |
+| Night vision | ir (23m), 0.001 lux, 0.008 lux color |
+| Power | 12VDC / PoE+ (802.3at) |
 | Storage | microSD ≤ 256GB, NVR |
 | Protocols | onvif, rtsp |
 | IP rating | IP67 |
@@ -25,16 +25,26 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 5520x2400 | 30 | H.265 |
+| main | 5520x2400 | 30 | — |
 
 ## Features
 
 - Transcendent Series
-- Multi-Sensor 180 Panoramic
+- Multi-Sensor 180 Panoramic (4 images stitched)
 - Four 4.5mm Fixed Lenses
-- Starlight Sensors
-- Line Crossing
+- Starlight BSI Sensors
+- 16x digital zoom
+- D-WDR
+- XD-DNR
+- HLC / BLC / Electronic Defog
+- 4 privacy masks
 - Motion Detection
+- Line Crossing
+- Region Entrance/Exit
+- Video Tampering
+- Alarm In/Out
+- RS485 Pelco-D/P
+- CVBS output
 
 ## Sources
 

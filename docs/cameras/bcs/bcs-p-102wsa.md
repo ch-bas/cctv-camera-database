@@ -8,6 +8,7 @@
 | Connectivity | ethernet |
 | Resolution | 1080p (2MP, 1920×1080) |
 | Sensor | 1/2.8" CMOS |
+| Storage | microSD ≤ 128GB |
 | Protocols | rtsp, onvif |
 | Two-way audio | No |
 

@@ -11,8 +11,8 @@
 | Resolution | 2MP (2MP, 1920×1080) |
 | Sensor | 1/3.0" CMOS |
 | Lens | 1× 2.8mm F2.0 |
-| Field of view | 90.5 horizontal, 49.6 vertical, 109.5 diagonal (2.8mm)° |
-| Night vision | ir (20m), 0.02 lux |
+| Field of view | 90.5° |
+| Night vision | ir (20m) |
 | Power | DC 12V |
 | IP rating | IP67 |
 | Two-way audio | No |

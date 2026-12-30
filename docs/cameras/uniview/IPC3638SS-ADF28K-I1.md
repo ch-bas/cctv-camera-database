@@ -9,7 +9,7 @@
 | Resolution | 4K (8MP, 3840×2160) |
 | Sensor | 1/2.8" CMOS |
 | Lens | 1× 2.8mm F1.6 |
-| Field of view | 97.49 horizontal° |
+| Field of view | 97.49° |
 | Night vision | ir (40m), 0.002 lux color |
 | Power | PoE (IEEE 802.3af) / DC 12V |
 | Storage | microSD ≤ 512GB, NVR |
@@ -24,6 +24,7 @@
 |--------|-----------|-----|-------|
 | main | 3840x2160 | 30 | — |
 | sub | 1280x720 | 30 | — |
+| third | 720x576 | 30 | — |
 
 ## Features
 

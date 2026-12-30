@@ -6,25 +6,25 @@
 | Model | IT6-PCS |
 | Type | bullet |
 | Connectivity | ethernet |
-| Resolution | 3MP 2K (3MP, 2304×1296) |
-| Sensor | Progressive Scan CMOS sensor |
-| Lens | 1× 4mmmm F1.6 |
+| Resolution | 3MP (3MP, 2304×1296) |
+| Lens | 1× 4mm F1.6 |
 | Night vision | hybrid (30m) |
-| Power | DC 12V 1A; PoE IEEE 802.3af |
+| Power | DC 12V 1A; PoE |
 | Storage | NVR |
-| Protocols | onvif, rtsp |
+| Protocols | onvif, rtsp, http |
 | IP rating | IP67 |
 | Two-way audio | No |
 | Operating temp | -20 to 60°C |
 
 ## Features
 
-- 3MP 2K resolution
-- full-color + IR night vision up to 30 m
-- human & motion detection with custom-area alarm
-- PoE (802.3af) or DC power
-- IP67 weatherproof
-- ONVIF / RTSP for NVR integration
+- full-color night vision with white light; IR night vision up to 30 m
+- motion, human-shape and custom-area detection
+- built-in microphone
+- DWDR, backlight compensation, 3D DNR, ROI
+- IP67
+- PoE or DC 12V power
+- ONVIF / RTSP for third-party NVRs
 
 ## Sources
 

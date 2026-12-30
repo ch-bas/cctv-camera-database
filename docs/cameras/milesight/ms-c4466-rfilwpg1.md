@@ -9,7 +9,7 @@
 | Resolution | 4MP (4MP, 2688×1520) |
 | Sensor | 1/1.8" Progressive Scan CMOS |
 | Lens | 1× 2.8-12mm F1.2 |
-| Field of view | H114-45 / V57-25 / D116-51° |
+| Field of view | 114-45° |
 | Night vision | hybrid (25m), 0.001 lux color |
 | Power | PoE (802.3at) / DC 12-28V |
 | Storage | microSD ≤ 1024GB |
@@ -22,9 +22,9 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 2688x1520 | 60 | H.265 |
-| sub | 704x576 | 60 | H.265 |
-| third | 1920x1080 | 30 | H.265 |
+| main | 2688x1520 | 60 | — |
+| sub | 704x576 | 60 | — |
+| third | 1920x1080 | 30 | — |
 
 ## Features
 

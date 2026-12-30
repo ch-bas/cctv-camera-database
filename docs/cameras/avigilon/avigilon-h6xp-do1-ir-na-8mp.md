@@ -11,7 +11,7 @@
 | Resolution | 8MP (4K Ultra HD) (8MP, 3840×2160) |
 | Sensor | 1/1.8" progressive scan CMOS |
 | Lens | 1× 4.4-9.3mm F1.3 |
-| Field of view | 109-47 horizontal, 57-26 vertical (16:9)° |
+| Field of view | 109-47° |
 | Night vision | ir (50m), 0.006 lux, 0.02 lux color |
 | Power | PoE (802.3af Class 3) / PoE+ (802.3at Class 4); External Power 12-24VDC |
 | Storage | microSD ≤ 1500GB, NVR |
@@ -19,7 +19,6 @@
 | IP rating | IP66/IP67/IP68 |
 | IK rating | IK11 |
 | Two-way audio | No |
-| Operating temp | -30 to 65°C |
 
 ## Streams
 
@@ -44,6 +43,7 @@
 ## Sources
 
 - https://docs.avigilon.com/bundle/h6-xp-dome-camera-datasheet/resource/h6-xp-dome-camera-datasheet.pdf
+- https://docs-be.avigilon.com/bundle/h6-xp-dome-camera-datasheet/raw/resource/enus/h6-xp-dome-camera-datasheet.pdf
 
 ---
 *Auto-generated from avigilon-h6xp-do1-ir-na-8mp.json — do not edit by hand.*

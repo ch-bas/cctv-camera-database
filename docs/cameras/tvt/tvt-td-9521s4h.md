@@ -12,7 +12,7 @@
 | Sensor | 1/2.8" CMOS |
 | Lens | 1× 2.8/3.6mm F1.6 |
 | Field of view | 106 H / 55 V / 128.2 D° |
-| Night vision | ir (30m), 0.005 lux color |
+| Night vision | ir (30m) |
 | Power | DC12V/PoE |
 | Storage | microSD ≤ 256GB, NVR |
 | Protocols | onvif, rtsp |
@@ -42,7 +42,6 @@
 
 - https://en.tvt.net.cn/products/1382.html
 - https://en.tvt.net.cn/file/other/5f9d42388b80ba68a35184ed7a50c884.pdf
-- https://www.manualslib.com/manual/2558336/Tvt-Digital-Td-5422e1.html?page=58
 
 ---
 *Auto-generated from tvt-td-9521s4h.json — do not edit by hand.*

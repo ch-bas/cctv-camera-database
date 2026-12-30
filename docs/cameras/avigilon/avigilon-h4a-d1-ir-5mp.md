@@ -11,6 +11,7 @@
 | Resolution | 5MP (5MP, 2592×1944) |
 | Sensor | 1/1.8" progressive scan CMOS |
 | Lens | 1× 4.3-8mm F1.8 |
+| Field of view | 86-46° |
 | Night vision | ir (30m), 0.0066 lux, 0.033 lux color |
 | Power | 12V DC / 24V AC / PoE (IEEE 802.3af Class 3) |
 | Storage | NVR |
@@ -28,7 +29,7 @@
 
 - Patented Advanced Video Pattern Detection and Teach by Example Technology
 - Self-learning video analytics with Unusual Motion Detection (UMD)
-- HDSM SmartCodec Technology
+- HDSM 2.0 SmartCodec Technology
 - LightCatcher low-light technology
 - Content-adaptive integrated IR LEDs, up to 30 m at 0 lux
 - Dynamic Range: 83 dB

@@ -15,7 +15,7 @@
 | Storage | microSD ≤ 256GB, NVR |
 | Protocols | onvif, rtsp |
 | IP rating | IP66 |
-| Two-way audio | Yes |
+| Two-way audio | No |
 | Operating temp | -30 to 60°C |
 
 ## Streams
@@ -29,14 +29,12 @@
 - 4MP Dual Illumination Water-proof Bullet Network Camera
 - WDR 120dB
 - IR/supplement range up to 40m
-- Motorized varifocal lens
 - microSD up to 256GB
 
 ## Sources
 
 - https://en.tvt.net.cn/products/1606.html
 - https://en.tvt.net.cn/file/other/3163f9c125f5ebbaddbe815a4c2bfba3.pdf
-- https://www.manualslib.com/manual/2558336/Tvt-Digital-Td-5422e1.html?page=58
 
 ---
 *Auto-generated from tvt-td-9442s4-pa.json — do not edit by hand.*

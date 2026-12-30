@@ -27,11 +27,10 @@
     "aperture": "F2.0",
     "varifocal": false
   },
-  "field_of_view_deg": "180 (wall) / 360 (ceiling)",
+  "field_of_view_deg": "360",
   "night_vision": {
     "type": "ir",
-    "range_m": 20,
-    "min_lux_color": 0.01
+    "range_m": 20
   },
   "video": {
     "codecs": [
@@ -41,25 +40,26 @@
       "H.264",
       "MJPEG"
     ],
-    "max_fps": 30,
     "streams": [
       {
         "name": "main",
-        "resolution": "3200x1800",
-        "fps": 30,
-        "codec": "H.265+"
+        "resolution": "3200x1800"
+      },
+      {
+        "name": "sub",
+        "resolution": "960x960",
+        "fps": 30
       }
     ]
   },
   "audio": {
     "microphone": true,
-    "speaker": false,
     "two_way": true
   },
   "storage": {
     "onboard": true,
     "nvr_compatible": true,
-    "cloud": false
+    "max_microsd_gb": 256
   },
   "protocols": [
     "onvif",
@@ -71,6 +71,7 @@
     "ethernet_ports": 1
   },
   "environment": [
+    "indoor",
     "outdoor"
   ],
   "features": [
@@ -103,10 +104,18 @@
       "profile": "Generic/ONVIF"
     }
   },
-  "last_verified": "2026-09-22",
+  "last_verified": "2026-12-30",
   "markets": [
     "us",
     "global"
   ],
-  "cloud_dependency": "local"
+  "cloud_dependency": "local",
+  "operating_temp_c": "-30 to 60",
+  "dimensions_mm": "131 x 46",
+  "weight_g": 440,
+  "power": {
+    "method": "DC12V / PoE (IEEE802.3af)",
+    "consumption_w": 10
+  },
+  "release_notes": "Datasheet contradicts itself on the panoramic frame rate at 3200x1800: Key Features says 15fps, the Main Stream table says 30fps. max_fps and the main-stream fps are left out until Vitek clarifies."
 }

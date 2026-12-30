@@ -11,24 +11,19 @@
 | Resolution | 1.3MP (1.3MP, 1280×960) |
 | Sensor | 1/3" CMOS |
 | Lens | 1× 2.8-12mm F1.2 |
-| Night vision | ir (20m), 0.01 lux |
+| Night vision | ir (20m) |
 | Power | PoE (IEEE 802.3af) |
-| Storage | microSD ≤ 32GB, NVR |
+| Storage | microSD ≤ 32GB |
 | Protocols | onvif, rtsp, http |
 | IP rating | IP66 |
-| Two-way audio | No |
 | Operating temp | -30 to 60°C |
-
-## Streams
-
-| Stream | Resolution | FPS | Codec |
-|--------|-----------|-----|-------|
-| main | 1280x960 | 30 | H.264 |
 
 ## Features
 
 - varifocal lens
 - digital WDR
+- 3D DNR
+- audio I/O
 - alarm I/O
 - vandal-resistant housing
 

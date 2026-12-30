@@ -21,7 +21,7 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 2688x1520 | 30 | H.265 |
+| main | 2688x1520 | 30 | — |
 
 ## Features
 
@@ -29,7 +29,7 @@
 - H.264 and H.265 HDSM SmartCodec technology plus Motion JPEG
 - Lightcatcher Technology for improved low-light image detail
 - ONVIF Profile S, T, M, and G compliant
-- FIPS 140-2 Level 3 certified onboard TPM and Secure Boot; optional FIPS Level 1 camera license or CRYPTR microSD for FIPS Level 3
+- Onboard FIPS 140-3 Level 3 certified TPM and Secure Boot; FIPS 140-2 Level 1 with optional camera license
 - AdaptAI video analytics with Focus of Attention (requires ACC7)
 - Onboard classified-object analytics: Objects in Area, Object Loitering, Objects Crossing Beam, Object Appears/Enters/Leaves Area, Object Stops in Area, Object Too Close, Direction Violated, Tamper Detection; Person and Vehicle sub-types (Car, Pickup Truck, Large Truck, Van, Bicycle, Motorcycle, Bus)
 - Designed without a built-in microphone or wireless technology for privacy/cybersecurity compliance
@@ -46,6 +46,7 @@
 ## Sources
 
 - https://docs.avigilon.com/bundle/h6x-box-camera-datasheet/resource/h6x-box-camera-datasheet.pdf
+- https://docs-be.avigilon.com/bundle/h6x-box-camera-datasheet/raw/resource/enus/h6x-box-camera-datasheet.pdf
 
 ---
 *Auto-generated from avigilon-h6x-b-4mp.json — do not edit by hand.*

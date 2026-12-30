@@ -9,7 +9,7 @@
 | Resolution | 4MP (4MP, 2688×1520) |
 | Sensor | 1/1.8" CMOS |
 | Lens | 1× 2.7-13.5mm F1.2 |
-| Field of view | 113.69 horizontal, 59.46 vertical, 156.23 diagonal° |
+| Field of view | 113.69° |
 | Night vision | color (40m), 0.0005 lux color |
 | Power | PoE (IEEE 802.3at) / DC 12V |
 | Storage | microSD ≤ 512GB, NVR |
@@ -22,8 +22,7 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 2688x1520 | 30 | H.265 |
-| sub | 1920x1080 | 30 | H.265 |
+| main | 2688x1520 | 30 | — |
 
 ## Features
 
@@ -31,11 +30,9 @@
 - auto-tracking
 - ColorHunter 24/7 full-color (warm light 40m)
 - Wise-ISP
-- 130 dB WDR
+- 120 dB WDR
 - Smart Intrusion Prevention (human/vehicle classification)
-- people flow counting
 - Ultra 265 (U-code) smart encoding
-- 9:16 corridor mode
 
 ## Sources
 

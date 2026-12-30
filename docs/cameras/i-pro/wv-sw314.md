@@ -8,8 +8,8 @@
 | Connectivity | ethernet |
 | Resolution | (1.2MP, 1280×960) |
 | Sensor | 1/3 type MOS Sensor |
-| Lens | 1× 2.8mm F1.3 |
-| Field of view | 100.3° |
+| Lens | 1× 2.8-10mm F1.3-F3.1 |
+| Field of view | 100.3-27.7° |
 | Night vision | 0.2 lux, 0.3 lux color |
 | Power | PoE (IEEE 802.3af) |
 | Protocols | onvif, rtsp |

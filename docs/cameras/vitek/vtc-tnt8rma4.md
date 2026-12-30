@@ -9,12 +9,12 @@
 | Type | turret |
 | Connectivity | ethernet |
 | Resolution | 4K (8MP, 3840×2160) |
-| Sensor | 1/2.8" Progressive Scan CMOS |
-| Lens | 1× 2.8-12 (motorized varifocal)mm F1.2 |
-| Night vision | ir (50m), 0.01 lux color |
+| Sensor | 1/2.8" 8.0 Megapixel [4K] Progressive Scan CMOS |
+| Lens | 1× 2.8-12mm |
+| Night vision | ir (50m) |
 | Power | 12VDC / PoE |
-| Storage | NVR |
-| Protocols | onvif, rtsp |
+| Storage | microSD ≤ 256GB, NVR |
+| Protocols | onvif |
 | IP rating | IP67 |
 | Two-way audio | No |
 | Operating temp | -30 to 60°C |
@@ -23,16 +23,21 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 3840x2160 | 30 | H.265 |
+| main | 3840x2160 | 30 | — |
 
 ## Features
 
-- Transcendent GEN IV Series
-- Advanced A.I. analytics
-- matrix IR
-- WDR
-- 3D DNR
-- motorized varifocal
+- Transcendent Gen IV Series
+- 2.8-12mm motorized varifocal lens
+- Matrix IR up to 165ft
+- 120dB Super WDR
+- True Day/Night by ICR
+- XD-DNR
+- Face Detection
+- Target Counting
+- Line Crossing
+- Regional Entrance/Exit Detection
+- Human/Vehicle Classification
 
 ## Sources
 

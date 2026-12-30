@@ -8,10 +8,10 @@
 | Connectivity | ethernet |
 | Resolution | 5MP (5MP, 2592×1944) |
 | Sensor | 1/2.7" progressive scan RGB CMOS |
-| Lens | 1× 3.3-8.1mm F1.9-3.2 |
-| Field of view | 98-36 horizontal / 69-27 vertical° |
+| Lens | 2× 3.3-8.1mm F1.9-3.2 |
+| Field of view | 98-36° |
 | Night vision | ir (15m), 0.19 lux color |
-| Power | PoE (IEEE 802.3af Type 1) |
+| Power | PoE (IEEE 802.3af/802.3at Type 2 Class 4) |
 | Storage | NVR |
 | Protocols | onvif, rtsp |
 | IP rating | IP67 |

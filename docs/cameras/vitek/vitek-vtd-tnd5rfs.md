@@ -10,34 +10,39 @@
 | Connectivity | ethernet |
 | Resolution | 5MP (5MP, 2592×1944) |
 | Sensor | 1/2.5" 5.0 Megapixel Progressive Scan CMOS |
-| Lens | 1× 2.8mm |
+| Lens | 1× |
 | Night vision | ir (20m) |
 | Power | 12VDC / PoE |
 | Storage | microSD ≤ 128GB, NVR |
 | Protocols | onvif, rtsp |
 | IP rating | IP66 |
 | IK rating | IK10 |
-| Two-way audio | No |
 | Operating temp | -20 to 50°C |
 
 ## Streams
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 2592x1944 | 30 | H.265 |
+| main | 2592x1944 | 30 | — |
 
 ## Features
 
+- 2.8mm or 3.6mm fixed lens options (sheet does not say which suffix carries which)
+- 16 IR LEDs (up to 65 ft)
 - 120dB Super WDR
-- True Day/Night by ICR
-- XD-DNR
+- true day/night (ICR)
+- XD-DNR (3D-DNR + 2D-DNR)
+- H.265/H.264/MJPEG triple streaming
+- audio input (one-way)
 - Face Detection
 - Object Removal/Museum Search
 - Line Crossing
-- Smart Intrusion
+- Smart Intrusion / People Intrusion
 - People Counting
 - Crowd Density
-- Secondary CVBS output
+- ROI (up to 8 areas)
+- secondary CVBS output
+- ONVIF compliant
 
 ## Sources
 

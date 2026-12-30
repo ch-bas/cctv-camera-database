@@ -7,13 +7,14 @@
     "ethernet"
   ],
   "power_source": [
-    "poe",
-    "ac-mains"
+    "ac-mains",
+    "dc",
+    "poe"
   ],
   "resolution": {
-    "megapixels": 2.1,
     "max_width": 1920,
-    "max_height": 1072
+    "max_height": 1072,
+    "megapixels": 2.1
   },
   "video": {
     "codecs": [
@@ -21,37 +22,64 @@
       "H.264",
       "MJPEG"
     ],
-    "max_fps": 30
+    "max_fps": 30,
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "1920x1072"
+      },
+      {
+        "name": "sub",
+        "resolution": "1280x720"
+      },
+      {
+        "name": "thermal",
+        "resolution": "1280x960",
+        "fps": 30
+      },
+      {
+        "name": "thermal sub",
+        "resolution": "320x240"
+      }
+    ]
   },
-  "sensor": "1/2.8\" CMOS",
+  "sensor": "1/2.8\" CMOS; thermal: uncooled VOx microbolometer, 320x240, 12 um pixel pitch, 8-14 um",
   "lens": {
-    "aperture": "F1.6",
-    "count": 1
+    "count": 2,
+    "focal_length_mm": "4.3-129",
+    "aperture": "F1.6-F4.7",
+    "varifocal": true
   },
+  "field_of_view_deg": "72.3-2.9",
   "night_vision": {
     "type": "ir",
     "range_m": 100,
-    "min_lux_color": 0.01
+    "min_lux_color": 0.01,
+    "min_lux": 0.008
   },
   "ptz": {
     "onvif_ptz": "continuous",
     "autotracking": true
   },
   "power": {
-    "consumption_w": 24.7,
-    "method": "AC24V ±10% / DC24V / PoE++(IEEE802.3bt)",
-    "voltage": "AC24V"
+    "method": "AC24V ±10% / DC24V / PoE++ (IEEE802.3bt)",
+    "consumption_w": 64.5,
+    "voltage": "AC24V / DC24V"
   },
   "storage": {
-    "onboard": true,
-    "max_microsd_gb": 128
+    "onboard": true
+  },
+  "network": {
+    "ethernet_speed_mbps": 100,
+    "ethernet_ports": 1
   },
   "ip_rating": "IP66",
   "ik_rating": "IK10",
   "environment": [
     "outdoor"
   ],
-  "dimensions_mm": "φ184*300",
+  "operating_temp_c": "-30 to 60",
+  "dimensions_mm": "Ø184 x 300",
   "weight_g": 5500,
   "status": "available",
   "protocols": [
@@ -60,15 +88,24 @@
     "http"
   ],
   "features": [
-    "HDR",
     "3D noise reduction",
-    "Sense Up+"
+    "Sense Up+",
+    "optical zoom 30x",
+    "HDR 120dB",
+    "auto-tracking",
+    "SmartEvent",
+    "AI",
+    "thermal imaging",
+    "EIS",
+    "defog",
+    "gyro stabilization",
+    "NEMA 4X (optional)"
   ],
   "cloud_dependency": "local",
   "markets": [
     "global"
   ],
-  "last_verified": "2026-09-24",
+  "last_verified": "2026-12-30",
   "configs": {
     "frigate": {
       "rtsp_url_template": "rtsp://{user}:{pass}@{ip}:554/rtsph264",

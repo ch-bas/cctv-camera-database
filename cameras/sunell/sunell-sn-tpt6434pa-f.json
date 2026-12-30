@@ -23,31 +23,71 @@
     "max_height": 1944,
     "label": "5MP"
   },
+  "sensor": "1/2.8\" STARVIS CMOS (visible); VOx uncooled 640×512 (thermal)",
+  "lens": {
+    "count": 2,
+    "focal_length_mm": "5.3-159",
+    "aperture": "F1.6-F4.4",
+    "varifocal": true
+  },
+  "field_of_view_deg": "56.8-2.6",
+  "night_vision": {
+    "type": "ir",
+    "range_m": 100,
+    "min_lux": 0.0001,
+    "min_lux_color": 0.005
+  },
   "video": {
-    "max_fps": 30
+    "max_fps": 30,
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "2592x1944",
+        "fps": 30
+      }
+    ]
   },
   "ip_rating": "IP68",
   "storage": {
-    "onboard": true
+    "onboard": true,
+    "max_microsd_gb": 1024
   },
   "environment": [
     "outdoor"
   ],
+  "dimensions_mm": "567 x 360 x 494",
+  "weight_g": 52000,
+  "network": {
+    "ethernet_speed_mbps": 100,
+    "ethernet_ports": 1
+  },
+  "operating_temp_c": "-40 to 60",
+  "power": {
+    "voltage": "100-240 VAC",
+    "consumption_w": 75
+  },
+  "power_source": [
+    "ac-mains"
+  ],
   "features": [
-    "thermal microbolometer: 640×512 @12 μm, NETD ≤ 20 mK",
-    "thermal focal length: 9/15/25/35/50 mm fixed lens (F) / 25/50 mm motorized (M)",
+    "thermal microbolometer: VOx uncooled 640×512 @12 μm, 8–14 μm, NETD ≤ 20 mK, upscaled output up to 1280×1024",
+    "thermal focal length: 9/15/25/35/50 mm fixed focus-free lens (optional), F1.0",
     "visible: 5 MP @25/30fps, 30x optical zoom, 5.3 to 159 mm",
     "temperature measurement range -20 to 150 °C with ±2 °C / ±2% accuracy",
-    "detection: Human/vehicle, smoking, smoke & flame, fire point detection",
-    "intelligent analysis",
-    "1/1 audio, 5/1 alarm, SD card slot",
-    "316L stainless steel housing",
-    "IP68"
+    "detection: human/vehicle, smoking, smoke & flame, fire spot detection, people counting",
+    "intelligent analysis (intrusion, line crossing, loitering, wrong-way, enter/leave area)",
+    "human/vehicle auto tracking, 400 presets, 3D positioning",
+    "120 dB true WDR",
+    "1/1 audio, 5/1 alarm, RS-485, microSD slot (up to 1 TB)",
+    "wiper",
+    "SUS316L stainless steel housing",
+    "IP68",
+    "ATEX / IECEx Ex db IIC T6 Gb / Ex tb IIIC T80°C Db"
   ],
   "status": "available",
-  "last_verified": "2026-09-02",
+  "last_verified": "2026-12-30",
   "sources": [
-    "https://www.sunellsecurity.com/"
+    "https://www.sunellsecurity.com/products/explosion-proof-thermal-cameras/sn-tpt6434pa-f.shtml"
   ],
   "configs": {
     "home_assistant": {
@@ -66,6 +106,9 @@
       },
       "rtsp_url_template": "rtsp://{user}:{pass}@{ip}:554/snl/live/1/1"
     }
+  },
+  "ptz": {
+    "autotracking": true
   },
   "cloud_dependency": "local"
 }

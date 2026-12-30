@@ -6,11 +6,11 @@
 | Model | Q8752-E Mk II |
 | Type | ptz |
 | Connectivity | ethernet |
-| Resolution | thermal (0.31MP, 640×480) |
+| Resolution | 1080p (2MP, 1920×1080) |
 | Sensor | 1/2.8" progressive scan CMOS |
-| Lens | 1× 4.3-137.6mm F1.4-4.0 |
-| Field of view | 58.5-2.4 horizontal / 35-1.3 vertical° |
-| Night vision | ir, 0.01 lux, 0.06 lux color |
+| Lens | 2× 4.3-137.6mm F1.4-4.0 |
+| Field of view | 58.5-2.4° |
+| Night vision | 0.01 lux, 0.06 lux color |
 | Storage | NVR |
 | Protocols | onvif, rtsp |
 | IP rating | IP66 |
@@ -22,7 +22,7 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 640x480 | 50 | H.265 |
+| main | 1920x1080 | 60 | — |
 
 ## Features
 
@@ -32,6 +32,8 @@
 - ARTPEC-7 SoC
 - deep learning processing unit (DLPU)
 - electronic image stabilization
+- NEMA 4X
+- thermal imaging (640x480 uncooled microbolometer)
 
 ## Sources
 

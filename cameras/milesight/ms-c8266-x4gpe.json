@@ -4,11 +4,14 @@
   "model": "MS-C8266-X4GPE",
   "aliases": [],
   "ndaa_compliant": true,
-  "type": "ptz",
+  "type": "bullet",
   "connectivity": [
     "5g",
     "ethernet"
   ],
+  "network": {
+    "ethernet_speed_mbps": 100
+  },
   "resolution": {
     "megapixels": 8,
     "max_width": 3840,
@@ -24,18 +27,32 @@
       "H.264",
       "MJPEG"
     ],
-    "max_fps": 30
+    "max_fps": 30,
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "3840x2160",
+        "fps": 30
+      },
+      {
+        "name": "sub",
+        "resolution": "704x576",
+        "fps": 30
+      },
+      {
+        "name": "third",
+        "resolution": "1920x1080",
+        "fps": 30
+      }
+    ]
   },
   "lens": {
     "count": 1,
-    "focal_length_mm": "8 to 32",
-    "aperture": "F1.6 to F1.7",
+    "focal_length_mm": "8-32",
+    "aperture": "F1.6-F1.7",
     "varifocal": true
   },
-  "ptz": {
-    "onvif_ptz": "continuous"
-  },
-  "field_of_view_deg": "44 to 13 horizontal",
+  "field_of_view_deg": "44-13",
   "night_vision": {
     "type": "ir",
     "range_m": 180,
@@ -79,7 +96,7 @@
     "https://resource.milesight.com/milesight/security/document/datasheet/ipc/milesight-5g-ai-4xand12x-pro-bullet-plus-network-camera-datasheet-en.pdf",
     "https://resource.milesight.com/milesight/security/document/datasheet/ipc/series-e/milesight-5g-ai-4x-12x-pro-bullet-plus-network-camera-datasheet-en-ndaa.pdf"
   ],
-  "last_verified": "2026-09-03",
+  "last_verified": "2026-12-30",
   "configs": {
     "frigate": {
       "rtsp_url_template": "rtsp://{user}:{pass}@{ip}:554/main",

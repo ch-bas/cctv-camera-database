@@ -11,7 +11,9 @@
     "ethernet"
   ],
   "power_source": [
-    "poe"
+    "poe",
+    "dc",
+    "ac-mains"
   ],
   "environment": [
     "indoor",
@@ -26,7 +28,8 @@
   "video": {
     "codecs": [
       "H.265",
-      "H.264"
+      "H.264",
+      "MJPEG"
     ],
     "max_fps": 15,
     "streams": [
@@ -38,24 +41,25 @@
       }
     ]
   },
-  "sensor": "4/3\" CMOS",
+  "sensor": "4/3\" progressive scan RGB CMOS",
   "lens": {
     "count": 1,
-    "focal_length_mm": "wide 12-24 (2x) or tele 50-150 (3x) — Canon varifocal",
+    "focal_length_mm": "12-24",
     "varifocal": true,
-    "aperture": "F2.0"
+    "aperture": "F2.0-F3.0"
   },
-  "field_of_view_deg": "90-44 (wide) / 21-7 (tele) horizontal",
+  "field_of_view_deg": "90-44",
   "night_vision": {
     "type": "ir",
-    "range_m": 100,
+    "range_m": 60,
+    "min_lux": 0.02,
     "min_lux_color": 0.12
   },
   "power": {
-    "method": "PoE IEEE 802.3bt Type 3",
+    "method": "PoE IEEE 802.3at Type 2 Class 4 or IEEE 802.3bt Type 3 Class 6 (PoE out), 10-28 V DC, 20-24 V AC",
     "poe_class": 6,
     "consumption_w": 35,
-    "voltage": "10-28 V DC"
+    "voltage": "10-28 V DC / 20-24 V AC"
   },
   "storage": {
     "onboard": true,
@@ -78,20 +82,21 @@
   "features": [
     "4/3\" 41MP sensor (7424x5568) — extreme detail over very wide areas",
     "dual Axis system-on-chip",
-    "Canon varifocal lens: wide 12-24mm (2x) or 150mm tele 50-150mm (3x)",
-    "15 fps at 41MP (30 fps at 8K)",
-    "OptimizedIR up to 100m, electronic image stabilization (EIS)",
-    "Forensic WDR, AXIS Object Analytics, Axis Edge Vault",
-    "PoE Class 6 (802.3bt); IK10 body / IK08 glass, NEMA 4X",
-    "audio + I/O via network/portcast accessories"
+    "Canon varifocal lens 12-24 mm (a separate Q1809-LE 150 mm variant has a 50-150 mm lens)",
+    "15 fps at 41MP (30 fps at 8K 7680x4320)",
+    "OptimizedIR up to 60 m, electronic image stabilization (EIS)",
+    "Dynamic contrast WDR, AXIS Object Analytics, Axis Edge Vault",
+    "PoE Class 4 (802.3at) or Class 6 (802.3bt) with PoE out; IK10 body / IK08 glass, NEMA 4X",
+    "external mic/line in and I/O terminal block"
   ],
   "sources": [
-    "https://www.axis.com/products/axis-q1809-le"
+    "https://www.axis.com/products/axis-q1809-le",
+    "https://www.axis.com/dam/public/ed/c5/4b/datasheet-axis-q1809-le-bullet-camera-en-US-560972.pdf"
   ],
   "markets": [
     "global"
   ],
-  "last_verified": "2026-08-11",
+  "last_verified": "2026-12-30",
   "configs": {
     "frigate": {
       "detect": {
@@ -114,10 +119,10 @@
     }
   },
   "network": {
-    "ethernet_speed_mbps": 100,
+    "ethernet_speed_mbps": 1000,
     "ethernet_ports": 1
   },
-  "weight_g": 3200,
+  "weight_g": 3400,
   "ndaa_compliant": true,
   "cloud_dependency": "local"
 }

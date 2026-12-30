@@ -7,9 +7,9 @@
 | Type | panoramic |
 | Connectivity | ethernet |
 | Resolution | 1080p (2MP, 1920×1080) |
-| Sensor | 1/2.8" progressive scan RGB CMOS |
-| Lens | 1× 3-6mm F1.8 |
-| Field of view | 95-48 horizontal / 52-26 vertical° |
+| Sensor | 2 x 1/2.8" progressive scan RGB CMOS |
+| Lens | 2× 3-6mm F1.8-2.6 |
+| Field of view | 95-48° |
 | Night vision | ir (15m), 0.04 lux, 0.17 lux color |
 | Power | PoE (IEEE 802.3af Type 1) |
 | Storage | NVR |
@@ -17,13 +17,13 @@
 | IP rating | IP67 |
 | IK rating | IK10 |
 | Two-way audio | No |
-| Operating temp | 30 to 50°C |
+| Operating temp | -30 to 50°C |
 
 ## Streams
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 1920x1080 | 25 | H.264 |
+| main | 1920x1080 | 30 | H.264 |
 
 ## Features
 

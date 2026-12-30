@@ -7,9 +7,10 @@
 | Type | ptz |
 | Connectivity | ethernet |
 | Resolution | (0.3MP, 640×480) |
-| Sensor | 4.5 mm (1/4 inch) interline transfer CCD, Effective pixels:  |
-| Lens | 1× 3.79-83.4mm F1.6 |
-| Field of view | 51.7 H / 39.9 V° |
+| Sensor | 1/4 type interline transfer CCD |
+| Lens | 1× 3.79-83.4mm F1.6-F3.0 |
+| Field of view | 51.7-2.6° |
+| Night vision | 0.5 lux, 0.7 lux color |
 | Power | PoE (IEEE 802.3af) / DC12V |
 | Storage | microSD ≤ 2GB, NVR |
 | Protocols | rtsp |
@@ -20,11 +21,12 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 640x480 | — | MJPEG |
+| main | 640x480 | 30 | MJPEG |
 
 ## Features
 
 - auto-tracking
+- 22x optical zoom
 
 ## Sources
 

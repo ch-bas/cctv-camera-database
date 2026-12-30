@@ -15,9 +15,7 @@
     "max_height": 1080,
     "label": "1080P"
   },
-  "sensor": "1/2.7\" 2MP CMOS 307",
   "lens": {
-    "focal_length_mm": "4.8-96",
     "count": 1,
     "varifocal": true
   },
@@ -28,40 +26,54 @@
       "H.264",
       "MJPEG"
     ],
-    "max_fps": 25
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "1920x1080"
+      },
+      {
+        "name": "sub",
+        "resolution": "704x576"
+      },
+      {
+        "name": "mobile",
+        "resolution": "320x240"
+      }
+    ]
   },
   "night_vision": {
-    "type": "ir",
-    "range_m": 120,
-    "min_lux_color": 0.005
+    "type": "ir"
   },
-  "ptz": {
-    "autotracking": false
+  "power": {
+    "voltage": "24 VAC, 3 A, 50/60 Hz"
   },
   "ip_rating": "IP66",
   "environment": [
     "outdoor"
   ],
+  "operating_temp_c": "-30 to 55",
   "features": [
     "20x optical zoom",
     "OSD menu",
-    "DWDR",
+    "WDR",
     "360° continuous pan",
     "tilt 0-90°",
     "128 presets",
     "pattern and vector scan",
-    "8 IR LED array"
+    "8 IR LED array",
+    "RS-485 Pelco-D control",
+    "8 alarm inputs / 1 output"
   ],
   "dimensions_mm": "205 x 388",
   "weight_g": 6000,
   "protocols": [
-    "rtsp",
-    "onvif"
+    "rtsp"
   ],
   "sources": [
-    "https://www.urmet.de/"
+    "https://www.urmet.fr/videosurveillance/ancienne-gamme/dome-ip-motorise-exterieur.html",
+    "https://www.urmet.fr/schemalibrary/product/download/doc_ref/NOT1099_390"
   ],
-  "last_verified": "2026-08-31",
+  "last_verified": "2026-12-30",
   "configs": {
     "frigate": {
       "detect": {
@@ -85,5 +97,6 @@
   "markets": [
     "eu"
   ],
-  "cloud_dependency": "local"
+  "cloud_dependency": "local",
+  "release_notes": "Sensor, focal length, minimum illumination, IR range, frame rate and power consumption omitted: the Urmet product page and its DS1099-035A manual give conflicting figures (sensor 1/2.7\" vs 1/2.8\", 4.8-96 vs 4.7-96 vs 4.7-94 mm, 0.005 vs 0.05 vs 0.2 lux colour, 120 vs 100 m IR, 1080p at 20 fps vs up to 25 fps, <30 W vs 15 W)."
 }

@@ -9,11 +9,11 @@
 | Type | dome |
 | Connectivity | ethernet |
 | Resolution | 3MP (3MP, 2048×1536) |
-| Sensor | 1/2.8" CMOS |
+| Sensor | 1/2.8" progressive scan CMOS |
 | Lens | 1× 3.1-8.4 (motorized varifocal)mm F1.6 |
-| Field of view | 97-33 horizontal° |
-| Night vision | ir (30m), 0.03 lux color |
-| Power | PoE (802.3af) |
+| Field of view | 90-35° |
+| Night vision | ir (30m), 0.02 lux, 0.04 lux color |
+| Power | PoE (IEEE 802.3af Class 3) |
 | Storage | NVR |
 | Protocols | onvif, rtsp |
 | IP rating | IP66 |
@@ -23,11 +23,12 @@
 
 ## Features
 
-- Next-Gen Video Analytics
-- Appearance Search
+- Unusual Motion Detection (UMD)
 - LightCatcher
+- Adaptive IR
 - HDSM SmartCodec
 - H.265
+- WDR (120 dB dual exposure)
 - IK10
 - cost-effective Slim Line series
 

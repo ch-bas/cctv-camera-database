@@ -9,7 +9,7 @@
 | Resolution | D1 (720x576) (0.4MP, 720×576) |
 | Sensor | 1/4" SONY EXview HAD CCD |
 | Lens | 1× 3.4-122.4mm F1.6-F4.5 |
-| Field of view | 1.7-57.8 H° |
+| Field of view | 57.8-1.7° |
 | Night vision | none, 0.001 lux, 0.01 lux color |
 | Power | IEEE 802.3at PoE Plus / AC 24V |
 | Protocols | onvif, rtsp, http |
@@ -40,7 +40,7 @@
 
 ## Sources
 
-- https://web.archive.org/web/2id_/http://download.vivotek.com/downloadfile/downloads/datasheets/sd8323e-ssdatasheet_en.pdf
+- https://download.vivotek.com/downloadfile/downloads/datasheets/sd8323e-ssdatasheet_en.pdf
 
 ---
 *Auto-generated from vivotek-sd8323e-ss.json — do not edit by hand.*

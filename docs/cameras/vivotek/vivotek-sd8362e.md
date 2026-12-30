@@ -6,12 +6,12 @@
 | Model | SD8362E |
 | Type | ptz |
 | Connectivity | ethernet |
-| Resolution | 2MP (2MP) |
+| Resolution | 2MP (2MP, 1920×1080) |
 | Sensor | 1/3" SONY CMOS |
-| Lens | 1× 4.7-94mm F1.6 ~ F3.5 |
-| Field of view | 2.9-55.4° |
+| Lens | 1× 4.7-94mm F1.6-F3.5 |
+| Field of view | 55.4-2.9° |
 | Night vision | 0.001 lux, 0.02 lux color |
-| Power | PoE |
+| Power | AC 24V / PoE Plus (802.3at) |
 | Storage | NVR |
 | Protocols | onvif, rtsp, http |
 | IP rating | IP66 |

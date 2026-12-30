@@ -14,7 +14,7 @@
     "label": "4MP"
   },
   "sensor": "1/1.8\" CMOS",
-  "field_of_view_deg": "56.7~ 2.60 horizontal, 33.8~ 1.46 vertical, 66.9~ 3.20 diagonal",
+  "field_of_view_deg": "56.7-2.60",
   "lens": {
     "focal_length_mm": "6.5-214.5",
     "aperture": "F1.5-F5.19",
@@ -26,6 +26,7 @@
     "range_m": 200
   },
   "ptz": {
+    "autotracking": true,
     "onvif_ptz": "continuous"
   },
   "video": {
@@ -34,7 +35,34 @@
       "H.264",
       "MJPEG"
     ],
-    "max_fps": 30
+    "max_fps": 30,
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "2688x1520",
+        "fps": 30
+      },
+      {
+        "name": "sub",
+        "resolution": "1920x1080",
+        "fps": 30
+      },
+      {
+        "name": "third",
+        "resolution": "720x576",
+        "fps": 30
+      },
+      {
+        "name": "fourth",
+        "resolution": "720x576",
+        "fps": 30
+      },
+      {
+        "name": "fifth",
+        "resolution": "720x576",
+        "fps": 30
+      }
+    ]
   },
   "power": {
     "method": "AC220V(100~240V)",
@@ -48,7 +76,8 @@
   },
   "protocols": [
     "onvif",
-    "rtsp"
+    "rtsp",
+    "http"
   ],
   "ip_rating": "IP68",
   "audio": {
@@ -78,7 +107,7 @@
     "https://www.uniview.com/Products/Explosion_Proof_Cameras/PTZ_Series/PTZ_Series/EXC7514S-X33-W-VD2/",
     "https://ubox-eu.oss-eu-central-1.aliyuncs.com/datacenter/doc/8dc91fce-ba6a-4a04-acc9-09733fe6f599/3755159f-0ce4-41fa-8f60-452dac5bb1c5.pdf"
   ],
-  "last_verified": "2026-09-22",
+  "last_verified": "2026-12-30",
   "configs": {
     "frigate": {
       "rtsp_url_template": "rtsp://{user}:{pass}@{ip}:554/unicast/c1/s0/live",

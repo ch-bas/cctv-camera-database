@@ -11,23 +11,25 @@
 | Lens | 1× 3.6mm F1.2 |
 | Field of view | 60° |
 | Night vision | ir (15m), 0.001 lux, 0.03 lux color |
+| Power | 12 VDC |
 | Operating temp | -20 to 50°C |
-| Released | 2016 |
 
 ## Features
 
 - WDR
+- BLC
 - HLC
-- 2D/3D DNR
-- F-DNR
-- DSS up to 30x
+- DNR
+- extended shutter up to 30x
 - OSD
-- privacy zones
-- motion detection
+- privacy zones (4)
+- motion detection (4 zones)
+- mechanical IR cut filter
+- AHD 720p / analog 960H
 
 ## Sources
 
-- https://www.novuscctv.com/
+- https://www.novuscctv.com/sites/default/files/aat/download/NVAHD-1DN3101D-IR-1_EN_PL.pdf
 
 ---
 *Auto-generated from novus-nvahd-1dn3101d-ir-1.json — do not edit by hand.*

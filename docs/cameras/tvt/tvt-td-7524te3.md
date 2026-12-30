@@ -21,7 +21,6 @@
 ## Features
 
 - 2MP Full-color HD Analog Turret Camera
-- WDR 120dB
 - IR/supplement range up to 30m
 
 ## Sources

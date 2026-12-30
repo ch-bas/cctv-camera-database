@@ -8,7 +8,7 @@
 | Connectivity | coax |
 | Resolution | 4MP (2592x1520) (4MP, 2592×1520) |
 | Sensor | 1/3" CMOS |
-| Lens | 1× 3.6mm |
+| Lens | 1× 3.6mm F1.2 |
 | Night vision | ir (20m) |
 | Power | DC12V |
 | Protocols | hdcvi |

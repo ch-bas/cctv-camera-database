@@ -24,7 +24,6 @@
 - 3D noise reduction
 - Sense Up+
 - SmartEvent
-- dewarping
 - digital PTZ
 
 ## Sources

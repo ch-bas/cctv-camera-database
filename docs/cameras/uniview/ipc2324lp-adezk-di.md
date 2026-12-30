@@ -9,7 +9,7 @@
 | Resolution | 4MP (4MP, 2688×1520) |
 | Sensor | 1/3.0" CMOS |
 | Lens | 1× 2.8-12mm F1.6 |
-| Field of view | 95.6 horizontal, 52.0 vertical, 112.2 diagonal° |
+| Field of view | 95.6-30.9° |
 | Night vision | ir (60m), 0.002 lux color |
 | Power | PoE (IEEE 802.3af) / DC 12V |
 | Storage | microSD ≤ 512GB, NVR |
@@ -23,12 +23,12 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 2688x1520 | 25 | H.265 |
-| sub | 1280x720 | 30 | H.265 |
+| main | 2688x1520 | 25 | — |
+| sub | 1280x720 | 30 | — |
 
 ## Features
 
-- motorized varifocal 2.8-12mm (auto-focus)
+- motorized varifocal 2.8-12mm
 - Smart Intrusion Prevention (cross-line, intrusion)
 - motion / human / vehicle detection
 - 120 dB true WDR

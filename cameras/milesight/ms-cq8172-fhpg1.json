@@ -23,7 +23,24 @@
       "H.265+",
       "MJPEG"
     ],
-    "max_fps": 30
+    "max_fps": 30,
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "3840x2160",
+        "fps": 30
+      },
+      {
+        "name": "sub",
+        "resolution": "704x576",
+        "fps": 30
+      },
+      {
+        "name": "third",
+        "resolution": "1920x1080",
+        "fps": 30
+      }
+    ]
   },
   "lens": {
     "count": 1,
@@ -31,10 +48,9 @@
     "aperture": "F1.4",
     "varifocal": true
   },
-  "field_of_view_deg": "54.8 to 103.5",
+  "field_of_view_deg": "103.5-54.8",
   "night_vision": {
     "type": "hybrid",
-    "range_m": 50,
     "min_lux_color": 0.004
   },
   "ip_rating": "IP67",
@@ -65,10 +81,11 @@
   "operating_temp_c": "-40 to 60",
   "dimensions_mm": "Ø143 x 108.4",
   "weight_g": 1100,
+  "release_notes": "The datasheet overview says 40m IR and 30m white light while its spec table says up to 50m IR and 40m white light, so night_vision.range_m is left out.",
   "sources": [
     "https://resource.milesight.com/milesight/security/document/datasheet/ipc/series-g1/milesight-ai-motorized-truecolor-dome-network-camera-datasheet-ndaa-g1-en.pdf"
   ],
-  "last_verified": "2026-09-03",
+  "last_verified": "2026-12-30",
   "configs": {
     "frigate": {
       "rtsp_url_template": "rtsp://{user}:{pass}@{ip}:554/main",
@@ -86,6 +103,7 @@
   },
   "cloud_dependency": "local",
   "network": {
-    "ethernet_speed_mbps": 100
+    "ethernet_speed_mbps": 100,
+    "ethernet_ports": 1
   }
 }

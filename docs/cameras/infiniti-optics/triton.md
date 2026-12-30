@@ -7,28 +7,31 @@
 | Type | ptz |
 | Connectivity | ethernet |
 | Resolution | 1080p (2MP, 1920×1080) |
-| Sensor | 1/2.8" progressive-scan CMOS (2MP) |
-| Lens | 1× 4.5-135mm |
-| Field of view | 67.8-2.4h° |
-| Night vision | ir |
+| Sensor | 2.4MP 1/2.8" CMOS (2MP 30X option) |
+| Lens | 1× 4.8-144mm |
+| Field of view | 60.3-2.22h° |
+| Night vision | ir, 0.0005 lux, 0.005 lux color |
+| Storage | microSD ≤ 256GB |
 | Protocols | rtsp, onvif, http |
 | IP rating | IP66 |
 | Operating temp | -40 to 65°C |
 
 ## Features
 
-- compact mobile day/night PTZ camera system
-- visible: 2MP 1/2.8" CMOS, 30x optical zoom 4.5-135mm HD lens
-- optional 14μm 640x512 or 17μm 384x288 VOx thermal imager (13/19/25/50mm f/1.0 athermalized Ge lens, 7.5-37 thermal HFOV)
-- optional active IR LED or ZLID illumination (replaces thermal) for 50-750m night vision
-- rugged mobile-ready design, optional magnetic mount
-- military connector supplies video, power and telemetry
-- optional GPS & 4G cellular, integrated internal storage
-- IP66/67, -40 to +65C
+- compact all-in-one day/night PTZ camera system
+- visible camera options: 2MP 30X (4.8-144mm), 4MP 24X/30X, 8MP 8X/20X, 12MP 3X wide angle
+- active IR LED for 50m or optional ZLID illumination up to 500m
+- pan 360 continuous up to 80/s, tilt -25 to +90 up to 60/s
+- military connector supplies video, power and telemetry over a single cable
+- optional magnetic or vibration mount, GPS, WiFi, 4G cellular, internal storage, battery power
+- AWB, WDR, 2D/3D DNR, BLC, HLC, digital defog
+- rugged IP66, -40 to +65C
+- NDAA compliant
 
 ## Sources
 
-- https://www.infinitioptics.com/
+- https://www.infinitioptics.com/cameras/triton
+- https://www.infinitioptics.com/sites/default/files/2026-12/Triton%20PTZ%20Series%20Brochure%205~02%20Dec2026.pdf
 
 ---
 *Auto-generated from infiniti-optics-triton.json — do not edit by hand.*

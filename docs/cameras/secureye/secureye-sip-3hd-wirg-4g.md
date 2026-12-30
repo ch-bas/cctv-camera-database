@@ -11,7 +11,7 @@
 | Lens | 1× 4mm |
 | Field of view | 100° |
 | Night vision | hybrid (30m) |
-| Power | DC 12V |
+| Power | DC12V |
 | Storage | microSD ≤ 128GB |
 | Protocols | onvif |
 | IP rating | IP66 |

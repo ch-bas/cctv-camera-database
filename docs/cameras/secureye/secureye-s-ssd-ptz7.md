@@ -10,9 +10,8 @@
 | Connectivity | 4g, ethernet |
 | Resolution | 2MP + 2MP dual-lens (2MP) |
 | Sensor | 1/2.9" CMOS |
-| Lens | 2× 4mm |
-| Field of view | 150 H / 350 V (pan/tilt range)° |
-| Night vision | hybrid (30m), 0.1 lux color |
+| Lens | 2× 4 + 8mm |
+| Night vision | hybrid (30m), 0.01 lux, 0.1 lux color |
 | Power | DC12V |
 | Storage | microSD ≤ 256GB |
 | IP rating | IP65 |
@@ -22,16 +21,16 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 1920x2160 | — | H.265 |
-| sub | 800x896 | — | H.265 |
+| main | 1920x2160 | — | — |
+| sub | 800x896 | — | — |
 
 ## Features
 
-- Defender Duo AlarmPro: 2MP fixed bullet + 2MP pan/tilt camera with smart human auto-tracking
-- 4G SIM (FDD-LTE B1/B3/B5/B8; TDD-LTE B34/B38/B39/B40/B41) + RJ45 LAN
-- IR + white-light multi-LED (IR 20-30 m, spotlight 15-20 m), full-colour / B&W / smart modes
-- 2-way audio (AAC/G711), active deterrence (light + siren), 6 preset positions
-- microSD up to 256 GB, customizable motion zones, IP65, 4 kV lightning protection
+- Defender Duo AlarmPro: 2MP fixed bullet (4 mm) + 2MP pan/tilt camera (8 mm rotational lens) with smart human tracking
+- 4G SIM (FDD-LTE B1/B3/B5/B8; TDD-LTE B34/B38/B39/B40/B41) + RJ45 10/100M LAN
+- IR + white-light multi-LED (12 on PT dome, 6 on bullet; IR 20-30 m, spotlight 15-20 m), full-colour / B&W modes
+- 2-way audio (AAC/G711), active deterrence (light + alarm), 6 preset positions
+- microSD up to 256 GB, customizable motion zones, IP65, 4000V lightning protection
 
 ## Sources
 

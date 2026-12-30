@@ -11,7 +11,7 @@
 | Resolution | 5MP (5MP, 2592×1944) |
 | Sensor | 1/1.8" progressive scan CMOS |
 | Lens | 1× 4.3-8mm F1.8 |
-| Field of view | 46 - 86 deg° |
+| Field of view | 86-46° |
 | Night vision | ir (30m), 0.0066 lux, 0.033 lux color |
 | Power | 12 VDC +/-10% or 24 VAC +/-10% (2-pin terminal block) |
 | Storage | NVR |

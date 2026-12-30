@@ -6,11 +6,14 @@
   "type": "bullet",
   "resolution": {
     "megapixels": 4,
+    "max_width": 2688,
+    "max_height": 1520,
     "label": "4MP"
   },
   "lens": {
     "count": 1,
     "focal_length_mm": "2.8",
+    "aperture": "F1.0",
     "varifocal": false
   },
   "connectivity": [
@@ -22,21 +25,38 @@
   ],
   "protocols": [
     "rtsp",
-    "onvif"
+    "onvif",
+    "rtmp",
+    "http",
+    "p2p"
   ],
   "night_vision": {
-    "type": "ir",
+    "type": "color",
     "range_m": 30
   },
   "power": {
+    "method": "DC12V/PoE (IEEE802.3af)",
+    "consumption_w": 5,
     "voltage": "12VDC"
   },
   "ip_rating": "IP67",
   "environment": [
     "outdoor"
   ],
+  "audio": {
+    "microphone": true
+  },
   "features": [
-    "AI human & vehicle detection"
+    "AI human & vehicle classification (line crossing, intrusion)",
+    "24/7 full-colour day & night (InVid Illuminate, 0.0001 lux)",
+    "White light illumination (up to 98 ft, off by default)",
+    "Face detection and capture",
+    "Target counting, crowd density and heat map",
+    "Digital WDR",
+    "3D DNR",
+    "Five video streams",
+    "Audio output",
+    "Alarm input/output"
   ],
   "configs": {
     "frigate": {
@@ -57,15 +77,44 @@
   },
   "cloud_dependency": "local",
   "sources": [
-    "https://info.invidtech.com/hubfs/Brochures/ParamontProductGuide2026_vs1.2.pdf"
+    "https://info.invidtech.com/hubfs/Brochures/ParamontProductGuide2026_vs1.2.pdf",
+    "https://info.invidtech.com/hubfs/AAA_SpecSheets/Paramont/IP/P4/PAR-P4BIRL28NH-AI.pdf"
   ],
-  "last_verified": "2026-09-25",
+  "last_verified": "2026-12-30",
   "markets": [
     "us",
     "latam",
     "af"
   ],
-  "audio": {
-    "microphone": true
-  }
+  "video": {
+    "codecs": [
+      "H.265+",
+      "H.265",
+      "H.264+",
+      "H.264",
+      "MJPEG"
+    ],
+    "max_fps": 30,
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "2688x1520",
+        "fps": 30
+      },
+      {
+        "name": "sub",
+        "resolution": "1920x1080",
+        "fps": 30
+      }
+    ]
+  },
+  "sensor": "1/1.79\" CMOS",
+  "field_of_view_deg": "112",
+  "storage": {
+    "onboard": true,
+    "max_microsd_gb": 1024
+  },
+  "operating_temp_c": "-30 to 60",
+  "dimensions_mm": "217.8 x 80.5 x 80.3",
+  "weight_g": 690
 }

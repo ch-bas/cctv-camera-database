@@ -9,13 +9,14 @@
 | Resolution | 4MP (4MP) |
 | Lens | 1× 2.8mm |
 | Night vision | ir (30m) |
-| Protocols | rtsp, onvif |
+| Protocols | p2p |
 | IP rating | IP67 |
 | Two-way audio | No |
 
 ## Features
 
-- AI human & vehicle detection
+- AI human & vehicle classification (line crossing, intrusion)
+- Black housing
 
 ## Sources
 

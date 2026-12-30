@@ -10,7 +10,7 @@
 | Resolution | 720p HD (0.9MP, 1280×720) |
 | Sensor | 1/4" progressive scan RGB CMOS |
 | Lens | 2.1mm F2.2 |
-| Field of view | 102 horizontal, 56 vertical° |
+| Field of view | 102° |
 | Night vision | none, 0.4 lux color |
 | Operating temp | -20 to 50°C |
 

@@ -11,9 +11,9 @@
 | Resolution | 3MP (3MP, 2048×1536) |
 | Sensor | WDR 1/3" progressive scan CMOS |
 | Lens | 1× 9-22mm F1.6 |
-| Field of view | 11-26° |
-| Night vision | ir (60m), 0.4 lux |
-| Power | PoE (802.3af/at) |
+| Field of view | 28-11° |
+| Night vision | ir (60m), 0.4 lux color |
+| Power | PoE (IEEE 802.3af Class 3 / 802.3at Class 4 PoE Plus), 12VDC, or 24VAC |
 | Protocols | onvif, rtsp |
 | IP rating | IP66 |
 | IK rating | IK10 |

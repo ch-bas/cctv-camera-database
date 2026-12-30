@@ -11,20 +11,18 @@
 | Resolution | VGA (0.3MP, 640×480) |
 | Sensor | 1/4" progressive scan CMOS |
 | Lens | 1× 3.6mm F2.0 |
-| Field of view | 49 H° |
-| Night vision | none, 0.2 lux |
+| Field of view | 49° |
+| Night vision | none |
 | Power | 5 VDC |
-| Storage | NVR |
-| Protocols | rtsp |
+| Protocols | rtsp, http |
 | Two-way audio | No |
 | Operating temp | 0 to 50°C |
-| Released | 2011 |
 
 ## Streams
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 640x480 | 30 | H.264 |
+| main | 640x480 | 30 | — |
 
 ## Features
 

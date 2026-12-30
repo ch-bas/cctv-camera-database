@@ -8,12 +8,13 @@
 | Connectivity | ethernet |
 | Resolution | 2MP (2MP, 1920×1080) |
 | Sensor | 1/3" progressive CMOS |
-| Lens | 1× 4.7~94mm F1.6 |
-| Field of view | 55~3° |
-| Night vision | none, 0.26 lux color |
+| Lens | 1× 4.7-94mm F1.6-F3.5 |
+| Field of view | 55-3° |
+| Night vision | none, 0.01 lux, 0.26 lux color |
 | Power | UPoE (60W) / AC 24V / DC 24V |
-| Storage | microSD ≤ 1024GB |
 | Protocols | onvif, rtsp |
+| IP rating | IP68 |
+| IK rating | IK10 |
 | Two-way audio | Yes |
 | Operating temp | -40 to 55°C |
 
@@ -27,7 +28,7 @@
 
 - 20x optical zoom speed dome
 - 360deg endless pan, 450deg/s pan/tilt speed
-- WDR Pro (100dB)
+- WDR Pro (110 dB)
 - EIS electronic image stabilization
 - Smart Stream II
 - NEMA 4X rugged housing with heater
@@ -35,6 +36,7 @@
 ## Sources
 
 - https://www.vivotek.com/resource/download-center/product/download/46885
+- https://download.vivotek.com/downloadfile/downloads/datasheets/sd9361-ehldatasheet_en.pdf
 
 ---
 *Auto-generated from vivotek-sd9361-ehl.json — do not edit by hand.*

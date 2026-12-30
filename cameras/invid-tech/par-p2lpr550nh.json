@@ -6,11 +6,14 @@
   "type": "bullet",
   "resolution": {
     "megapixels": 2,
+    "max_width": 1920,
+    "max_height": 1080,
     "label": "2MP"
   },
   "lens": {
     "count": 1,
     "focal_length_mm": "5-50",
+    "aperture": "F1.6",
     "varifocal": true
   },
   "connectivity": [
@@ -18,21 +21,39 @@
   ],
   "power_source": [
     "poe",
-    "dc"
+    "dc",
+    "ac-mains"
   ],
   "protocols": [
     "rtsp",
-    "onvif"
+    "onvif",
+    "rtmp",
+    "http",
+    "p2p"
   ],
   "night_vision": {
     "type": "ir",
     "range_m": 100
   },
   "power": {
-    "voltage": "12VDC"
+    "method": "DC12V/AC24V/PoE (IEEE802.3af)",
+    "consumption_w": 12,
+    "voltage": "12VDC / 24VAC"
   },
+  "environment": [
+    "outdoor"
+  ],
   "features": [
-    "License Plate Recognition"
+    "License plate recognition (10,000-plate database)",
+    "Barrier gate relay output",
+    "Wiegand and RS485",
+    "Starlight",
+    "Motorized auto-focus lens",
+    "120dB WDR",
+    "HFR mode (1080p up to 60fps)",
+    "CVBS video output",
+    "Audio input/output",
+    "Alarm input/output"
   ],
   "configs": {
     "frigate": {
@@ -53,12 +74,49 @@
   },
   "cloud_dependency": "local",
   "sources": [
-    "https://info.invidtech.com/hubfs/Brochures/ParamontProductGuide2026_vs1.2.pdf"
+    "https://info.invidtech.com/hubfs/Brochures/ParamontProductGuide2026_vs1.2.pdf",
+    "https://info.invidtech.com/hubfs/AAA_SpecSheets/Paramont/IP/P2/PAR-P2LPR550NH.pdf"
   ],
-  "last_verified": "2026-09-25",
+  "last_verified": "2026-12-30",
   "markets": [
     "us",
     "latam",
     "af"
-  ]
+  ],
+  "video": {
+    "codecs": [
+      "H.265+",
+      "H.265",
+      "H.264+",
+      "H.264",
+      "MJPEG"
+    ],
+    "max_fps": 60,
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "1920x1080",
+        "fps": 30
+      },
+      {
+        "name": "sub",
+        "resolution": "1280x720",
+        "fps": 30
+      }
+    ]
+  },
+  "sensor": "1/1.8\" CMOS",
+  "field_of_view_deg": "49.5-8.5",
+  "ip_rating": "IP67",
+  "storage": {
+    "onboard": true,
+    "max_microsd_gb": 256
+  },
+  "network": {
+    "ethernet_speed_mbps": 100,
+    "ethernet_ports": 1
+  },
+  "operating_temp_c": "-30 to 60",
+  "dimensions_mm": "278.3 x 100.2 x 88.7",
+  "weight_g": 1176
 }

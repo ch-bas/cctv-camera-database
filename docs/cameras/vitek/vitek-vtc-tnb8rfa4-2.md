@@ -11,19 +11,18 @@
 | Resolution | 4K (8MP, 3840×2160) |
 | Sensor | 1/2.8" 8.0 Megapixel [4K] Progressive Scan CMOS |
 | Lens | 1× 2.8mm |
-| Night vision | ir (50m), 0.01 lux color |
+| Night vision | ir (50m) |
 | Power | 12VDC / PoE |
-| Storage | NVR |
-| Protocols | onvif, rtsp |
+| Storage | microSD ≤ 256GB, NVR |
+| Protocols | onvif |
 | IP rating | IP67 |
-| Two-way audio | No |
 | Operating temp | -30 to 60°C |
 
 ## Streams
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 3840x2160 | 30 | H.265 |
+| main | 3840x2160 | 30 | — |
 
 ## Features
 
@@ -35,7 +34,7 @@
 - Target Counting
 - Motion Detection
 - Line Crossing
-- Region Intrusion Detection
+- Regional Entrance / Exit Detection
 - Human/Vehicle Classification
 
 ## Sources

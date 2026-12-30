@@ -10,8 +10,7 @@
 | Sensor | 1/3" HD CMOS |
 | Lens | 1× 3.6mm |
 | Night vision | ir (10m) |
-| Power | DC12V |
-| Protocols | hdcvi |
+| Power | 12V DC ±10% |
 | IP rating | IP69 |
 | Two-way audio | No |
 | Operating temp | 0 to 55°C |

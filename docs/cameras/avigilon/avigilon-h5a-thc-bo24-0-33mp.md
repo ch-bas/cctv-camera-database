@@ -11,7 +11,7 @@
 | Resolution | VGA (0.33MP, 640×512) |
 | Sensor | 640x512 Uncooled VOx Microbolometer, 12um pixel pitch, 8-14um spectral range |
 | Lens | 1× 18mm F1.0 |
-| Field of view | 24.3 x 19.5° |
+| Field of view | 24.3° |
 | Power | PoE (IEEE 802.3af Class 3), 12VDC, or 24VAC |
 | Storage | NVR |
 | Protocols | onvif, rtsp, http |
@@ -23,7 +23,7 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 640x512 | 30 | H.265 |
+| main | 640x512 | 30 | — |
 
 ## Features
 

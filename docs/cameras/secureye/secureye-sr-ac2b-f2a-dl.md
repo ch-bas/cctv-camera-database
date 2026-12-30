@@ -9,22 +9,28 @@
 | Resolution | 2MP (1080p) (2MP, 1920×1080) |
 | Sensor | 1/3" CMOS |
 | Lens | 1× 2.8mm F2.0 |
-| Field of view | 91.5 H / 51.2 V / 106.3 D° |
-| Night vision | hybrid (20m), 0.01 lux |
+| Field of view | 91.5° |
+| Night vision | hybrid (20m) |
 | Power | DC 12V |
 | Protocols | hdcvi |
 | IP rating | IP67 |
 | Two-way audio | No |
 | Operating temp | -30 to 60°C |
 
+## Streams
+
+| Stream | Resolution | FPS | Codec |
+|--------|-----------|-----|-------|
+| main | 1920x1080 | 30 | — |
+
 ## Features
 
-- 2MP Starlight 4-in-1 analog bullet (TVI/AHD/CVI/CVBS) with BNC output
-- smart dual light (IR + white light), IR 20 m, white light 20 m (Smart Dual Light on TVI)
-- 1/3" CMOS starlight sensor, 3D noise reduction, ICR auto day/night, DWDR
-- built-in microphone with audio-over-coax (coaxial audio) transmission
-- OSD menu in 11 languages, 180 degree horizontal/vertical flip
-- IP67 waterproof/dustproof, 4KV surge protection
+- TVI/AHD/CVI/CVBS output over BNC
+- smart dual light (IR + white light), 20m each; Smart Dual Light on TVI only
+- Starlight 1/3" CMOS, 3D DNR, ICR auto day/night, DWDR
+- built-in microphone with audio over coax
+- 180 degree horizontal/vertical flip
+- IP67, 4KV surge protection
 
 ## Sources
 

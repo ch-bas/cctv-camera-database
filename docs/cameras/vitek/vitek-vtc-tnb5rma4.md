@@ -10,20 +10,20 @@
 | Connectivity | ethernet |
 | Resolution | 5MP (5MP, 2592×1944) |
 | Sensor | 1/2.7" 5.0 MegaPixel Progressive Scan CMOS |
-| Lens | 1× 2.8-12mm F1.6 |
-| Night vision | ir (50m), 0.02 lux color |
+| Lens | 1× 2.8-12mm |
+| Night vision | ir (50m), 0.01 lux, 0.02 lux color |
 | Power | 12VDC / PoE |
 | Storage | microSD ≤ 256GB, NVR |
-| Protocols | onvif, rtsp |
+| Protocols | onvif |
 | IP rating | IP67 |
-| Two-way audio | No |
 | Operating temp | -30 to 60°C |
 
 ## Streams
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 2592x1944 | 30 | H.265 |
+| main | 2592x1944 | 30 | — |
+| sub | 1280x720 | 30 | — |
 
 ## Features
 
@@ -39,6 +39,9 @@
 - Line Crossing
 - Human/Vehicle Classification
 - Heat Map
+- HLC / BLC / Defog
+- Object Abandoned/Missing
+- Video Blur / Color Cast / Abnormal Video Detection
 
 ## Sources
 

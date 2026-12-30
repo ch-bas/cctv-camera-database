@@ -29,7 +29,6 @@
 
 - 120 dB true WDR
 - motorized varifocal lens
-- 4.3x optical zoom
 - smart IR
 - 9:16 corridor mode
 - 3-axis adjustment

@@ -12,20 +12,21 @@
 | Sensor | 1/1.8" 4 Megapixel Progressive Scan Starlight CMOS |
 | Lens | 1× 5.6-208mm |
 | Field of view | 59.8-2.3° |
-| Night vision | ir (500m), 0.001 lux, 0.005 lux color |
+| Night vision | ir (500m), 0.001 lux |
 | Power | AC24V / DC24V / PoE++ (IEEE802.3bt) |
 | Storage | microSD ≤ 256GB, NVR |
 | Protocols | onvif, rtsp |
 | IP rating | IP67 |
 | IK rating | IK10 |
-| Two-way audio | No |
 | Operating temp | -40 to 60°C |
 
 ## Streams
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 2560x1440 | 30 | H.265 |
+| main | 2560x1440 | 30 | — |
+| sub | 704x480 | 30 | — |
+| third | 1920x1080 | 30 | — |
 
 ## Features
 
@@ -39,6 +40,14 @@
 - 360 deg endless pan
 - Built-in rain/ice/dust wiper
 - Integrated heater and cooling fan
+- 16x digital zoom
+- EIS
+- BLC / HLC / Digital Defog
+- 4 privacy masks
+- CVBS output
+- RS485 Pelco-D/P
+- 7 alarm inputs / 2 alarm outputs
+- Audio In/Out
 
 ## Sources
 

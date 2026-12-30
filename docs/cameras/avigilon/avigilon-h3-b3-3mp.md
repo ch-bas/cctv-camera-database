@@ -11,7 +11,8 @@
 | Resolution | 3.0MP WDR (3MP, 2048×1536) |
 | Sensor | WDR 1/3" progressive scan CMOS |
 | Lens | 1× 9-22mm F1.6 |
-| Night vision | none |
+| Field of view | 28-12° |
+| Night vision | none, 0.04 lux, 0.4 lux color |
 | Power | PoE (IEEE 802.3af Class 3), 24VAC, or 12VDC |
 | Storage | NVR |
 | Protocols | onvif, rtsp |
@@ -22,7 +23,7 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 2048x1536 | 30 | H.264 |
+| main | 2048x1536 | 20 | H.264 |
 
 ## Features
 

@@ -6,20 +6,42 @@
 | Model | PAR-P4BIRL28NH-AI |
 | Type | bullet |
 | Connectivity | ethernet |
-| Resolution | 4MP (4MP) |
-| Lens | 1× 2.8mm |
-| Night vision | ir (30m) |
-| Protocols | rtsp, onvif |
+| Resolution | 4MP (4MP, 2688×1520) |
+| Sensor | 1/1.79" CMOS |
+| Lens | 1× 2.8mm F1.0 |
+| Field of view | 112° |
+| Night vision | color (30m) |
+| Power | DC12V/PoE (IEEE802.3af) |
+| Storage | microSD ≤ 1024GB |
+| Protocols | rtsp, onvif, rtmp, http, p2p |
 | IP rating | IP67 |
 | Two-way audio | No |
+| Operating temp | -30 to 60°C |
+
+## Streams
+
+| Stream | Resolution | FPS | Codec |
+|--------|-----------|-----|-------|
+| main | 2688x1520 | 30 | — |
+| sub | 1920x1080 | 30 | — |
 
 ## Features
 
-- AI human & vehicle detection
+- AI human & vehicle classification (line crossing, intrusion)
+- 24/7 full-colour day & night (InVid Illuminate, 0.0001 lux)
+- White light illumination (up to 98 ft, off by default)
+- Face detection and capture
+- Target counting, crowd density and heat map
+- Digital WDR
+- 3D DNR
+- Five video streams
+- Audio output
+- Alarm input/output
 
 ## Sources
 
 - https://info.invidtech.com/hubfs/Brochures/ParamontProductGuide2026_vs1.2.pdf
+- https://info.invidtech.com/hubfs/AAA_SpecSheets/Paramont/IP/P4/PAR-P4BIRL28NH-AI.pdf
 
 ---
 *Auto-generated from invid-tech-par-p4birl28nh-ai.json — do not edit by hand.*

@@ -9,7 +9,7 @@
 | Resolution | 4K (8MP, 3840×2160) |
 | Sensor | 1/2.8" Progressive Scan CMOS |
 | Lens | 1× 2.8 / 4mm F1.0 |
-| Field of view | H108/D125/V60 (2.8mm); H87/D101/V49 (4mm)° |
+| Field of view | 108 (2.8mm) / 87 (4mm)° |
 | Night vision | color (30m), 0.005 lux color |
 | Power | PoE (802.3af) |
 | Storage | microSD ≤ 1024GB |
@@ -22,7 +22,9 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 3840x2160 | 30 | H.265 |
+| main | 3840x2160 | 30 | — |
+| sub | 704x576 | 30 | — |
+| third | 1280x720 | 30 | — |
 
 ## Features
 

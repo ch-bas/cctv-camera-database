@@ -14,11 +14,10 @@
 | Field of view | 109.2 horizontal (panorama) / 55.1 horizontal (detail)° |
 | Night vision | hybrid (10m), 0.01 lux color |
 | Power | DC 5V/1.5A via USB Type-C |
-| Storage | microSD ≤ 512GB, NVR |
+| Storage | microSD ≤ 512GB |
 | Protocols | rtsp, http |
 | Two-way audio | Yes |
 | Operating temp | -10 to 50°C |
-| Released | 2026 |
 
 ## Streams
 

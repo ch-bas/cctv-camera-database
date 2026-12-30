@@ -11,7 +11,8 @@
 | Resolution | 2.0MP (2MP, 1920×1080) |
 | Sensor | 1/2.7" progressive scan CMOS |
 | Lens | 1× 9-22mm F1.6 |
-| Night vision | none |
+| Field of view | 35-15° |
+| Night vision | none, 0.04 lux, 0.4 lux color |
 | Power | PoE (IEEE 802.3af Class 3), 24VAC, or 12VDC |
 | Storage | NVR |
 | Protocols | onvif, rtsp |

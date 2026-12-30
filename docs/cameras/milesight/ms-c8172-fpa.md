@@ -9,20 +9,26 @@
 | Resolution | 4K UHD (8MP, 3840×2160) |
 | Sensor | 1/2.8" Progressive Scan CMOS |
 | Lens | 1× 2.7-13.5mm F1.4 |
-| Field of view | 96 to 33 horizontal° |
+| Field of view | 96-33° |
 | Night vision | ir (50m), 0.012 lux color |
 | Power | PoE (IEEE 802.3af) / DC 12V |
-| Storage | microSD ≤ 256GB, NVR |
+| Storage | microSD ≤ 256GB |
 | Protocols | onvif, rtsp |
 | IP rating | IP67 |
 | IK rating | IK10 |
-| Two-way audio | No |
+| Two-way audio | Yes |
 | Operating temp | -40 to 60°C |
-| Released | 2023 |
+
+## Streams
+
+| Stream | Resolution | FPS | Codec |
+|--------|-----------|-----|-------|
+| main | 3840x2160 | 30 | — |
+| sub | 704x576 | 30 | — |
+| third | 1280x720 | 30 | — |
 
 ## Features
 
-- smart IR
 - H.265+ compression
 - WDR 120dB
 - vandal-resistant IK10

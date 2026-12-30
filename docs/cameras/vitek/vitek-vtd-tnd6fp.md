@@ -18,20 +18,28 @@
 | IP rating | IP66 |
 | IK rating | IK10 |
 | Two-way audio | Yes |
+| Operating temp | -10 to 50°C |
 
 ## Streams
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 2160x2160 | 30 | H.265 |
+| main | 2160x2160 | 30 | — |
 
 ## Features
 
 - Transcendent Series
 - 360 Fisheye
-- Multiple View Modes
+- Multiple View Modes (360 Overview, Double 180 Panorama, Quad, Overview + 3, Single)
 - Covert IR LEDs
 - Two-Way Audio
+- D-WDR
+- BLC
+- XD-DNR
+- ROI encoding
+- CVBS video output
+- RS485
+- Alarm In/Out
 
 ## Sources
 

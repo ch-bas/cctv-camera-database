@@ -16,6 +16,7 @@
     "max_height": 1520,
     "label": "4MP"
   },
+  "sensor": "1/2.7\" Progressive Scan CMOS",
   "lens": {
     "focal_length_mm": "2.8-12",
     "varifocal": true
@@ -23,18 +24,40 @@
   "video": {
     "codecs": [
       "H.265",
-      "H.264"
+      "H.264",
+      "MJPEG"
     ],
-    "max_fps": 30
+    "max_fps": 25,
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "2592x1520",
+        "fps": 25
+      },
+      {
+        "name": "sub",
+        "resolution": "704x576",
+        "fps": 25
+      },
+      {
+        "name": "mobile",
+        "resolution": "640x480",
+        "fps": 25
+      }
+    ]
   },
   "night_vision": {
     "type": "ir",
     "range_m": 40
   },
-  "audio": {
-    "microphone": true,
-    "speaker": true,
-    "two_way": true
+  "power": {
+    "method": "12 VDC ± 10%, PoE (802.3af)",
+    "consumption_w": 6.5,
+    "voltage": "12 VDC"
+  },
+  "storage": {
+    "onboard": true,
+    "max_microsd_gb": 128
   },
   "ip_rating": "IP66",
   "environment": [
@@ -42,24 +65,28 @@
   ],
   "features": [
     "motorized varifocal lens",
-    "autofocus",
     "vandal-resistant",
     "ROI",
-    "video analytics",
-    "WDR",
-    "3D DNR",
-    "BLC"
+    "video analytics (perimeter intrusion, line crossing, object, crossing counter, face and person detection)",
+    "WDR 90dB",
+    "2D/3D DNR",
+    "motion detection",
+    "privacy mask",
+    "alarm I/O (1 in / 2 out)",
+    "SD slot up to 128GB"
   ],
+  "operating_temp_c": "-20 to 60",
   "dimensions_mm": "147 x 117",
-  "weight_g": 1067,
+  "weight_g": 1010,
   "protocols": [
     "rtsp",
     "onvif"
   ],
+  "soc": "HiSilicon Hi3516D",
   "sources": [
-    "https://www.urmet.de/"
+    "https://www.urmet.com/Portals/0/Import_Profile/LibrettiIstruzioni/496414.pdf"
   ],
-  "last_verified": "2026-08-31",
+  "last_verified": "2026-12-30",
   "configs": {
     "frigate": {
       "detect": {

@@ -9,7 +9,7 @@
 | Resolution | 5MP (5MP, 2880×1620) |
 | Sensor | 1/2.7" CMOS |
 | Lens | 1× 6.0mm F1.6 |
-| Field of view | 56.3 horizontal, 29.9 vertical, 69.2 diagonal° |
+| Field of view | 56.3° |
 | Night vision | ir (80m), 0.003 lux color |
 | Power | PoE (IEEE 802.3af) / DC 12V |
 | Storage | microSD ≤ 512GB, NVR |
@@ -18,14 +18,13 @@
 | IK rating | IK10 |
 | Two-way audio | Yes |
 | Operating temp | -30 to 60°C |
-| Released | 2023 |
 
 ## Streams
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 2880x1620 | 30 | H.265 |
-| sub | 1280x720 | 30 | H.265 |
+| main | 2880x1620 | 30 | — |
+| sub | 1280x720 | 30 | — |
 
 ## Features
 

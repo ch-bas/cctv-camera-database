@@ -8,11 +8,11 @@
 | Connectivity | ethernet |
 | Resolution | 2MP (2MP, 1920×1080) |
 | Sensor | 1/2.8" Progressive Scan CMOS |
-| Lens | 1× 2.8mm F1.6 |
+| Lens | 1× 2.8mm |
 | Field of view | 108° |
-| Night vision | ir (30m), 0.005 lux color |
+| Night vision | ir (30m) |
 | Power | PoE (IEEE 802.3af) |
-| Storage | microSD ≤ 128GB, NVR |
+| Storage | microSD ≤ 128GB |
 | Protocols | onvif, rtsp, http |
 | IP rating | IP67 |
 | Operating temp | -30 to 60°C |
@@ -21,8 +21,9 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 1920x1080 | 30 | H.265+ |
-| sub | 640x480 | 30 | H.265 |
+| main | 1920x1080 | 30 | — |
+| sub | 640x480 | 30 | — |
+| third | 1920x1080 | 30 | — |
 
 ## Features
 

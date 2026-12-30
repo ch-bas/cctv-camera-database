@@ -11,7 +11,7 @@
 | Resolution | 2MP (2MP, 1920×1080) |
 | Sensor | 1/2.8" progressive scan CMOS |
 | Lens | 1× 3.4-10.5mm F1.6 |
-| Field of view | 101-31 horizontal, 53-17 vertical° |
+| Field of view | 101-31° |
 | Night vision | none, 0.005 lux, 0.01 lux color |
 | Power | PoE (IEEE 802.3af, Class 3) |
 | Storage | NVR |
@@ -25,7 +25,10 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 1920x1080 | 30 | H.264 |
+| maximum | 1920x1080 | 15 | — |
+| high | 1280x720 | 15 | — |
+| medium | 848x480 | 15 | — |
+| low | 640x360 | 10 | — |
 
 ## Features
 
@@ -43,6 +46,7 @@
 ## Sources
 
 - https://docs.avigilon.com/bundle/alta-h6SL-camera/resource/alta-h6SL-camera.pdf
+- https://docs-be.avigilon.com/bundle/alta-h6SL-camera/raw/resource/enus/alta-h6SL-camera.pdf
 
 ---
 *Auto-generated from avigilon-h6sl-d1-2mp.json — do not edit by hand.*

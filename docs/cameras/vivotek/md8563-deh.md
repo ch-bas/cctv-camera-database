@@ -14,6 +14,8 @@
 | Power | DC 8~36V |
 | Storage | microSD ≤ 256GB, NVR |
 | Protocols | onvif, rtsp |
+| IP rating | IP67 |
+| IK rating | IK10 |
 | Two-way audio | Yes |
 | Operating temp | -40 to 70°C |
 
@@ -35,6 +37,7 @@
 ## Sources
 
 - https://www.vivotek.com/resource/download-center/product/download/69006
+- https://web.archive.org/web/20250809215141id_/http://download.vivotek.com/downloadfile/downloads/datasheets/md8563-dehdatasheet_en.pdf
 
 ---
 *Auto-generated from vivotek-md8563-deh.json — do not edit by hand.*

@@ -10,6 +10,7 @@
 | Sensor | 1/3" CMOS |
 | Lens | 1× 4.0mm F1.8 |
 | Night vision | ir (50m) |
+| Storage | microSD ≤ 128GB |
 | Protocols | rtsp, onvif |
 | IP rating | IP67 |
 

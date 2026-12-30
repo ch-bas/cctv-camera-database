@@ -11,7 +11,7 @@
 | Resolution | 4MP (4MP, 2688×1520) |
 | Sensor | 1/1.8" progressive scan CMOS |
 | Lens | 1× 4.4-9.3mm F1.3 |
-| Field of view | 47-111 horizontal, 26-57 vertical° |
+| Field of view | 111-47° |
 | Night vision | ir (70m), 0.003 lux, 0.008 lux color |
 | Power | PoE (802.3af Class 3) / PoE+ (802.3at Class 4) or 12-24VDC ±10% |
 | Protocols | onvif, rtsp |
@@ -24,7 +24,10 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 2688x1520 | 30 | H.264 |
+| maximum | 2688x1520 | 15 | H.264 |
+| high | 1920x1080 | 15 | H.264 |
+| medium | 1280x720 | 15 | H.264 |
+| low | 640x360 | 10 | H.264 |
 
 ## Features
 
@@ -33,7 +36,7 @@
 - Cloud-managed convenience via Avigilon Alta cloud platform
 - ONVIF Profile S, T, M and G compliant
 - WebRTC streaming support
-- WDR up to 144 dB (dual exposure)
+- WDR up to 144 dB (triple exposure)
 - Corridor Mode (0/90/180/270 image rotation)
 - Privacy Zones (up to 64 zones)
 - NEMA 4X and NEMA TS2 rated
@@ -42,6 +45,7 @@
 ## Sources
 
 - https://docs.avigilon.com/bundle/alta-h6a-bullet-camera/resource/alta-h6a-bullet-camera.pdf
+- https://docs-be.avigilon.com/bundle/alta-h6a-bullet-camera/raw/resource/enus/alta-h6a-bullet-camera.pdf
 
 ---
 *Auto-generated from avigilon-h6a-bo1-ir-b-30-4mp.json — do not edit by hand.*

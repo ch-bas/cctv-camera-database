@@ -8,8 +8,6 @@
   "type": "bullet",
   "resolution": {
     "megapixels": 3,
-    "max_width": 2048,
-    "max_height": 1536,
     "label": "3MP"
   },
   "sensor": "1/2.8\" 3MP CMOS",
@@ -19,7 +17,7 @@
     "aperture": "F1.6",
     "varifocal": true
   },
-  "field_of_view_deg": "96-35 H",
+  "field_of_view_deg": "96-35",
   "night_vision": {
     "type": "ir",
     "range_m": 50,
@@ -35,15 +33,8 @@
     "max_fps": 30,
     "streams": [
       {
-        "name": "main",
-        "resolution": "2048x1536",
-        "fps": 30,
-        "codec": "H.265"
-      },
-      {
         "name": "sub",
-        "resolution": "640x480",
-        "codec": "H.264"
+        "resolution": "640x480"
       }
     ]
   },
@@ -55,8 +46,9 @@
     "dc"
   ],
   "power": {
-    "method": "12V DC / PoE 802.3af",
-    "consumption_w": 14
+    "method": "12V DC / PoE IEEE 802.3af",
+    "consumption_w": 14,
+    "voltage": "12 VDC"
   },
   "protocols": [
     "onvif",
@@ -68,8 +60,6 @@
     "nvr_compatible": true
   },
   "audio": {
-    "microphone": true,
-    "speaker": true,
     "two_way": true
   },
   "ip_rating": "IP67",
@@ -81,15 +71,17 @@
     "outdoor"
   ],
   "features": [
+    "3MP at 30 fps",
     "Smart Codec + H.265 (up to 80% bitrate saving)",
     "120dB WDR",
     "Smart IR 50m range",
     "Motorized 2.8-12mm P-iris lens with Smart Focus",
-    "Corridor mode, Defog & ROI",
+    "Corridor mode, Defog, ROI, 3D DNR",
+    "Two-way audio (full duplex), line in/line out",
+    "2 alarm in / 1 alarm out",
     "ONVIF 2.4 Profile S, IP67 housing"
   ],
   "status": "discontinued",
-  "release_year": 2019,
   "markets": [
     "global"
   ],
@@ -97,7 +89,7 @@
   "sources": [
     "http://web.archive.org/web/20230329043409id_/http://zavio.com/downloads/product/154/datasheet_CB6330_20191001.pdf"
   ],
-  "last_verified": "2026-09-22",
+  "last_verified": "2026-12-28",
   "configs": {
     "frigate": {
       "recommended_stream_type": "go2rtc",
@@ -113,5 +105,9 @@
       "profile": "Generic/ONVIF",
       "notes": "Generic ONVIF/RTSP."
     }
-  }
+  },
+  "network": {
+    "ethernet_speed_mbps": 100
+  },
+  "release_notes": "Datasheet gives the maximum resolution as 2058 x 1536 (an apparent typo for 2048 x 1536), so resolution.max_width/max_height and the main-stream resolution are omitted until a corrected sheet is found."
 }

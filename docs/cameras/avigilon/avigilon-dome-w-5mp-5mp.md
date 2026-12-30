@@ -11,7 +11,7 @@
 | Resolution | 5MP (5MP, 3072×1728) |
 | Sensor | 1/1.8" |
 | Lens | 1× 3.6-10mm F1.5-F2.8 |
-| Field of view | 100-45 horizontal, 53-25 vertical° |
+| Field of view | 100-45° |
 | Night vision | ir (30m), 0.15 lux color |
 | Power | PoE+ (802.3at Type 2) |
 | Protocols | onvif, rtsp |
@@ -24,7 +24,7 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 3072x1728 | 30 | H.264 |
+| main | 3072x1728 | 30 | — |
 
 ## Features
 

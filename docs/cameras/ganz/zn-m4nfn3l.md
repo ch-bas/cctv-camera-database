@@ -6,7 +6,7 @@
 | Model | ZN-M4NFN3L |
 | Type | dome |
 | Connectivity | ethernet |
-| Resolution | 1080p (2MP) |
+| Resolution | 1080p (2MP, 1920×1080) |
 | Sensor | 1/2.9" Sony Exmor CMOS |
 | Lens | 1× 2.8mm F1.8 |
 | Field of view | 109° |
@@ -23,7 +23,8 @@
 
 ## Sources
 
-- https://ganzsecurity.com/
+- https://computarganz.s3.amazonaws.com/Ganz+Active+Resources/PixelPro_1080p+mini+spec_08.17.23+V2.pdf
+- https://www.ganzsecurity.com/products/zn-m4nfn3l
 
 ---
 *Auto-generated from ganz-zn-m4nfn3l.json — do not edit by hand.*

@@ -11,8 +11,8 @@
 | Resolution | 4K (8MP, 3840×2160) |
 | Sensor | 1/1.8" progressive scan CMOS |
 | Lens | 1× 6.9-214.6mm F1.65 |
-| Field of view | 2.9-62.5 horizontal, 1.6-36 vertical (16:9)° |
-| Night vision | ir, 0.008 lux, 0.03 lux color |
+| Field of view | 62.5-2.9° |
+| Night vision | ir (170m), 0.008 lux, 0.03 lux color |
 | Power | PoE (IEEE 802.3af Class 3) / PoE+ (IEEE 802.3at Class 4) or 12-24VDC ±10% |
 | Protocols | onvif, rtsp, http |
 | IP rating | IP66/IP67/IP68/IPX9K |
@@ -47,6 +47,7 @@
 ## Sources
 
 - https://docs.avigilon.com/bundle/h6-a-bullet-camera-datasheet/resource/h6-a-bullet-camera-datasheet.pdf
+- https://docs-be.avigilon.com/bundle/h6-a-bullet-camera-datasheet/raw/resource/enus/h6-a-bullet-camera-datasheet.pdf
 
 ---
 *Auto-generated from avigilon-h6x-bo2-ir-8mp.json — do not edit by hand.*

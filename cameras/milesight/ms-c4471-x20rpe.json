@@ -8,6 +8,10 @@
   "connectivity": [
     "ethernet"
   ],
+  "network": {
+    "ethernet_speed_mbps": 100,
+    "ethernet_ports": 1
+  },
   "resolution": {
     "megapixels": 4,
     "max_width": 2688,
@@ -23,19 +27,36 @@
       "H.265+",
       "MJPEG"
     ],
-    "max_fps": 60
+    "max_fps": 60,
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "2688x1520",
+        "fps": 60
+      },
+      {
+        "name": "sub",
+        "resolution": "704x576",
+        "fps": 60
+      },
+      {
+        "name": "third",
+        "resolution": "1920x1080",
+        "fps": 15
+      }
+    ]
   },
   "lens": {
     "count": 1,
-    "focal_length_mm": "6.4 to 128",
-    "aperture": "F1.6~F4.0",
+    "focal_length_mm": "6.4-128",
+    "aperture": "F1.6-F4.0",
     "varifocal": true
   },
   "ptz": {
     "autotracking": true,
     "onvif_ptz": "continuous"
   },
-  "field_of_view_deg": "60 to 3",
+  "field_of_view_deg": "60-3.4",
   "night_vision": {
     "type": "ir",
     "range_m": 160,
@@ -59,9 +80,6 @@
     "onboard": true,
     "max_microsd_gb": 1024
   },
-  "audio": {
-    "microphone": true
-  },
   "protocols": [
     "onvif",
     "rtsp"
@@ -69,10 +87,20 @@
   "operating_temp_c": "-40 to 60",
   "dimensions_mm": "Ø183 x 174.8",
   "weight_g": 2600,
+  "features": [
+    "20x optical zoom, 16x digital zoom",
+    "140dB Super WDR",
+    "360-degree endless pan, -5 to 90 tilt (auto flip)",
+    "Auto tracking",
+    "300 presets",
+    "NEMA 4X anti-corrosion",
+    "VCA 2.0: intrusion, line crossing, loitering, region entrance/exit",
+    "Face detection"
+  ],
   "sources": [
     "https://resource.milesight.com/milesight/security/document/datasheet/ipc/series-e/milesight-ai-12xand20x-23x-ptz-dome-network-camera-ndaa-e-datasheet-en.pdf"
   ],
-  "last_verified": "2026-09-03",
+  "last_verified": "2026-12-30",
   "configs": {
     "frigate": {
       "rtsp_url_template": "rtsp://{user}:{pass}@{ip}:554/main",
@@ -88,8 +116,5 @@
       "profile": "Generic/ONVIF"
     }
   },
-  "cloud_dependency": "local",
-  "network": {
-    "ethernet_speed_mbps": 100
-  }
+  "cloud_dependency": "local"
 }

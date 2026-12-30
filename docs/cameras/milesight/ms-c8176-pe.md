@@ -19,6 +19,14 @@
 | Two-way audio | No |
 | Operating temp | -40 to 60°C |
 
+## Streams
+
+| Stream | Resolution | FPS | Codec |
+|--------|-----------|-----|-------|
+| main | 3840x2160 | 25 | — |
+| sub | 704x576 | 25 | — |
+| third | 1280x720 | 25 | — |
+
 ## Sources
 
 - https://resource.milesight.com/milesight/security/document/datasheet/ipc/series-e/milesight-ai-180-panoramic-mini-dome-network-camera-ndaa-e-datasheet-en.pdf

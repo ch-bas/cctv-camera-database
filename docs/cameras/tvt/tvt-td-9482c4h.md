@@ -10,9 +10,9 @@
 | Sensor | 1/1.8" CMOS |
 | Lens | 1× 2.8mm F1.0 |
 | Field of view | 110° |
-| Night vision | color (30m), 0.0005 lux color |
+| Night vision | color (30m) |
 | Power | DC12V/PoE |
-| Storage | NVR |
+| Storage | microSD ≤ 1024GB, NVR |
 | Protocols | onvif, rtsp |
 | IP rating | IP67 |
 | Two-way audio | No |
@@ -27,13 +27,12 @@
 ## Features
 
 - 8MP Full-Color Bullet Network Camera
-- IR/supplement range up to 30m
+- White light range up to 30m
 
 ## Sources
 
 - https://en.tvt.net.cn/products/1742.html
 - https://en.tvt.net.cn/file/other/b4e878ff902acbc0e0a10162bc3a8f69.pdf
-- https://www.manualslib.com/manual/2558336/Tvt-Digital-Td-5422e1.html?page=58
 
 ---
 *Auto-generated from tvt-td-9482c4h.json — do not edit by hand.*

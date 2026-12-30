@@ -8,11 +8,10 @@
 | Connectivity | ethernet |
 | Resolution | 2MP (2MP, 1920×1080) |
 | Sensor | 1/2.8" progressive CMOS |
-| Lens | 1× 4.25~170mm F1.6~F4.95 |
-| Field of view | 65.7~1.9° |
-| Night vision | ir (250m), 0.04 lux color |
+| Lens | 1× 4.25-170mm F1.6-F4.95 |
+| Field of view | 65.7-1.9° |
+| Night vision | ir (250m), 0.005 lux, 0.04 lux color |
 | Power | AC 24V / DC 48V / PoE (802.3bt Class 6) |
-| Storage | microSD ≤ 1024GB |
 | Protocols | onvif, rtsp |
 | IP rating | IP66 |
 | IK rating | IK10 |
@@ -38,6 +37,7 @@
 ## Sources
 
 - https://www.vivotek.com/resource/download-center/product/download/71142
+- https://download.vivotek.com/downloadfile/downloads/datasheets/sd9368-ehldatasheet_en.pdf
 
 ---
 *Auto-generated from vivotek-sd9368-ehl.json — do not edit by hand.*

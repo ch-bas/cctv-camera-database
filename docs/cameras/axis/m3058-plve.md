@@ -9,8 +9,8 @@
 | Resolution | (12MP, 4000×3000) |
 | Sensor | 1/1.7" progressive scan RGB CMOS |
 | Lens | 1× 1.3mm F2.2 |
-| Field of view | 181 horizontal / 181 vertical° |
-| Night vision | ir (15m), 0.19 lux color |
+| Field of view | 181° |
+| Night vision | ir (15m), 0.04 lux, 0.19 lux color |
 | Power | PoE (IEEE 802.3af Type 1) |
 | Storage | NVR |
 | Protocols | onvif, rtsp |
@@ -23,7 +23,7 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 4000x3000 | 50 | H.264 |
+| main | 3584x2688 | 15 | — |
 
 ## Features
 

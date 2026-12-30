@@ -11,12 +11,11 @@
 | Resolution | 720p (1MP, 1280×720) |
 | Sensor | WDR 1/2.8" progressive scan CMOS |
 | Lens | 1× 4.3-129mm F1.6-F4.7 |
-| Field of view | 1.5-63.7 horizontal° |
+| Field of view | 63.7-1.5° |
 | Night vision | color, 0.03 lux, 0.1 lux color |
 | Power | 24V DC / 24V AC or PoE+ (IEEE 802.3at Class 4) |
 | Storage | NVR |
 | Protocols | onvif, rtsp |
-| Two-way audio | No |
 | Operating temp | -10 to 50°C |
 
 ## Streams

@@ -4,7 +4,7 @@
   "model": "MS-C4466-RFIPE",
   "aliases": [],
   "ndaa_compliant": true,
-  "type": "ptz",
+  "type": "bullet",
   "connectivity": [
     "ethernet"
   ],
@@ -28,8 +28,17 @@
       {
         "name": "main",
         "resolution": "2688x1520",
-        "fps": 60,
-        "codec": "H.265"
+        "fps": 60
+      },
+      {
+        "name": "sub",
+        "resolution": "704x576",
+        "fps": 60
+      },
+      {
+        "name": "third",
+        "resolution": "1920x1080",
+        "fps": 15
       }
     ]
   },
@@ -39,7 +48,7 @@
     "aperture": "F1.4",
     "varifocal": true
   },
-  "field_of_view_deg": "H100 to H45",
+  "field_of_view_deg": "100-45",
   "night_vision": {
     "type": "ir",
     "range_m": 65,
@@ -63,10 +72,6 @@
     "onboard": true,
     "max_microsd_gb": 1024
   },
-  "audio": {
-    "microphone": true,
-    "speaker": true
-  },
   "protocols": [
     "onvif",
     "rtsp"
@@ -74,10 +79,20 @@
   "operating_temp_c": "-40 to 60",
   "dimensions_mm": "301 x 108 x 126",
   "weight_g": 1630,
+  "features": [
+    "140dB Super WDR",
+    "P-Iris",
+    "NEMA 4X anti-corrosion",
+    "VCA 2.0: intrusion, line crossing, loitering, region entrance/exit",
+    "Human & vehicle attribute extraction",
+    "Face detection",
+    "Heat map",
+    "Object counting"
+  ],
   "sources": [
     "https://resource.milesight.com/milesight/security/document/datasheet/ipc/series-e/milesight-ai-motorized-pro-bullet-plus-network-camera-ndaa-e-datasheet-en.pdf"
   ],
-  "last_verified": "2026-09-03",
+  "last_verified": "2026-12-30",
   "configs": {
     "frigate": {
       "rtsp_url_template": "rtsp://{user}:{pass}@{ip}:554/main",
@@ -95,6 +110,7 @@
   },
   "cloud_dependency": "local",
   "network": {
-    "ethernet_speed_mbps": 100
+    "ethernet_speed_mbps": 100,
+    "ethernet_ports": 1
   }
 }

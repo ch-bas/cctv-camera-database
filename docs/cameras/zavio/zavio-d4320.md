@@ -11,22 +11,21 @@
 | Resolution | 3MP (3MP, 2304×1296) |
 | Sensor | 1/3" 4MP CMOS |
 | Lens | 1× 2.8mm F2.0 |
-| Field of view | 87 H° |
+| Field of view | 87° |
 | Night vision | ir (15m), 0.001 lux, 0.05 lux color |
 | Power | 12 VDC / PoE 802.3af class 1 |
 | Storage | NVR |
-| Protocols | onvif, rtsp |
+| Protocols | onvif, rtsp, http |
 | IP rating | IP66 |
 | IK rating | IK08 |
 | Two-way audio | Yes |
 | Operating temp | -30 to 50°C |
-| Released | 2015 |
 
 ## Streams
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 2304x1296 | 30 | H.265 |
+| main | 2304x1296 | 30 | — |
 
 ## Features
 

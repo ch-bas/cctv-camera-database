@@ -11,19 +11,18 @@
 | Resolution | 1080p / 2MP (2MP, 1920×1080) |
 | Sensor | 1/2.7" CMOS |
 | Lens | 1× 3.3-12mm F1.2 |
-| Field of view | 24-90 H° |
+| Field of view | 90-24° |
 | Night vision | ir (15m), 0.001 lux, 0.05 lux color |
 | Power | 12 VDC / PoE 802.3af |
 | Storage | NVR |
-| Protocols | onvif, rtsp |
-| Two-way audio | No |
+| Protocols | onvif, rtsp, http |
 | Operating temp | 0 to 50°C |
 
 ## Streams
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 1920x1080 | 30 | H.264 |
+| main | 1920x1080 | 30 | — |
 
 ## Features
 

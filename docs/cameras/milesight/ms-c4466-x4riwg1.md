@@ -11,8 +11,8 @@
 | Resolution | 4MP (4MP, 2688×1520) |
 | Sensor | 1/1.8" Progressive Scan CMOS |
 | Lens | 1× 8-32mm F1.6-F1.7 |
-| Field of view | H44-H13 / D51-D15 / V25-V7° |
-| Night vision | hybrid (50m), 0.005 lux color |
+| Field of view | 44-13° |
+| Night vision | ir (50m), 0.005 lux color |
 | Power | DC 12-28V |
 | Storage | microSD ≤ 1024GB |
 | Protocols | onvif, rtsp |
@@ -23,16 +23,20 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 2688x1520 | 60 | H.265 |
+| main | 2688x1520 | 60 | — |
+| sub | 704x576 | 60 | — |
+| third | 1920x1080 | 30 | — |
 
 ## Features
 
-- Integrated LED supplement light
+- Integrated IR LED supplement light (12 beads, 850nm)
 - 60fps
-- WDRX technology
-- LPR (0.98 accuracy)
-- Traffic violation detection
+- WDR
+- LPR / ANPR up to 40m (98% recognition accuracy)
+- Traffic violation detection (no-plate, specific lane, reverse driving)
 - Evidence Camera Linkage
+- Vehicle Classification & Counting
+- White/Black List (20,000 records)
 
 ## Sources
 

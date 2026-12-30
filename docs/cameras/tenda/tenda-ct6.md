@@ -8,8 +8,8 @@
 | Model | CT6 |
 | Type | bullet |
 | Connectivity | wifi, ethernet |
-| Resolution | 3MP 2K (3MP, 2304×1296) |
-| Lens | 1× 4mmmm F1.6 |
+| Resolution | 2K (3MP, 2304×1296) |
+| Lens | 1× 4mm F1.6 |
 | Night vision | hybrid (30m) |
 | Power | DC 12V |
 | Storage | microSD ≤ 256GB, NVR |
@@ -20,12 +20,14 @@
 
 ## Features
 
-- full-color + IR night vision up to 30 m (2 spotlights + 2 IR)
-- dual external Wi-Fi antennas
-- human-shape (S-motion) detection with tracking
-- two-way audio + sound & light alarm
+- full-color / IR night vision up to 30 m (2 spotlights + 2 IR)
+- dual external Wi-Fi antennas (2.4 GHz) or Ethernet
+- motion tracking & S-motion detection
+- sound & light alarm, 3 DIY audio messages
+- full-duplex two-way audio
+- IP66
 - ONVIF for NVR integration
-- microSD (up to 256 GB) + cloud storage
+- microSD up to 256 GB + cloud storage
 
 ## Sources
 

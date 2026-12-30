@@ -8,7 +8,7 @@
 | Model | CP-UNC-TA41L3C-Q |
 | Type | bullet |
 | Connectivity | ethernet |
-| Resolution | 4MP (4MP, 2560×1440) |
+| Resolution | 4MP (4MP, 2688×1520) |
 | Sensor | 1/2.9" 4MP PS CMOS |
 | Lens | 1× 3.6mm F2.0 |
 | Field of view | 78 H / 43 V / 92 D° |
@@ -23,7 +23,7 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 2560x1440 | 30 | H.265 |
+| main | 2688x1520 | 30 | — |
 
 ## Features
 
@@ -35,12 +35,15 @@
 - AGC
 - BLC
 - HLC
+- Smart IR
 - digital watermarking
-- Dahua-OEM platform (ONVIF Profile S/G/T + RTSP)
+- triple stream
+- human body detection
+- ONVIF Profile S/G/T
 
 ## Sources
 
-- https://www.cpplusworld.com/
+- https://www.cpplusworld.com/cp-unc-ta41l3c-q
 
 ---
 *Auto-generated from cp-plus-cp-unc-ta41l3c-q.json — do not edit by hand.*

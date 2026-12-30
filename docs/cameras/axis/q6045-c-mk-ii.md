@@ -20,6 +20,13 @@
 | IK rating | IK10 |
 | Operating temp | -20 to 75°C |
 
+## Streams
+
+| Stream | Resolution | FPS | Codec |
+|--------|-----------|-----|-------|
+| main | 1920x1080 | 30 | — |
+| 720p | 1280x720 | 60 | — |
+
 ## Features
 
 - Active cooling, operates up to 75 C; MIL-STD-810G
@@ -32,6 +39,7 @@
 - 32 individual 3D privacy masks
 - AXIS T8605 Media Converter Switch with SFP fiber slots included
 - I/O for alarm in/out
+- NEMA 4X rated casing
 
 ## Sources
 

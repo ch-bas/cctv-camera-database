@@ -18,11 +18,17 @@
 | Two-way audio | Yes |
 | Operating temp | 0 to 50°C |
 
+## Streams
+
+| Stream | Resolution | FPS | Codec |
+|--------|-----------|-----|-------|
+| main | 1920x2160 | — | — |
+| sub | 800x896 | — | — |
+
 ## Features
 
 - dual-lens linkage (fixed bullet + PT dome)
 - PT camera auto-tracking of moving targets
-- max 350 deg horizontal, 150 deg vertical view
 - 6 preset positions
 - IR + white light (full color / B&W selectable)
 - smart human detection
@@ -33,6 +39,7 @@
 ## Sources
 
 - https://www.secureye.com/product/si-wifi-008-defender-duo-wi-fi-smart-dual-lens-linkage-outdoor-pt-camera
+- https://www.secureye.com/uploads/product/Defender%20Duo-WiFi_008.pdf
 
 ---
 *Auto-generated from secureye-si-wifi-008.json — do not edit by hand.*

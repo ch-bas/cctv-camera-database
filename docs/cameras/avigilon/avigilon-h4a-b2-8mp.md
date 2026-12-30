@@ -11,9 +11,9 @@
 | Resolution | 4K Ultra HD (8MP) (8MP, 3840×2160) |
 | Sensor | 1/2.3" progressive scan CMOS |
 | Lens | 1× 4.3-8mm F1.8 |
-| Field of view | 44-81 horizontal° |
+| Field of view | 81-44° |
 | Night vision | none, 0.058 lux, 0.29 lux color |
-| Power | PoE (IEEE 802.3af Class 3) |
+| Power | 12VDC / 24VAC / PoE (IEEE 802.3af Class 3) |
 | Storage | NVR |
 | Protocols | onvif, rtsp |
 | Two-way audio | No |
@@ -23,12 +23,11 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 3840x2160 | 20 | H.264 |
+| main | 3840x2160 | 30 | H.264 |
 
 ## Features
 
 - Self-Learning Video Analytics (Advanced Video Pattern Detection, Teach by Example)
-- Avigilon LightCatcher low-light technology
 - HDSM 2.0 SmartCodec bandwidth/storage optimization
 - Idle Scene Mode
 - P-Iris lens with remote focus and zoom

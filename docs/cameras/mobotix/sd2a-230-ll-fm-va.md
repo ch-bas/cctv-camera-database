@@ -11,7 +11,7 @@
 | Resolution | 1080p (2MP, 1920×1080) |
 | Sensor | 1/2.8" SONY STARVIS 2 IMX662 CMOS (2MP) |
 | Lens | 1× 4.3-129mm F1.6-F4.7 |
-| Field of view | 2.3-59.3 horizontal° |
+| Field of view | 59.3-2.3° |
 | Night vision | color, 0.001 lux, 0.01 lux color |
 | Power | PoE+ (IEEE 802.3at) / AC24V |
 | Storage | microSD ≤ 1024GB, NVR |
@@ -23,7 +23,7 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 1920x1080 | 30 | H.265 |
+| main | 1920x1080 | 30 | — |
 
 ## Features
 

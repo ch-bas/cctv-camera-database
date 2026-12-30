@@ -20,6 +20,14 @@
 | IK rating | IK10 |
 | Operating temp | -40 to 60°C |
 
+## Streams
+
+| Stream | Resolution | FPS | Codec |
+|--------|-----------|-----|-------|
+| main | 1920x1080 | 90 | — |
+| sub | 704x576 | 60 | — |
+| third | 1920x1080 | 30 | — |
+
 ## Sources
 
 - https://resource.milesight.com/milesight/security/document/datasheet/ipc/series-e/milesight-ai-weather-proof-mini-bullet-network-camera-ndaa-e-datasheet-en.pdf

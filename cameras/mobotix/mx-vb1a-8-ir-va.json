@@ -25,11 +25,12 @@
     "aperture": "F1.5-F2.0",
     "varifocal": true
   },
-  "field_of_view_deg": "115.0-47.5h",
+  "field_of_view_deg": "115-47.5",
   "night_vision": {
     "type": "ir",
     "range_m": 50,
-    "min_lux": 0.04
+    "min_lux": 0.002,
+    "min_lux_color": 0.04
   },
   "video": {
     "codecs": [
@@ -42,26 +43,25 @@
       {
         "name": "main",
         "resolution": "3864x2180",
-        "fps": 30,
-        "codec": "H.265"
+        "fps": 30
       },
       {
         "name": "sub",
         "resolution": "1920x1080",
-        "fps": 30,
-        "codec": "H.264"
+        "fps": 30
       }
     ]
   },
   "power": {
-    "method": "Triple: PoE (IEEE802.3af) / AC 24V / DC 12V, heater",
-    "consumption_w": 12.95
+    "method": "PoE (IEEE 802.3af, Class 0) / DC 12V / AC 24V, integrated heater",
+    "consumption_w": 15.59,
+    "poe_class": 0
   },
   "storage": {
     "onboard": true,
     "max_microsd_gb": 1024,
     "nvr_compatible": true,
-    "cloud": false
+    "cloud": true
   },
   "protocols": [
     "onvif",
@@ -69,12 +69,10 @@
   ],
   "ip_rating": "IP66/IP67",
   "ik_rating": "IK10",
-  "operating_temp_c": "-55 to 60 (heater on)",
+  "operating_temp_c": "-55 to 60",
   "dimensions_mm": "ø105 x 232",
   "weight_g": 1280,
   "audio": {
-    "microphone": false,
-    "speaker": false,
     "two_way": true
   },
   "features": [
@@ -89,7 +87,9 @@
     "ONVIF Profile S/G/T/M",
     "line-level audio in/out (2-way)",
     "microSD edge storage up to 1 TB",
-    "vandal-resistant IP66/IP67/IK10"
+    "vandal-resistant IP66/IP67/IK10",
+    "optical zoom 3.1x, digital zoom 10x",
+    "MOBOTIX CLOUD direct-to-cloud support"
   ],
   "sources": [
     "https://www.mobotix.com/en/support/download-center/documentation/technical-data-sheets",
@@ -97,7 +97,8 @@
   ],
   "power_source": [
     "poe",
-    "dc"
+    "dc",
+    "ac-mains"
   ],
   "configs": {
     "frigate": {
@@ -114,7 +115,7 @@
       "notes": "MOBOTIX MOVE is an ONVIF Profile S/G/T/M OEM camera; add via ONVIF or generic RTSP. Exact RTSP path not published in the datasheet."
     }
   },
-  "last_verified": "2026-09-08",
+  "last_verified": "2026-12-30",
   "environment": [
     "outdoor"
   ],
@@ -125,5 +126,6 @@
   "markets": [
     "global"
   ],
-  "cloud_dependency": "local"
+  "cloud_dependency": "local",
+  "soc": "Ambarella CV22"
 }

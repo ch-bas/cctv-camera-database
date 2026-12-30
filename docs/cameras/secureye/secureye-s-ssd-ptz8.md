@@ -20,17 +20,17 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 2304x1296 | 15 | H.265 |
-| sub | 800x448 | — | H.265 |
+| main | 2304x1296 | 15 | — |
+| sub | 800x448 | — | — |
 
 ## Features
 
-- 3MP+3MP dual-lens solar 4G wireless PT camera (pan 350, tilt 90), 10x electronic magnification
+- 3MP+3MP dual-lens solar 4G wireless PT camera, 10x electronic magnification
 - solar-panel powered (7W) with 4x21700 rechargeable lithium batteries (18000mAh), 100% wireless
 - built-in PIR motion sensor (8 m, 120 degrees) to trigger recording and alert
 - smart dual-light (white light + IR) full-color and B/W night vision, supplement light 20-30 m
 - humanoid detection active defense with alarm and light; two-way audio, AAC/G.711
-- micro SD up to 256 GB and optional cloud storage; 4000V lightning protection, alert recording
+- micro SD up to 256 GB and optional cloud storage; IP66, 4000V lightning protection, alert recording
 
 ## Sources
 

@@ -11,9 +11,11 @@
 | Resolution | Full HD/1080p (2MP, 1920×1080) |
 | Sensor | 1/2.8" Progressive CMOS, 2MP (1920x1080) |
 | Lens | 1× 2.8mm F1.6 |
-| Night vision | ir (30m) |
+| Field of view | 105° |
+| Night vision | ir (30m), 0.01 lux, 0.03 lux color |
 | Power | PoE (IEEE 802.3af, Class 3) / DC12V |
-| Protocols | onvif, rtsp |
+| Storage | microSD ≤ 512GB, NVR |
+| Protocols | onvif, rtsp, rtmp |
 | IP rating | IP67 |
 | IK rating | IK10 |
 | Two-way audio | No |
@@ -23,7 +25,7 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 1920x1080 | — | H.265 |
+| main | 1920x1080 | 30 | — |
 
 ## Features
 
@@ -38,6 +40,8 @@
 - IP67 / IK10
 - fixed 2.8 mm lens
 - high low-light sensitivity
+- WDR up to 120 dB
+- DNN-based video analytics (line counting, border line, object classification)
 
 ## Sources
 

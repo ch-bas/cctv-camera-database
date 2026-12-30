@@ -20,40 +20,31 @@
   "sensor": "1/2.8\" Sony Starvis",
   "lens": {
     "count": 1,
-    "focal_length_mm": "1.1"
+    "focal_length_mm": "1.1",
+    "varifocal": false
   },
   "field_of_view_deg": "360",
   "night_vision": {
     "type": "ir",
-    "range_m": 15,
-    "min_lux_color": 0.01
+    "range_m": 15
   },
   "video": {
     "codecs": [
       "H.265+",
       "H.265",
+      "H.264+",
       "H.264"
     ],
     "streams": [
       {
-        "name": "main",
-        "resolution": "1920x1920",
-        "fps": 30
-      },
-      {
         "name": "sub",
-        "resolution": "720x480",
-        "fps": 30
-      },
-      {
-        "name": "third",
-        "resolution": "1280x720",
-        "fps": 15
+        "resolution": "720x720"
       }
     ]
   },
   "power": {
-    "method": "PoE or DC 12V"
+    "method": "PoE (IEEE 802.3af) / DC 12V ±10%",
+    "voltage": "DC 12V"
   },
   "power_source": [
     "poe",
@@ -61,9 +52,7 @@
   ],
   "storage": {
     "onboard": true,
-    "max_microsd_gb": 512,
-    "nvr_compatible": true,
-    "cloud": false
+    "max_microsd_gb": 512
   },
   "protocols": [
     "onvif",
@@ -71,15 +60,18 @@
   ],
   "audio": {
     "microphone": true,
-    "speaker": true,
-    "two_way": true
+    "speaker": true
   },
   "features": [
-    "360° panoramic / de-warp view modes",
-    "True WDR",
+    "fisheye 360° view",
+    "Wi-Fi 802.11b/g/n 2.4 GHz",
+    "DWDR",
     "3D DNR",
-    "two-way audio",
-    "Control4 integration",
+    "BLC",
+    "basic motion detection",
+    "audio in/out (3.5 mm)",
+    "alarm I/O (1/1)",
+    "Control4 driver",
     "NDAA compliant"
   ],
   "environment": [
@@ -115,6 +107,9 @@
       "notes": "Add as Generic/ONVIF with the ClareVision RTSP paths /0 (main) and /1 (sub). The current CLR-V line does not use Hikvision /Streaming/Channels paths."
     }
   },
-  "last_verified": "2026-10-01",
-  "cloud_dependency": "local"
+  "last_verified": "2026-12-28",
+  "cloud_dependency": "local",
+  "dimensions_mm": "120 x 49",
+  "weight_g": 500,
+  "release_notes": "Self-contradictory sheet: the Image sensor and Frame rate lines give 1920x1920 @ 30 FPS but the Streams line gives the main stream at 25 FPS and the 720x720 sub stream at 25 FPS (Frame rate table: 720x720 @ 30 FPS); max FPS, the main-stream entry and the sub-stream FPS are omitted. Indoor only."
 }

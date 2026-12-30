@@ -12,20 +12,26 @@
   ],
   "resolution": {
     "megapixels": 6,
-    "label": "6MP (3072x2048)"
+    "label": "6MP",
+    "max_width": 3072,
+    "max_height": 2048
   },
-  "sensor": "1/1.8\" CMOS, 6MP",
+  "sensor": "1/1.8\" CMOS, 6MP (3072x2048), progressive scan, Moonlight sensor (color day or B/W night variant)",
   "lens": {
     "count": 1,
-    "aperture": "f/2.0",
+    "focal_length_mm": "1.6",
+    "aperture": "F2.0",
     "varifocal": false
   },
-  "field_of_view_deg": "180h",
+  "field_of_view_deg": "180",
   "night_vision": {
-    "type": "none"
+    "min_lux": 0.02,
+    "min_lux_color": 0.1
   },
   "power": {
-    "method": "PoE 802.3af Class 3"
+    "method": "PoE (IEEE 802.3af, Class 2 or 3, factory setting Class 3)",
+    "consumption_w": 5,
+    "poe_class": 3
   },
   "power_source": [
     "poe"
@@ -33,7 +39,7 @@
   "storage": {
     "onboard": true,
     "nvr_compatible": true,
-    "cloud": false
+    "notes": "Internal DVR on microSD (4 GB ex works); externally via USB device and NAS."
   },
   "protocols": [
     "onvif",
@@ -59,13 +65,19 @@
       {
         "name": "main",
         "resolution": "3072x2048",
-        "fps": 12,
+        "fps": 4,
         "codec": "MJPEG"
       },
       {
         "name": "sub",
         "resolution": "2048x1536",
         "fps": 20,
+        "codec": "H.264"
+      },
+      {
+        "name": "full-hd",
+        "resolution": "1920x1080",
+        "fps": 25,
         "codec": "H.264"
       }
     ]
@@ -82,7 +94,11 @@
     "edge microSD storage",
     "integrated microphone and speaker (two-way audio)",
     "IP65 weatherproof",
-    "IK10 vandal resistant"
+    "IK10 vandal resistant",
+    "LED lighting strips, doorbell and outdoor-light buttons",
+    "temperature sensor and shock detector",
+    "MxBus for BellRFID / KeypadRFID / Info modules; optional two-wire (Mx2wire+) installation",
+    "housing colours white, silver, dark gray, black"
   ],
   "sources": [
     "https://www.mobotix.com/en/support/download-center/documentation/technical-data-sheets",
@@ -109,7 +125,7 @@
       "notes": "Select 'Mobotix' profile. Uses MxPEG codec by default; switch to H.264 in camera settings for Blue Iris."
     }
   },
-  "last_verified": "2026-10-01",
+  "last_verified": "2026-12-30",
   "environment": [
     "outdoor"
   ],

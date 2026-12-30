@@ -10,17 +10,16 @@
 | Connectivity | ethernet |
 | Resolution | 6K (24MP) (24MP, 6016×4008) |
 | Sensor | 43.3 mm (Type 2.7) progressive scan CMOS |
-| Night vision | none, 0.005 lux |
+| Night vision | none |
 | Power | PoE (IEEE 802.3af Class 3), 12 VDC, or 24 VAC |
 | Protocols | rtsp, http |
-| Two-way audio | No |
 | Operating temp | -10 to 50°C |
 
 ## Streams
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 6016x4008 | 8 | H.264 |
+| main | 6016x4008 | 7 | H.264 |
 
 ## Features
 
@@ -34,6 +33,7 @@
 - Multi-stream H.264 and Motion JPEG
 - RTC backup battery (3V Manganese Lithium)
 - Switchable 16:9 / 3:2 aspect ratio
+- Minimum illumination 0.005 lux (at F1.4)
 
 ## Sources
 

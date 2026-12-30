@@ -2,17 +2,7 @@
   "id": "invid-tech-par-p6txir28b-lc3",
   "brand": "InVid Tech",
   "model": "PAR-P6TXIR28B-LC3",
-  "ndaa_compliant": true,
   "type": "turret",
-  "resolution": {
-    "megapixels": 6,
-    "label": "6MP"
-  },
-  "lens": {
-    "count": 1,
-    "focal_length_mm": "2.8",
-    "varifocal": false
-  },
   "connectivity": [
     "ethernet"
   ],
@@ -20,16 +10,88 @@
     "poe",
     "dc"
   ],
-  "protocols": [
-    "rtsp",
-    "onvif"
-  ],
+  "resolution": {
+    "megapixels": 6,
+    "label": "6MP",
+    "max_width": 3200,
+    "max_height": 1800
+  },
+  "video": {
+    "codecs": [
+      "H.265+",
+      "H.265",
+      "H.264+",
+      "H.264",
+      "MJPEG"
+    ],
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "3200x1800"
+      },
+      {
+        "name": "sub",
+        "resolution": "1280x720",
+        "fps": 30
+      }
+    ]
+  },
+  "sensor": "1/2.5\" CMOS",
+  "lens": {
+    "count": 1,
+    "focal_length_mm": "2.8",
+    "aperture": "F1.6",
+    "varifocal": false
+  },
+  "field_of_view_deg": "104",
   "night_vision": {
-    "type": "ir"
+    "type": "hybrid",
+    "range_m": 30
   },
   "power": {
-    "voltage": "12VDC"
+    "method": "PoE (802.3af) / DC 12V",
+    "voltage": "12VDC",
+    "consumption_w": 6.5
   },
+  "storage": {
+    "onboard": true,
+    "max_microsd_gb": 256
+  },
+  "protocols": [
+    "onvif",
+    "rtsp",
+    "rtmp",
+    "http",
+    "p2p"
+  ],
+  "ip_rating": "IP67",
+  "audio": {
+    "microphone": true
+  },
+  "features": [
+    "First-level human & vehicle classification (line crossing, region intrusion)",
+    "Supplemental light: IR, white light or IR-to-white-light on AI trigger",
+    "True WDR 120dB"
+  ],
+  "operating_temp_c": "-30 to 60",
+  "dimensions_mm": "Ø94.6 x 82.8",
+  "weight_g": 450,
+  "environment": [
+    "outdoor"
+  ],
+  "ndaa_compliant": true,
+  "cloud_dependency": "local",
+  "markets": [
+    "us",
+    "latam",
+    "af"
+  ],
+  "release_notes": "Spec sheet frame-rate table gives 6MP at 1-20 fps but the feature list says 30 FPS recording and live, so max fps and main-stream fps are omitted.",
+  "sources": [
+    "https://info.invidtech.com/hubfs/Brochures/ParamontProductGuide2026_vs1.2.pdf",
+    "https://info.invidtech.com/hubfs/AAA_SpecSheets/Paramont/IP/P6/PAR-P6TXIR28-LC3.pdf"
+  ],
+  "last_verified": "2026-12-30",
   "configs": {
     "frigate": {
       "rtsp_url_template": "rtsp://{user}:{pass}@{ip}:554/ch01/0",
@@ -46,15 +108,5 @@
       "profile": "Generic/ONVIF",
       "notes": "InVid Tech Paramont RTSP/ONVIF."
     }
-  },
-  "cloud_dependency": "local",
-  "sources": [
-    "https://info.invidtech.com/hubfs/Brochures/ParamontProductGuide2026_vs1.2.pdf"
-  ],
-  "last_verified": "2026-09-25",
-  "markets": [
-    "us",
-    "latam",
-    "af"
-  ]
+  }
 }

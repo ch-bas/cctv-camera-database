@@ -12,7 +12,7 @@
 | Sensor | 1/3" progressive CMOS |
 | Lens | 1× 3.6mm F2.0 |
 | Field of view | 89.6° |
-| Night vision | ir (30m), 0.01 lux color |
+| Night vision | ir (30m), 0.001 lux, 0.01 lux color |
 | Power | PoE (IEEE 802.3af, Class 3) |
 | Storage | microSD ≤ 256GB |
 | Protocols | onvif, rtsp |
@@ -23,8 +23,8 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 2560x1440 | 25 | H.265 |
-| sub | 720x576 | 15 | H.265 |
+| main | 2560x1440 | 25 | — |
+| sub | 720x576 | 15 | — |
 
 ## Features
 
@@ -32,7 +32,7 @@
 - WDR up to 120dB
 - 3D DNR
 - BLC/HLC
-- Smart IR (4 array LEDs)
+- IR (4 array LEDs)
 - human detection
 - motion detection
 - tampering detection
@@ -43,11 +43,12 @@
 - microSD up to 256GB
 - optional lenses: 2.8mm, 6mm
 - cyber security (secure boot, encrypted firmware, HTTPS/RTSPS)
-- Make in India, BIS registered
+- BIS registered
 
 ## Sources
 
-- https://www.sparshsecuritech.com/
+- https://sparshsecuritech.com/products/x-series/4mp-cable-less-bullet-ip-camera
+- https://b2b.sparshsecuritech.com/ajax/download?file=YzMyNmJkNmQyNzAyMjk2OTQwMzk0LTNjYTJmNw%2C%2C
 
 ---
 *Auto-generated from sparsh-sc-ina40b-3p25.json — do not edit by hand.*

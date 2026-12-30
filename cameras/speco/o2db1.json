@@ -19,7 +19,7 @@
   },
   "lens": {
     "count": 1,
-    "focal_length_mm": "2.8",
+    "focal_length_mm": "2.3",
     "varifocal": false,
     "aperture": "F2.2"
   },
@@ -27,16 +27,17 @@
     "type": "hybrid"
   },
   "power": {
-    "method": "PoE or existing doorbell wiring/transformer"
+    "method": "12V DC (0.5A) or PoE",
+    "consumption_w": 6
   },
   "storage": {
     "onboard": true,
     "max_microsd_gb": 256,
-    "cloud": true,
     "nvr_compatible": true,
-    "notes": "Records to onboard microSD and/or an NVR without a subscription fee; optional cloud storage also available."
+    "notes": "Records to onboard microSD (up to 256GB) and/or an NVR without a subscription fee."
   },
   "protocols": [
+    "onvif",
     "rtsp"
   ],
   "audio": {
@@ -46,7 +47,7 @@
   },
   "features": [
     "face detection and face capture analytics",
-    "built-in card reader for integration with Speco Access (access control)",
+    "built-in 13.56MHz proximity card reader (Wiegand 26-bit output)",
     "tampering and door-contact alarms, remote door-unlock function",
     "noise suppression and echo cancellation on two-way audio",
     "wireless chime included",
@@ -57,13 +58,13 @@
   "environment": [
     "outdoor"
   ],
-  "release_notes": "Launched November 2024. This is Speco's first video doorbell product, distinct from their turret/dome/bullet camera lines — built around the Speco Blue App/VMS ecosystem and Speco Access integration rather than the ONVIF Profile G/S/T conformance stated for most of their other IP cameras. ONVIF conformance was not stated for this specific model in any source reviewed.",
+  "release_notes": "Launched November 2024. This is Speco's first video doorbell product, distinct from their turret/dome/bullet camera lines, built around the Speco Blue App/VMS ecosystem. The official user manual describes ONVIF/RTSP connection to third-party platforms (default RTSP port 554), but no ONVIF Profile conformance is stated for this model.",
   "sources": [
-    "https://www.a1securitycameras.com/content/product_documents/65210/Datasheet_wxqrwjnk.pdf",
-    "https://www.securityinfowatch.com/video-surveillance/video-intercoms/product/55243785/speco-technologies-launches-video-doorbell-product",
-    "https://www.bhphotovideo.com/c/product/1879949-REG/speco_technologies_o2db1_2mp_wi_fi_video.html"
+    "https://specotech.com/product/o2db1/",
+    "https://specotech.com/wp-content/uploads/2025/06/O2DB1-specsheet_.pdf",
+    "https://specotech.com/wp-content/uploads/2024/11/O2DB1_user_manual.pdf"
   ],
-  "last_verified": "2026-07-05",
+  "last_verified": "2026-12-30",
   "status": "available",
   "configs": {
     "frigate": {
@@ -85,7 +86,7 @@
     "us"
   ],
   "cloud_dependency": "local",
-  "field_of_view_deg": "139 H / 74 V / 170 D",
+  "field_of_view_deg": "139",
   "dimensions_mm": "150 x 50 x 29.8",
   "sensor": "1/2.8” Progressive Scan CMOS",
   "ndaa_compliant": true,
@@ -96,6 +97,15 @@
       "H.264+",
       "H.264",
       "MJPEG"
+    ],
+    "max_fps": 30,
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "1920x1080",
+        "fps": 30
+      }
     ]
-  }
+  },
+  "operating_temp_c": "-20 to 50"
 }

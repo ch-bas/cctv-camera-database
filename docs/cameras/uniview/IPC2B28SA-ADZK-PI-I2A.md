@@ -9,12 +9,13 @@
 | Resolution | 4K (8MP, 3840×2160) |
 | Sensor | 1/1.8" CMOS |
 | Lens | 1× 2.7-13.5mm F1.2 |
-| Field of view | 49.1-104.7 horizontal° |
+| Field of view | 104.7-49.1 horizontal° |
 | Night vision | ir (80m), 0.001 lux color |
 | Power | PoE (IEEE 802.3af) / DC 12V |
 | Storage | microSD ≤ 512GB, NVR |
 | Protocols | onvif, rtsp, rtmp, http |
 | IP rating | IP67 |
+| IK rating | IK10 |
 | Two-way audio | Yes |
 | Operating temp | -30 to 60°C |
 
@@ -24,6 +25,9 @@
 |--------|-----------|-----|-------|
 | main | 3840x2160 | 30 | — |
 | sub | 1920x1080 | 30 | — |
+| third | 720x576 | 30 | — |
+| fourth | 720x576 | 30 | — |
+| fifth | 720x576 | 30 | — |
 
 ## Features
 

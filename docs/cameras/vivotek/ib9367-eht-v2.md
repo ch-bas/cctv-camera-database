@@ -8,13 +8,13 @@
 | Connectivity | ethernet |
 | Resolution | 2MP (2MP, 1920×1080) |
 | Sensor | 1/2.8" progressive CMOS |
-| Lens | 1× 5~50mm F2.0 |
-| Field of view | 47.0° |
-| Night vision | ir (100m), 0.04 lux color |
-| Power | PoE, DC 12V, AC 24V |
-| Storage | microSD ≤ 1024GB, NVR |
+| Lens | 1× 5-50mm F2.0 |
+| Field of view | 47-8° |
+| Night vision | ir (100m), 0.005 lux, 0.04 lux color |
+| Power | IEEE 802.3af PoE Class 0, DC 12V, AC 24V (requires extension I/O module kit) |
+| Storage | NVR |
 | Protocols | onvif, rtsp |
-| IP rating | IP67 |
+| IP rating | IP66/IP67 |
 | IK rating | IK10 |
 | Two-way audio | Yes |
 | Operating temp | -40 to 60°C |
@@ -31,6 +31,7 @@
 ## Sources
 
 - https://www.vivotek.com/resource/download-center/product/download/70650
+- https://download.vivotek.com/downloadfile/downloads/datasheets/ib9367-eht-v2datasheet_en.pdf
 
 ---
 *Auto-generated from vivotek-ib9367-eht-v2.json — do not edit by hand.*

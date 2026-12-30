@@ -11,7 +11,7 @@
 | Resolution | 2MP (1080p) (2MP, 1920×1080) |
 | Sensor | 1/3" Progressive CMOS |
 | Lens | 1× 2.8-12mm F1.4 |
-| Field of view | 91.61-34.3h° |
+| Field of view | 91.61-34.3° |
 | Night vision | ir (15m), 0.01 lux, 0.1 lux color |
 | Power | PoE |
 | Storage | microSD ≤ 64GB, NVR |
@@ -19,15 +19,9 @@
 | IP rating | IP66 |
 | Operating temp | -30 to 60°C |
 
-## Streams
-
-| Stream | Resolution | FPS | Codec |
-|--------|-----------|-----|-------|
-| main | 1920x1080 | 30 | H.264 |
-
 ## Features
 
-- MOBOTIX MOVE series (OEM bullet)
+- MOBOTIX MOVE BulletCamera
 - manual varifocal lens (2.8-12 mm, F1.4, optical 4.3x / digital 10x)
 - WDR up to 120 dB (multi-exposure)
 - fixed iris
@@ -38,6 +32,8 @@
 - microSD (SDHC/SDXC) edge storage up to 64 GB
 - ONVIF Profile S/G, IEEE 802.1X
 - IP66 outdoor housing
+- motion detection, privacy masks, tamper alarm
+- mounting bracket with integrated cable management
 
 ## Sources
 

@@ -11,7 +11,7 @@
 | Resolution | 4MP (4MP, 2560×1440) |
 | Sensor | 1/1.8" CMOS |
 | Lens | 1× 2.8mm F1.0 |
-| Field of view | 105.9 horizontal, 57.1 vertical, 125.0 diagonal (2.8mm)° |
+| Field of view | 105.9° |
 | Night vision | color (40m), 0.0005 lux color |
 | Power | DC 12V |
 | IP rating | IP67 |

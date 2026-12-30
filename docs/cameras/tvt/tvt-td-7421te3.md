@@ -11,7 +11,7 @@
 | Resolution | 2MP (1920x1080) (2MP, 1920×1080) |
 | Sensor | 1/2.8" CMOS |
 | Lens | 1× 2.8mm |
-| Night vision | ir (30m), 0.005 lux color |
+| Night vision | ir (30m) |
 | Power | DC12V |
 | Storage | NVR |
 | IP rating | IP67 |

@@ -6,7 +6,7 @@
 | Model | WV-SPN311A |
 | Type | box |
 | Connectivity | ethernet |
-| Resolution | (1.3MP, 1280×960) |
+| Resolution | (2.1MP, 1920×1080) |
 | Sensor | Approx. 1/3 type MOS image sensor |
 | Night vision | 0.003 lux, 0.01 lux color |
 | Power | PoE (IEEE 802.3af) / DC12V |
@@ -19,7 +19,7 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 1280x720 | 60 | H.264 |
+| main | 1920x1080 | 30 | H.264 |
 
 ## Sources
 

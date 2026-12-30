@@ -20,21 +20,22 @@
   "sensor": "Dual sensor: color CMOS 2048x1536 + B/W (IR-sensitive) CMOS 1280x960",
   "lens": {
     "count": 2,
-    "focal_length_mm": "8 (L43); optional super wide-angle",
+    "focal_length_mm": "8",
     "aperture": "F2.0",
     "varifocal": false
   },
-  "field_of_view_deg": "45 horizontal per lens (L43); optional 90 super-wide",
+  "field_of_view_deg": "45",
   "night_vision": {
     "type": "hybrid",
     "min_lux": 0.005
   },
   "power": {
-    "method": "PoE (IEEE 802.3af); optional 24-32V DC, 6-12V backup"
+    "method": "PoE (IEEE 802.3af); optional 24-32V DC, 6-12V backup",
+    "consumption_w": 3
   },
   "protocols": [
-    "onvif",
-    "rtsp"
+    "http",
+    "mxpeg"
   ],
   "ip_rating": "IP65",
   "audio": {
@@ -51,14 +52,12 @@
       {
         "name": "main",
         "resolution": "2048x1536",
-        "fps": 4,
-        "codec": "MJPEG"
+        "fps": 4
       },
       {
         "name": "sub",
         "resolution": "1280x960",
-        "fps": 10,
-        "codec": "MJPEG"
+        "fps": 10
       }
     ]
   },
@@ -78,9 +77,10 @@
     "combined 180 field of view with super-wide lenses",
     "integrated microphone + speaker (two-way audio)",
     "PIR motion sensor",
-    "internal image storage (microSD)",
+    "internal image storage",
     "SIP/VoIP telephony",
-    "no heating required (PoE powered)"
+    "no heating required (PoE powered)",
+    "integrated ISDN modem"
   ],
   "sources": [
     "https://www.mobotix.com/en/support/download-center/documentation/technical-data-sheets",
@@ -105,9 +105,15 @@
       "notes": "Legacy MOBOTIX; MxPEG/M-JPEG stream. Use motionEye or generic MJPEG camera if ONVIF is unavailable on old firmware."
     }
   },
-  "last_verified": "2026-09-08",
+  "last_verified": "2026-12-30",
   "markets": [
     "global"
   ],
-  "cloud_dependency": "local"
+  "cloud_dependency": "local",
+  "storage": {
+    "onboard": true
+  },
+  "network": {
+    "ethernet_speed_mbps": 100
+  }
 }

@@ -6,33 +6,56 @@
   "type": "ptz",
   "resolution": {
     "megapixels": 4,
+    "max_width": 2560,
+    "max_height": 1440,
     "label": "4MP"
   },
   "lens": {
     "count": 1,
-    "focal_length_mm": "2.8-12"
+    "focal_length_mm": "2.8-12",
+    "aperture": "F1.6-F2.7",
+    "varifocal": true
   },
   "connectivity": [
     "ethernet"
   ],
   "power_source": [
-    "poe"
-  ],
-  "protocols": [
-    "rtsp",
-    "onvif"
+    "poe",
+    "dc"
   ],
   "night_vision": {
     "type": "ir",
-    "range_m": 50
+    "range_m": 50,
+    "min_lux": 0.002,
+    "min_lux_color": 0.01
+  },
+  "ptz": {
+    "autotracking": true
+  },
+  "power": {
+    "method": "DC12V ±20% / PoE+ (802.3at)",
+    "consumption_w": 20.2,
+    "voltage": "12VDC"
   },
   "ip_rating": "IP66",
+  "audio": {
+    "microphone": true,
+    "speaker": true,
+    "two_way": true
+  },
   "environment": [
     "outdoor"
   ],
   "features": [
-    "AI human & vehicle detection",
-    "Active deterrent white light"
+    "AI human & vehicle classification (line crossing, intrusion)",
+    "Smart tracking of human or vehicle",
+    "AI-triggered flashing white deterrent light (up to 98 ft) and/or siren",
+    "Face detection and capture",
+    "4x optical zoom (motorized auto-focus)",
+    "Smart IR",
+    "120dB WDR",
+    "300 presets",
+    "Alarm input/output"
   ],
   "configs": {
     "frigate": {
@@ -52,17 +75,60 @@
     }
   },
   "cloud_dependency": "local",
-  "sources": [
-    "https://info.invidtech.com/hubfs/Brochures/ParamontProductGuide2026_vs1.2.pdf"
-  ],
-  "last_verified": "2026-09-25",
   "markets": [
     "us",
     "latam",
     "af"
   ],
-  "audio": {
-    "microphone": true,
-    "speaker": true
-  }
+  "sources": [
+    "https://info.invidtech.com/hubfs/Brochures/ParamontProductGuide2026_vs1.2.pdf",
+    "https://info.invidtech.com/hubfs/AAA_SpecSheets/Paramont/IP/P4/PAR-P4PTZXIR2812NH-AIWL.pdf"
+  ],
+  "last_verified": "2026-12-30",
+  "video": {
+    "codecs": [
+      "H.265+",
+      "H.265",
+      "H.264+",
+      "H.264",
+      "MJPEG"
+    ],
+    "max_fps": 30,
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "2560x1440",
+        "fps": 30
+      },
+      {
+        "name": "sub",
+        "resolution": "704x480",
+        "fps": 30
+      },
+      {
+        "name": "third",
+        "resolution": "1280x720",
+        "fps": 30
+      }
+    ]
+  },
+  "sensor": "1/2.7\" progressive scan CMOS",
+  "field_of_view_deg": "97-31",
+  "protocols": [
+    "rtsp",
+    "onvif",
+    "http"
+  ],
+  "ik_rating": "IK10",
+  "storage": {
+    "onboard": true,
+    "max_microsd_gb": 256
+  },
+  "network": {
+    "ethernet_speed_mbps": 100,
+    "ethernet_ports": 1
+  },
+  "operating_temp_c": "-40 to 70",
+  "dimensions_mm": "130 x 162",
+  "weight_g": 1200
 }

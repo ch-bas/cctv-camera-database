@@ -9,14 +9,14 @@
 | Type | doorbell |
 | Connectivity | ethernet, wifi |
 | Resolution | 2MP (2MP) |
-| Field of view | 124.3 H / 67.5 V / 147.2 D° |
+| Field of view | 124.3° |
 | Night vision | ir |
 | Power | DC 12V / PoE (IEEE 802.3af) |
 | Protocols | rtsp, http |
 | IP rating | IP65 |
 | IK rating | IK08 |
 | Two-way audio | Yes |
-| Operating temp | -30 °C to 60 °C°C |
+| Operating temp | -30 to 60°C |
 
 ## Features
 
@@ -30,6 +30,7 @@
 ## Sources
 
 - https://www.uniview.com/Products/Video_Intercoms/Door_Stations/Villa_Door_Stations/OEU-201S-HMK-W/
+- https://ubox-eu.oss-eu-central-1.aliyuncs.com/datacenter/doc/fdd7d23c-1a20-4310-b4e1-aefecdc09a04/d7457a12-56c0-472f-8619-e27704ee8e8e.pdf
 
 ---
 *Auto-generated from uniview-oeu-201s-hmk-w.json — do not edit by hand.*

@@ -289,7 +289,7 @@ function renderHead() {
 function renderEmpty() {
   const chips = activeChips();
   return `<tr class="empty-row"><td colspan="${COLS.length}" class="empty"><div class="empty-inner">
-    <h3>No cameras found</h3>
+    <h2>No cameras found</h2>
     <p>Try adjusting your search or filters.</p>
     ${chips.length ? `<div class="empty-chips">${chips.map(chipHtml).join('')}</div>
       <div class="empty-actions"><button class="btn btn-primary" type="button" data-reset-filters>Reset filters</button></div>` : ''}

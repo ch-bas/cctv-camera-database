@@ -9,7 +9,7 @@
 | Resolution | 5MP (5MP, 2592×1944) |
 | Sensor | 1/2.8" progressive scan CMOS |
 | Lens | 1× 2.99mm F2.0 |
-| Field of view | 101 x 75 (4:3), 100 x 54 (16:9)° |
+| Field of view | 101° |
 | Night vision | ir (20m), 0.01 lux, 0.02 lux color |
 | Power | PoE (802.3af, Class 3) |
 | Protocols | onvif, rtsp |
@@ -39,6 +39,7 @@
 ## Sources
 
 - https://docs.avigilon.com/bundle/h6-mini-dome-outdoor-camera-specification-sheet/resource/h6-mini-dome-outdoor-camera-specification-sheet.pdf
+- https://docs-be.avigilon.com/bundle/h6-mini-dome-outdoor-camera-specification-sheet/raw/resource/enus/h6-mini-dome-outdoor-camera-specification-sheet.pdf
 
 ---
 *Auto-generated from avigilon-h6-mini-dome-outdoor-5mp.json — do not edit by hand.*

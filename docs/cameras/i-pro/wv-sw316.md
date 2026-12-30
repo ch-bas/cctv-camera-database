@@ -8,11 +8,10 @@
 | Connectivity | ethernet |
 | Resolution | (1.2MP, 1280×960) |
 | Sensor | Approx. 1/3 type MOS image sensor |
-| Lens | 1× 3.1-20mm F1.3 |
-| Field of view | 90.6° |
-| Night vision | ir, 0.3 lux color |
+| Lens | 1× 3.1-10mm F1.3-F3.0 |
+| Field of view | 90.6-27.9° |
+| Night vision | 0.05 lux, 0.3 lux color |
 | Power | PoE (IEEE 802.3af) / DC12V |
-| Storage | microSD ≤ 32GB, NVR |
 | Protocols | onvif, rtsp |
 | IP rating | IP66 |
 | Two-way audio | Yes |
@@ -27,7 +26,6 @@
 ## Features
 
 - varifocal
-- ir-illuminator
 
 ## Sources
 

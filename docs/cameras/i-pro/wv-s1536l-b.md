@@ -6,10 +6,10 @@
 | Model | WV-S1536L-B |
 | Type | bullet |
 | Connectivity | ethernet |
-| Resolution | (3.1MP, 2048×1536) |
+| Resolution | 1080p (2MP, 1920×1080) |
 | Sensor | Approx. 1/2.8 type CMOS image sensor |
-| Lens | 1× 2.9-9mm F1.3 |
-| Field of view | 117° |
+| Lens | 1× 2.9-9mm F1.3-F2.5 |
+| Field of view | 117-37° |
 | Night vision | ir (70m), 0.005 lux, 0.007 lux color |
 | Power | PoE (IEEE 802.3af) / DC12V |
 | Storage | microSD ≤ 512GB, NVR |
@@ -23,12 +23,15 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 2048x1536 | 60 | H.265 |
+| main | 1920x1080 | 60 | H.265 |
 
 ## Features
 
 - varifocal
 - ir-illuminator
+- Super Dynamic 144dB
+- AI analytics
+- ONVIF Profile G/M/S/T
 
 ## Sources
 

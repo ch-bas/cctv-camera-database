@@ -9,10 +9,11 @@
 | Resolution | 1080p (2MP, 1920×1080) |
 | Sensor | Approx. 1/3 type CMOS |
 | Lens | 1× 1.95mm F2.2 |
-| Night vision | none, 0.03 lux color |
+| Field of view | 109° |
+| Night vision | 0.02 lux, 0.03 lux color |
 | Power | PoE (IEEE 802.3af) |
-| Storage | microSD ≤ 512GB, NVR |
-| Protocols | onvif, rtsp |
+| Storage | microSD ≤ 64GB, NVR |
+| Protocols | rtsp |
 | Two-way audio | No |
 | Operating temp | 0 to 40°C |
 
@@ -28,7 +29,6 @@
 - fixed 1.95mm wide lens
 - built-in omnidirectional microphone
 - H.265 Smart Coding
-- ONVIF Profile G/S/T
 
 ## Sources
 

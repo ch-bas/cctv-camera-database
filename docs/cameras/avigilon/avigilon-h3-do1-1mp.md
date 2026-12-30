@@ -11,7 +11,7 @@
 | Resolution | 1MP (1MP, 1280×720) |
 | Sensor | 1/2.7" progressive scan CMOS |
 | Lens | 1× 3-9mm F1.2 |
-| Field of view | 35-98 horizontal° |
+| Field of view | 98-35° |
 | Night vision | none, 0.02 lux, 0.2 lux color |
 | Power | PoE (802.3af Class 3), 24 VAC, or 12 VDC |
 | Storage | NVR |
@@ -25,7 +25,7 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 1280x720 | 20 | H.264 |
+| main | 1280x720 | 30 | H.264 |
 
 ## Features
 

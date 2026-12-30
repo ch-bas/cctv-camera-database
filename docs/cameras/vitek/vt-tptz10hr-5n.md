@@ -11,11 +11,11 @@
 | Resolution | 5MP (5MP, 2592×1944) |
 | Sensor | 1/3" 5.0 Megapixel CMOS |
 | Lens | 1× 5-50mm |
-| Field of view | 47-5.3 horizontal, 35.6-3.96 vertical° |
-| Night vision | ir (50m), 0.1 lux color |
+| Field of view | 47-5.3° |
+| Night vision | ir (50m), 0.01 lux, 0.1 lux color |
 | Power | 12VDC |
 | Storage | NVR |
-| Protocols | onvif, rtsp |
+| Protocols | onvif, rtsp, http |
 | IP rating | IP66 |
 | Operating temp | -40 to 60°C |
 
@@ -23,16 +23,19 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 2592x1944 | 15 | H.265 |
+| main | 2592x1944 | 15 | — |
 
 ## Features
 
-- Transcendent Series network IP PTZ
 - 10x optical zoom
-- 6 IR LEDs (up to 165')
-- 360-degree continuous rotation
+- H.265/H.264 dual-stream
+- 6 IR LEDs (850nm, up to 165 ft)
+- true day/night (IR cut filter)
+- 2D-DNR
+- 360-degree pan
 - 220 presets
-- max manual speed 480 deg/sec
+- max manual pan speed 480 deg/sec
+- ONVIF compliant
 
 ## Sources
 

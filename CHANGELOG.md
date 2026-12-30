@@ -6,6 +6,55 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 
 ---
 
+## [2.42.0] — Unreleased
+
+**31,181 cameras / 238 brands** and **4,550 recorders / 98 brands**.
+
+### Added
+- **Intelbras recorders**: 6 hybrid DVRs and IP NVRs (MHDX 3108, MHDX 3116, iMHDX 3116, NVD 1316, NVD 3116 P and NVD 3308-P), each built from its official Intelbras datasheet. Intelbras is new to the recorder list (#542 by ismaelmcosta).
+
+### Changed
+- **Varifocal lenses** marked on 250 cameras whose focal length is a range (#551 by 73anthonyL, closes #489).
+- **Outdoor** environment set on three Jovision cameras rated IP65/IP66 (#554 by hdphuc201, part of #545).
+- **Operating temperature** filled on 27 cameras from the range stated in their features (#536 by shihabulminhaz, closes #456).
+- **microSD capacity** filled on 30 BCS cameras from the size stated in their features (#540 by Kartikey22196, closes #458).
+- **Manufacturer sources** replace reseller links on three cameras (Hikvision DS-2CD2346G2P-ISU/SL, Swann SWWHD-INTCAM, Uniview IPC3618SB-ADF28KM-I0), with their specs updated to match (#541 by Renanuya, part of #450).
+
+### Checked against datasheets
+- **Secureye**: all 86 cameras re-checked against their official datasheets, including nine scanned sheets read page by page. Field of view now holds the horizontal angle; night-vision type corrected on white-light-only models (colour, not hybrid); max frame rates at full resolution and PTZ stream tables corrected; datasheets added to 10 records that cited only a product page, and one dead datasheet link replaced; removed packaged weights, unlabelled minimum illumination, wattages worked out from current ratings, CVI output on sheets that don't list it, and built-in microphone claims the sheets don't make. Values a sheet contradicts itself on are left out and explained in each record.
+- **Tenda**: 34 of 36 cameras re-checked against Tenda's datasheets: resolution labels, lens options, field of view, operating temperatures, dimensions and frame rates corrected; USB-C-powered models marked as USB powered; per-stream codecs and values the sheets don't give removed, along with RTSP where no Tenda document states it.
+- **ClareVision**: all 48 cameras re-checked against their cut-sheets: operating temperatures, apertures, audio (built-in microphone vs line in/out), onboard storage and sub streams corrected; stated weights and dimensions added; unlabelled minimum illumination and unstated cloud/NVR storage removed.
+- **Zavio**: 45 cameras re-checked against their archived datasheets: max frame rate now taken at full resolution, field of view horizontal-only, Ethernet speed and voltage added; built-in microphone and speaker removed where only line in/out is listed; release years taken from document dates removed.
+- **Mobotix**: 96 cameras re-checked against their technical datasheets: ONVIF and RTSP removed where older sheets say "ONVIF: No", minimum illumination split into B/W and colour, horizontal field of view, maximum frame rates at full resolution; audio that needs an optional module is no longer listed as built in.
+- **Vitek**: 150 cameras re-checked against their spec sheets: RTSP removed where the sheet lists only ONVIF, night vision corrected to hybrid on IR + white-light models, sub and third streams added, NDAA compliance added where the sheet states it, and unlabelled minimum illumination removed.
+- **Invid Tech**: 125 cameras re-checked: 92 Paramont models against their spec sheets (now cited as sources; black-housing models against the sheet that lists them), the other Paramont models against the 2026 Paramont product guide, and the Milesight-built INVID models against their datasheets. Lens options, IR ranges, resolution, streams, RTSP/ONVIF, audio, power and night-vision type corrected.
+- **Uniview**: 353 cameras re-checked against their official datasheets: field of view now horizontal-only, sub and third streams added, night-vision type corrected where the white light is only a deterrent; unstated cloud storage, PoE class and IP ratings the sheets don't give removed.
+- **Milesight**: 251 cameras re-checked against their datasheets: streams, Ethernet ports and speed added; built-in microphone and speaker claims removed where the sheet lists only audio in/out; IP ratings left out where a sheet's cover and spec table disagree.
+- **Vivotek**: 116 cameras re-checked against their datasheets (mostly archived copies from download.vivotek.com): field of view horizontal-only, working temperature ranges, maximum frame rates at full resolution; enclosure-only IP ratings, heater-only wattages and lens-variant values removed. The rest could not be fetched (vivotek.com now serves a bot check) and are unchanged.
+- **Axis**: 499 cameras re-checked against their axis.com datasheets and product pages: field of view horizontal-only, maximum frame rates and power (PoE class, wattage) corrected, operating temperatures fixed; built-in audio removed where only line in/out is listed.
+- **Avigilon**: 505 cameras re-checked against their datasheets, each against its own resolution column and lens row: sensor sizes, field of view, frame rates at full resolution, power (including 24 VAC) and B/W vs colour minimum illumination corrected; mount-only weights and unstated PTZ protocol values removed.
+- **LILIN**: 268 cameras re-checked against their meritlilin.com product pages: sensors, lenses, field of view and minimum illumination added; unstated audio and PTZ protocol values removed.
+- **i-PRO**: all 166 stale records re-checked against their i-pro.com spec pages.
+- **TVT**: 114 cameras re-checked against their product pages; unlabelled minimum illumination removed.
+- **Official sources**: about 300 cameras that cited only a brand homepage, a reseller page or nothing at all were re-checked against a manufacturer datasheet or product page found for the exact model, which is now cited. Most are Infiniti Optics, Urmet, Hanwha, ACTi, D-Link, Sparsh, Sony, Bosch, BCS (25, against their bcs.pl product pages), Novus, Comelit and Matrix, plus three Uniarch cameras, a Longse and the Mobotix T24. Records with no official source for the exact model are unchanged.
+
+### Offline viewer
+- **Download progress** bar and percentage while the 75 MB `cameras.json` loads (#535 by shihabulminhaz, closes #487).
+- **Field of view** shows degree signs, e.g. 102°–31° (#533 by shihabulminhaz, closes #485).
+- **Heading order** fixed on camera pages and every other view, so no level is skipped (#534 by shihabulminhaz, closes #483).
+- **Focus** moves to the new view's heading after navigation, for keyboard and screen-reader users (#537 by tapiwamakandigona, closes #482).
+- **Favicon** added and the remaining inline styles moved into `demo.css`; the offline banner now follows the light/dark theme (#532 by Dev-Linn, closes #488).
+
+### Tooling and docs
+- **Lint**: new advisory warning for likely duplicate records in a brand (same model once spacing, dashes and a `DH-` prefix are ignored), with an allow-list for real variants (#531 by enezmeric, closes #496).
+- **Schema**: descriptions for the 46 camera properties that had none (#539 by shihabulminhaz, closes #469).
+- **README**: tested pandas, jq and DuckDB examples for querying the dataset (#538 by tapiwamakandigona).
+
+### Contributors
+Thanks to **shihabulminhaz**, **Kartikey22196**, **ismaelmcosta**, **tapiwamakandigona**, **Dev-Linn**, **Renanuya**, **73anthonyL** and **hdphuc201** for their first contributions, and to **enezmeric** for another one.
+
+---
+
 ## [2.41.0] — 2026-12-24
 
 **31,181 cameras / 238 brands** and **4,544 recorders**. This release brings 27 pull requests from 11 first-time contributors, 28 new cameras built from official datasheets, and nine brands (497 cameras) re-checked field by field against their manufacturers' datasheets.

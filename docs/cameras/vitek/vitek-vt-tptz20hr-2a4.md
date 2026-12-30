@@ -10,12 +10,10 @@
 | Connectivity | coax |
 | Resolution | 1080p (2MP, 1920×1080) |
 | Sensor | 1/2.8" CMOS (Sony 323) |
-| Lens | 1× 4.7-94mm F1.6-2.7 |
+| Lens | 1× 4.7-94mm F1.6-F2.7 |
 | Night vision | ir (200m), 0.01 lux, 0.1 lux color |
 | Power | DC12V |
-| Storage | NVR |
 | Protocols | hdcvi |
-| IP rating | IP66 |
 | Operating temp | -35 to 55°C |
 
 ## Features
@@ -28,6 +26,8 @@
 - 255 presets
 - Intelligent 3D scan
 - Pelco-D/P over RS-485
+- 3 patterns, 5 tours
+- Digital temperature control system
 
 ## Sources
 

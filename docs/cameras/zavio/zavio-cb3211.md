@@ -11,30 +11,30 @@
 | Resolution | 2MP (2MP, 1920×1080) |
 | Sensor | 1/2.8" CMOS |
 | Lens | 1× 3.6mm F1.8 |
-| Field of view | 96 / 82° |
-| Night vision | ir (25m), 0.005 lux, 0.05 lux color |
-| Power | 12 VDC / PoE 802.3af |
+| Night vision | ir (25m) |
+| Power | 12V DC & PoE (802.3af) |
 | Storage | microSD ≤ 128GB, NVR |
 | Protocols | onvif, rtsp |
 | IP rating | IP66 |
 | Two-way audio | Yes |
 | Operating temp | -30 to 60°C |
-| Released | 2019 |
 
 ## Streams
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 1920x1080 | 25 | H.265 |
-| sub | 640x480 | 25 | H.265 |
+| main | 1920x1080 | 25 | — |
+| sub | 640x480 | — | — |
 
 ## Features
 
-- Smart Codec + H.265 (up to 80% bandwidth reduction)
-- Smart IR
+- Smart Codec + H.265
+- 25m Smart IR range
 - ROI (Region of Interest)
 - Corridor mode
 - D-WDR
+- Two-way audio (full duplex), line in/line out
+- 2 alarm in / 1 alarm out
 - ONVIF 2.4 & Profile S
 
 ## Sources

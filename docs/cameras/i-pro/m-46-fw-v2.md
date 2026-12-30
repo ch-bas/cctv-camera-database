@@ -4,25 +4,25 @@
 |-------|------|
 | Brand | i-PRO |
 | Model | M-46-FW-V2 |
-| Type | bullet |
+| Type | dome |
 | Connectivity | ethernet |
-| Resolution | (4.1MP, 2688×1520) |
+| Resolution | (4MP, 2688×1520) |
 | Sensor | 1/2.7", Progressive Scan, CMOS |
 | Lens | 1× 2.8mm F1.6 |
-| Field of view | 112.9 H / 59.1 V / 121.2 D° |
+| Field of view | 112.9° |
 | Night vision | ir (30m), 0.003 lux color |
 | Storage | microSD ≤ 256GB |
 | Protocols | onvif, rtsp |
 | IP rating | IP67 |
 | IK rating | IK10 |
 | Two-way audio | No |
-| Operating temp | -30 to +60°C |
+| Operating temp | -30 to 60°C |
 
 ## Streams
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 2688x1520 | 25 | H.265 |
+| main | 2688x1520 | 25 | — |
 
 ## Sources
 

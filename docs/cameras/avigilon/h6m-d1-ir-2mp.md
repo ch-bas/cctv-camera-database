@@ -9,23 +9,24 @@
 | Type | dome |
 | Connectivity | ethernet |
 | Resolution | 1080p (2MP, 1920×1080) |
-| Sensor | 1/2.8" CMOS |
-| Lens | 1× 2.9 (fixed)mm |
-| Field of view | 100-36 horizontal° |
-| Night vision | ir (20m), 0.01 lux color |
-| Power | PoE (802.3af) |
+| Sensor | 1/2.8" progressive scan CMOS |
+| Lens | 1× 2.95 (fixed)mm F2.0 |
+| Field of view | 108° |
+| Night vision | ir (10m), 0.005 lux, 0.01 lux color |
+| Power | PoE (IEEE 802.3af Class 2) |
 | Storage | NVR |
 | Protocols | onvif, rtsp |
-| IP rating | IP22 |
 | Two-way audio | No |
+| Operating temp | -10 to 50°C |
 
 ## Features
 
-- Avigilon Next-Gen Analytics
-- Appearance Search
+- Next-Gen Video Analytics
+- Unusual Activity Detection
 - LightCatcher
 - HDSM SmartCodec
 - H.265
+- WDR (120 dB)
 - compact mini dome form factor
 - indoor use
 

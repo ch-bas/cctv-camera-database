@@ -13,7 +13,7 @@
 | Power | DC12V |
 | Storage | NVR |
 | IP rating | IP67 |
-| Operating temp | -30 to 60°C |
+| Operating temp | -30 to 50°C |
 
 ## Features
 

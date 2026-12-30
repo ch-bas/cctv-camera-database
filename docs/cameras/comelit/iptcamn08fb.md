@@ -6,32 +6,25 @@
 | Model | IPTCAMN08FB |
 | Type | turret |
 | Connectivity | ethernet |
-| Resolution | 8MP (8MP, 3840×2160) |
-| Sensor | 1/2.8" CMOS |
+| Resolution | 8MP (8MP) |
 | Lens | 2.8mm |
-| Night vision | ir (30m), 0.03 lux color |
-| Protocols | rtsp, onvif |
+| Night vision | ir (30m) |
+| Power | 12 VDC / PoE (IEEE 802.3af) |
+| Storage | microSD ≤ 256GB |
+| Protocols | onvif |
 | IP rating | IP67 |
-| IK rating | IK10 |
 | Two-way audio | No |
-| Operating temp | -30 to 60°C |
 
 ## Features
 
 - H.265+
-- True WDR (120 dB)
-- Ultra Starlight
-- Smart IR
-- 3D DNR
-- BLC
-- HLC
-- ROI
-- corridor mode
+- WDR (120 dB)
+- Smart IR (30 m)
 - deep video analysis (intrusion, line crossing with human/vehicle classification)
 
 ## Sources
 
-- https://www.comelitgroup.com/
+- https://pro.comelitgroup.com/product/iptcamn08fb
 
 ---
 *Auto-generated from comelit-iptcamn08fb.json — do not edit by hand.*

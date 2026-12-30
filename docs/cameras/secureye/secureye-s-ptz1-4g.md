@@ -21,14 +21,14 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 2304x1296 | 15 | H.265 |
-| sub | 640x360 | — | H.265 |
+| main | 2304x1296 | 15 | — |
+| sub | 640x360 | — | — |
 
 ## Features
 
-- 3MP ultra-mini 4G pan-tilt camera (pan 0-260, tilt 0-90), 10 preset positions
+- 3MP ultra-mini 4G pan-tilt camera (pan 0-260 at 20/s, tilt 0-90 at 10/s), 10 preset positions
 - humanoid detection and humanoid tracking
-- intelligent lighting control with IR + spotlight, three night-vision modes to full color, IR 20-30 m
+- intelligent lighting control with IR + spotlight, three night-vision modes to full color, IR 20-30 m, spotlight 15-20 m
 - two-way audio (built-in mic and speaker), AAC/G711A
 - area motion detection active defense with sound alarm and app push
 - FTP, cloud and TF-card storage up to 256 GB; ONVIF/RTSP (LAN only), RTMP; 4000V lightning protection

@@ -10,15 +10,14 @@
 | Connectivity | wifi, ethernet |
 | Resolution | 3MP+3MP (3MP, 2304×1296) |
 | Sensor | 1/2.8" CMOS |
-| Lens | 2× 4.0 (panorama)mm F2.0 |
-| Field of view | 91.5 horizontal (panorama)° |
+| Lens | 2× 4.0mm F2.0 |
+| Field of view | 91.5° |
 | Night vision | hybrid (10m) |
 | Power | DC 5V/1.5A via USB Type-C |
-| Storage | microSD ≤ 512GB, NVR |
+| Storage | microSD ≤ 512GB |
 | Protocols | rtsp, http |
 | Two-way audio | Yes |
 | Operating temp | -10 to 50°C |
-| Released | 2026 |
 
 ## Streams
 
@@ -39,6 +38,8 @@
 
 ## Sources
 
+- https://global.uniview.com/Products/Wireless_Camera/S_Series/Indoor_Wired_Wi-Fi_PT_Cam/Uho-S3S-M33D-U/
+- https://ubox-eu.oss-eu-central-1.aliyuncs.com/datacenter/doc/599ec808-b34e-4399-8ad1-fbc417bfc4f2/a9766742-7bc3-44d0-8c2c-7e7eee84f505.pdf
 - https://www.uniview.com/Products/Network_Cameras/
 
 ---

@@ -11,11 +11,9 @@
 | Resolution | 1080p (2.1MP, 1920×1080) |
 | Sensor | 1/3" 2.1 Megapixel CMOS |
 | Lens | 1× 5-50mm |
-| Field of view | 47-5.3 horizontal, 35.6-3.96 vertical° |
-| Night vision | ir (50m), 0.1 lux color |
+| Field of view | 47-5.3° |
+| Night vision | ir (50m), 0.01 lux, 0.1 lux color |
 | Power | 12VDC |
-| Storage | NVR |
-| Protocols | hdcvi |
 | IP rating | IP66 |
 | Operating temp | -40 to 60°C |
 

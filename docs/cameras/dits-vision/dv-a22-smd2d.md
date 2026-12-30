@@ -7,20 +7,24 @@
 | Type | dome |
 | Connectivity | coax |
 | Resolution | 1080p (2MP, 1920×1080) |
-| Sensor | 1/2.7" Progressive Scan CMOS |
+| Sensor | 1/2.9" CMOS |
 | Lens | 1× 3.6mm |
-| Night vision | ir (20m) |
+| Night vision | ir |
+| Operating temp | -20 to 50°C |
 
 ## Features
 
-- 18 Smart IR
-- Support 2DNR, ICR
-- AGC, AWB & BLC
-- Housing Material: plastic
+- 18 Smart IR LED
+- Built-in IR cut filter
+- Auto backlight compensation
+- 4-in-1 output: AHD/CVI/TVI/CVBS
+- OSD control from DVR
+- PAL/NTSC switchable via OSD
 
 ## Sources
 
-- https://ditsvision.in/
+- https://ditsvision.in/product/dome-a2-2mp-camera-analogue/
+- https://ditsvision.in/wp-content/uploads/2022/06/Datasheet-Dome-A2.pdf
 
 ---
 *Auto-generated from dits-vision-dv-a22-smd2d.json — do not edit by hand.*

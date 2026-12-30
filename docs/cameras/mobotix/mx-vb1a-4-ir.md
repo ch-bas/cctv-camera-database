@@ -11,21 +11,20 @@
 | Resolution | 4MP (4MP, 2720×1536) |
 | Sensor | 1/3" Progressive CMOS (4MP, 2.0 um pixel) |
 | Lens | 1× 2.7-12mm F1.7 |
-| Field of view | 103-35h° |
+| Field of view | 103-35° |
 | Night vision | ir (30m), 0.01 lux, 0.1 lux color |
-| Power | Triple: PoE (IEEE802.3af) / DC 12V / AC 24V, heater |
-| Storage | NVR |
+| Power | Triple: PoE (IEEE802.3af, class 0) / DC 12V / AC 24V |
 | Protocols | onvif, rtsp, http |
 | IP rating | IP66 |
 | IK rating | IK10 |
 | Two-way audio | Yes |
-| Operating temp | -55 to 60 (heater on)°C |
+| Operating temp | -55 to 60°C |
 
 ## Streams
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 2720x1536 | 30 | H.265 |
+| main | 2720x1536 | 30 | — |
 
 ## Features
 
@@ -39,7 +38,10 @@
 - microSD (SDHC/SDXC) edge storage
 - ONVIF Profile S/G/T
 - vandal-resistant IP66 / full IK10
-- integrated heater (extended low-temperature operation)
+- integrated heater (-55 to 60 C with heater on)
+- 3D motion-compensated noise reduction (MCTF)
+- optical zoom 4.4x, digital 10x
+- CVBS analog output
 
 ## Sources
 

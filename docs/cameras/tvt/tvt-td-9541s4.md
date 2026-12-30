@@ -8,12 +8,12 @@
 | Connectivity | ethernet |
 | Resolution | 4MP (2560x1440) (4MP, 2560×1440) |
 | Sensor | 1/3" CMOS |
-| Lens | 1× 2.8mm F1.6 |
-| Field of view | 94° |
-| Night vision | ir (30m), 0.005 lux |
+| Lens | 1× 2.8/3.6mm F1.6 |
+| Field of view | 94 / 78° |
+| Night vision | ir (30m) |
 | Power | DC12V/PoE |
 | Storage | microSD ≤ 256GB, NVR |
-| Protocols | onvif, rtsp |
+| Protocols | onvif, rtsp, http, rtmp |
 | IP rating | IP67 |
 | IK rating | IK10 |
 | Two-way audio | No |
@@ -36,7 +36,6 @@
 
 - https://en.tvt.net.cn/products/1176.html
 - https://en.tvt.net.cn/file/other/c36dc88b3bb073f6cf6e45793fc0d041.pdf
-- https://www.manualslib.com/manual/2558336/Tvt-Digital-Td-5422e1.html?page=58
 
 ---
 *Auto-generated from tvt-td-9541s4.json — do not edit by hand.*

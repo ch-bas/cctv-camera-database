@@ -1,6 +1,6 @@
 # Uniview IPC3618SB-ADF28KM-I0
 
-*Also known as: UNV 8MP 4K LightHunter Turret, Prime-I 8MP Eyeball*
+*Also known as: 8MP LightHunter Fixed IR Turret Network Camera*
 
 | Field | Spec |
 |-------|------|
@@ -9,12 +9,12 @@
 | Type | turret |
 | Connectivity | ethernet |
 | Resolution | 4K UHD (8MP, 3840×2160) |
-| Sensor | 1/2.7" Progressive Scan CMOS |
-| Lens | 1× 2.8 (fixed)mm F1.6 |
-| Field of view | 112.4 horizontal° |
+| Sensor | 1/2.7" CMOS |
+| Lens | 1× 2.8mm F1.6 |
+| Field of view | 112.4° |
 | Night vision | ir (30m) |
 | Power | PoE (802.3af) / DC 12V |
-| Storage | microSD ≤ 256GB, NVR |
+| Storage | microSD ≤ 1024GB |
 | Protocols | onvif, rtsp |
 | IP rating | IP67 |
 | Two-way audio | No |
@@ -22,17 +22,14 @@
 
 ## Features
 
-- 4K LightHunter
+- LightHunter
 - 120 dB WDR
-- Ultra 265 / H.265 / H.264
-- perimeter protection AI
-- deep learning human/vehicle
-- built-in mic
-- NDAA compliant
+- Human and vehicle classification
+- Built-in microphone
 
 ## Sources
 
-- https://www.bhphotovideo.com/c/product/1646283-REG/uniview_ipc3618sb_adf28km_i0_8mp_hd_ir_fixed.html
+- https://www.uniview.com/Products/Network_Cameras/Prime_Series/PRIMEI_Series/IPC3618SB-ADF28KM-I0/
 
 ---
 *Auto-generated from uniview-ipc3618sb-adf28km-i0.json — do not edit by hand.*

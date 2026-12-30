@@ -11,18 +11,23 @@
 | Resolution | 4K (8MP, 4096×1792) |
 | Sensor | 4 x 1/2.8" Sony Progressive Scan CMOS |
 | Lens | 4× 3.3mm F2.0 |
-| Field of view | 180 horizontal, 78 vertical° |
+| Field of view | 180° |
 | Night vision | ir (20m), 0.008 lux, 0.02 lux color |
-| Power | 12VDC / PoE |
-| Storage | NVR |
+| Power | 12 V DC / PoE+ (802.3at) |
+| Storage | microSD ≤ 256GB, NVR |
 | Protocols | onvif, rtsp |
-| Two-way audio | No |
+| IP rating | IP67 |
+| IK rating | IK10 |
+| Two-way audio | Yes |
+| Operating temp | -30 to 60°C |
 
 ## Streams
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 4096x1792 | 30 | H.265 |
+| main | 4096x1792 | 30 | — |
+| sub | 1840x800 | 30 | — |
+| third | 1456x640 | 30 | — |
 
 ## Features
 

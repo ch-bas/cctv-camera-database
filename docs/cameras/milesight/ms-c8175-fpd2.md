@@ -9,7 +9,7 @@
 | Resolution | 4K (8MP, 3840×2160) |
 | Sensor | 1/2.7" Progressive Scan CMOS |
 | Lens | 1× 2.7-13.5mm F1.4 |
-| Field of view | H114.7 to H41.6° |
+| Field of view | 114.7-41.6° |
 | Night vision | ir (50m), 0.012 lux color |
 | Power | PoE (802.3af) / DC 12V |
 | Storage | microSD ≤ 1024GB |
@@ -25,6 +25,7 @@
 |--------|-----------|-----|-------|
 | main | 3840x2160 | 25 | H.265 |
 | sub | 704x576 | 25 | H.265 |
+| third | 1280x720 | 25 | H.265 |
 
 ## Features
 

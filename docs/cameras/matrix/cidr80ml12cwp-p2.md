@@ -24,7 +24,6 @@
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
 | main | 3840x2160 | 30 | H.265 |
-| sub | 720x576 | 30 | H.265 |
 
 ## Features
 
@@ -48,7 +47,8 @@
 
 ## Sources
 
-- https://www.matrixcomsec.com
+- https://drive.google.com/file/d/1G9t6RYXq6Gui4EnltbYDI7juNbuJ8B5q/view
+- https://www.matrixcomsec.com/resources/technical-specifications/
 
 ---
 *Auto-generated from matrix-cidr80ml12cwp-p2.json — do not edit by hand.*

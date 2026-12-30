@@ -11,7 +11,7 @@
 | Resolution | 3MP (3MP, 2048×1536) |
 | Sensor | 1/2.8" progressive scan CMOS |
 | Lens | 1× 3-9mm F1.3 |
-| Field of view | 32 - 98 deg° |
+| Field of view | 98-32° |
 | Night vision | ir (30m), 0.008 lux, 0.04 lux color |
 | Power | 12 VDC +/-10% or 24 VAC +/-10% (2-pin terminal block) |
 | Storage | NVR |

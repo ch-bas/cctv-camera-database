@@ -6,7 +6,7 @@
 | Model | WV-SP302 |
 | Type | box |
 | Connectivity | ethernet |
-| Resolution | (1.2MP, 1280×960) |
+| Resolution | (0.5MP, 800×600) |
 | Sensor | 1/3 type MOS Sensor |
 | Night vision | 0.13 lux, 0.2 lux color |
 | Power | PoE (IEEE 802.3af) / DC12V |
@@ -19,7 +19,7 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 1280x960 | 30 | H.264 |
+| main | 800x600 | 30 | H.264 |
 
 ## Sources
 

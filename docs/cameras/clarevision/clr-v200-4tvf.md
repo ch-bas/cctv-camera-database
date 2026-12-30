@@ -10,14 +10,14 @@
 | Connectivity | ethernet |
 | Resolution | 4MP (4MP, 2560×1536) |
 | Sensor | Sony Starvis |
-| Lens | 1× 2.7-13.5mm F1.6-F3.3 |
-| Night vision | ir (25m), 0.005 lux color |
-| Power | PoE (IEEE 802.3af) or DC 12V |
-| Storage | microSD ≤ 512GB, NVR |
+| Lens | 1× 2.7-13.5mm |
+| Night vision | ir (25m) |
+| Power | PoE (IEEE 802.3af) / DC 12V |
+| Storage | microSD ≤ 512GB |
 | Protocols | onvif, rtsp |
 | IP rating | IP67 |
 | Two-way audio | No |
-| Operating temp | -30 to 55°C |
+| Operating temp | -20 to 55°C |
 
 ## Streams
 
@@ -29,11 +29,17 @@
 
 ## Features
 
-- motorized varifocal lens
+- motorized varifocal lens with autofocus
 - True WDR
 - 3D DNR
-- Smart IR
-- Control4 integration
+- BLC
+- line crossing detection
+- loitering detection
+- human body detection
+- intrusion detection
+- people gathering detection
+- alarm I/O (1/1)
+- Control4 driver
 - NDAA compliant
 
 ## Sources

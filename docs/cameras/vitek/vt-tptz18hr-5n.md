@@ -11,11 +11,11 @@
 | Resolution | 5MP (5MP, 2592×1944) |
 | Sensor | 1/3" 5.0 Megapixel CMOS |
 | Lens | 1× 4.8-84mm |
-| Field of view | 54.8-3.4 horizontal, 41-2.5 vertical, 68.5-4.2 diagonal° |
-| Night vision | ir (152m), 0.05 lux color |
+| Field of view | 54.8-3.4° |
+| Night vision | ir (152m), 0.005 lux, 0.05 lux color |
 | Power | 12VDC |
 | Storage | NVR |
-| Protocols | onvif, rtsp |
+| Protocols | onvif, rtsp, http |
 | IP rating | IP66 |
 | Operating temp | -40 to 60°C |
 
@@ -23,17 +23,19 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 2592x1944 | 15 | H.265 |
+| main | 2592x1944 | 15 | — |
 
 ## Features
 
-- Transcendent Series network IP PTZ
 - 18x optical zoom
-- 10 IR LEDs (up to 500')
-- 360-degree continuous rotation
+- H.265/H.264/MJPEG triple streaming
+- 10 IR LEDs (up to 500 ft)
+- true day/night (IR cut filter)
+- XD-DNR (2D-DNR + 3D-DNR)
+- 360-degree pan
 - 220 presets
-- XD-DNR
-- max manual speed 480 deg/sec
+- max manual pan speed 480 deg/sec
+- alarm 4 in / 2 out on VT-TPTZ18HRL-5N variant only
 
 ## Sources
 

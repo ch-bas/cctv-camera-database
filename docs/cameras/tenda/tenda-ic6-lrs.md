@@ -6,22 +6,22 @@
 | Model | IC6-LRS |
 | Type | turret |
 | Connectivity | ethernet |
-| Resolution | 3MP 2K (3MP, 2304×1296) |
-| Sensor | Progressive Scan CMOS sensor |
-| Night vision | ir |
+| Resolution | 3MP (3MP, 2304×1296) |
+| Lens | 1× 4mm F2.2 |
+| Night vision | ir (30m) |
 | Power | DC 12V 1A |
 | Storage | NVR |
-| Protocols | onvif, rtsp |
+| Protocols | onvif, rtsp, http |
 | Two-way audio | No |
+| Operating temp | -10 to 50°C |
 
 ## Features
 
-- 3MP 2K resolution
-- IR night vision
-- human & motion detection with custom-area alarm
-- built-in microphone (5 m audio pickup)
-- DC 12V power
-- ONVIF / RTSP for NVR integration
+- IR night vision up to 30 m
+- motion, human-shape and custom-area detection
+- built-in microphone (5 m pickup)
+- DWDR, backlight compensation, 3D DNR, ROI
+- ONVIF / RTSP for third-party NVRs
 
 ## Sources
 

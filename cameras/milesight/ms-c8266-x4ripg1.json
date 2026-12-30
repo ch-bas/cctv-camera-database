@@ -4,10 +4,13 @@
   "model": "MS-C8266-X4RIPG1",
   "aliases": [],
   "ndaa_compliant": true,
-  "type": "ptz",
+  "type": "bullet",
   "connectivity": [
     "ethernet"
   ],
+  "network": {
+    "ethernet_speed_mbps": 100
+  },
   "resolution": {
     "megapixels": 8,
     "max_width": 3840,
@@ -23,15 +26,37 @@
       "H.264",
       "MJPEG"
     ],
-    "max_fps": 60
+    "max_fps": 60,
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "3840x2160",
+        "fps": 60
+      },
+      {
+        "name": "sub",
+        "resolution": "704x576",
+        "fps": 60
+      },
+      {
+        "name": "third",
+        "resolution": "1920x1080",
+        "fps": 30
+      },
+      {
+        "name": "fourth",
+        "resolution": "1280x720",
+        "fps": 10
+      }
+    ]
   },
   "lens": {
     "count": 1,
-    "focal_length_mm": "8 to 32",
+    "focal_length_mm": "8-32",
     "aperture": "F1.6",
     "varifocal": true
   },
-  "field_of_view_deg": "45.1 to 14.7 horizontal",
+  "field_of_view_deg": "45.1-14.7",
   "night_vision": {
     "type": "ir",
     "range_m": 180,
@@ -55,9 +80,6 @@
     "onboard": true,
     "max_microsd_gb": 1024
   },
-  "audio": {
-    "two_way": true
-  },
   "features": [
     "4x optical zoom",
     "up to 32x hybrid zoom",
@@ -76,7 +98,7 @@
   "sources": [
     "https://resource.milesight.com/milesight/security/document/datasheet/ipc/series-g1/milesight-ai-4x-12x-pro-bullet-plus-network-camera-ndaa-g1-datasheet-en.pdf"
   ],
-  "last_verified": "2026-09-03",
+  "last_verified": "2026-12-30",
   "configs": {
     "frigate": {
       "rtsp_url_template": "rtsp://{user}:{pass}@{ip}:554/main",

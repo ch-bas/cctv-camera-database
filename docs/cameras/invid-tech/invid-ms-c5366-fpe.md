@@ -8,21 +8,22 @@
 | Connectivity | ethernet |
 | Resolution | 5MP (5MP, 2592×1944) |
 | Sensor | 1/2.8" Progressive Scan CMOS |
-| Lens | 1× 2.7-22mm F1.4 |
-| Field of view | H: 113-16° |
-| Night vision | ir (100m), 0.008 lux color |
-| Storage | microSD ≤ 1000GB |
+| Lens | 1× 2.7-13.5mm F1.4 |
+| Field of view | 113-33° |
+| Night vision | ir (65m), 0.008 lux color |
+| Storage | microSD ≤ 1024GB |
 | Protocols | rtsp, onvif |
 | IP rating | IP67 |
 | IK rating | IK10 |
-| Two-way audio | Yes |
 | Operating temp | -40 to 60°C |
 
 ## Streams
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 2592x1944 | 30 | H.265 |
+| main | 2592x1944 | 30 | — |
+| sub | 704x576 | 30 | — |
+| third | 1920x1080 | 30 | — |
 
 ## Features
 

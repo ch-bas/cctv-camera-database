@@ -9,8 +9,8 @@
 | Resolution | 5MP (5MP, 2880×1620) |
 | Sensor | 1/2.7" CMOS |
 | Lens | 1× 2.8mm F1.6 |
-| Field of view | 109.1 horizontal, 60.9 vertical, 126.7 diagonal (2.8mm)° |
-| Night vision | ir (40m), 0.005 lux |
+| Field of view | 109.1° |
+| Night vision | ir (40m) |
 | Power | PoC (Power over Coax) / DC 12V |
 | IP rating | IP67 |
 | Two-way audio | No |

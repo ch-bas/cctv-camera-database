@@ -11,7 +11,7 @@
 | Resolution | 4K (8MP) (8MP, 3840×2160) |
 | Sensor | 1/1.8" |
 | Lens | 1× 4.3-10.8mm F1.38-F2.8 |
-| Field of view | 100-40 horizontal, 53-23 vertical° |
+| Field of view | 100-40° |
 | Night vision | ir (50m), 0.06 lux color |
 | Power | PoE+ (802.3at Type 2) or PoE (802.3af, without heat/IR) |
 | Protocols | onvif, rtsp |
@@ -24,7 +24,7 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 3840x2160 | 30 | H.264 |
+| main | 3840x2160 | 30 | — |
 
 ## Features
 

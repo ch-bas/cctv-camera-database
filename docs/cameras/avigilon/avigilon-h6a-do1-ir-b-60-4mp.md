@@ -11,12 +11,12 @@
 | Resolution | 4MP (4MP, 2688×1520) |
 | Sensor | 1/1.8" progressive scan CMOS |
 | Lens | 1× 4.4-9.3mm F1.3 |
-| Field of view | 47-111 horizontal, 26-57 vertical° |
+| Field of view | 111-47° |
 | Night vision | ir (50m), 0.003 lux, 0.008 lux color |
 | Power | PoE (802.3af Class 3 / 802.3at Class 4) or external 12-24 VDC |
 | Storage | NVR |
 | Protocols | onvif, rtsp, http |
-| IP rating | IP66/IP67/IP68 |
+| IP rating | IP66/IP67/IP68/IPX9K |
 | IK rating | IK11 |
 | Two-way audio | No |
 | Operating temp | -30 to 65°C |
@@ -25,7 +25,10 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 2688x1520 | 30 | H.264 |
+| maximum | 2688x1520 | 15 | H.264 |
+| high | 1920x1080 | 15 | H.264 |
+| medium | 1280x720 | 15 | H.264 |
+| low | 640x360 | 10 | H.264 |
 
 ## Features
 
@@ -41,6 +44,7 @@
 ## Sources
 
 - https://docs.avigilon.com/bundle/alta-h6a-dome-camera/resource/alta-h6a-dome-camera.pdf
+- https://docs-be.avigilon.com/bundle/alta-h6a-dome-camera/raw/resource/enus/alta-h6a-dome-camera.pdf
 
 ---
 *Auto-generated from avigilon-h6a-do1-ir-b-60-4mp.json — do not edit by hand.*

@@ -7,15 +7,14 @@
 | Type | turret |
 | Connectivity | coax |
 | Resolution | 5MP (5MP, 2880×1620) |
-| Sensor | 1/2.7" CMOS |
-| Lens | 1× 4mm |
-| Field of view | 90 H / 48 V / 109.1 D° |
-| Night vision | hybrid (20m), 0.005 lux |
+| Lens | 1× 4mm F1.6 |
+| Field of view | 90° |
+| Night vision | hybrid (20m) |
 | Power | DC 12V |
 | Protocols | hdcvi |
 | IP rating | IP67 |
 | Two-way audio | No |
-| Operating temp | -30°C to +60°C°C |
+| Operating temp | -30 to 60°C |
 
 ## Features
 

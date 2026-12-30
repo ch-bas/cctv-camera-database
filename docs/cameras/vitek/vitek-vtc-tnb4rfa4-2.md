@@ -11,19 +11,18 @@
 | Resolution | 4MP (4MP, 2592×1520) |
 | Sensor | 1/3.0" 4.0 Megapixel Progressive Scan CMOS |
 | Lens | 1× 2.8mm |
-| Night vision | ir (50m), 0.005 lux color |
-| Power | 12VDC / PoE (IEEE 802.3af) |
-| Storage | NVR |
-| Protocols | onvif, rtsp |
+| Night vision | ir (50m) |
+| Power | 12VDC / PoE |
+| Storage | microSD ≤ 256GB |
+| Protocols | onvif |
 | IP rating | IP67 |
-| Two-way audio | No |
 | Operating temp | -30 to 60°C |
 
 ## Streams
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 2592x1520 | 30 | H.265 |
+| main | 2592x1520 | 30 | — |
 
 ## Features
 

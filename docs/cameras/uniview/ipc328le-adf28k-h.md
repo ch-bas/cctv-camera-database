@@ -6,10 +6,10 @@
 | Model | IPC328LE-ADF28K-H |
 | Type | dome |
 | Connectivity | ethernet |
-| Resolution | 8MP (8MP) |
+| Resolution | 8MP (8MP, 3840×2160) |
 | Sensor | 1/2.8" CMOS |
 | Lens | 1× 2.8mm F1.6 |
-| Field of view | 98.7 horizontal, 53.9 vertical, 103.6 diagonal° |
+| Field of view | 98.7° |
 | Night vision | ir (30m), 0.005 lux color |
 | Power | DC 12 V±25%, PoE (IEEE 802.3af) |
 | Storage | microSD ≤ 512GB, NVR |
@@ -18,6 +18,13 @@
 | IK rating | IK10 |
 | Two-way audio | No |
 | Operating temp | -30 to 60°C |
+
+## Streams
+
+| Stream | Resolution | FPS | Codec |
+|--------|-----------|-----|-------|
+| main | 3840x2160 | 20 | — |
+| sub | 1920x1080 | 30 | — |
 
 ## Features
 

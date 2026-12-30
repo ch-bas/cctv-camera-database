@@ -11,7 +11,7 @@
 | Resolution | 4x5MP (up to 20MP combined) (20MP, 2592×1944) |
 | Sensor | 4 x 5MP, 1/2.7" |
 | Lens | 4× 3.7-7.7mm f/1.9-f/2.9 |
-| Field of view | 81-39 horizontal, 60-29 vertical° |
+| Field of view | 81-39° |
 | Night vision | ir |
 | Power | IEEE 802.3at PoE+ |
 | Protocols | onvif, rtsp, http |
@@ -39,7 +39,7 @@
 - HTTPS/TLS encryption
 - Aluminum body, 2.7 kg
 - IR not available above 50°C
-- Avigilon Ava Aware cloud management
+- Avigilon Alta Aware cloud management
 
 ## Sources
 

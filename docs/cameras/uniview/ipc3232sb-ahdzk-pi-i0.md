@@ -9,7 +9,7 @@
 | Resolution | 1080p (2MP, 1920×1080) |
 | Sensor | 1/2.8" CMOS |
 | Lens | 1× 2.8-12mm F1.4 |
-| Field of view | 96.6-32.4 horizontal, 53.1-18.6 vertical, 112.8-37.2 diagonal° |
+| Field of view | 96.6-32.4° |
 | Night vision | ir (40m), 0.001 lux color |
 | Power | PoE (IEEE 802.3af) / DC 12V |
 | Storage | microSD ≤ 512GB, NVR |
@@ -18,15 +18,14 @@
 | IK rating | IK10 |
 | Two-way audio | Yes |
 | Operating temp | -30 to 60°C |
-| Released | 2023 |
 
 ## Streams
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 1920x1080 | 60 | H.265 |
-| sub | 1920x1080 | 60 | H.265 |
-| third | 720x576 | 60 | H.265 |
+| main | 1920x1080 | 60 | — |
+| sub | 1920x1080 | 60 | — |
+| third | 720x576 | 60 | — |
 
 ## Features
 

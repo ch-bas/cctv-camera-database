@@ -10,10 +10,11 @@
 | Connectivity | ethernet |
 | Resolution | Full HD/1080p (2MP, 1920×1080) |
 | Sensor | 1/2.7" Progressive CMOS OS05A20 (OmniVision); 5MP sensor, 2MP effective (1920x1080) |
-| Lens | 1× 2.8-12mm |
-| Field of view | 34.13-96.76 (H), 19.24-52.21 (V)° |
-| Night vision | ir (50m) |
+| Lens | 1× 2.8-12mm F1.4-F2.8 |
+| Field of view | 96.76-34.13° |
+| Night vision | ir (50m), 0.008 lux, 0.08 lux color |
 | Power | PoE (IEEE 802.3af) |
+| Storage | microSD ≤ 1024GB, NVR |
 | Protocols | onvif, rtsp |
 | IP rating | IP66 |
 | IK rating | IK10 |
@@ -23,18 +24,20 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 1920x1080 | 30 | H.265 |
-| sub | 720x480 | 30 | H.265 |
+| main | 1920x1080 | 30 | — |
+| sub | 720x480 | 30 | — |
 
 ## Features
 
 - MOBOTIX MOVE series
-- manual vari-focal lens
+- manual vari-focal lens (2.8-12 mm, 4.29x optical zoom)
 - WDR up to 130 dB
 - ONVIF Profile S/G/T/M
 - IR up to 50 m
 - IP66 / IK10
 - vandal-proof
+- 3-axis lens adjustment
+- MOBOTIX CLOUD direct-to-cloud support
 
 ## Sources
 

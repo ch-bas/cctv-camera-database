@@ -11,11 +11,11 @@
 | Resolution | 2x3MP (6MP total) (6MP, 2048×1536) |
 | Sensor | 1/2.8" progressive scan CMOS |
 | Lens | 2× 3.24-7.33mm F1.6 |
-| Field of view | 96-40 horizontal, 70-30 vertical° |
+| Field of view | 96-40° |
 | Night vision | ir (30m), 0.02 lux color |
 | Power | PoE (802.3af Class3) / PoE+ (802.3at Class4) |
 | Storage | microSD ≤ 1500GB, NVR |
-| Protocols | onvif, rtsp |
+| Protocols | onvif, rtsp, http |
 | IP rating | IP66/IP67/IP68 |
 | IK rating | IK10 |
 | Two-way audio | No |
@@ -39,6 +39,8 @@
 - Onboard FIPS 140-2 L3 certified TPM, Secure Boot, signed/encrypted firmware, CC EAL6+
 - Privacy zones (up to 64), classified object + pixel motion detection
 - Limited 5-year warranty
+- IP68 (1.8 m for 1 hour), IPX9K (ISO 20653)
+- NEMA 4X
 
 ## Sources
 

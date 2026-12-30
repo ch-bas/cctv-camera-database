@@ -11,9 +11,10 @@
 | Resolution | 4K UHD (8MP, 3864×2180) |
 | Sensor | 1/1.8" Progressive CMOS IMX334 (Sony STARVIS), 4K/8MP (3864x2180) |
 | Lens | 1× 3.6-11mm F1.5-F2.0 |
-| Field of view | 47.5-115.0 (H), 27.0-61.2 (V)° |
-| Night vision | ir (50m) |
+| Field of view | 115-47.5° |
+| Night vision | ir (50m), 0.002 lux, 0.04 lux color |
 | Power | PoE (IEEE 802.3af) / DC12V / AC24V, Zero-Down-Time switching |
+| Storage | microSD ≤ 1024GB, NVR |
 | Protocols | onvif, rtsp |
 | IP rating | IP66 |
 | IK rating | IK10 |
@@ -24,8 +25,8 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 3864x2180 | 30 | H.265 |
-| sub | 1920x1080 | 30 | H.265 |
+| main | 3864x2180 | 30 | — |
+| sub | 1920x1080 | 30 | — |
 
 ## Features
 
@@ -41,6 +42,9 @@
 - ONVIF Profile S/G/T/M
 - IR up to 50 m
 - IP66 / IK10
+- 3-axis gimbal
+- optical zoom 3.1x, digital zoom 10x
+- MOBOTIX CLOUD direct-to-cloud support
 
 ## Sources
 

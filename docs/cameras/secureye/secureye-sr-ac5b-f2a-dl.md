@@ -8,14 +8,14 @@
 | Connectivity | coax |
 | Resolution | 5MP (5MP, 2880×1620) |
 | Sensor | 1/2.7" CMOS |
-| Lens | 1× 2.8mm |
-| Field of view | 110 H / 57 V / 130 D° |
-| Night vision | hybrid (20m), 0.005 lux |
+| Lens | 1× 2.8mm F1.6 |
+| Field of view | 110° |
+| Night vision | hybrid (20m) |
 | Power | DC 12V |
 | Protocols | hdcvi |
 | IP rating | IP67 |
 | Two-way audio | No |
-| Operating temp | -30°C to +60°C°C |
+| Operating temp | -30 to 60°C |
 
 ## Features
 

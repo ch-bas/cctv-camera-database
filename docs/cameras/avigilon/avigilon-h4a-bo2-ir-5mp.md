@@ -11,14 +11,13 @@
 | Resolution | 5MP (5MP, 2592×1944) |
 | Sensor | 1/1.8" progressive scan CMOS |
 | Lens | 1× 9-22mm F1.6 |
-| Field of view | 18-41 horizontal° |
+| Field of view | 41-18° |
 | Night vision | ir (70m), 0.026 lux color |
 | Power | PoE (IEEE 802.3af Class 3), 12VDC, or 24VAC |
 | Storage | NVR |
 | Protocols | onvif, rtsp |
 | IP rating | IP66 |
 | IK rating | IK10 |
-| Two-way audio | No |
 | Operating temp | -40 to 55°C |
 
 ## Streams

@@ -9,7 +9,7 @@
 | Resolution | 5MP (5MP) |
 | Sensor | 1/2.7" Progressive CMOS |
 | Lens | 1× 2.8-12mm F1.2 |
-| Field of view | H: 107-34, V: 56-19, D: 129-39° |
+| Field of view | 107-34° |
 | Night vision | hybrid (25m) |
 | Power | PoE (802.3af) |
 | Protocols | rtsp, onvif, http, rtmp |
@@ -32,7 +32,8 @@
 
 ## Sources
 
-- https://www.avycon.com/
+- https://avyconaivo.com/shop/item.php?it_id=AVC-NCV51M
+- https://avyconaivo.com/data/item/AVC-NCV51M/Datasheet_AVC-NCV51M_EN.pdf
 
 ---
 *Auto-generated from avycon-avc-ncv51m.json — do not edit by hand.*

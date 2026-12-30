@@ -10,14 +10,14 @@
 | Sensor | 1/2.8" progressive scan RGB CMOS |
 | Lens | 1× 2.8-8mm F1.3 |
 | Field of view | 84-39° |
-| Night vision | 0.01 lux |
+| Night vision | 0.01 lux, 0.11 lux color |
 | Power | PoE |
 | Storage | NVR |
 | Protocols | onvif, rtsp, http |
-| IP rating | IP67 |
+| IP rating | IP66/IP67 |
 | IK rating | IK10 |
 | Two-way audio | Yes |
-| Operating temp | -30 to 55°C |
+| Operating temp | -40 to 50°C |
 
 ## Streams
 

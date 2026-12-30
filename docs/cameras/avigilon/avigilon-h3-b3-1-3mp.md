@@ -11,7 +11,8 @@
 | Resolution | 1.3MP (1.3MP, 1280×1024) |
 | Sensor | 1/3" progressive scan CMOS |
 | Lens | 1× 9-22mm F1.6 |
-| Night vision | none |
+| Field of view | 30-13° |
+| Night vision | none, 0.004 lux, 0.04 lux color |
 | Power | PoE (IEEE 802.3af Class 3), 24VAC, or 12VDC |
 | Storage | NVR |
 | Protocols | onvif, rtsp |

@@ -11,7 +11,7 @@
 | Resolution | 8MP (8MP, 3840×2160) |
 | Sensor | 1/1.8" progressive scan CMOS |
 | Lens | 1× 1.74mm F2.0 |
-| Field of view | 188 horizontal, 104 vertical° |
+| Field of view | 188 horizontal° |
 | Night vision | none, 0.1 lux, 0.2 lux color |
 | Power | PoE (802.3af) / 12VDC |
 | Storage | NVR |
@@ -44,6 +44,7 @@
 ## Sources
 
 - https://docs.avigilon.com/bundle/h6-fisheye-camera-datasheet/resource/h6-fisheye-camera-datasheet.pdf
+- https://docs-be.avigilon.com/bundle/h6-fisheye-camera-datasheet/raw/resource/enus/h6-fisheye-camera-datasheet.pdf
 
 ---
 *Auto-generated from avigilon-h6a-fe-180-do2-8mp.json — do not edit by hand.*

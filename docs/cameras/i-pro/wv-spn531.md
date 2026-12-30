@@ -19,7 +19,7 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 2048x1536 | 60 | H.264 |
+| main | 2048x1536 | 30 | H.264 |
 
 ## Sources
 

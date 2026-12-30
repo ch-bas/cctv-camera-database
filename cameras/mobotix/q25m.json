@@ -19,27 +19,24 @@
     "max_height": 1944,
     "label": "5MP (2592 x 1944)"
   },
-  "sensor": "1/2.5\" 5MP CMOS, progressive scan",
+  "sensor": "5MP CMOS (2592x1944), color or B/W (Night variant)",
   "lens": {
     "count": 1,
-    "focal_length_mm": "L12 fixed hemispheric fisheye",
-    "aperture": "F2.0",
     "varifocal": false
   },
-  "field_of_view_deg": "360 (ceiling) / 180 (wall)",
+  "field_of_view_deg": "180",
   "power": {
     "method": "PoE (IEEE 802.3af, class 2 or 3)",
-    "consumption_w": 4,
+    "consumption_w": 4.5,
     "poe_class": 3
   },
   "storage": {
     "onboard": true,
-    "nvr_compatible": true,
-    "cloud": false
+    "max_microsd_gb": 64,
+    "notes": "Internal microSD DVR (4 GB ex works on Sec models, up to 64 GB)"
   },
   "protocols": [
-    "onvif",
-    "rtsp",
+    "http",
     "mxpeg"
   ],
   "ip_rating": "IP65",
@@ -55,21 +52,20 @@
   ],
   "video": {
     "codecs": [
-      "MJPEG"
+      "MJPEG",
+      "H.264"
     ],
-    "max_fps": 30,
+    "max_fps": 10,
     "streams": [
       {
         "name": "main",
         "resolution": "2592x1944",
-        "fps": 10,
-        "codec": "MJPEG"
+        "fps": 10
       },
       {
         "name": "sub",
         "resolution": "1280x720",
-        "fps": 30,
-        "codec": "MJPEG"
+        "fps": 30
       }
     ]
   },
@@ -77,14 +73,15 @@
     "MOBOTIX legacy platform",
     "weatherproof hemispheric fisheye dome (IP65)",
     "360deg allround view (ceiling) / 180deg panorama (wall)",
-    "fixed hemispheric L12 lens",
+    "hemispheric L12 lens (180 x 160 deg); L25 super wide-angle option on Sec models",
     "MxPEG codec",
     "day/night color or B/W sensor variants",
     "digital PTZ / dewarping (quad, panorama, dome)",
     "microphone and speaker",
     "MxActivitySensor video analytics",
     "internal DVR (microSD)",
-    "maintenance-free, no moving parts"
+    "maintenance-free, no moving parts",
+    "H.264 for SIP video only"
   ],
   "sources": [
     "https://www.mobotix.com/en/support/download-center/documentation/technical-data-sheets",
@@ -104,14 +101,13 @@
       "notes": "Add via ONVIF or generic camera (MJPEG). MxPEG requires MxManagementCenter for full features."
     }
   },
-  "release_year": 2014,
-  "last_verified": "2026-10-01",
-  "network": {
-    "ethernet_speed_mbps": 100,
-    "ethernet_ports": 1
-  },
+  "last_verified": "2026-12-30",
   "markets": [
     "global"
   ],
-  "cloud_dependency": "local"
+  "cloud_dependency": "local",
+  "night_vision": {
+    "min_lux": 0.0025,
+    "min_lux_color": 0.013
+  }
 }

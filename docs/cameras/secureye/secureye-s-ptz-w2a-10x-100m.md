@@ -6,22 +6,28 @@
 | Model | S-PTZ-W2A-10X-100M |
 | Type | ptz |
 | Connectivity | coax |
-| Resolution | 1080p (2MP, 1920×1080) |
-| Sensor | 1/3" CMOS |
+| Resolution | 1080p (1920x1080) (2MP, 1920×1080) |
+| Sensor | 1/3" CMOS 2MP (NVP2441 + SONY 323) |
 | Lens | 1× 5.1-51mm |
 | Night vision | ir (100m) |
-| Power | 12V 2A |
+| Power | 12V 2A (adapter not included) |
 | Protocols | hdcvi |
 | IP rating | IP66 |
-| Operating temp | -40°C to +60°C°C |
+| Operating temp | -40 to 60°C |
+
+## Streams
+
+| Stream | Resolution | FPS | Codec |
+|--------|-----------|-----|-------|
+| main | 1920x1080 | 30 | — |
 
 ## Features
 
-- 4-in-1 AHD/TVI/CVI/CVBS PTZ bullet camera
-- 10X optical zoom (f=5.1-51mm)
-- 220 preset points, A-B scan, 3 guard tour groups
-- pan 0-200, tilt -45 to 40; pan speed 0-30/s
-- auto flip, OSD menu, total metal housing
+- 2MP 4-in-1 (AHD/CVI/TVI/CVBS selectable) PTZ bullet camera
+- 10x optical zoom (5.1-51 mm)
+- IR distance up to 100 m (4 IR LED + 2 laser LED)
+- Pan 0-200, tilt -45 to 40, pan speed 0-30/s, tilt 0-25/s, auto flip
+- 220 presets, A-B scan, 3 guard tours, coaxial control, OSD menu, total metal housing
 
 ## Sources
 

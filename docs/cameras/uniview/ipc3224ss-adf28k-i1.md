@@ -4,12 +4,12 @@
 |-------|------|
 | Brand | Uniview |
 | Model | IPC3224SS-ADF28K-I1 |
-| Type | dome |
+| Type | dual-lens |
 | Connectivity | ethernet |
 | Resolution | 4MP (4MP, 2688×1520) |
 | Sensor | 1/3.0" CMOS |
-| Lens | 1× 2.8mm F1.6 |
-| Field of view | 97.68 horizontal, 52.67 vertical, 102.52 diagonal° |
+| Lens | 2× 2.8mm F1.6 |
+| Field of view | 97.68° |
 | Night vision | ir (30m), 0.002 lux color |
 | Power | PoE (IEEE 802.3af) / DC 12V |
 | Storage | microSD ≤ 512GB, NVR |
@@ -23,8 +23,9 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 2688x1520 | 25 | H.265 |
-| sub | 1280x720 | 30 | H.265 |
+| main | 2688x1520 | 25 | — |
+| sub | 1280x720 | 30 | — |
+| third | 720x576 | 30 | — |
 
 ## Features
 

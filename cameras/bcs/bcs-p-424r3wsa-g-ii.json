@@ -6,61 +6,108 @@
   "connectivity": [
     "ethernet"
   ],
-  "sensor": "1/1.8\" PS CMOS",
+  "power_source": [
+    "poe",
+    "dc"
+  ],
   "resolution": {
     "megapixels": 4,
+    "max_width": 2688,
+    "max_height": 1520,
     "label": "4MP"
   },
-  "video": {
-    "codecs": [
-      "H.265+",
-      "H.264+",
-      "MJPEG"
-    ]
-  },
+  "sensor": "1/1.8\" CMOS",
   "lens": {
     "count": 1,
     "focal_length_mm": "4",
-    "aperture": "F1.6",
-    "varifocal": false
+    "varifocal": false,
+    "aperture": "F1.6"
+  },
+  "field_of_view_deg": "94.7",
+  "video": {
+    "codecs": [
+      "H.265",
+      "H.265+",
+      "H.264",
+      "H.264+",
+      "MJPEG"
+    ],
+    "max_fps": 30,
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "2688x1520",
+        "fps": 30
+      },
+      {
+        "name": "sub",
+        "resolution": "1280x720",
+        "fps": 30
+      },
+      {
+        "name": "third",
+        "resolution": "704x576",
+        "fps": 30
+      }
+    ]
   },
   "night_vision": {
     "type": "ir",
     "range_m": 50
   },
-  "ip_rating": "IP67",
-  "ik_rating": "IK10",
-  "environment": [
-    "outdoor"
-  ],
   "storage": {
     "onboard": true,
-    "nvr_compatible": true,
     "max_microsd_gb": 256
   },
   "protocols": [
     "rtsp",
     "onvif"
   ],
-  "power_source": [
-    "poe",
-    "dc"
-  ],
-  "power": {
-    "method": "DC 12V, PoE",
-    "voltage": "12 VDC"
+  "network": {
+    "ethernet_speed_mbps": 100
   },
-  "operating_temp_c": "-40°C ~ +60°C",
+  "power": {
+    "method": "12V DC / PoE (802.3af)",
+    "consumption_w": 8.5
+  },
+  "ip_rating": "IP67",
+  "ik_rating": "IK10",
+  "operating_temp_c": "-40 to 60",
+  "dimensions_mm": "Ø245.6 x 85.7 x 85.4",
+  "weight_g": 900,
+  "environment": [
+    "outdoor"
+  ],
   "features": [
-    "120 dB WDR",
+    "WDR (120 dB)",
+    "HLC",
     "Defog",
+    "Ultra DNR",
     "ROI",
-    "intelligent detection (line crossing, intrusion, perimeter)",
-    "microSD up to 256 GB",
+    "motion detection",
+    "privacy masks",
+    "line crossing",
+    "intrusion detection",
+    "abandoned/missing object detection",
+    "audio detection",
+    "perimeter protection",
+    "object recognition",
+    "face detection",
+    "people counting",
     "audio in/out",
     "alarm in/out",
-    "ONVIF, P2P, BCS NVR compatible"
+    "ONVIF Profile S/G/T",
+    "metal housing",
+    "graphite housing"
   ],
+  "sources": [
+    "https://bcs.pl/pl/archiwum/635-bcs-p-424r3wsa-ii-g.html"
+  ],
+  "last_verified": "2026-12-30",
+  "markets": [
+    "eu"
+  ],
+  "cloud_dependency": "local",
   "configs": {
     "frigate": {
       "rtsp_url_template": "rtsp://{user}:{pass}@{ip}:554/cam/realmonitor?channel=1&subtype=0",
@@ -77,13 +124,5 @@
       "profile": "Dahua",
       "notes": "BCS is Dahua-OEM; use Dahua RTSP/ONVIF profile."
     }
-  },
-  "sources": [
-    "https://web.archive.org/web/20211206151109/https://www.bcscctv.pl/bcs-p-424r3wsa-g-ii-kamera-tubowa-4mpx-bcs-point-promiennik-ir-50m-funkcje-inteligentne-detekcja-microsd-256gb.html"
-  ],
-  "last_verified": "2026-09-25",
-  "markets": [
-    "eu"
-  ],
-  "cloud_dependency": "local"
+  }
 }

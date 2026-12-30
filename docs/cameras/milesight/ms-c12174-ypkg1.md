@@ -18,7 +18,7 @@
 | Protocols | onvif, rtsp |
 | IP rating | IP67 |
 | IK rating | IK10 |
-| Two-way audio | Yes |
+| Two-way audio | No |
 | Operating temp | -40 to 60°C |
 
 ## Streams
@@ -26,6 +26,7 @@
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
 | main | 3520x3520 | 30 | H.265 |
+| sub | 720x720 | 30 | — |
 
 ## Features
 

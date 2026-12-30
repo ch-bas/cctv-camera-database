@@ -11,20 +11,14 @@
 | Resolution | 24MP combined (3x 8MP / 4K sensors, 270 degree max FOV) (24MP, 11520×2160) |
 | Sensor | 1/2.8" CMOS |
 | Lens | 3× 3.3-5.7mm F1.5-F1.9 |
-| Field of view | 58-106 horizontal, 32-55 vertical (per sensor, 16:9)° |
-| Night vision | ir (30m), 0.016 lux, 0.02 lux color |
-| Power | PoE+ (802.3at Type 2) / 24 VDC / 24 VAC |
+| Field of view | 106-58° |
+| Night vision | none, 0.016 lux, 0.02 lux color |
+| Power | PoE+ (IEEE 802.3at Type 2); PoE++ (802.3bt Type 3) with optional IR illuminator; 24 VDC / 24 VAC |
 | Storage | NVR |
 | Protocols | onvif, rtsp |
 | IP rating | IP66/IP67 |
 | IK rating | IK10 |
-| Two-way audio | No |
-
-## Streams
-
-| Stream | Resolution | FPS | Codec |
-|--------|-----------|-----|-------|
-| main | 11520x2160 | 24 | H.265 |
+| Operating temp | -40 to 60°C |
 
 ## Features
 
@@ -46,6 +40,7 @@
 - Modular design: camera module works with Pendant, Surface, or In-Ceiling mount adapters (sold separately)
 - Optional IR illuminator ring (850nm, 30m range) available for Surface/Pendant mounts
 - Certifications: UL, cUL, CE, ROHS, RCM, BIS, UKCA, NOM, KC
+- IP66/IP67 and -40 to 60 C operating with surface/pendant mount; IP5X dust-only and -10 to 50 C with in-ceiling mount (DC1)
 
 ## Sources
 

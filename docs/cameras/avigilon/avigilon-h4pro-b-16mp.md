@@ -11,11 +11,10 @@
 | Resolution | 5K (16MP) (16MP, 4944×3280) |
 | Sensor | 27.2 mm (Type 1.8) progressive scan CMOS |
 | Lens | 1× |
-| Night vision | none, 0.005 lux |
+| Night vision | none |
 | Power | PoE (IEEE 802.3af Class 3) / 12 VDC / 24 VAC |
-| Storage | microSD ≤ 64GB, NVR |
+| Storage | NVR |
 | Protocols | onvif, rtsp, http |
-| Two-way audio | No |
 | Operating temp | -10 to 50°C |
 
 ## Streams
@@ -42,6 +41,7 @@
 - 3V Manganese Lithium RTC backup battery
 - Optional outdoor enclosures available separately (ES-HD-HWS, ES-HD-CWS, etc.)
 - Certifications: UL, cUL, CE, RoHS, WEEE, RCM, EAC, KC, BIS
+- Minimum illumination 0.005 lux (at F1.4)
 
 ## Sources
 

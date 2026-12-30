@@ -9,9 +9,9 @@
 | Resolution | 4MP (4MP, 2560×1440) |
 | Sensor | 1/3.0" CMOS |
 | Lens | 1× 2.8mm F2.1 |
-| Field of view | 97 horizontal, 52.2 vertical, 107.5 diagonal (2.8mm)° |
+| Field of view | 97° |
 | Night vision | ir (30m), 0.01 lux color |
-| Power | PoE (IEEE 802.3af) / DC 12V |
+| Power | DC 12 V±25%, PoE (IEEE 802.3af) |
 | Storage | microSD ≤ 512GB, NVR |
 | Protocols | onvif, rtsp |
 | IP rating | IP67 |
@@ -23,14 +23,13 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 2560x1440 | 25 | H.265 |
-| sub | 640x360 | 30 | H.265 |
+| main | 2560x1440 | 25 | — |
+| sub | 720x576 | 30 | — |
 
 ## Features
 
 - Smart IR (up to 30m)
 - Ultra 265 (U-code) smart encoding
-- human body detection
 - DWDR / HLC / BLC / digital defog
 - IK10 vandal-resistant
 

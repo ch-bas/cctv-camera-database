@@ -1,5 +1,7 @@
 # TVT Digital TD-7555AE3
 
+*Also known as: TD-7555AE3(D/AZ/SW/AR3)*
+
 | Field | Spec |
 |-------|------|
 | Brand | TVT Digital |
@@ -10,17 +12,20 @@
 | Sensor | 1/2.5" CMOS |
 | Lens | 1× 2.8-12mm F1.2 |
 | Night vision | ir (50m), 0.01 lux color |
-| Power | DC12V |
+| Power | DC12V ( ± 15% ) |
 | Storage | NVR |
 | IP rating | IP67 |
-| Operating temp | -30 to 60°C |
+| Operating temp | -30 to 50°C |
 
 ## Features
 
-- AHD / TVI / CVI standard and CVBS output
-- up to 1500 TVL
-- smart IR supplement
-- OSD via coaxial control (UTC)
+- AHD / TVI / CVI / CVBS output
+- Up to 1500 TVL
+- 30 ~ 50m IR night view distance
+- ICR day/night
+- Digital WDR, 2D DNR, BLC, HLC
+- Smart LED
+- OSD (COC control)
 
 ## Sources
 

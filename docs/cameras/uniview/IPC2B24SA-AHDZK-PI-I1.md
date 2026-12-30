@@ -9,7 +9,7 @@
 | Resolution | 4MP (4MP, 2688×1520) |
 | Sensor | 1/2.8" CMOS |
 | Lens | 1× 2.7-13.5mm F1.6 |
-| Field of view | 31.0-98.7 horizontal° |
+| Field of view | 98.7-31 horizontal° |
 | Night vision | ir (80m), 0.003 lux color |
 | Power | PoE (IEEE 802.3af) / DC 12V |
 | Storage | microSD ≤ 512GB, NVR |
@@ -25,6 +25,7 @@
 |--------|-----------|-----|-------|
 | main | 2688x1520 | 60 | — |
 | sub | 1920x1080 | 60 | — |
+| third | 720x576 | 60 | — |
 
 ## Features
 

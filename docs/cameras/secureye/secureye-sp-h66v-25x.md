@@ -10,7 +10,7 @@
 | Sensor | Panorama 1/1.8" CMOS + Detail 1/2.7" CMOS |
 | Lens | 2× 3.3 / 4.8-120mm F1.0 / F1.67-F3.67 |
 | Field of view | Panorama 190 H / Detail 58-2.8 H° |
-| Night vision | hybrid (150m), 0.001 lux color |
+| Night vision | hybrid (150m) |
 | Power | AC24V / DC24V / PoE 802.3bt |
 | Storage | microSD ≤ 512GB |
 | Protocols | onvif, rtsp, rtmp, http |
@@ -21,8 +21,11 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main-panorama | 3840x1568 | 25 | H.265 |
-| main-detail | 2560x1440 | 25 | H.265 |
+| main-panorama | 3840x1568 | 30 | — |
+| main-detail | 2560x1440 | 30 | — |
+| sub-panorama | 1200x488 | 30 | — |
+| sub-detail | 704x480 | 30 | — |
+| third-detail | 704x480 | 30 | — |
 
 ## Features
 

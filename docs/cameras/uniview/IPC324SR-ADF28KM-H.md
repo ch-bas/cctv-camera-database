@@ -6,14 +6,14 @@
 | Model | IPC324SR-ADF28KM-H |
 | Type | dome |
 | Connectivity | ethernet |
-| Resolution | 4MP (4MP, 2560×1440) |
+| Resolution | 4MP (4MP, 2688×1520) |
 | Sensor | 1/3.0" CMOS |
 | Lens | 1× 2.8mm F1.6 |
-| Field of view | 97 horizontal° |
+| Field of view | 97.0° |
 | Night vision | ir (30m), 0.003 lux color |
 | Power | PoE (IEEE 802.3af) / DC 12V |
 | Storage | microSD ≤ 512GB, NVR |
-| Protocols | onvif, rtsp |
+| Protocols | onvif, rtsp, rtmp, http |
 | IP rating | IP67 |
 | IK rating | IK10 |
 | Two-way audio | No |
@@ -23,17 +23,20 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 2560x1440 | 30 | — |
+| main | 2688x1520 | 30 | — |
 | sub | 1280x720 | 30 | — |
 
 ## Features
 
 - EasyStar low-light technology
+- 120 dB WDR
 - smart IR
 - 9:16 corridor mode
 - built-in mic
 - IK10 vandal resistant
 - 3-axis adjustment
+- HLC
+- BLC
 
 ## Sources
 

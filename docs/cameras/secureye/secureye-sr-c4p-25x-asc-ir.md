@@ -14,15 +14,15 @@
 | Storage | microSD ≤ 512GB, NVR |
 | Protocols | onvif, rtsp, rtmp, http |
 | Two-way audio | Yes |
-| Operating temp | -40°C to +65°C°C |
+| Operating temp | -40 to 65°C |
 
 ## Streams
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 2688x1520 | 30 | H.265 |
-| sub | 1280x720 | 30 | H.265 |
-| third | 720x576 | 30 | H.265 |
+| main | 2688x1520 | 30 | — |
+| sub | 1280x720 | 30 | — |
+| third | 720x576 | 30 | — |
 
 ## Features
 

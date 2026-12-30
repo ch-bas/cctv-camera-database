@@ -9,20 +9,25 @@
   ],
   "resolution": {
     "megapixels": 6,
-    "label": "6MP (3072x2048)"
+    "label": "6MP",
+    "max_width": 3072,
+    "max_height": 2048
   },
-  "sensor": "1/1.8\" CMOS, 6MP",
+  "sensor": "1/1.8\" CMOS, 6MP (3072x2048), progressive scan (color day or B/W night variant)",
   "lens": {
     "count": 1,
-    "aperture": "f/1.8",
+    "aperture": "F1.8",
     "varifocal": false
   },
-  "field_of_view_deg": "103h",
+  "field_of_view_deg": "103-15",
   "night_vision": {
-    "type": "none"
+    "min_lux": 0.02,
+    "min_lux_color": 0.1
   },
   "power": {
-    "method": "PoE 802.3af Class 3"
+    "method": "PoE (IEEE 802.3af, Class 2 or 3, factory setting Class 3)",
+    "consumption_w": 5,
+    "poe_class": 3
   },
   "power_source": [
     "poe"
@@ -30,7 +35,7 @@
   "storage": {
     "onboard": true,
     "nvr_compatible": true,
-    "cloud": false
+    "notes": "Internal DVR on microSD (4 GB ex works); externally via USB device and NAS."
   },
   "protocols": [
     "onvif",
@@ -56,13 +61,19 @@
       {
         "name": "main",
         "resolution": "3072x2048",
-        "fps": 12,
+        "fps": 4,
         "codec": "MJPEG"
       },
       {
         "name": "sub",
         "resolution": "2048x1536",
         "fps": 20,
+        "codec": "H.264"
+      },
+      {
+        "name": "full-hd",
+        "resolution": "1920x1080",
+        "fps": 25,
         "codec": "H.264"
       }
     ]
@@ -71,14 +82,15 @@
     "MOBOTIX v26B Indoor Dome (vandal dome)",
     "MOBOTIX Mx6 2nd generation platform (MxBus)",
     "six interchangeable HD lenses (103 to 15 field of view)",
-    "manual lens tilt 0 to 90",
-    "IK10 vandal resistant (IK10+ with vandalism set)",
+    "manual lens tilt 0 to -90 deg",
+    "IP20; IK10 without accessories, IK08 with on-wall set, IK10+ with vandalism set",
     "MxPEG codec",
     "MxAnalytics video analytics",
     "ONVIF Profile S",
     "edge microSD storage",
     "audio via optional On-Wall Set with Audio",
-    "black or white housing"
+    "black or white housing",
+    "integrated vibration (shock) and temperature sensor"
   ],
   "sources": [
     "https://www.mobotix.com/en/support/download-center/documentation/technical-data-sheets",
@@ -105,7 +117,7 @@
       "notes": "Select 'Mobotix' profile. Uses MxPEG codec by default; switch to H.264 in camera settings for Blue Iris."
     }
   },
-  "last_verified": "2026-10-01",
+  "last_verified": "2026-12-30",
   "environment": [
     "indoor"
   ],

@@ -11,21 +11,20 @@
 | Resolution | 1MP (1MP, 1280×720) |
 | Sensor | 1/2.7" progressive scan CMOS |
 | Lens | 1× 9-22mm F1.6 |
-| Field of view | 15-35 horizontal° |
+| Field of view | 35-15° |
 | Night vision | none, 0.04 lux, 0.4 lux color |
 | Power | PoE (802.3af Class 3), 24 VAC, or 12 VDC |
 | Storage | NVR |
 | Protocols | onvif, rtsp, http |
 | IP rating | IP66 |
 | IK rating | IK10 |
-| Two-way audio | No |
 | Operating temp | -30 to 50°C |
 
 ## Streams
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 1280x720 | 20 | H.264 |
+| main | 1280x720 | 30 | H.264 |
 
 ## Features
 
@@ -34,6 +33,8 @@
 - ONVIF compliant (v1.02, 2.00, Profile S)
 - 360° pan, 180° tilt, 180° azimuth adjustment
 - Analog video output (NTSC/PAL)
+- Line-level audio input and output (3.5 mm A/V mini-jack), G.711
+- Alarm input and output
 
 ## Sources
 

@@ -8,9 +8,8 @@
 | Connectivity | ethernet |
 | Resolution | 2MP (2MP, 1920×1080) |
 | Sensor | 1/2" progressive CMOS |
-| Night vision | none, 0.01 lux color |
+| Night vision | none |
 | Power | PoE, DC 12V, AC 24V |
-| Storage | NVR |
 | Protocols | onvif, rtsp |
 | Two-way audio | Yes |
 | Operating temp | -10 to 60°C |
@@ -22,11 +21,12 @@
 - Smart Stream III
 - 60 fps at 1080p
 - Attribute extraction (people/vehicle)
-- Interchangeable C/CS lens
+- i-CS / P-iris / DC-iris lens support
 
 ## Sources
 
 - https://www.vivotek.com/resource/download-center/product/download/70854
+- https://download.vivotek.com/downloadfile/downloads/datasheets/ip9165-lpc-v2datasheet_en.pdf
 
 ---
 *Auto-generated from vivotek-ip9165-lpc-v2.json — do not edit by hand.*

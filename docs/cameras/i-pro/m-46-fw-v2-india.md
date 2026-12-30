@@ -4,12 +4,12 @@
 |-------|------|
 | Brand | i-PRO |
 | Model | M-46-FW-V2-INDIA |
-| Type | bullet |
+| Type | dome |
 | Connectivity | ethernet |
 | Resolution | (4.1MP, 2688×1520) |
 | Sensor | 1/2.7", 5.0 Megapixel, Progressive Scan, CMOS |
 | Lens | 1× 2.8mm F1.6 |
-| Field of view | 112.9 H / 59.1 V / 121.2 D° |
+| Field of view | 112.9° |
 | Night vision | ir (30m), 0.003 lux color |
 | Storage | microSD ≤ 256GB |
 | Protocols | rtsp |
@@ -22,7 +22,7 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 2688x1520 | 25 | H.265 |
+| main | 2688x1520 | 25 | — |
 
 ## Sources
 

@@ -16,27 +16,33 @@
 | Storage | NVR |
 | Protocols | onvif, rtsp |
 | IP rating | IP66 |
-| Two-way audio | No |
 | Operating temp | -20 to 50°C |
 
 ## Streams
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 2592x1944 | 30 | H.265 |
+| main | 2592x1944 | 30 | — |
 
 ## Features
 
 - Transcendent Series
 - 3.3-12mm motorized varifocal lens
-- 2 high power IR LEDs (100')
+- 2 high power IR LEDs (up to 100 ft)
 - 120dB Super WDR
-- XD-DNR
+- true day/night (ICR)
+- XD-DNR (2D-DNR + 3D-DNR)
+- H.265/H.264/MJPEG triple streaming
 - secondary CVBS video output
+- audio input (one-way)
 - Face Detection
-- People Counting
+- Object Removal / Museum Search
 - Line Crossing
-- Area Intrusion Detection
+- Smart Intrusion / People Intrusion
+- People Counting
+- Crowd Density
+- ROI (up to 8 areas)
+- ONVIF compliant
 
 ## Sources
 

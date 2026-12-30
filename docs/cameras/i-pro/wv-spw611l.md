@@ -8,9 +8,9 @@
 | Connectivity | ethernet |
 | Resolution | (1.3MP, 1280×960) |
 | Sensor | Approx. 1/3 type MOS image sensor |
-| Lens | 1× 2.8-10mm F1.3 |
-| Field of view | 96.2° |
-| Night vision | ir, 0.003 lux, 0.01 lux color |
+| Lens | 1× 2.8-10mm F1.3-F3.0 |
+| Field of view | 96.2-28.4° |
+| Night vision | ir (30m), 0.003 lux, 0.01 lux color |
 | Power | PoE (IEEE 802.3af) / DC12V |
 | Storage | microSD ≤ 64GB, NVR |
 | Protocols | onvif, rtsp |
@@ -22,7 +22,7 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 1280x960 | 60 | H.264 |
+| main | 1280x960 | 30 | H.264 |
 
 ## Features
 

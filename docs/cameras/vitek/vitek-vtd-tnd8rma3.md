@@ -10,11 +10,11 @@
 | Connectivity | ethernet |
 | Resolution | 4K (8MP, 3840×2160) |
 | Sensor | 1/1.8" 8.0 Megapixel [4K] Progressive Scan CMOS |
-| Lens | 1× 2.8-12mm F1.5 |
-| Night vision | ir (50m), 0.01 lux color |
+| Lens | 1× 2.8-12mm |
+| Night vision | ir (50m) |
 | Power | 12VDC / PoE |
 | Storage | microSD ≤ 256GB, NVR |
-| Protocols | onvif, rtsp |
+| Protocols | onvif |
 | IP rating | IP67 |
 | IK rating | IK10 |
 | Two-way audio | No |
@@ -24,7 +24,7 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 3840x2160 | 30 | H.265 |
+| main | 3840x2160 | 30 | — |
 
 ## Features
 
@@ -41,6 +41,9 @@
 - Audio In/Out
 - Alarm In/Out
 - Built-in Microphone
+- Abnormal Video Detection
+- HLC / BLC / Defog
+- Motorized varifocal lens
 
 ## Sources
 

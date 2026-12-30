@@ -10,32 +10,35 @@
 | Connectivity | ethernet |
 | Resolution | 5MP (5MP, 2560×1920) |
 | Sensor | 1/1.8" 5MP CMOS |
-| Lens | 1× C/CS-mountmm |
+| Lens | 1× |
 | Night vision | ir (100m), 0.0001 lux, 0.001 lux color |
-| Power | 12 VDC / PoE 802.3af |
+| Power | 12V DC / PoE IEEE 802.3af |
 | Storage | microSD ≤ 128GB, NVR |
 | Protocols | onvif, rtsp |
 | IP rating | IP68 |
 | IK rating | IK10 |
 | Two-way audio | Yes |
 | Operating temp | -30 to 60°C |
-| Released | 2016 |
 
 ## Streams
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 2560x1920 | 30 | H.265 |
-| sub | 640x480 | 30 | H.265 |
+| main | 2560x1920 | 30 | — |
+| sub | 640x480 | — | — |
 
 ## Features
 
-- License Plate Recognition (LPR) module
+- License Plate Recognition (LPR) box camera
+- C/CS-mount lens (purchased separately)
+- 5MP at 30 fps, 1080p at 60 fps
 - Smart Codec + H.265 (up to 80% bandwidth saving)
-- 100dB WDR
-- Starlight low-light sensor
+- 100dB WDR, 3D DNR, Defog
+- Starlight Sony sensor
 - 100m IR range
-- corridor mode / ROI / ONVIF 2.4 & Profile S
+- Two-way audio (full duplex)
+- Outdoor enclosure with built-in fan & heater and IR module included
+- Corridor mode / ROI / ONVIF 2.4 & Profile S
 
 ## Sources
 

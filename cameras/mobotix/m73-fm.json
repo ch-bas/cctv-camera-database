@@ -19,23 +19,19 @@
     "max_height": 2160
   },
   "sensor": "Optical up to 4K UHD 3840x2160 1/1.8\"; thermal uncooled microbolometer VGA 640x480, NETD typ. 30 mK, 12 um pixel pitch, spectral 7.5-13.5 um",
-  "lens": {
-    "count": 2,
-    "focal_length_mm": "Interchangeable thermal + optical sensor modules (VGA 95 deg)",
-    "varifocal": false
-  },
   "night_vision": {
-    "type": "hybrid",
-    "min_lux_color": 0.005
+    "min_lux_color": 0.005,
+    "min_lux": 0.001
   },
   "power": {
-    "method": "PoE Plus (802.3at) Class 4 / 24 VDC"
+    "method": "PoE Plus (802.3at) Class 4 / 24 VDC",
+    "consumption_w": 25,
+    "poe_class": 4
   },
   "storage": {
     "onboard": true,
     "max_microsd_gb": 2048,
-    "nvr_compatible": true,
-    "cloud": false
+    "nvr_compatible": true
   },
   "protocols": [
     "onvif",
@@ -46,11 +42,6 @@
   "operating_temp_c": "-30 to 65",
   "dimensions_mm": "228 x 153 x 232 (h x w x d)",
   "weight_g": 2700,
-  "audio": {
-    "microphone": true,
-    "speaker": true,
-    "two_way": true
-  },
   "video": {
     "codecs": [
       "H.265",
@@ -62,13 +53,12 @@
       {
         "name": "main",
         "resolution": "3840x2160",
-        "fps": 30,
-        "codec": "H.265"
+        "fps": 30
       },
       {
         "name": "thermal",
         "resolution": "640x480",
-        "codec": "H.265"
+        "fps": 30
       }
     ]
   },
@@ -83,8 +73,11 @@
     "MxThermalValidation / MxAdvancedRadiometry apps",
     "WDR up to 120 dB",
     "MxPEG / H.265, MxFFS edge storage up to 2 TB",
-    "integrated microphone and speaker (Multisense)",
-    "IP66 / IK10, weatherproof"
+    "IP66 / IK10, weatherproof",
+    "thermal module 640R050: 95 deg HFOV, 4.9 mm f/1.1",
+    "verified detection distance up to 50 m (0-15 deg off-axis)",
+    "4-20 mA, alarm/fault and trouble relays",
+    "optional audio module Mx-F-AUDA"
   ],
   "sources": [
     "https://www.mobotix.com/en/support/download-center/documentation/technical-data-sheets",
@@ -112,7 +105,7 @@
       "notes": "Add via ONVIF integration (Profile G/S/T). Mobotix default RTSP path may vary; confirm the stream path in the camera web UI."
     }
   },
-  "last_verified": "2026-10-01",
+  "last_verified": "2026-12-30",
   "environment": [
     "outdoor"
   ],

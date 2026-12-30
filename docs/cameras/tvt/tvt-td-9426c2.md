@@ -12,7 +12,7 @@
 | Sensor | 1/2.8" CMOS |
 | Lens | 1× 3.6mm F1.0 |
 | Field of view | 84.6 H / 45.9 V / 100 D° |
-| Night vision | color (40m), 0.002 lux |
+| Night vision | color (40m) |
 | Power | DC12V / PoE |
 | Storage | microSD ≤ 256GB, NVR |
 | Protocols | onvif, rtsp, rtmp, http |
@@ -36,7 +36,6 @@
 ## Sources
 
 - https://cn.tvt.net.cn/products/1223.html
-- https://www.manualslib.com/manual/2558336/Tvt-Digital-Td-5422e1.html?page=58
 
 ---
 *Auto-generated from tvt-td-9426c2.json — do not edit by hand.*

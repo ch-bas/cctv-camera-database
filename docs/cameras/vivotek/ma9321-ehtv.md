@@ -8,11 +8,10 @@
 | Connectivity | ethernet |
 | Resolution | 20MP (5MP x4) (20MP, 2688×1920) |
 | Sensor | 1/2.7" progressive CMOS |
-| Lens | 4× 3.7~7.7mm F1.9 |
-| Field of view | 84.4~40° |
-| Night vision | none, 0.095 lux color |
+| Lens | 4× 3.7-7.7mm F1.9-F2.9 |
+| Field of view | 84.4-40° |
+| Night vision | none, 0.005 lux, 0.095 lux color |
 | Power | PoE (802.3at Class 4) / AC 24V |
-| Storage | microSD ≤ 256GB |
 | Protocols | onvif, rtsp |
 | IP rating | IP66 |
 | IK rating | IK10 |
@@ -31,6 +30,7 @@
 ## Sources
 
 - https://www.vivotek.com/resource/download-center/product/download/68956
+- https://web.archive.org/web/20240607033516id_/http://download.vivotek.com/downloadfile/downloads/datasheets/ma9321-ehtvdatasheet_en.pdf
 
 ---
 *Auto-generated from vivotek-ma9321-ehtv.json — do not edit by hand.*

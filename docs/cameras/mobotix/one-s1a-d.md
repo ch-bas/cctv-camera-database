@@ -11,7 +11,8 @@
 | Resolution | 4K UHD per sensor (dual) (8MP, 3840×2160) |
 | Sensor | 2x 1/1.8" 4K UHD Day & Night sensor modules |
 | Lens | 2× |
-| Power | PoE 802.3af |
+| Night vision | 0.005 lux color |
+| Power | PoE (802.3af) Class 3 / 12-24 VDC |
 | Storage | microSD ≤ 2048GB, NVR |
 | Protocols | onvif, rtsp |
 | IP rating | IP66 |
@@ -24,7 +25,7 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 3840x2160 | 30 | H.265 |
+| main | 3840x2160 | 30 | — |
 
 ## Features
 
@@ -42,6 +43,7 @@
 - 2TB microSD edge storage
 - low power (<10W dual operation)
 - vehicle / mobile / industrial deployment
+- sensor modules sold separately: fixed lenses 120/95/60/45/30/15 deg
 
 ## Sources
 

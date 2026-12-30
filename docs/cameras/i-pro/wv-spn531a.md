@@ -6,7 +6,7 @@
 | Model | WV-SPN531A |
 | Type | box |
 | Connectivity | ethernet |
-| Resolution | (2MP, 1920×1080) |
+| Resolution | (3.1MP, 2048×1536) |
 | Sensor | Approx. 1/3 type MOS image sensor |
 | Night vision | 0.01 lux, 0.04 lux color |
 | Power | PoE (IEEE 802.3af) / DC12V |
@@ -19,7 +19,7 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 1920x1080 | 60 | H.264 |
+| main | 2048x1536 | 30 | H.264 |
 
 ## Sources
 

@@ -8,10 +8,10 @@
 | Connectivity | ethernet |
 | Resolution | 8MP (8MP, 3840×2160) |
 | Sensor | 1/1.8" Progressive Scan CMOS |
-| Lens | 1× 2.8, 4mm F1.0 |
-| Field of view | H: 112 (2.8mm), 93 (4mm)° |
-| Night vision | ir (40m), 0.0008 lux color |
-| Storage | microSD ≤ 1000GB |
+| Lens | 1× 2.8mm F1.0 |
+| Field of view | 112° |
+| Night vision | hybrid (40m), 0.0008 lux color |
+| Storage | microSD ≤ 1024GB |
 | Protocols | rtsp, onvif |
 | IP rating | IP67 |
 | IK rating | IK10 |
@@ -22,7 +22,9 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 3840x2160 | 30 | H.265 |
+| main | 3840x2160 | 30 | — |
+| sub | 704x576 | 30 | — |
+| third | 1920x1080 | 30 | — |
 
 ## Features
 

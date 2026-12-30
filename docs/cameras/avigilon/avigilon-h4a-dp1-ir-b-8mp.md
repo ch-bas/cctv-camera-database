@@ -11,7 +11,7 @@
 | Resolution | 8MP (8MP, 3840×2160) |
 | Sensor | 1/2.3" progressive scan CMOS |
 | Lens | 1× 4.3-8mm F1.8 |
-| Field of view | 44 - 81 deg° |
+| Field of view | 81-44° |
 | Night vision | ir (15m), 0.058 lux, 0.29 lux color |
 | Power | 12 VDC +/-10% or 24 VAC +/-10% (2-pin terminal block) |
 | Storage | NVR |

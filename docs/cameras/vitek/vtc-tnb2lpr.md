@@ -11,8 +11,8 @@
 | Resolution | 1080p (2MP, 1920×1080) |
 | Sensor | 1/2.8" 2.0 Megapixel Progressive Scan CMOS |
 | Lens | 1× 7-22mm F1.6 |
-| Field of view | 44-17.6 horizontal, 25.6-10 vertical, 49.7-20.2 diagonal° |
-| Night vision | ir (99m), 0.0026 lux color |
+| Field of view | 44-17.6° |
+| Night vision | ir (99m) |
 | Power | 12VDC / PoE |
 | Storage | microSD ≤ 128GB, NVR |
 | Protocols | onvif, rtsp |
@@ -23,7 +23,8 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 1920x1080 | 30 | H.265 |
+| main | 1920x1080 | 30 | — |
+| sub | 1280x720 | 30 | — |
 
 ## Features
 
@@ -32,10 +33,17 @@
 - LPR White List (up to 10,000 plates)
 - LPR capture speed up to 44mph / 70km/h
 - 7-22mm motorized varifocal lens
-- 6 Matrix IRs (up to 325')
+- 6 Matrix IRs (up to 325 ft)
 - Starlight technology
 - 120dB WDR
-- XD-DNR
+- true day/night (ICR)
+- XD-DNR (3D-DNR + 2D-DNR)
+- HFR mode 1080p up to 60fps
+- BLC/HLC, defog
+- 1 audio in / 1 audio out
+- 1 alarm in / 1 alarm out
+- abnormal video and scene change detection
+- ONVIF compliant
 
 ## Sources
 

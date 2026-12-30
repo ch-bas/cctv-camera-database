@@ -8,10 +8,10 @@
 | Connectivity | ethernet |
 | Resolution | 6MP (6MP, 3680×1656) |
 | Sensor | 1/1.8" CMOS |
-| Lens | 1× 6-252mm F1.2 |
-| Field of view | 200 horizontal, 78 vertical, 260 diagonal° |
+| Lens | 3× 6-252mm |
+| Field of view | 59.47-2.2° |
 | Night vision | hybrid (350m), 0.0005 lux color |
-| Power | Hi-PoE (IEEE 802.3bt) / DC 24V / AC 24V |
+| Power | PoE (IEEE 802.3bt) / DC 24 V / AC 24 V |
 | Storage | microSD ≤ 512GB, NVR |
 | Protocols | onvif, rtsp |
 | IP rating | IP67 |
@@ -23,8 +23,9 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 3680x1656 | 30 | H.265 |
-| sub | 1200x536 | 30 | H.265 |
+| main | 3680x1656 | 30 | — |
+| sub | 1200x536 | 30 | — |
+| third | 960x432 | 30 | — |
 
 ## Features
 

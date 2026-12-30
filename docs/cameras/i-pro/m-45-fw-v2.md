@@ -4,22 +4,34 @@
 |-------|------|
 | Brand | i-PRO |
 | Model | M-45-FW-V2 |
-| Type | bullet |
+| Type | dome |
 | Connectivity | ethernet |
 | Resolution | (4.1MP, 2688×1520) |
 | Sensor | 1/2.7", 4.0 Megapixel, Progressive Scan, CMOS |
 | Lens | 1× 2.8mm F1.6 |
-| Field of view | 101.1 H / 55.3 V / 111.1 D° |
+| Field of view | 101.1° |
 | Night vision | ir (30m), 0.003 lux color |
 | Storage | microSD ≤ 256GB |
-| Protocols | onvif, rtsp |
+| Protocols | onvif, rtsp, http |
+| Two-way audio | No |
 | Operating temp | -30 to 55°C |
 
 ## Streams
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 2688x1520 | 30 | H.265 |
+| main | 2688x1520 | 30 | — |
+
+## Features
+
+- WDR 120dB
+- corridor mode
+- line crossing
+- intrusion detection
+- motion detection
+- tamper detection
+- audio detection
+- Smart IR
 
 ## Sources
 

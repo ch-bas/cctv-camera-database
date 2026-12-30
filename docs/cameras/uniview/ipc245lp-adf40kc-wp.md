@@ -9,7 +9,7 @@
 | Resolution | 5MP (5MP, 2880×1620) |
 | Sensor | 1/1.8" CMOS |
 | Lens | 1× 4.0mm F1.0 |
-| Field of view | 96.1 horizontal, 52.2 vertical, 113.5 diagonal° |
+| Field of view | 96.1° |
 | Night vision | color (50m), 0.0003 lux color |
 | Power | PoE (IEEE 802.3af) / DC 12V |
 | Storage | microSD ≤ 512GB, NVR |
@@ -22,16 +22,15 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 2880x1620 | 25 | H.265 |
-| sub | 1920x1080 | 30 | H.265 |
+| main | 2880x1620 | 25 | — |
+| sub | 640x360 | 30 | — |
 
 ## Features
 
 - ColorHunter 24/7 full-color (warm light 50m)
 - Wise-ISP
-- 130 dB WDR
+- 120 dB WDR
 - Smart Intrusion Prevention (human/vehicle classification)
-- people flow counting
 - Ultra 265 (U-code) smart encoding
 - 9:16 corridor mode
 

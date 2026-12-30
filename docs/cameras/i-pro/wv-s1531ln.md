@@ -8,8 +8,8 @@
 | Connectivity | ethernet |
 | Resolution | (2MP, 1920×1080) |
 | Sensor | Approx. 1/3 type MOS image sensor |
-| Lens | 1× 2.8-10mm F1.6 |
-| Field of view | 112° |
+| Lens | 1× 2.8-10mm F1.6-F3.4 |
+| Field of view | 112-31° |
 | Night vision | ir (40m), 0.006 lux, 0.012 lux color |
 | Power | PoE (IEEE 802.3af) / DC12V |
 | Storage | microSD ≤ 256GB, NVR |

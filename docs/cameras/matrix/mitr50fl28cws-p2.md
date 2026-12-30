@@ -24,7 +24,6 @@
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
 | main | 2592x1944 | 30 | H.265 |
-| stream2 | 720x576 | 30 | H.265 |
 | stream3 | 2048x1536 | 8 | MJPEG |
 | stream4 | 1920x1080 | 30 | H.265 |
 
@@ -45,7 +44,8 @@
 
 ## Sources
 
-- https://www.matrixcomsec.com
+- https://drive.google.com/file/d/1gIFKvK65Fnzi1TpF_iub6562QMs28n6m/view
+- https://www.matrixcomsec.com/resources/technical-specifications/
 
 ---
 *Auto-generated from matrix-mitr50fl28cws-p2.json — do not edit by hand.*

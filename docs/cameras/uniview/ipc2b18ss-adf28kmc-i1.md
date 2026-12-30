@@ -11,7 +11,7 @@
 | Resolution | 8MP (8MP, 3840×2160) |
 | Sensor | 1/2.8" CMOS |
 | Lens | 1× 2.8mm F1.0 |
-| Field of view | 106.5 horizontal, 57.9 vertical, 132 diagonal° |
+| Field of view | 106.5° |
 | Night vision | hybrid (40m), 0.001 lux color |
 | Power | PoE (IEEE 802.3af) / DC 12V |
 | Storage | microSD ≤ 512GB, NVR |
@@ -24,12 +24,13 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 3840x2160 | 30 | H.265 |
-| sub | 1280x720 | 30 | H.265 |
+| main | 3840x2160 | 30 | — |
+| sub | 1280x720 | 30 | — |
+| third | 720x576 | 30 | — |
 
 ## Features
 
-- dual-light (IR + warm light, 40m) / ColorHunter
+- dual light (IR + warm light, 40 m)
 - 130 dB WDR
 - Smart Intrusion Prevention (human/vehicle/non-motor vehicle classification)
 - people flow counting

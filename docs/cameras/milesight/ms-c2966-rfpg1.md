@@ -4,26 +4,28 @@
 |-------|------|
 | Brand | Milesight |
 | Model | MS-C2966-RFPG1 |
-| Type | ptz |
+| Type | bullet |
 | Connectivity | ethernet |
 | Resolution | 1080p (2MP, 1920×1080) |
 | Sensor | 1/2.8" Progressive Scan CMOS |
 | Lens | 1× 2.7-13.5mm F1.4 |
-| Field of view | H103.4 to H31.1° |
+| Field of view | 103.4-31.1° |
 | Night vision | ir (70m), 0.003 lux color |
 | Power | PoE+ (802.3at) / DC 10V~DC 28V |
 | Storage | microSD ≤ 1024GB |
 | Protocols | onvif, rtsp |
 | IP rating | IP67 |
 | IK rating | IK10 |
-| Two-way audio | No |
 | Operating temp | -40 to 60°C |
 
 ## Streams
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 1920x1080 | 60 | H.265 |
+| main | 1920x1080 | 60 | — |
+| sub | 704x576 | 60 | — |
+| third | 1920x1080 | 30 | — |
+| fourth | 1280x720 | 10 | — |
 
 ## Sources
 

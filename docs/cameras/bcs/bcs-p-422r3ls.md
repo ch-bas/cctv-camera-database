@@ -10,6 +10,7 @@
 | Sensor | 1/2.9" StarLight CMOS |
 | Lens | 1× 4.0mm F1.6 |
 | Night vision | ir (50m) |
+| Storage | microSD ≤ 128GB |
 | Protocols | rtsp, onvif |
 | IP rating | IP67 |
 

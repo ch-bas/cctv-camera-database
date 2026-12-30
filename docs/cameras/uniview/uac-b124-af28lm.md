@@ -11,11 +11,12 @@
 | Resolution | 4MP (4MP, 2560×1440) |
 | Sensor | 1/3.0" CMOS |
 | Lens | 1× 2.8mm F1.6 |
-| Field of view | 97.7 horizontal, 54.9 vertical, 111.9 diagonal (2.8mm)° |
-| Night vision | ir (40m), 0.005 lux |
+| Field of view | 97.7° |
+| Night vision | ir (40m) |
 | Power | DC 12V |
 | IP rating | IP67 |
 | Two-way audio | No |
+| Operating temp | -30 to 60°C |
 
 ## Features
 

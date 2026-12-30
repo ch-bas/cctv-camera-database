@@ -11,9 +11,9 @@
 | Resolution | 3MP (3MP, 2048×1536) |
 | Sensor | 1/2.8" progressive scan CMOS |
 | Lens | 1× 3-9mm F1.3 |
-| Field of view | 32-98 horizontal° |
+| Field of view | 98-32 horizontal° |
 | Night vision | ir (30m), 0.008 lux, 0.04 lux color |
-| Power | PoE (IEEE 802.3af Class 3) / 24V AC |
+| Power | PoE (IEEE 802.3af Class 3) / 12V DC / 24V AC |
 | Storage | NVR |
 | Protocols | onvif, rtsp |
 | IP rating | IP66 |

@@ -9,7 +9,7 @@
 | Resolution | 4MP (2560x1440) (4MP, 2560×1440) |
 | Sensor | 1/3" Progressive Scan CMOS |
 | Lens | 1× 2.8mm F1.6 |
-| Field of view | 98 H / 54 V / 114 D (2.8mm)° |
+| Field of view | 98° |
 | Night vision | hybrid (30m), 0.005 lux color |
 | Power | DC 12V / PoE (IEEE 802.3af) |
 | Protocols | onvif, rtsp, http |
@@ -37,6 +37,7 @@
 ## Sources
 
 - https://www.secureye.com/product/sg-c4d-f2a-dl-4mp-dual-light-fixed-lens-dome-network-camera-with-built-in-mic
+- https://www.secureye.com/uploads/product/4MP%20Dual%20Light%20Fixed%20lens%20Turret%20Network%20Camera%20with%20built%20in%20mic_SG-C4D-F2A-DL.pdf
 
 ---
 *Auto-generated from secureye-sg-c4d-f2a-dl.json — do not edit by hand.*

@@ -9,10 +9,9 @@
 | Type | box |
 | Connectivity | ethernet |
 | Resolution | CIF thermal 320x240 (upscaling up to 4K UHD) (0.08MP, 320×240) |
-| Sensor | Uncooled microbolometer, CIF 320x240 px, 17 um class, NETD < 65 mK, spectral 7.8-14 um |
-| Lens | 1× fixed thermal lens (up to 105 x 75 FoV)mm |
-| Field of view | up to 105 x 75° |
-| Power | PoE Plus (802.3at) Class 4 / 24 VDC |
+| Sensor | Uncooled microbolometer, CIF 320x240 px, NETD < 65 mK, spectral 7.8-14 um |
+| Lens | 1× |
+| Power | PoE Plus (802.3at) Class 4 |
 | Storage | NVR |
 | Protocols | onvif, rtsp |
 | Two-way audio | Yes |
@@ -22,12 +21,13 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 320x240 | 9 | H.265 |
+| main | 320x240 | 9 | — |
 
 ## Features
 
 - MOBOTIX 7 platform with app support
 - single-lens indoor thermal imaging
+- viewing angle up to 105 x 75 deg, 3-axis manual adjustment
 - uncooled microbolometer CIF 320x240 (upscale to 4K UHD)
 - thermal NETD < 65 mK
 - detectable temperature range -40 to 330 C

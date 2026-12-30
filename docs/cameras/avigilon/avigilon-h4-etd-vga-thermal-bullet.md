@@ -9,7 +9,7 @@
 | Resolution | VGA (0.33MP, 640×512) |
 | Sensor | 640x512 Uncooled VOx Microbolometer, 12µm pixel pitch |
 | Lens | 1× 8.7mm F1.0 |
-| Field of view | 50.7 x 40.4° |
+| Field of view | 50.7° |
 | Power | PoE (IEEE 802.3af Class 3) / 12VDC / 24VAC |
 | Storage | NVR |
 | Protocols | rtsp, http |
@@ -21,7 +21,7 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 640x512 | 9 | H.264 |
+| main | 640x512 | — | H.264 |
 
 ## Features
 
@@ -39,6 +39,7 @@
 - Automatic Flat Field Correction (FFC), thermal and temporal
 - Compatible with Avigilon Control Center (ACC) 7.10.x or higher for temperature overlay and elevated temperature alerts
 - Aluminium body, surface mount, tamper resistant housing
+- 8.6 fps imaging rate
 
 ## Sources
 

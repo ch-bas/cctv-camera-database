@@ -11,11 +11,11 @@
 | Resolution | 8MP (8MP, 3840×2160) |
 | Sensor | 1/2.3" progressive scan CMOS |
 | Lens | 1× 4.3-8mm F1.8 |
-| Field of view | 44 - 81 deg° |
+| Field of view | 81-44° |
 | Night vision | ir (15m), 0.058 lux, 0.29 lux color |
-| Power | PoE (IEEE 802.3af) Class 3 |
+| Power | 12 VDC / 24 VAC / PoE (IEEE 802.3af Class 3) |
 | Storage | NVR |
-| Protocols | onvif, rtsp |
+| Protocols | onvif, rtsp, http |
 | IP rating | IP66 |
 | IK rating | IK10 |
 | Two-way audio | No |
@@ -25,7 +25,7 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 3840x2160 | 20 | H.264 |
+| main | 3840x2160 | 30 | H.264 |
 
 ## Features
 

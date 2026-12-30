@@ -10,10 +10,10 @@
 | Sensor | 1/2" progressive CMOS |
 | Night vision | none |
 | Power | IEEE 802.3af PoE |
-| Storage | NVR |
+| Storage | microSD ≤ 128GB |
 | Protocols | onvif, rtsp |
 | Two-way audio | Yes |
-| Operating temp | -10 to 50°C |
+| Operating temp | -10 to 60°C |
 
 ## Features
 
@@ -21,11 +21,12 @@
 - WDR Pro II
 - Smart Stream III
 - Removable IR-cut filter (day/night)
-- Interchangeable-lens box design (C/CS mount)
+- i-CS lens support
 
 ## Sources
 
 - https://www.vivotek.com/resource/download-center/product/download/70836
+- https://download.vivotek.com/downloadfile/downloads/datasheets/ip9165-lpcdatasheet_en.pdf
 
 ---
 *Auto-generated from vivotek-ip9165-lpc.json — do not edit by hand.*

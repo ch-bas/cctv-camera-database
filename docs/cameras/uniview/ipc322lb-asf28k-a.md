@@ -9,7 +9,7 @@
 | Resolution | 1080p (2MP, 1920×1080) |
 | Sensor | 1/2.9" CMOS |
 | Lens | 1× 2.8mm F2.0 |
-| Field of view | 101.1 horizontal, 56.5 vertical, 117 diagonal (2.8mm)° |
+| Field of view | 101.1° |
 | Night vision | ir (30m), 0.01 lux color |
 | Power | PoE (IEEE 802.3af) / DC 12V |
 | Storage | microSD ≤ 512GB, NVR |
@@ -23,14 +23,13 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 1920x1080 | 30 | H.265 |
-| sub | 640x360 | 30 | H.265 |
+| main | 1920x1080 | 30 | — |
+| sub | 720x576 | 30 | — |
 
 ## Features
 
 - Smart IR (up to 30m)
 - Ultra 265 (U-code) smart encoding
-- human body detection
 - DWDR / HLC / BLC / digital defog
 - IK10 vandal-resistant
 

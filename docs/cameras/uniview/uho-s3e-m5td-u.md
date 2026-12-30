@@ -11,14 +11,13 @@
 | Resolution | 5MP (5MP, 2880×1620) |
 | Sensor | 1/3.0" CMOS |
 | Lens | 1× 4.0mm F2.0 |
-| Field of view | 84.0 horizontal / 47.0 vertical° |
+| Field of view | 84.0° |
 | Night vision | hybrid (10m), 0.02 lux color |
 | Power | DC 5V/1.5A via USB Type-C |
-| Storage | microSD ≤ 512GB, NVR |
+| Storage | microSD ≤ 512GB |
 | Protocols | rtsp, http |
 | Two-way audio | Yes |
 | Operating temp | -10 to 50°C |
-| Released | 2026 |
 
 ## Streams
 
@@ -39,6 +38,8 @@
 
 ## Sources
 
+- https://global.uniview.com/Products/Wireless_Camera/S_Series/Indoor_Wired_Wi-Fi_PT_Cam/Uho-S3E-M5TD-U/
+- https://ubox-eu.oss-eu-central-1.aliyuncs.com/datacenter/doc/804ee8df-3156-4d10-b477-958ee4652340/a10d8bd0-1b2c-4187-b332-cdf980a27d4b.pdf
 - https://www.uniview.com/Products/Network_Cameras/
 
 ---

@@ -9,8 +9,8 @@
 | Resolution | 4MP (4MP, 2688×1520) |
 | Sensor | 1/1.8" CMOS |
 | Lens | 1× 4mm F1.0 |
-| Field of view | 94.5 H / 50.2 V / 110.2 D° |
-| Night vision | hybrid (15m), 0.0001 lux color |
+| Field of view | 94.5° |
+| Night vision | color (15m), 0.0001 lux color |
 | Power | DC12V / PoE 802.3af |
 | Storage | microSD ≤ 512GB |
 | Protocols | onvif, rtsp, rtmp, http |
@@ -22,12 +22,13 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 2688x1520 | 25 | H.265 |
-| sub | 704x576 | 25 | H.265 |
+| main | 2688x1520 | 30 | — |
+| sub | 704x480 | 30 | — |
+| third | 1280x720 | 30 | — |
 
 ## Features
 
-- full-colour white-light
+- white-light illuminator (4 LEDs, 15m)
 - human/vehicle classification
 - 120dB WDR
 - 3D DNR

@@ -15,6 +15,7 @@
 | Power | DC12V |
 | Protocols | hdcvi |
 | IP rating | IP67 |
+| Operating temp | -30 to 60°C |
 
 ## Features
 

@@ -11,20 +11,19 @@
 | Resolution | 1080p (2MP, 1920×1080) |
 | Sensor | 1/2.8" CMOS |
 | Lens | 1× 2.8mm F2.0 |
-| Field of view | 96 H° |
+| Field of view | 96° |
 | Night vision | ir (15m), 0.005 lux, 0.05 lux color |
-| Power | 12 VDC / PoE 802.3af |
+| Power | 12V DC / PoE IEEE 802.3af |
 | Storage | NVR |
 | Protocols | onvif, rtsp |
 | IP rating | IP66 |
 | Operating temp | -30 to 50°C |
-| Released | 2011 |
 
 ## Streams
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 1920x1080 | 30 | H.264 |
+| main | 1920x1080 | 30 | — |
 
 ## Features
 
@@ -32,7 +31,7 @@
 - WDR enhanced
 - Corridor Mode
 - ROI (Region of Interest)
-- Smart IR, IR 15m range
+- IR 15m range
 - ONVIF 2.4 and Profile S compliant
 
 ## Sources

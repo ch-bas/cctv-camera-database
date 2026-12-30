@@ -19,28 +19,23 @@
     "max_height": 1944,
     "label": "5MP (2592 x 1944)"
   },
-  "sensor": "1/2.5\" 5MP CMOS, progressive scan",
+  "sensor": "1/2.5\" CMOS, 5MP (2592x1944), progressive scan",
   "lens": {
     "count": 1,
-    "focal_length_mm": "L12 hemispheric / L23 super wide-angle (exchangeable)",
     "aperture": "F2.0 (L12) / F1.8 (L23)",
     "varifocal": false
   },
-  "field_of_view_deg": "180 x 160 (L12 hemispheric) / 92 x 68 (L23 wide-angle)",
   "power": {
     "method": "PoE (IEEE 802.3af, class 2 or 3)",
-    "consumption_w": 4,
+    "consumption_w": 4.5,
     "poe_class": 3
   },
   "storage": {
     "onboard": true,
-    "max_microsd_gb": 4,
-    "nvr_compatible": true,
-    "cloud": false
+    "notes": "4 GB microSD ex works; external recording on USB device or NAS (max. 4 TB)"
   },
   "protocols": [
-    "onvif",
-    "rtsp",
+    "http",
     "mxpeg"
   ],
   "ip_rating": "IP30",
@@ -54,29 +49,30 @@
   ],
   "video": {
     "codecs": [
-      "MJPEG"
+      "MJPEG",
+      "H.264"
     ],
     "max_fps": 10,
     "streams": [
       {
         "name": "main",
         "resolution": "2592x1944",
-        "fps": 10,
-        "codec": "MJPEG"
+        "fps": 10
       }
     ]
   },
   "features": [
     "MOBOTIX legacy platform",
-    "indoor in-wall / on-wall camera",
-    "hemispheric fisheye (L12) or 92deg wide-angle (L23) lens options",
-    "MxPEG codec",
+    "indoor wall camera (15-degree tilt), in-wall or on-wall mounting",
+    "lens options L12 hemispheric fisheye (180 x 160 deg) or L23 super wide-angle (92 x 68 deg)",
+    "MxPEG codec; H.264 for SIP video only",
     "day/night color or B/W sensor variants",
-    "digital PTZ with panning",
-    "MxActivitySensor video analytics",
-    "internal DVR (microSD)",
-    "microphone (speaker optional via ExtIO)",
-    "maintenance-free, no moving parts"
+    "digital PTZ (continuous 8x zoom)",
+    "multi-streaming",
+    "MxActivitySensor / MxAnalytics video analytics",
+    "temperature, illumination and shock sensors",
+    "internal DVR (microSD / USB / NAS)",
+    "microphone (speaker optional via ExtIO)"
   ],
   "sources": [
     "https://www.mobotix.com/en/support/download-center/documentation/technical-data-sheets",
@@ -96,14 +92,15 @@
       "notes": "Add via ONVIF or generic camera (MJPEG). MxPEG requires MxManagementCenter for full features."
     }
   },
-  "release_year": 2014,
-  "last_verified": "2026-10-01",
-  "network": {
-    "ethernet_speed_mbps": 100,
-    "ethernet_ports": 1
-  },
+  "last_verified": "2026-12-30",
   "markets": [
     "global"
   ],
-  "cloud_dependency": "local"
+  "cloud_dependency": "local",
+  "night_vision": {
+    "min_lux": 0.0025,
+    "min_lux_color": 0.013
+  },
+  "dimensions_mm": "107 x 145 x 45",
+  "weight_g": 200
 }

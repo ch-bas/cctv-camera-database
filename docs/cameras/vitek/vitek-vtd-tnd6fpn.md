@@ -11,18 +11,21 @@
 | Resolution | 6MP (6MP, 3200×1800) |
 | Sensor | 1/2.5" Progressive Scan CMOS |
 | Lens | 1× 1.65mm F2.0 |
-| Field of view | 180 (wall) / 360 (ceiling)° |
-| Night vision | ir (20m), 0.01 lux color |
-| Storage | NVR |
+| Field of view | 360° |
+| Night vision | ir (20m) |
+| Power | DC12V / PoE (IEEE802.3af) |
+| Storage | microSD ≤ 256GB, NVR |
 | Protocols | onvif, rtsp |
 | IP rating | IP67 |
 | Two-way audio | Yes |
+| Operating temp | -30 to 60°C |
 
 ## Streams
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 3200x1800 | 30 | H.265+ |
+| main | 3200x1800 | — | — |
+| sub | 960x960 | 30 | — |
 
 ## Features
 

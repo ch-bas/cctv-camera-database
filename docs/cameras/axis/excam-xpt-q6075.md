@@ -9,20 +9,19 @@
 | Resolution | (2MP, 1920×1080) |
 | Sensor | 1/2.8" progressive scan RGB CMOS |
 | Lens | 1× 4.25-170mm F1.6-4.95 |
-| Field of view | 65.1-2.0 horizontal / 39.1-1.18 vertical° |
+| Field of view | 65.1-2.0° |
 | Night vision | 0.002 lux, 0.1 lux color |
-| Power | PoE+ (IEEE 802.3at Type 2 Class 4) or 100-240 V AC |
+| Power | PoE+ (IEEE 802.3at Type 2 Class 4) |
 | Storage | NVR |
 | Protocols | onvif, rtsp |
-| IP rating | IP68 |
-| Two-way audio | No |
-| Operating temp | -40 to 65°C |
+| IP rating | IP66/IP68 |
+| Operating temp | -50 to 50°C |
 
 ## Streams
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 1920x1080 | 30 | H.265 |
+| main | 1920x1080 | 60 | — |
 
 ## Features
 
@@ -31,10 +30,13 @@
 - Autotracking 2 with click-and-track
 - ASTM 316L (EN 1.4404) stainless steel casing
 - Axis Lightfinder 2.0
-- Forensic WDR
+- WDR up to 120 dB
 - Axis Zipstream
 - Orientation aid
 - ARTPEC-7 SoC
+- ONVIF Profile G, S and T
+- Pre-installed 128 GB microSDXC card
+- Included AXIS T8154 60 W SFP Midspan (100-240 V AC)
 
 ## Sources
 

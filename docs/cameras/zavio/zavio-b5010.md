@@ -11,25 +11,24 @@
 | Resolution | VGA (0.3MP, 640×480) |
 | Sensor | 1/4" progressive scan CMOS |
 | Lens | 1× 4.3mm F2.0 |
-| Field of view | 50 H° |
-| Night vision | ir (15m), 0.2 lux color |
-| Power | 12V DC / PoE 802.3af |
+| Field of view | 50° |
+| Night vision | ir (15m) |
+| Power | 12V DC / PoE IEEE 802.3af |
 | Storage | NVR |
 | Protocols | onvif, rtsp |
 | IP rating | IP67 |
-| Two-way audio | No |
 | Operating temp | -10 to 50°C |
-| Released | 2011 |
 
 ## Streams
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 640x480 | 30 | H.264 |
+| main | 640x480 | 30 | — |
 
 ## Features
 
-- VGA H.264 day/night bullet
+- VGA H.264/MPEG-4/MJPEG day/night bullet
+- 30 fps in all resolutions
 - IR LEDs 15m range with adjustable brightness
 - MicroSD local storage
 - Analog video output (BNC)

@@ -11,7 +11,7 @@
 | Resolution | 1080p (2.0MP) (2MP, 1920×1080) |
 | Sensor | WDR 1/2.8" progressive scan CMOS |
 | Lens | 1× 4.7-94mm F1.6 |
-| Field of view | 2.9-55.2° |
+| Field of view | 55.2-2.9° |
 | Night vision | none, 0.04 lux, 0.4 lux color |
 | Power | PoE (IEEE 802.3at Class 4 PoE Plus) or 24VAC/24VDC external power |
 | Protocols | onvif, rtsp |

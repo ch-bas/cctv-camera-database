@@ -10,13 +10,12 @@
 | Connectivity | ethernet |
 | Resolution | 2MP (2MP, 1920×1080) |
 | Sensor | 1/2.8" progressive scan CMOS |
-| Lens | 1× 2.95mm F/2.0 |
-| Field of view | 108 x 61 (H x V)° |
+| Lens | 1× 2.95mm F2.0 |
+| Field of view | 108° |
 | Night vision | none, 0.005 lux, 0.01 lux color |
 | Power | PoE (802.3af) |
 | Storage | NVR |
 | Protocols | onvif, rtsp, http |
-| IK rating | IK10 |
 | Operating temp | -10 to 50°C |
 
 ## Streams
@@ -24,6 +23,8 @@
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
 | main | 1920x1080 | 15 | H.264 |
+| sub | 640x360 | 15 | H.264 |
+| third | 512x288 | 10 | H.264 |
 
 ## Features
 

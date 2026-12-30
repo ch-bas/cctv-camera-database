@@ -9,8 +9,8 @@
 | Resolution | 12MP (12MP, 4000×3000) |
 | Sensor | 1/1.7" CMOS |
 | Lens | 1× 2.8-12mm F1.4 |
-| Field of view | H: 96-46, V: 70-35, D: 128-58° |
-| Night vision | ir (70m), 0.006 lux color |
+| Field of view | 96-46° |
+| Night vision | ir, 0.006 lux color |
 | Storage | microSD ≤ 512GB |
 | Protocols | rtsp, onvif |
 | IP rating | IP67 |
@@ -21,7 +21,7 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 4000x3000 | 30 | H.265 |
+| main | 4000x3000 | 30 | — |
 
 ## Features
 

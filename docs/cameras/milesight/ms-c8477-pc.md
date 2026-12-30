@@ -9,7 +9,7 @@
 | Resolution | 8MP (8MP, 5084×1520) |
 | Sensor | Dual 1/1.8" Progressive Scan CMOS |
 | Lens | 2× 4mm F1.6 |
-| Field of view | H180/V50° |
+| Field of view | 180° |
 | Night vision | ir (30m), 0.002 lux color |
 | Power | PoE (802.3at) / DC 12V |
 | Storage | microSD ≤ 1024GB |
@@ -23,13 +23,14 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 5084x1520 | 25 | H.265 |
+| main | 5084x1520 | 25 | — |
+| sub | 1160x344 | 25 | — |
+| third | 2636x788 | 25 | — |
 
 ## Features
 
 - person detection
 - vehicle detection
-- face detection
 - line crossing
 - loitering
 - region entrance

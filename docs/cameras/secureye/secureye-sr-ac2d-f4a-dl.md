@@ -8,14 +8,14 @@
 | Connectivity | coax |
 | Resolution | 1080p (2MP, 1920×1080) |
 | Sensor | 1/3" CMOS |
-| Lens | 1× 4mm |
-| Field of view | 75.1 H / 41.8 V / 86.2 D° |
-| Night vision | hybrid (20m), 0.01 lux |
+| Lens | 1× 4mm F2.0 |
+| Field of view | 75.1° |
+| Night vision | hybrid (20m) |
 | Power | DC 12V |
 | Protocols | hdcvi |
 | IP rating | IP67 |
 | Two-way audio | No |
-| Operating temp | -30°C to +60°C°C |
+| Operating temp | -30 to 60°C |
 
 ## Features
 

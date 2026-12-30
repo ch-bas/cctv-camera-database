@@ -23,18 +23,24 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 2592x1944 | 20 | H.265 |
+| main | 2592x1944 | 20 | — |
 
 ## Features
 
 - Transcendent Series
 - 2.8-12mm motorized varifocal lens
-- 2 Matrix IR LEDs (165')
+- 2 Matrix IR LEDs (up to 165 ft)
 - D-WDR
-- XD-DNR
+- true day/night (ICR)
+- XD-DNR (3D-DNR + 2D-DNR)
+- built-in microphone
+- motion detection
+- privacy masking
+- ROI (up to 3 areas)
 - Line Crossing
 - Intrusion Detection
 - Object Detection/Removal (Museum Search)
+- ONVIF compliant
 
 ## Sources
 

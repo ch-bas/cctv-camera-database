@@ -45,6 +45,19 @@ D.nvLabel = t => D.NV[t] || t;
 D.envLabel = e => e === 'indoor' ? 'Indoor' : e === 'outdoor' ? 'Outdoor' : e;
 D.envText = env => ['indoor', 'outdoor'].filter(e => (env || []).includes(e)).map(D.envLabel).join('/');
 D.list = (arr, fn) => (Array.isArray(arr) ? arr : []).map(fn || (x => x)).filter(x => x != null && x !== '').join(', ');
+/** Numbers in a field-of-view text that are not angles. */
+const FOV_NOT_ANGLE = [
+  /\b\d+:\d+\b/,                                             // aspect ratio: 16:9
+  /\b(?:ch|channels?|gen)\s*\d+(?:\/\d+)*/,                  // channel 2
+  /\b(?![hvd]\d)[a-z]+-?\d+(?:\.\d+)?/,                      // lens or model name: L12, but not H110
+  /\b\d+(?:x(?!\d)|f\b|-lens\b| repositionable\b)/,          // zoom or count: 30x, 4-lens
+  /\b[\d.]+(?:(?:[-–~\/+,]| (?:to|or|and) )[\d.]+)*\s*(?:mm|mp|k|px|p|hz|%)(?![a-z])/, // 2.8-12 mm, 1080p, ±5%
+  /\b[\d.]+(?: [-\/] [\d.]+)+\s*mm(?!\s*:)/,                 // 2.8 / 4 mm, but not "105 / 4mm: 89"
+].map(r => r.source).join('|');
+const FOV_NUMBER = new RegExp(`${FOV_NOT_ANGLE}|(\\d+(?:\\.\\d+)?)(?:\\s*(?:°|deg(?:rees?)?\\b))?`, 'gi');
+/** Field of view with degree signs (display only): "102-31" → "102°–31°". */
+D.fovText = v => v == null || v === '' ? null
+  : String(v).replace(FOV_NUMBER, (m, angle) => angle ? angle + '°' : m).replace(/°\s*-\s*(?=\d+(?:\.\d+)?°)/g, '°–');
 D.mp = c => (c.resolution && D.isNum(c.resolution.megapixels)) ? c.resolution.megapixels : 0;
 D.isCoax = c => (c.connectivity || []).includes('coax');
 D.isIp = c => (c.connectivity || []).some(x => x !== 'coax');
@@ -83,7 +96,8 @@ D.kv = rows => {
     .map(([k, v, raw]) => `<tr><th scope="row">${D.esc(k)}</th><td>${raw ? v : D.esc(v)}</td></tr>`).join('');
   return body ? `<table class="kv">${body}</table>` : '';
 };
-D.card = (title, inner) => inner ? `<div class="card">${title ? `<h3>${D.esc(title)}</h3>` : ''}${inner}</div>` : '';
+/** Card with a title. Pass the heading level when the card is not directly below an h1. */
+D.card = (title, inner, level = 2) => inner ? `<div class="card">${title ? `<h${level} class="card-title">${D.esc(title)}</h${level}>` : ''}${inner}</div>` : '';
 D.badge = (text, cls) => `<span class="badge ${cls || 'badge-plain'}">${D.esc(text)}</span>`;
 D.crumbs = parts => `<nav class="crumbs" aria-label="Breadcrumb">${parts.map(([t, h]) => h ? `<a href="${D.esc(h)}">${D.esc(t)}</a>` : `<span>${D.esc(t)}</span>`).join('<span class="sep">›</span>')}</nav>`;
 
@@ -139,9 +153,37 @@ D.byId = new Map();
 D.byBrand = new Map();     // brand name → cameras
 D.brandBySlug = new Map(); // slug → brand name
 const memo = {};
-const getJson = url => fetch(url).then(r => { if (!r.ok) throw new Error(url + ': HTTP ' + r.status); return r.json(); });
+/** Parse a JSON response and call onProgress(received, total) in bytes as it
+ *  downloads. total is null when the final size is not known: there is no
+ *  Content-Length, or it counts compressed bytes while the reader sees decoded
+ *  ones. Without streaming support this is a plain response.json(). */
+D.readJson = (res, onProgress) => {
+  if (!onProgress || !res.body || typeof res.body.getReader !== 'function' || typeof ReadableStream !== 'function') return res.json();
+  const encoding = (res.headers.get('Content-Encoding') || 'identity').trim().toLowerCase();
+  const length = Number(res.headers.get('Content-Length'));
+  let total = encoding === 'identity' && length > 0 ? length : null;
+  let received = 0;
+  const reader = res.body.getReader();
+  const counted = new ReadableStream({
+    async pull(controller) {
+      const { done, value } = await reader.read();
+      if (done) { controller.close(); return; }
+      received += value.byteLength;
+      if (received > total) total = null; // the header was not the decoded size
+      onProgress(received, total);
+      controller.enqueue(value);
+    },
+    cancel: reason => reader.cancel(reason),
+  });
+  return new Response(counted).json();
+};
+D.progressText = (received, total) => {
+  const mb = bytes => (bytes / 1048576).toFixed(1);
+  return total ? `${Math.floor(received / total * 100)}% (${mb(received)} of ${mb(total)} MB)` : `${mb(received)} MB downloaded`;
+};
+const getJson = (url, onProgress) => fetch(url).then(r => { if (!r.ok) throw new Error(url + ': HTTP ' + r.status); return D.readJson(r, onProgress); });
 
-D.loadCameras = () => memo.cams || (memo.cams = getJson('cameras.json').then(data => {
+D.loadCameras = onProgress => memo.cams || (memo.cams = getJson('cameras.json', onProgress).then(data => {
   const list = Array.isArray(data) ? data : (data && data.cameras) || [];
   D.cams = list.filter(c => c && c.id).map(D.prepCamera);
   for (const c of D.cams) {
@@ -367,8 +409,18 @@ D.dispatch = async () => {
     try {
       await route.render(page, match.slice(1).map(s => { try { return decodeURIComponent(s); } catch (e) { return s; } }), params, () => token === renderToken);
     } catch (err) {
-      if (token === renderToken) page.innerHTML = `<div class="empty"><h3>Could not render this view</h3><p>${D.esc(err && err.message || err)}</p></div>`;
+      if (token === renderToken) page.innerHTML = `<div class="empty"><h2>Could not render this view</h2><p>${D.esc(err && err.message || err)}</p></div>`;
       console.error(err);
+    }
+  }
+  if (token === renderToken && prev && prev.path !== path) {
+    // The finder shares the site heading. Preserve its restored scroll position.
+    const heading = route.name === 'home'
+      ? document.querySelector('header h1')
+      : page.querySelector('h1') || page.querySelector('h2, h3, h4, h5, h6');
+    if (heading) {
+      heading.tabIndex = -1;
+      heading.focus({ preventScroll: true });
     }
   }
   D.renderTray();
@@ -378,7 +430,7 @@ D.dispatch = async () => {
 D.setTitle = t => { D.title = t + ' · CCTV Camera Database'; document.title = D.title + ' (offline)'; };
 
 D.route('notfound', /^$/, el => {
-  el.innerHTML = `<div class="empty"><h3>Page not found</h3><p><a href="#/">Back to the camera finder</a></p></div>`;
+  el.innerHTML = `<div class="empty"><h2>Page not found</h2><p><a href="#/">Back to the camera finder</a></p></div>`;
 });
 
 /* ── Theme, back-to-top, start-up ──────────────────────────────── */
@@ -417,6 +469,13 @@ function setupTheme() {
   D.setTheme(readSaved() || (lightScheme && lightScheme.matches ? 'light' : 'dark'));
 }
 
+function showBootProgress(received, total) {
+  const text = D.progressText(received, total), status = D.$('boot-status'), bar = D.$('boot-progress');
+  if (status.textContent === text) return;
+  status.textContent = text;
+  if (total) { bar.max = total; bar.value = received; } else bar.removeAttribute('value');
+}
+
 D.start = async () => {
   setupTheme();
   // The hash belongs to the router, so move focus here instead of following #main.
@@ -429,9 +488,9 @@ D.start = async () => {
   toTop.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
   setupShortcuts();
   try {
-    await D.loadCameras();
+    await D.loadCameras(showBootProgress);
   } catch (err) {
-    D.$('boot').innerHTML = `<div class="empty"><h3>Failed to load cameras.json</h3><p>${D.esc(err.message)}</p>
+    D.$('boot').innerHTML = `<div class="empty"><h2>Failed to load cameras.json</h2><p>${D.esc(err.message)}</p>
       <p>Serve this folder with a static server (for example <code>python3 -m http.server</code> inside <code>docs/</code>); browsers block <code>fetch()</code> from <code>file://</code> pages.</p></div>`;
     return;
   }

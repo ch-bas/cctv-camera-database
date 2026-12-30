@@ -62,7 +62,7 @@ The whole dataset is committed and ready to use — **no build step, no API key,
 ```js
 const cameras = require('./data/cameras.json');
 
-// All 4K PoE outdoor cameras
+// All 4K PoE cameras
 const poe4k = cameras.filter(c =>
   c.power_source?.includes('poe') &&
   c.resolution.megapixels >= 8
@@ -78,9 +78,9 @@ const uk = cameras.filter(c =>
   c.markets?.includes('UK')
 );
 
-// All cameras with no subscription fee
+// Cameras that can run without relying on the cloud
 const noSub = cameras.filter(c =>
-  c.features?.some(f => f.toLowerCase().includes('no subscription'))
+  ['local', 'cloud-optional'].includes(c.cloud_dependency)
 );
 
 // Only NDAA (Section 889) compliant cameras — manufacturer-stated
@@ -88,6 +88,57 @@ const ndaa = cameras.filter(c => c.ndaa_compliant === true);
 ```
 
 Or open `data/cameras.csv` in any spreadsheet for a quick browse.
+
+Run these examples from the repository root. The CSV has a subset of fields, so use JSON for power sources, markets and NDAA status.
+
+<details>
+<summary>Python with pandas</summary>
+
+```python
+import json
+import pandas as pd
+
+csv = pd.read_csv("data/cameras.csv")
+with open("data/cameras.json", encoding="utf-8") as f:
+    cams = pd.json_normalize(json.load(f))
+
+# The CSV flattens night_vision.type to night_vision_type.
+print(csv.loc[csv["night_vision_type"] == "color", "id"].head())
+print(cams.loc[cams["night_vision.type"] == "color", "id"].head())
+
+poe = cams["power_source"].apply(lambda v: isinstance(v, list) and "poe" in v)
+print(cams.loc[poe & (cams["resolution.megapixels"] >= 8), "id"].head())
+```
+
+</details>
+
+<details>
+<summary>jq (shell)</summary>
+
+```sh
+# Count 4K PoE models, then list US models with manufacturer-stated NDAA compliance.
+jq '[.[] | select(.resolution.megapixels >= 8 and ((.power_source // []) | index("poe")))] | length' data/cameras.json
+jq -r '.[] | select(.ndaa_compliant == true and ((.markets // []) | index("us"))) | .id' data/cameras.json
+```
+
+</details>
+
+<details>
+<summary>DuckDB (SQL)</summary>
+
+```sql
+SELECT brand, count(*) AS color_models
+FROM read_csv_auto('data/cameras.csv')
+WHERE night_vision_type = 'color'
+GROUP BY brand ORDER BY color_models DESC, brand;
+
+SELECT id, brand, model
+FROM read_json_auto('data/cameras.json', sample_size = -1)
+WHERE ndaa_compliant AND list_contains(markets, 'us')
+ORDER BY id;
+```
+
+</details>
 
 ---
 
@@ -244,14 +295,14 @@ A device type is only emitted when the camera has a known RJ45 link speed (`netw
 | Total cameras | **31,181** |
 | Brands | **238** |
 | Form factors | 11 (bullet, dome, turret, PTZ, dual-lens, panoramic, covert, box, fisheye, floodlight, doorbell) |
-| PoE wired | 21,520 |
-| WiFi | 2,810 |
+| PoE wired | 21,547 |
+| WiFi | 2,817 |
 | Battery / wire-free | 814 |
-| 4K / 8MP+ | 5,922 |
-| 4–7MP | 12,108 |
-| Under 4MP | 13,151 |
+| 4K / 8MP+ | 5,924 |
+| 4–7MP | 12,107 |
+| Under 4MP | 13,150 |
 | With integration configs (Frigate / Home Assistant) | 24,335 |
-| With color-lux rating (`night_vision.min_lux_color`) | 21,005 |
+| With color-lux rating (`night_vision.min_lux_color`) | 20,941 |
 
 ### All 238 brands
 
@@ -564,7 +615,7 @@ Shipped: JSON Schema CI, the [web frontend](https://cctv-database.com) (search /
 Open — contributions very welcome:
 
 - [ ] **Re-source ~1,051 reseller-only cameras** to official OEM datasheets (#164 / #165)
-- [ ] **Backfill pixel resolution** for the ~2,752 entries that state megapixels but no width×height (#169)
+- [ ] **Backfill pixel resolution** for the ~2,605 entries that state megapixels but no width×height (#169)
 - [ ] **Frigate verification drive** — only 43 of 23,963 shipped configs are community-verified; [confirm one you run](../../issues/new?template=verify-frigate-config.yml)
 - [ ] **Grow `community_notes`** — the per-camera quirks/behaviors layer (#297)
 
@@ -605,7 +656,7 @@ Specifications are compiled from manufacturer datasheets and reputable retailers
 If you use this dataset, a link back is appreciated:
 
 ```
-CCTV Camera Database (v2.41.0), CC0 1.0. https://cctv-database.com — https://github.com/ch-bas/cctv-camera-database
+CCTV Camera Database (v2.42.0), CC0 1.0. https://cctv-database.com — https://github.com/ch-bas/cctv-camera-database
 ```
 
 ---

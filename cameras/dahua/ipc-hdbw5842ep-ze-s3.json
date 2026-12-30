@@ -15,52 +15,61 @@
   "lens": {
     "count": 1,
     "varifocal": true,
-    "focal_length_mm": "2.7-13.5"
+    "focal_length_mm": "2.7-12",
+    "aperture": "F1.8"
   },
-  "field_of_view_deg": "113",
+  "field_of_view_deg": "113-47",
   "night_vision": {
     "type": "ir",
-    "range_m": 50
+    "range_m": 40,
+    "min_lux_color": 0.0008,
+    "min_lux": 0.0004
   },
   "power": {
-    "method": "PoE (802.3af) / DC 12V"
+    "method": "12 VDC/24 VAC/PoE (802.3af)/ePoE",
+    "consumption_w": 12.2,
+    "voltage": "12 VDC / 24 VAC"
   },
   "storage": {
     "onboard": true,
-    "nvr_compatible": true
+    "max_microsd_gb": 1024
   },
   "protocols": [
     "onvif",
     "rtsp"
   ],
   "audio": {
-    "microphone": false,
-    "speaker": false,
-    "two_way": false
+    "microphone": true
   },
   "features": [
     "WizMind AI",
+    "AI-ISP",
     "face detection",
     "video metadata",
     "people counting",
-    "perimeter protection",
-    "SMD+",
-    "Super Adapt",
-    "140dB WDR",
+    "heat map",
+    "perimeter protection (tripwire, intrusion, fast moving)",
+    "SMD 3.0",
+    "AcuPick",
+    "120 dB WDR",
+    "electronic image stabilization (EIS)",
     "IK10 vandal-resistant",
-    "motorized zoom"
+    "motorized zoom",
+    "audio in/out, 2 alarm in / 1 alarm out"
   ],
   "markets": [
     "au",
     "global"
   ],
-  "release_notes": "The Dahua IPC-HDBW5842EP-ZE-S3 is an 8MP WizMind vandal dome with a motorized 2.7-13.5mm varifocal lens, 140dB WDR and Smart IR to 50m.",
+  "release_notes": "The Dahua IPC-HDBW5842EP-ZE-S3 is an 8MP WizMind vandal dome with a motorized 2.7-12 mm varifocal lens, 120 dB WDR, a built-in microphone and IR to 40 m.",
   "sources": [
-    "https://www.securitywholesalers.com.au/product/dahua-ipc-hdbw5842ep-ze-s3-8mp-ir-vari-focal-vandal-proof-dome-wizmind-network-camera/"
+    "https://www.dahuasecurity.com/au/products/network-products/network-cameras/WizMind-5-Series/S-Series/IPC-HDBW5842EP-ZE-S3=S3",
+    "https://materialfile.dahuasecurity.com/uploads/cpq/prm-os-srv-res/smart/datasheetzipfiles/IPC-HDBW5842E-ZE_S3_datasheet_20250312.pdf"
   ],
   "power_source": [
     "poe",
-    "dc"
+    "dc",
+    "ac-mains"
   ],
   "configs": {
     "frigate": {
@@ -84,7 +93,7 @@
       "notes": "Select the 'Dahua' profile."
     }
   },
-  "last_verified": "2026-07-06",
+  "last_verified": "2026-12-30",
   "sensor": "1/1.8\" CMOS",
   "ip_rating": "IP67",
   "ik_rating": "IK10",
@@ -97,5 +106,24 @@
   },
   "weight_g": 910,
   "ndaa_compliant": false,
-  "cloud_dependency": "local"
+  "cloud_dependency": "local",
+  "video": {
+    "codecs": [
+      "H.265",
+      "H.264",
+      "MJPEG",
+      "H.265+",
+      "H.264+"
+    ],
+    "max_fps": 30,
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "3840x2160",
+        "fps": 30
+      }
+    ]
+  },
+  "operating_temp_c": "-30 to 60",
+  "dimensions_mm": "Φ159.1 x 118.1"
 }

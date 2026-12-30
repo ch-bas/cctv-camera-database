@@ -11,7 +11,7 @@
 | Resolution | 2MP (2MP, 1920×1080) |
 | Sensor | 1/2.8" progressive scan CMOS |
 | Lens | 1× 3.4-10.5mm F1.6 |
-| Field of view | 101-31 horizontal, 53-17 vertical° |
+| Field of view | 101-31° |
 | Night vision | ir (50m), 0.005 lux, 0.01 lux color |
 | Power | PoE (IEEE 802.3af, Class 3) or 12VDC Aux |
 | Storage | NVR |
@@ -25,7 +25,10 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 1920x1080 | 30 | H.264 |
+| main | 1920x1080 | 15 | H.264 |
+| sub | 1280x720 | 15 | H.264 |
+| third | 848x480 | 15 | H.264 |
+| fourth | 640x360 | 10 | H.264 |
 
 ## Features
 

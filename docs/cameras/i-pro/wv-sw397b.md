@@ -8,11 +8,10 @@
 | Connectivity | ethernet |
 | Resolution | (1.2MP, 1280×960) |
 | Sensor | Approx.1/3 type MOS image sensor |
-| Lens | 1× 4.3-129.0mm F1.6 |
-| Field of view | 63° |
+| Lens | 1× 4.3-129.0mm F1.6-F4.7 |
+| Field of view | 63-2.6° |
 | Night vision | 0.013 lux, 0.1 lux color |
-| Power | PoE+ (IEEE 802.3at) / DC54V / AC24V |
-| Storage | microSD ≤ 128GB, NVR |
+| Power | PoE+ (IEEE 802.3at) / AC24V |
 | Protocols | onvif, rtsp |
 | IP rating | IP66 |
 | IK rating | IK10 |
@@ -29,6 +28,8 @@
 
 - varifocal
 - auto-tracking
+- rain wash coating
+- NEMA 4
 
 ## Sources
 

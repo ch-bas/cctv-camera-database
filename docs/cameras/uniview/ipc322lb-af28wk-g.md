@@ -9,7 +9,7 @@
 | Resolution | 2MP (2MP, 1920×1080) |
 | Sensor | 1/2.9" CMOS |
 | Lens | 1× 2.8mm F2.0 |
-| Field of view | 101.1 horizontal, 55.0 vertical, 111.0 diagonal (2.8mm)° |
+| Field of view | 101.1° |
 | Night vision | ir (30m), 0.01 lux color |
 | Power | DC 12 V±25% |
 | Storage | microSD ≤ 512GB, NVR |
@@ -23,8 +23,8 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 1920x1080 | 30 | H.265 |
-| sub | 640x360 | 30 | H.265 |
+| main | 1920x1080 | 30 | — |
+| sub | 640x360 | 30 | — |
 
 ## Features
 

@@ -11,12 +11,10 @@
 | Resolution | 1080p (2MP, 1920×1080) |
 | Sensor | 1/2.8" SONY 2.0 Megapixel Progressive Scan CMOS |
 | Lens | 1× 2.7-13.5mm F1.4 |
-| Night vision | ir (20m), 0.01 lux color |
+| Night vision | ir (20m) |
 | Power | DC12V |
-| Storage | NVR |
 | Protocols | hdcvi |
 | IP rating | IP66 |
-| Operating temp | -10 to 50°C |
 
 ## Features
 
@@ -29,6 +27,11 @@
 - 255 presets
 - Auto Pan / Pattern / Auto Tour
 - Pelco-D/P and Control over Coax (CoC)
+- Defog
+- BLC / HSBLC
+- Privacy mask
+- Built-in surge and lightning protection
+- 5 tours
 
 ## Sources
 

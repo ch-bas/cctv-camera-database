@@ -9,9 +9,10 @@
 | Type | box |
 | Connectivity | ethernet |
 | Resolution | 1.0MP (1MP, 1280×720) |
-| Sensor | 1/3" progressive scan CMOS |
+| Sensor | 1/2.7" progressive scan CMOS |
 | Lens | 1× 3-9mm F1.2 |
-| Night vision | none |
+| Field of view | 98-35° |
+| Night vision | none, 0.02 lux, 0.2 lux color |
 | Power | PoE (IEEE 802.3af Class 3), 24VAC, or 12VDC |
 | Storage | NVR |
 | Protocols | onvif, rtsp |

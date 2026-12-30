@@ -10,33 +10,39 @@
 | Connectivity | ethernet |
 | Resolution | 5MP (5MP, 2592×1944) |
 | Sensor | 1/2.5" 5.0 Megapixel Progressive Scan CMOS |
-| Lens | 1× 3.6mm |
+| Lens | 1× |
 | Night vision | ir (37m) |
 | Power | 12VDC / PoE |
 | Storage | NVR |
 | Protocols | onvif, rtsp |
 | IP rating | IP66 |
-| Two-way audio | No |
 | Operating temp | -20 to 50°C |
 
 ## Streams
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 2592x1944 | 30 | H.265 |
+| main | 2592x1944 | 30 | — |
 
 ## Features
 
 - Transcendent Series
-- 3.6mm or 2.8mm fixed lens options
-- 36 IR LEDs (120')
+- 2.8mm or 3.6mm fixed lens options (sheet does not say which suffix carries which)
+- 36 IR LEDs (up to 120 ft)
 - 120dB Super WDR
-- 3D-DNR
+- true day/night (ICR)
+- XD-DNR (3D-DNR + 2D-DNR)
+- H.265/H.264/MJPEG triple streaming
 - secondary CVBS video output
+- audio input (one-way)
 - Face Detection
-- People Counting
+- Object Removal / Museum Search
 - Line Crossing
-- Area Intrusion Detection
+- Smart Intrusion / People Intrusion
+- People Counting
+- Crowd Density
+- ROI (up to 8 areas)
+- ONVIF compliant
 
 ## Sources
 

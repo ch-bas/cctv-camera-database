@@ -11,9 +11,9 @@
 | Resolution | 6MP (6MP, 2016×2016) |
 | Sensor | 1/1.8" Progressive Scan CMOS |
 | Lens | 1× 1.56mm F2.0 |
-| Field of view | 360 horizontal° |
-| Night vision | ir (20m), 0.16 lux color |
-| Power | PoE (802.3af) |
+| Field of view | 183° |
+| Night vision | ir (20m), 0.03 lux, 0.16 lux color |
+| Power | PoE IEEE 802.3af/802.3at Type 1 Class 3 |
 | Storage | NVR |
 | Protocols | onvif, rtsp |
 | IP rating | IP66 |
@@ -26,17 +26,17 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 2016x2016 | 60 | H.265 |
+| overview | 2016x2016 | 60 | — |
 
 ## Features
 
 - 360° panoramic view
-- Lightfinder 2.0
+- Lightfinder
 - Forensic WDR
+- OptimizedIR
 - Zipstream H.265
-- AXIS Object Analytics
 - Axis Edge Vault
-- built-in mic and speaker
+- NEMA 4X
 - outdoor-ready IP66/IK10
 
 ## Sources

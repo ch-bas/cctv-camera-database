@@ -11,9 +11,9 @@
 | Resolution | 1080p (2MP, 1920×1080) |
 | Sensor | 1/2.8" progressive scan CMOS |
 | Lens | 1× 3.3-9 (motorized varifocal)mm F1.3 |
-| Field of view | 97-33 horizontal° |
-| Night vision | ir (30m), 0.014 lux, 0.027 lux color |
-| Power | PoE (802.3af/at) |
+| Field of view | 99-34° |
+| Night vision | ir (35m), 0.014 lux, 0.027 lux color |
+| Power | PoE (IEEE 802.3af Class 3) / 12 VDC / 24 VAC |
 | Storage | NVR |
 | Protocols | onvif, rtsp |
 | IP rating | IP66 |
@@ -25,12 +25,13 @@
 
 - Next-Gen Video Analytics
 - Unusual Activity Detection
+- Facial Recognition
 - Appearance Search
 - LightCatcher
 - HDSM SmartCodec
 - H.265
 - IK10
-- WDR (83 dB)
+- True WDR (126 dB dual exposure, 132 dB triple exposure)
 
 ## Sources
 

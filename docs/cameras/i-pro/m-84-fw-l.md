@@ -4,12 +4,12 @@
 |-------|------|
 | Brand | i-PRO |
 | Model | M-84-FW-L |
-| Type | bullet |
+| Type | turret |
 | Connectivity | ethernet |
-| Resolution | (8.3MP, 3840×2160) |
+| Resolution | (8MP, 3840×2160) |
 | Sensor | 1/2.8", 8.0 Megapixel, Progressive Scan CMOS |
 | Lens | 1× 2.8mm F1.6 |
-| Field of view | 106.7 H / 57.1 V / 115.7 D° |
+| Field of view | 106.7° |
 | Night vision | ir (30m), 0.0025 lux color |
 | Storage | microSD ≤ 256GB |
 | Protocols | onvif, rtsp |
@@ -21,7 +21,7 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 3840x2160 | 20 | H.265 |
+| main | 3840x2160 | 20 | — |
 
 ## Sources
 

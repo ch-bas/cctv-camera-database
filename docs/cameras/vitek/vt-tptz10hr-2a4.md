@@ -11,22 +11,24 @@
 | Resolution | 1080p (2.1MP, 1920×1080) |
 | Sensor | 1/3" 2.1 Megapixel CMOS |
 | Lens | 1× 5-50mm |
-| Night vision | ir (50m), 0.1 lux color |
+| Night vision | ir (50m), 0.01 lux, 0.1 lux color |
 | Power | 12VDC |
-| Storage | NVR |
 | Protocols | hdcvi |
 | IP rating | IP66 |
 | Operating temp | -40 to 60°C |
 
 ## Features
 
-- Transcendent Series 4-in-1 HD-TVI/AHD/CVI/CVBS PTZ
+- 4-in-1 HD-TVI/AHD/CVI/CVBS selectable output
 - 10x optical zoom
-- 6 IR LEDs (up to 165')
+- 6 IR LEDs (850nm, up to 165 ft)
+- true day/night (IR cut filter)
+- 2D-DNR
 - 360-degree continuous rotation
 - 220 presets
+- max manual pan speed 480 deg/sec
+- Pelco-D/Pelco-P
 - RS485 / COC (Control Over Coax)
-- selectable HD-TVI / HD-CVI / AHD / 960H CVBS output
 
 ## Sources
 

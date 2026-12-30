@@ -11,19 +11,18 @@
 | Resolution | 1080p (2MP, 1920×1080) |
 | Sensor | 1/2.8" progressive scan CMOS |
 | Lens | 1× 4.3-129mm F1.6 |
-| Field of view | 3.1-64 horizontal x 1.7-38 vertical (16:9)° |
+| Field of view | 64-3.1° |
 | Night vision | 0.03 lux, 0.1 lux color |
 | Power | Ordering options: 230 VAC, 120 VAC, or 24 VAC |
 | Protocols | onvif, rtsp, http |
-| IP rating | IP66/IP67/IP68/IP69 |
-| Two-way audio | No |
+| IP rating | IP68 |
 | Operating temp | -40 to 60°C |
 
 ## Streams
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 1920x1080 | 60 | H.265 |
+| main | 1920x1080 | 60 | — |
 
 ## Features
 
@@ -39,9 +38,11 @@
 - HDSM SmartCodec Technology
 - Wind resistant up to 210 km/h
 - Certified by Videotec s.r.l. (model MPX)
+- IP66/IP67/IP68/IP69 (EN/IEC 60529); UL50E 4X, 6P
 
 ## Sources
 
+- https://docs-be.avigilon.com/bundle/h5-a-explosion-protected-ptz-camera-datasheet/raw/resource/enus/h5-a-explosion-protected-ptz-camera-datasheet.pdf
 - https://docs.avigilon.com/bundle/h5-a-explosion-protected-ptz-camera-datasheet/resource/h5-a-explosion-protected-ptz-camera-datasheet.pdf
 
 ---

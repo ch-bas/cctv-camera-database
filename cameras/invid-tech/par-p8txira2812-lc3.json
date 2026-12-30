@@ -6,13 +6,45 @@
   "type": "turret",
   "resolution": {
     "megapixels": 8,
+    "max_width": 3840,
+    "max_height": 2160,
     "label": "8MP"
   },
+  "video": {
+    "codecs": [
+      "H.265+",
+      "H.265",
+      "H.264+",
+      "H.264",
+      "MJPEG"
+    ],
+    "max_fps": 20,
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "3840x2160",
+        "fps": 20
+      },
+      {
+        "name": "sub",
+        "resolution": "1280x720",
+        "fps": 30
+      },
+      {
+        "name": "third",
+        "resolution": "1280x720",
+        "fps": 30
+      }
+    ]
+  },
+  "sensor": "1/2.8\" CMOS",
   "lens": {
     "count": 1,
     "focal_length_mm": "2.8-12",
+    "aperture": "F1.6",
     "varifocal": true
   },
+  "field_of_view_deg": "97.3-34",
   "connectivity": [
     "ethernet"
   ],
@@ -21,18 +53,43 @@
     "dc"
   ],
   "protocols": [
+    "onvif",
     "rtsp",
-    "onvif"
+    "rtmp",
+    "http",
+    "p2p"
   ],
   "night_vision": {
-    "type": "ir"
+    "type": "hybrid",
+    "range_m": 50
   },
   "power": {
-    "voltage": "12VDC"
+    "method": "DC12V/PoE (IEEE802.3af)",
+    "voltage": "12VDC",
+    "consumption_w": 6.5
+  },
+  "storage": {
+    "onboard": true,
+    "max_microsd_gb": 256
   },
   "ip_rating": "IP67",
+  "audio": {
+    "microphone": true
+  },
   "environment": [
     "outdoor"
+  ],
+  "operating_temp_c": "-30 to 60",
+  "dimensions_mm": "Φ 111.6 × 99.6",
+  "weight_g": 660,
+  "features": [
+    "Human and vehicle classification (line crossing, region intrusion)",
+    "Abandoned/missing object detection",
+    "Supplemental light: IR, white light, or IR to white light on AI trigger",
+    "Motorized auto-focus varifocal lens",
+    "120dB WDR",
+    "P2P QR-code connect",
+    "ONVIF Profile T"
   ],
   "configs": {
     "frigate": {
@@ -53,9 +110,10 @@
   },
   "cloud_dependency": "local",
   "sources": [
-    "https://info.invidtech.com/hubfs/Brochures/ParamontProductGuide2026_vs1.2.pdf"
+    "https://info.invidtech.com/hubfs/Brochures/ParamontProductGuide2026_vs1.2.pdf",
+    "https://info.invidtech.com/hubfs/AAA_SpecSheets/Paramont/IP/P8/LC/PAR-P8TXIRA2812-LC3.pdf"
   ],
-  "last_verified": "2026-09-25",
+  "last_verified": "2026-12-30",
   "markets": [
     "us",
     "latam",

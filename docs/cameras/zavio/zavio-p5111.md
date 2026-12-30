@@ -11,20 +11,19 @@
 | Resolution | 720p (1MP, 1280×800) |
 | Sensor | 1/4" progressive scan CMOS |
 | Lens | 1× 4mm F1.8 |
-| Field of view | 53 H / 33 V / 62 D° |
+| Field of view | 53° |
 | Night vision | ir (10m), 0.001 lux, 0.2 lux color |
 | Power | 12 VDC / PoE 802.3af |
 | Storage | NVR |
-| Protocols | onvif, rtsp |
+| Protocols | onvif, rtsp, http |
 | Two-way audio | No |
 | Operating temp | 0 to 50°C |
-| Released | 2011 |
 
 ## Streams
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 1280x800 | 30 | H.264 |
+| main | 1280x800 | 30 | — |
 
 ## Features
 

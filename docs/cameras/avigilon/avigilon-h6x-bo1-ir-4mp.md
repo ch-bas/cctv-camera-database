@@ -11,7 +11,7 @@
 | Resolution | 4MP (4MP, 2688×1520) |
 | Sensor | 1/1.8" progressive scan CMOS |
 | Lens | 1× 4.4-9.3mm F1.3 |
-| Field of view | 47-111 horizontal, 26-57 vertical (16:9)° |
+| Field of view | 111-47° |
 | Night vision | ir (70m), 0.003 lux, 0.008 lux color |
 | Power | PoE (IEEE 802.3af Class 3) / PoE+ (IEEE 802.3at Class 4) or 12-24VDC ±10% |
 | Protocols | onvif, rtsp, http |
@@ -24,7 +24,7 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 2688x1520 | 30 | H.265 |
+| main | 2688x1520 | 30 | — |
 
 ## Features
 
@@ -43,10 +43,12 @@
 - ONVIF Profile S, T, M, G compliant
 - Limited 5-Year Warranty
 - Redundant power: seamless failover between PoE and Aux
+- NEMA 4X rated
 
 ## Sources
 
 - https://docs.avigilon.com/bundle/h6-a-bullet-camera-datasheet/resource/h6-a-bullet-camera-datasheet.pdf
+- https://docs-be.avigilon.com/bundle/h6-a-bullet-camera-datasheet/raw/resource/enus/h6-a-bullet-camera-datasheet.pdf
 
 ---
 *Auto-generated from avigilon-h6x-bo1-ir-4mp.json — do not edit by hand.*

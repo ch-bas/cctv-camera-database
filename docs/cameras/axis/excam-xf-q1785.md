@@ -9,13 +9,12 @@
 | Resolution | (2MP, 1920×1080) |
 | Sensor | 1/2.8" progressive scan RGB CMOS |
 | Lens | 1× 4.3-137mm F1.4-4.0 |
-| Field of view | 60-2.3 horizontal / 39-1.3 vertical° |
+| Field of view | 60-2.3° |
 | Night vision | 0.03 lux, 0.16 lux color |
 | Power | PoE (IEEE 802.3af/802.3at Type 1 Class 3) or 24 V DC |
 | Storage | NVR |
 | Protocols | onvif, rtsp |
 | IP rating | IP68 |
-| Two-way audio | No |
 | Operating temp | -60 to 60°C |
 
 ## Streams
@@ -26,7 +25,7 @@
 
 ## Features
 
-- Explosion-protected, ATEX/IECEx Ex eb IIC T5 Gb certified
+- Explosion-protected, ATEX/IECEx Ex db IIC T5 Gb certified
 - 32x optical zoom (12x digital, 384x total)
 - ASTM 316L (EN 1.4404) stainless steel casing
 - Forensic WDR up to 120 dB
@@ -34,6 +33,9 @@
 - Electronic image stabilization
 - Casing manufactured and certified by Samcon
 - ARTPEC-6 SoC
+- Autofocus
+- Wiper included
+- De-icing control
 
 ## Sources
 

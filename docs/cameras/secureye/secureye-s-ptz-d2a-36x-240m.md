@@ -6,22 +6,28 @@
 | Model | S-PTZ-D2A-36X-240M |
 | Type | ptz |
 | Connectivity | coax |
-| Resolution | 1080p (2MP, 1920×1080) |
-| Sensor | 1/3" CMOS |
+| Resolution | 1080p (1920x1080) (2MP, 1920×1080) |
+| Sensor | 1/3" CMOS 2MP (NVP2441 + SONY307) |
 | Lens | 1× 4.6-165mm |
 | Night vision | ir (240m) |
 | Power | DC12V 4A |
 | Protocols | hdcvi |
 | IP rating | IP66 |
-| Operating temp | -40°C to +60°C°C |
+| Operating temp | -40 to 60°C |
+
+## Streams
+
+| Stream | Resolution | FPS | Codec |
+|--------|-----------|-----|-------|
+| main | 1920x1080 | 30 | — |
 
 ## Features
 
-- 4-in-1 AHD/TVI/CVI/CVBS IR medium/high speed dome camera
-- 36X optical zoom (f=4.6-165mm), Starlight technology
-- 220 preset points, user-programmable A-B scan, 3 guard tour groups
-- pan 0-360, tilt 0-93; pan speed 0-200/s, tilt 0-100/s
-- auto flip, RS485/coaxial control, 6000V lightning protection
+- 2MP 4-in-1 (AHD/TVI/CVI/CVBS selectable) IR medium/high speed dome, Starlight technology
+- 36x optical zoom (4.6-165 mm)
+- IR distance up to 240 m (9 IR LED + 4 IR laser LED), PWM IR control
+- Pan 0-360, tilt 0-93, pan speed 0-200/s, tilt 0-100/s, auto flip, 220 presets, A-B scan, 3 guard tours
+- RS485 (+/-) / coaxial control, D-WDR, 7-inch half-metal housing, 6000 V transient lightning protection, transmission up to 300 m
 
 ## Sources
 

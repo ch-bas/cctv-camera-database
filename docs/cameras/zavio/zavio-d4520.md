@@ -11,22 +11,21 @@
 | Resolution | 5MP (5MP, 2560×1920) |
 | Sensor | 1/3.2" 5MP CMOS |
 | Lens | 1× 2.8mm F2.0 |
-| Field of view | 85 H° |
+| Field of view | 85° |
 | Night vision | ir (10m), 0.001 lux, 0.05 lux color |
 | Power | 12V DC / PoE 802.3af (Class 1) |
 | Storage | NVR |
-| Protocols | onvif, rtsp |
+| Protocols | onvif, rtsp, http |
 | IP rating | IP66 |
 | IK rating | IK08 |
 | Two-way audio | Yes |
 | Operating temp | -30 to 50°C |
-| Released | 2015 |
 
 ## Streams
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 2560x1920 | 15 | H.265 |
+| main | 2560x1920 | 15 | — |
 
 ## Features
 

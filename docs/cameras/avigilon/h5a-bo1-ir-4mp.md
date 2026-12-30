@@ -8,12 +8,12 @@
 | Model | H5A 4MP Bullet (4.0C-H5A-BO1-IR) |
 | Type | bullet |
 | Connectivity | ethernet |
-| Resolution | 4MP (4MP, 2688×1520) |
+| Resolution | 4MP (4MP, 2560×1440) |
 | Sensor | 1/2.8" progressive scan CMOS |
 | Lens | 1× 3.3-9 (motorized varifocal)mm F1.3 |
-| Field of view | 97-33 horizontal° |
-| Night vision | ir (30m), 0.015 lux, 0.03 lux color |
-| Power | PoE (802.3af/at) |
+| Field of view | 92-34° |
+| Night vision | ir (50m), 0.015 lux, 0.03 lux color |
+| Power | PoE (IEEE 802.3af Class 3) / 12 VDC / 24 VAC |
 | Storage | NVR |
 | Protocols | onvif, rtsp |
 | IP rating | IP66 |
@@ -25,12 +25,12 @@
 
 - Next-Gen Video Analytics
 - Unusual Activity Detection (UAD)
+- Facial Recognition
 - Appearance Search support
 - LightCatcher technology
 - HDSM SmartCodec
 - H.265/HEVC
-- Adaptive IR
-- WDR (83 dB)
+- True WDR (126 dB)
 
 ## Sources
 

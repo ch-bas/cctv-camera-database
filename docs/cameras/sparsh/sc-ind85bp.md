@@ -10,8 +10,9 @@
 | Connectivity | ethernet |
 | Resolution | 5MP (5MP, 2560×1920) |
 | Sensor | 1/2.8" 5MP low-illumination global-shutter CMOS |
-| Lens | 1× 5-50mm F1.2 |
+| Lens | 1× 5-50mm |
 | Field of view | 50.9-7.6° |
+| Night vision | 0.001 lux color |
 | Power | 12VDC / PoE (IEEE 802.3af) |
 | Storage | microSD ≤ 256GB |
 | Protocols | onvif, rtsp |
@@ -22,9 +23,8 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 2560x1920 | 30 | H.265 |
-| sub | 640x480 | 10 | H.265 |
-| third | 640x480 | 10 | H.265 |
+| main | 2560x1920 | 30 | — |
+| third | 640x480 | 10 | — |
 
 ## Features
 
@@ -43,11 +43,12 @@
 - AES-256 encryption, signed firmware, anti-rollback, TEE, HTTPS/RTSPS
 - STQC cyber-security certified (IoTSCS, MeitY)
 - NDAA compliant
-- Make in India, BIS registered
+- BIS registered
 
 ## Sources
 
-- https://www.sparshsecuritech.com/
+- https://sparshsecuritech.com/products/advanced-intelligence-products/global-shutter-camera
+- https://b2b.sparshsecuritech.com/ajax/download?file=NzFkYzdkMTI2MzYyMDAxODg2ODc4LTNjYTJmNw%2C%2C
 
 ---
 *Auto-generated from sparsh-sc-ind85bp.json — do not edit by hand.*

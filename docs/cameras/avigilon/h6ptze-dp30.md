@@ -9,26 +9,31 @@
 | Type | ptz |
 | Connectivity | ethernet |
 | Resolution | 1080p (2MP, 1920×1080) |
-| Sensor | 1/2.8" CMOS |
-| Lens | 1× 6.5-162.5 (30x optical zoom)mm |
-| Field of view | 60-2.5 horizontal° |
-| Night vision | ir (150m), 0.1 lux color |
-| Power | High PoE (802.3at) |
+| Sensor | 1/1.8" progressive scan CMOS |
+| Lens | 1× 6.5-162.5 (30x optical zoom)mm F1.6-F4.8 |
+| Field of view | 58.1-2.3° |
+| Night vision | 0.06 lux, 0.1 lux color |
+| Power | PoE (IEEE 802.3at Class 4, 802.3bt Class 6/8) / 24 VDC / 24 VAC |
 | Storage | NVR |
 | Protocols | onvif, rtsp |
 | IP rating | IP66 |
 | IK rating | IK10 |
 | Two-way audio | No |
+| Operating temp | -51 to 60°C |
 
 ## Features
 
 - 30x optical zoom
-- H6 series self-learning analytics
-- Appearance Search
+- 12x digital zoom
+- self-learning analytics
+- Appearance Search (with ACC)
 - HDSM SmartCodec
 - H.265
-- Adaptive IR
+- WDR (up to 122 dB)
+- Electronic image stabilization
 - IK10
+- NEMA Type 4X
+- NEMA TS2
 
 ## Sources
 

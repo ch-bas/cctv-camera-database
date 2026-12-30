@@ -7,13 +7,12 @@
 | Type | dome |
 | Connectivity | ethernet |
 | Resolution | 1080p (2MP, 1920×1080) |
-| Sensor | 1/2.8" RGB CMOS |
 | Lens | 1× 2.8-6mm F2.0 |
 | Field of view | 99-53° |
 | Power | PoE |
 | Storage | NVR |
 | Protocols | onvif, rtsp, http |
-| Two-way audio | No |
+| Operating temp | -20 to 45°C |
 
 ## Streams
 

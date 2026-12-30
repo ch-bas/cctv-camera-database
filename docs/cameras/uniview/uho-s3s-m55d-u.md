@@ -10,15 +10,14 @@
 | Connectivity | wifi, ethernet |
 | Resolution | 5MP+5MP (5MP, 2880×1620) |
 | Sensor | 1/3.0" CMOS |
-| Lens | 2× 4.0 (panorama)mm F2.0 |
-| Field of view | 79.0 horizontal (panorama)° |
+| Lens | 2× 4.0mm F2.0 |
+| Field of view | 79.0° |
 | Night vision | hybrid (10m), 0.01 lux color |
 | Power | DC 5V/1.5A via USB Type-C |
-| Storage | microSD ≤ 512GB, NVR |
+| Storage | microSD ≤ 512GB |
 | Protocols | rtsp, http |
 | Two-way audio | Yes |
 | Operating temp | -10 to 50°C |
-| Released | 2026 |
 
 ## Streams
 
@@ -39,6 +38,7 @@
 
 ## Sources
 
+- https://ubox-eu.oss-eu-central-1.aliyuncs.com/datacenter/doc/9f48233b-833c-478f-95d2-a35976f1226d/86643d0b-d4a4-4fc8-baf7-d3ebb4f4807f.pdf
 - https://global.uniview.com/Products/Wireless_Camera/S_Series/Indoor_Wired_Wi-Fi_PT_Cam/Uho-S3S-M55D-U/
 - https://www.uniview.com/Products/Network_Cameras/
 
