@@ -18,28 +18,23 @@
     "max_height": 1944,
     "label": "5MP (2592 x 1944)"
   },
-  "sensor": "1/2.5\" 5MP CMOS, progressive scan",
+  "sensor": "5MP CMOS (2592x1944), color or B/W (Night variant)",
   "lens": {
     "count": 1,
-    "focal_length_mm": "L12 fixed hemispheric fisheye",
-    "aperture": "F2.0",
     "varifocal": false
   },
-  "field_of_view_deg": "180 x 160 (hemispheric, wall-to-wall and floor-to-ceiling)",
+  "field_of_view_deg": "180",
   "power": {
     "method": "PoE (IEEE 802.3af, class 2 or 3)",
-    "consumption_w": 4,
+    "consumption_w": 4.5,
     "poe_class": 3
   },
   "storage": {
     "onboard": true,
-    "max_microsd_gb": 4,
-    "nvr_compatible": true,
-    "cloud": false
+    "notes": "Internal DVR 4 GB microSD ex works"
   },
   "protocols": [
-    "onvif",
-    "rtsp",
+    "http",
     "mxpeg"
   ],
   "ip_rating": "IP65",
@@ -55,15 +50,15 @@
   ],
   "video": {
     "codecs": [
-      "MJPEG"
+      "MJPEG",
+      "H.264"
     ],
     "max_fps": 10,
     "streams": [
       {
         "name": "main",
         "resolution": "2592x1944",
-        "fps": 10,
-        "codec": "MJPEG"
+        "fps": 10
       }
     ]
   },
@@ -74,11 +69,13 @@
     "MxPEG codec",
     "day/night color or B/W sensor variants",
     "VoIP/SIP video door communication with message function",
-    "one to five bell buttons, RFID / keypad access modules",
+    "one to five bell buttons; keyless access via PIN, transponder or app",
     "integrated microphone and speaker (two-way)",
     "MxActivitySensor video analytics",
     "internal DVR (microSD)",
-    "weatherproof (IP65)"
+    "weatherproof (IP65)",
+    "H.264 for SIP video only",
+    "temperature sensor and shock detector"
   ],
   "sources": [
     "https://www.mobotix.com/en/support/download-center/documentation/technical-data-sheets",
@@ -100,14 +97,14 @@
       "notes": "Add via ONVIF or generic camera (MJPEG). Bell/door events via MxMessageSystem or SIP. MxPEG requires MxManagementCenter for full features."
     }
   },
-  "release_year": 2014,
-  "last_verified": "2026-10-01",
-  "network": {
-    "ethernet_speed_mbps": 100,
-    "ethernet_ports": 1
-  },
+  "last_verified": "2026-12-30",
   "markets": [
     "global"
   ],
-  "cloud_dependency": "local"
+  "cloud_dependency": "local",
+  "night_vision": {
+    "min_lux": 0.0025,
+    "min_lux_color": 0.013
+  },
+  "release_notes": "Spec sheet (11/2014) states a 5MP (2592x1944) sensor in its intro and model table, but its T25-CamCore paragraph describes a 3.1 megapixel colour sensor; the consistently stated 5MP value is kept."
 }

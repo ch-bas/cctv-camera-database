@@ -16,55 +16,54 @@
     "max_height": 1944,
     "label": "5MP"
   },
-  "sensor": "Sony STARVIS CMOS",
+  "sensor": "1/2.8\" Sony STARVIS back-illuminated CMOS",
   "lens": {
     "count": 1,
-    "focal_length_mm": "2.8",
+    "focal_length_mm": "3.6",
     "varifocal": false
   },
-  "field_of_view_deg": "109",
   "night_vision": {
     "type": "ir",
-    "range_m": 40
+    "range_m": 30
   },
   "power": {
-    "method": "PoE or DC power adapter"
+    "method": "DC 12V ±10% (700mA); PoE (IEEE 802.3af) optional/internal",
+    "voltage": "12 VDC"
   },
   "storage": {
-    "onboard": true,
     "nvr_compatible": true,
-    "cloud": true,
-    "notes": "Has a microSD slot (capacity not confirmed) and supports BitVision app cloud/P2P access."
+    "max_microsd_gb": 128,
+    "notes": "microSD slot is listed as optional (max 128 GB); recording via NVR/CMS/web."
   },
   "protocols": [
     "onvif",
-    "rtsp"
+    "rtsp",
+    "http",
+    "p2p"
   ],
   "ip_rating": "IP66",
-  "audio": {
-    "microphone": false,
-    "speaker": false,
-    "two_way": false
-  },
-  "operating_temp_c": "-30 to 50",
+  "operating_temp_c": "-20 to 60",
   "features": [
-    "ONVIF 2.4 conformance",
-    "metal, vandal-resistant housing",
-    "BitVision app with P2P/QR-code setup",
-    "wide operating temperature -30C to 50C",
-    "supports TCP/IP, ICMP, HTTP, HTTPS, FTP, DHCP, DNS, DDNS, RTP, RTSP, RTCP, NTP, SMTP"
+    "ONVIF 2.4",
+    "P2P with QR-code setup",
+    "metal IP66 housing with anti-cut bracket",
+    "IR-cut filter (colour/B&W day/night), 2 IR LEDs, IR up to 30 m",
+    "3D NR, WDR, BLC, ROI, defog mode, corridor mode",
+    "motion detection, video tampering, 3 privacy mask zones",
+    "supports TCP/IP, ICMP, HTTP, HTTPS, FTP, DHCP, DNS, DDNS, RTP, RTSP, RTCP, NTP, SMTP",
+    "audio and microSD slot are factory options"
   ],
   "environment": [
     "indoor",
     "outdoor"
   ],
-  "release_notes": "Longse is a Chinese OEM manufacturer whose hardware and firmware platform underpins a large share of unbranded/white-label budget cameras sold on Amazon and AliExpress under many different storefront names. This is one of the most searched-for Longse SKUs by owners trying to identify unbranded hardware.",
+  "release_notes": "Longse is a Chinese OEM manufacturer whose hardware and firmware platform underpins a large share of unbranded/white-label budget cameras sold on Amazon and AliExpress under many different storefront names. This is one of the most searched-for Longse SKUs by owners trying to identify unbranded hardware. Specs re-checked against the archived official longse.com product page: the lens is 3.6 mm, IR range 30 m and operating range -20 to 60 C; the earlier retailer-derived values (2.8 mm, 40 m IR, 109 degree FOV, -30 to 50 C) were removed.",
   "sources": [
-    "https://www.pyramid.lt/en/ip-camera-longse-lbh30ss500-5mp-sony-starvis-28mm-40m-ir-poe-microsd-slot",
+    "https://web.archive.org/web/20191108001253/http://www.longse.com:80/product/NetworkCamera/5MPFixed-Varifocal/HisiliconSS500/FixedBullet/2018/1109/107737.html",
     "https://www.longse.com/index.php?m=search&c=index&a=find&siteid=25&q=LBH30",
     "https://web.archive.org/web/20190911214224/http://www.longse.com/SUPPORT/FAQ/Camera/2017/0822/973.html"
   ],
-  "last_verified": "2026-10-01",
+  "last_verified": "2026-12-30",
   "status": "available",
   "configs": {
     "frigate": {
@@ -87,5 +86,35 @@
   "network": {
     "ethernet_speed_mbps": 100
   },
-  "cloud_dependency": "local"
+  "cloud_dependency": "local",
+  "video": {
+    "codecs": [
+      "H.265",
+      "H.265+",
+      "H.264",
+      "H.264+",
+      "MJPEG",
+      "JPEG"
+    ],
+    "max_fps": 20,
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "2592x1944",
+        "fps": 20
+      },
+      {
+        "name": "sub",
+        "resolution": "720x480",
+        "fps": 30
+      },
+      {
+        "name": "third",
+        "resolution": "352x288",
+        "fps": 30
+      }
+    ]
+  },
+  "dimensions_mm": "157 x 70 x 66",
+  "weight_g": 650
 }

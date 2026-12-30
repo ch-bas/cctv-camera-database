@@ -26,11 +26,12 @@
     "aperture": "F1.6-F2.9",
     "varifocal": true
   },
-  "field_of_view_deg": "102.1-31.5h",
+  "field_of_view_deg": "102.1-31.5",
   "night_vision": {
     "type": "ir",
     "range_m": 50,
-    "min_lux": 0.02
+    "min_lux": 0.001,
+    "min_lux_color": 0.02
   },
   "video": {
     "codecs": [
@@ -43,26 +44,24 @@
       {
         "name": "main",
         "resolution": "1920x1080",
-        "fps": 30,
-        "codec": "H.265"
+        "fps": 30
       },
       {
         "name": "sub",
         "resolution": "720x480",
-        "fps": 30,
-        "codec": "H.264"
+        "fps": 30
       }
     ]
   },
   "power": {
-    "method": "Triple: PoE (IEEE802.3bt) / AC 24V / DC 24V, heater",
-    "consumption_w": 12.95
+    "method": "PoE (IEEE 802.3af, Class 0) / DC 12V / AC 24V, integrated heater",
+    "consumption_w": 15.59,
+    "poe_class": 0
   },
   "storage": {
     "onboard": true,
     "max_microsd_gb": 1024,
-    "nvr_compatible": true,
-    "cloud": false
+    "nvr_compatible": true
   },
   "protocols": [
     "onvif",
@@ -70,12 +69,10 @@
   ],
   "ip_rating": "IP66/IP67",
   "ik_rating": "IK10",
-  "operating_temp_c": "-55 to 60 (heater on)",
+  "operating_temp_c": "-55 to 60",
   "dimensions_mm": "ø105 x 232",
   "weight_g": 1280,
   "audio": {
-    "microphone": false,
-    "speaker": false,
     "two_way": true
   },
   "features": [
@@ -86,6 +83,7 @@
     "EverClear self-cleaning nano coating",
     "WDR up to 130 dB",
     "integrated IR up to 50 m visual / 20 m for ALPR (850 nm)",
+    "ALPR reading distance up to 18 m, recommended speed 0-60 km/h",
     "ONVIF Profile S/G/T/M",
     "line-level audio in/out (2-way)",
     "64 GB SD pre-installed, microSD up to 1 TB",
@@ -97,7 +95,8 @@
   ],
   "power_source": [
     "poe",
-    "dc"
+    "dc",
+    "ac-mains"
   ],
   "configs": {
     "frigate": {
@@ -114,7 +113,7 @@
       "notes": "MOBOTIX MOVE is an ONVIF Profile S/G/T/M OEM camera; add via ONVIF or generic RTSP. Exact RTSP path not published in the datasheet."
     }
   },
-  "last_verified": "2026-09-08",
+  "last_verified": "2026-12-30",
   "environment": [
     "outdoor"
   ],
@@ -125,5 +124,6 @@
   "markets": [
     "global"
   ],
-  "cloud_dependency": "local"
+  "cloud_dependency": "local",
+  "soc": "Ambarella CV22"
 }

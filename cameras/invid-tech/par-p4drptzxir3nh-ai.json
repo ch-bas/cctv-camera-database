@@ -6,10 +6,15 @@
   "type": "ptz",
   "resolution": {
     "megapixels": 4,
+    "max_width": 2688,
+    "max_height": 1520,
     "label": "4MP"
   },
   "lens": {
-    "count": 1
+    "count": 1,
+    "focal_length_mm": "3.18-7.42",
+    "aperture": "F1.6-F2.7",
+    "varifocal": true
   },
   "connectivity": [
     "ethernet"
@@ -20,21 +25,39 @@
   ],
   "protocols": [
     "rtsp",
-    "onvif"
+    "onvif",
+    "http",
+    "p2p"
   ],
   "night_vision": {
     "type": "ir",
-    "range_m": 20
+    "range_m": 20,
+    "min_lux": 0.004,
+    "min_lux_color": 0.02
   },
   "power": {
+    "method": "DC12V ±20% / PoE (802.3af)",
+    "consumption_w": 12,
     "voltage": "12VDC"
   },
   "ip_rating": "IP67",
+  "audio": {
+    "microphone": true,
+    "speaker": false
+  },
   "environment": [
     "outdoor"
   ],
   "features": [
-    "AI human & vehicle detection"
+    "AI human & vehicle classification (line crossing, intrusion)",
+    "Smart tracking of human or vehicle",
+    "Face detection",
+    "3x optical zoom (motorized auto-focus)",
+    "8x digital zoom",
+    "Smart IR",
+    "360 presets",
+    "Audio input/output",
+    "Alarm input/output"
   ],
   "configs": {
     "frigate": {
@@ -54,13 +77,57 @@
     }
   },
   "cloud_dependency": "local",
-  "sources": [
-    "https://info.invidtech.com/hubfs/Brochures/ParamontProductGuide2026_vs1.2.pdf"
-  ],
-  "last_verified": "2026-09-25",
   "markets": [
     "us",
     "latam",
     "af"
-  ]
+  ],
+  "sources": [
+    "https://info.invidtech.com/hubfs/Brochures/ParamontProductGuide2026_vs1.2.pdf",
+    "https://info.invidtech.com/hubfs/AAA_SpecSheets/Paramont/IP/P4/PAR-P4DRPTZXIR3NH-AI.pdf"
+  ],
+  "last_verified": "2026-12-30",
+  "video": {
+    "codecs": [
+      "H.265",
+      "H.264",
+      "MJPEG"
+    ],
+    "max_fps": 30,
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "2688x1520",
+        "fps": 30
+      },
+      {
+        "name": "sub",
+        "resolution": "704x480",
+        "fps": 30
+      },
+      {
+        "name": "third",
+        "resolution": "1920x1080",
+        "fps": 30
+      }
+    ]
+  },
+  "sensor": "1/2.7\" progressive scan CMOS",
+  "field_of_view_deg": "113.6-44.3",
+  "ptz": {
+    "autotracking": true
+  },
+  "ik_rating": "IK10",
+  "storage": {
+    "onboard": true,
+    "max_microsd_gb": 512
+  },
+  "network": {
+    "ethernet_speed_mbps": 100,
+    "ethernet_ports": 1
+  },
+  "operating_temp_c": "-30 to 60",
+  "dimensions_mm": "116 x 75",
+  "weight_g": 463,
+  "release_notes": "Spec sheet feature bullets list Ultra 265 while the Video Compression row lists Smart H.265+/H.264+; both omitted, only H.265/H.264/MJPEG kept."
 }

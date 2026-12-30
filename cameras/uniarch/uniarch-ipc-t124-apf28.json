@@ -28,57 +28,66 @@
       {
         "name": "main",
         "resolution": "2560x1440",
-        "fps": 20,
-        "codec": "H.265"
+        "fps": 20
+      },
+      {
+        "name": "sub",
+        "resolution": "1280x720",
+        "fps": 30
       }
     ]
   },
-  "sensor": "CMOS",
+  "sensor": "1/3\" CMOS",
   "lens": {
     "count": 1,
     "focal_length_mm": "2.8",
+    "aperture": "F2.1",
     "varifocal": false
   },
-  "field_of_view_deg": "Horizontal 97",
+  "field_of_view_deg": "97",
   "night_vision": {
     "type": "ir",
-    "range_m": 30
+    "range_m": 30,
+    "min_lux_color": 0.02
   },
   "power": {
-    "method": "PoE or DC power adapter"
-  },
-  "storage": {
-    "onboard": false,
-    "nvr_compatible": true,
-    "notes": "No microSD slot on this model; designed for NVR-based recording."
+    "method": "DC 12V ±25% or PoE",
+    "consumption_w": 3.5,
+    "voltage": "12 VDC"
   },
   "protocols": [
     "onvif",
-    "rtsp"
+    "rtsp",
+    "rtmp",
+    "http"
   ],
   "ip_rating": "IP67",
   "audio": {
-    "microphone": true,
-    "speaker": false,
-    "two_way": false
+    "microphone": true
   },
   "operating_temp_c": "-30 to 60",
   "features": [
-    "NDAA compliant",
-    "3-axis angle adjustment",
+    "Smart IR, up to 30 m",
+    "DWDR (digital wide dynamic range)",
     "2D/3D DNR (digital noise reduction)",
-    "ROI (Region of Interest) encoding",
-    "wide temperature range -30C to 60C (-22F to 140F)"
+    "Digital defog",
+    "HLC and BLC",
+    "ROI encoding (up to 8 areas)",
+    "Motion detection (up to 4 areas)",
+    "ONVIF Profile S and Profile T",
+    "3-axis adjustment",
+    "Built-in microphone (G.711)",
+    "4 kV surge protection",
+    "wide voltage range ±25%"
   ],
   "environment": [
     "outdoor"
   ],
   "sources": [
-    "https://www.ponosurveillancellc.com/product-page/uniarch-by-uniview-1440p-4mp-ndaa-compliant-weatherproof-ip-security-camera",
-    "https://www.secureitsecurities.com/ecomm/product/ipc-t124-apf28",
+    "https://www.uniarch.cn/res/202208/29/20220829_1852236_Uniarch%20IPC-T124-APF28(40)%204MP%20Fixed%20Dome%20Network%20Camera%20V1.0_949126_575359_0.pdf",
     "https://www.uniarch.cn/Support/FAQ/202209/951565_575360_0.htm"
   ],
-  "last_verified": "2026-10-01",
+  "last_verified": "2026-12-30",
   "status": "available",
   "configs": {
     "frigate": {
@@ -97,5 +106,11 @@
       "notes": "Not independently confirmed for this specific model."
     }
   },
-  "cloud_dependency": "local"
+  "cloud_dependency": "local",
+  "dimensions_mm": "Ø118 x 97",
+  "weight_g": 270,
+  "network": {
+    "ethernet_speed_mbps": 100
+  },
+  "release_notes": "The official datasheet lists MJPEG under Key Features but its Video Compression specification row gives only Ultra 265, H.265 and H.264, so MJPEG is left out."
 }

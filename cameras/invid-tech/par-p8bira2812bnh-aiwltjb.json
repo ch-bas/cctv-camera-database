@@ -2,39 +2,115 @@
   "id": "invid-tech-par-p8bira2812bnh-aiwltjb",
   "brand": "InVid Tech",
   "model": "PAR-P8BIRA2812BNH-AIWLTJB",
-  "ndaa_compliant": true,
   "type": "bullet",
-  "resolution": {
-    "megapixels": 8,
-    "label": "8MP"
-  },
-  "lens": {
-    "count": 1,
-    "focal_length_mm": "2.8-12",
-    "varifocal": true
-  },
   "connectivity": [
     "ethernet"
   ],
   "power_source": [
-    "poe"
+    "poe",
+    "dc"
   ],
-  "protocols": [
-    "rtsp",
-    "onvif"
-  ],
+  "resolution": {
+    "megapixels": 8,
+    "label": "8MP",
+    "max_width": 3840,
+    "max_height": 2160
+  },
+  "video": {
+    "codecs": [
+      "H.265+",
+      "H.265",
+      "H.264+",
+      "H.264",
+      "MJPEG"
+    ],
+    "max_fps": 30,
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "3840x2160",
+        "fps": 30
+      },
+      {
+        "name": "sub",
+        "resolution": "1920x1080",
+        "fps": 15
+      },
+      {
+        "name": "third",
+        "resolution": "1280x720",
+        "fps": 15
+      }
+    ]
+  },
+  "sensor": "1/1.8\" CMOS",
+  "lens": {
+    "count": 1,
+    "focal_length_mm": "2.8-12",
+    "aperture": "F1.4",
+    "varifocal": true
+  },
+  "field_of_view_deg": "113-46",
   "night_vision": {
-    "type": "ir",
-    "range_m": 40
+    "type": "hybrid",
+    "range_m": 50
+  },
+  "power": {
+    "method": "PoE (802.3af) / DC 12V",
+    "voltage": "12VDC",
+    "consumption_w": 14
+  },
+  "storage": {
+    "onboard": true,
+    "max_microsd_gb": 256
+  },
+  "protocols": [
+    "onvif",
+    "rtsp",
+    "rtmp",
+    "http",
+    "p2p"
+  ],
+  "network": {
+    "ethernet_speed_mbps": 100,
+    "ethernet_ports": 1
   },
   "ip_rating": "IP66",
+  "audio": {
+    "microphone": true,
+    "speaker": true
+  },
+  "features": [
+    "AI human & vehicle classification (line crossing, intrusion)",
+    "Face detection and capture",
+    "Video metadata (human/vehicle attributes)",
+    "Target counting, heat map",
+    "AI-triggered red/blue flashing deterrent light and/or siren",
+    "AI-triggered white light for color at night",
+    "Motorized auto-focus lens",
+    "CVBS video output",
+    "Includes junction box",
+    "True WDR 120dB",
+    "1 alarm in / 1 alarm out"
+  ],
+  "operating_temp_c": "-30 to 60",
+  "dimensions_mm": "278.3 x 100.2 x 88.7",
+  "weight_g": 1040,
   "environment": [
     "outdoor"
   ],
-  "features": [
-    "AI human & vehicle detection",
-    "Active deterrent white light"
+  "ndaa_compliant": true,
+  "cloud_dependency": "local",
+  "markets": [
+    "us",
+    "latam",
+    "af"
   ],
+  "sources": [
+    "https://info.invidtech.com/hubfs/Brochures/ParamontProductGuide2026_vs1.2.pdf",
+    "https://info.invidtech.com/hubfs/AAA_SpecSheets/Paramont/IP/P8/PAR-P8BIRA2812BNH-AIWLTJB.pdf"
+  ],
+  "last_verified": "2026-12-30",
   "configs": {
     "frigate": {
       "rtsp_url_template": "rtsp://{user}:{pass}@{ip}:554/ch01/0",
@@ -51,15 +127,5 @@
       "profile": "Generic/ONVIF",
       "notes": "InVid Tech Paramont RTSP/ONVIF."
     }
-  },
-  "cloud_dependency": "local",
-  "sources": [
-    "https://info.invidtech.com/hubfs/Brochures/ParamontProductGuide2026_vs1.2.pdf"
-  ],
-  "last_verified": "2026-09-25",
-  "markets": [
-    "us",
-    "latam",
-    "af"
-  ]
+  }
 }

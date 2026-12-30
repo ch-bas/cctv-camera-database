@@ -6,26 +6,53 @@
   "type": "turret",
   "resolution": {
     "megapixels": 4,
+    "max_width": 2560,
+    "max_height": 1440,
     "label": "4MP"
   },
   "lens": {
     "count": 1,
     "focal_length_mm": "2.8",
+    "aperture": "F1.6",
     "varifocal": false
   },
   "connectivity": [
     "ethernet"
   ],
   "power_source": [
-    "poe"
+    "poe",
+    "dc"
   ],
   "protocols": [
     "rtsp",
-    "onvif"
+    "onvif",
+    "rtmp",
+    "http",
+    "p2p"
   ],
   "night_vision": {
-    "type": "ir"
+    "type": "hybrid",
+    "range_m": 30
   },
+  "power": {
+    "method": "DC12V/PoE (IEEE802.3af)",
+    "consumption_w": 6,
+    "voltage": "12 VDC"
+  },
+  "storage": {
+    "onboard": true,
+    "max_microsd_gb": 256
+  },
+  "audio": {
+    "microphone": true
+  },
+  "features": [
+    "First-level human & vehicle classification",
+    "Line crossing & intrusion detection",
+    "Supplemental light: IR, white light or IR-to-white-light on AI trigger (98 ft)",
+    "120dB WDR",
+    "Cloud upgradeable"
+  ],
   "configs": {
     "frigate": {
       "rtsp_url_template": "rtsp://{user}:{pass}@{ip}:554/ch01/0",
@@ -44,19 +71,45 @@
     }
   },
   "cloud_dependency": "local",
-  "sources": [
-    "https://info.invidtech.com/hubfs/Brochures/ParamontProductGuide2026_vs1.2.pdf"
-  ],
-  "last_verified": "2026-09-25",
   "markets": [
     "us",
     "latam",
     "af"
   ],
-  "audio": {
-    "microphone": true
+  "sources": [
+    "https://info.invidtech.com/hubfs/Brochures/ParamontProductGuide2026_vs1.2.pdf",
+    "https://info.invidtech.com/hubfs/AAA_SpecSheets/Paramont/IP/P4/PAR-P4TXIR28-LC3.pdf"
+  ],
+  "last_verified": "2026-12-30",
+  "video": {
+    "codecs": [
+      "H.265+",
+      "H.265",
+      "H.264+",
+      "H.264",
+      "MJPEG"
+    ],
+    "max_fps": 30,
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "2560x1440",
+        "fps": 30
+      },
+      {
+        "name": "sub",
+        "resolution": "1280x720",
+        "fps": 30
+      }
+    ]
   },
-  "power": {
-    "voltage": "12 VDC"
-  }
+  "sensor": "1/3\" CMOS",
+  "field_of_view_deg": "94",
+  "ip_rating": "IP67",
+  "environment": [
+    "outdoor"
+  ],
+  "operating_temp_c": "-30 to 60",
+  "dimensions_mm": "Ø94.6 x 82.8",
+  "weight_g": 450
 }

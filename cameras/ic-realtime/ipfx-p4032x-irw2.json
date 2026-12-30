@@ -12,11 +12,10 @@
   "sensor": "1/2.8\" CMOS",
   "lens": {
     "count": 1,
-    "focal_length_mm": "4.8-154",
     "aperture": "F1.6-F4.0",
     "varifocal": true
   },
-  "field_of_view_deg": "55.8-2.4(H), 31.9-1.3(V)",
+  "field_of_view_deg": "55.8-2.4",
   "video": {
     "codecs": [
       "H.265",
@@ -37,7 +36,7 @@
       },
       {
         "name": "third",
-        "resolution": "1920x1080",
+        "resolution": "1280x720",
         "fps": 30
       }
     ]
@@ -45,15 +44,14 @@
   "night_vision": {
     "type": "ir",
     "range_m": 150,
-    "min_lux_color": 0.005
+    "min_lux_color": 0.005,
+    "min_lux": 0.0005
   },
   "ptz": {
-    "autotracking": true,
-    "onvif_ptz": "continuous"
+    "autotracking": true
   },
   "storage": {
-    "onboard": true,
-    "max_microsd_gb": 512
+    "onboard": true
   },
   "network": {
     "ethernet_speed_mbps": 100
@@ -68,15 +66,12 @@
   ],
   "power_source": [
     "poe",
-    "ac-mains"
+    "dc"
   ],
   "protocols": [
     "rtsp",
     "onvif"
   ],
-  "audio": {
-    "two_way": true
-  },
   "ip_rating": "IP67",
   "ik_rating": "IK10",
   "environment": [
@@ -95,9 +90,10 @@
     "Tripwire"
   ],
   "sources": [
-    "https://www.icrealtime.com/"
+    "https://icr-eb-bucket.s3.amazonaws.com/storage/docs/datasheet/Dat_IPFX-P4032X-IRW2.pdf",
+    "https://store.icrealtime.com/IPFX-P4032X-IRW2"
   ],
-  "last_verified": "2026-09-01",
+  "last_verified": "2026-12-30",
   "markets": [
     "us"
   ],
@@ -122,5 +118,6 @@
       "profile": "Dahua",
       "notes": "Select Dahua profile — IC Realtime uses Dahua protocol."
     }
-  }
+  },
+  "release_notes": "focal_length_mm omitted: the IC Realtime datasheet gives 4.8-154 mm in the overview but 4.9-154 mm in the spec table. max_microsd_gb omitted: the datasheet feature list says 256 GB while the spec table says 512 GB."
 }

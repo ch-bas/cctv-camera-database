@@ -2,34 +2,111 @@
   "id": "invid-tech-par-p8txir180nh-airbt",
   "brand": "InVid Tech",
   "model": "PAR-P8TXIR180NH-AIRBT",
-  "ndaa_compliant": true,
   "type": "panoramic",
-  "resolution": {
-    "megapixels": 8,
-    "label": "8MP"
-  },
-  "lens": {
-    "count": 1,
-    "focal_length_mm": "2.8",
-    "varifocal": false
-  },
-  "field_of_view_deg": "180",
   "connectivity": [
     "ethernet"
   ],
   "power_source": [
-    "poe"
+    "poe",
+    "dc"
   ],
-  "protocols": [
-    "rtsp",
-    "onvif"
-  ],
+  "resolution": {
+    "megapixels": 8,
+    "label": "8MP",
+    "max_width": 4640,
+    "max_height": 1760
+  },
+  "video": {
+    "codecs": [
+      "H.265+",
+      "H.265",
+      "H.264+",
+      "H.264",
+      "MJPEG"
+    ],
+    "max_fps": 30,
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "4640x1760",
+        "fps": 30
+      },
+      {
+        "name": "sub",
+        "resolution": "2048x768",
+        "fps": 30
+      },
+      {
+        "name": "third",
+        "resolution": "1200x448",
+        "fps": 30
+      }
+    ]
+  },
+  "sensor": "1/2.7\" CMOS x2",
+  "lens": {
+    "count": 2,
+    "focal_length_mm": "2.8",
+    "aperture": "F1.6",
+    "varifocal": false
+  },
+  "field_of_view_deg": "180",
   "night_vision": {
-    "type": "ir"
+    "type": "hybrid",
+    "range_m": 30
+  },
+  "power": {
+    "method": "PoE (802.3af) / DC 12V",
+    "voltage": "12VDC",
+    "consumption_w": 10.2
+  },
+  "storage": {
+    "onboard": true,
+    "max_microsd_gb": 256
+  },
+  "protocols": [
+    "onvif",
+    "rtsp",
+    "rtmp",
+    "http",
+    "p2p"
+  ],
+  "network": {
+    "ethernet_speed_mbps": 100,
+    "ethernet_ports": 1
+  },
+  "ip_rating": "IP66",
+  "audio": {
+    "microphone": true,
+    "speaker": true
   },
   "features": [
-    "AI human & vehicle detection"
+    "180° panoramic view from 2 stitched 2.8 mm lenses",
+    "AI human & vehicle classification (line crossing, intrusion)",
+    "AI-triggered white light, red/blue flashing light and/or siren",
+    "2 built-in mics",
+    "Face detection and capture",
+    "1 alarm in / 1 alarm out",
+    "Digital WDR"
   ],
+  "operating_temp_c": "-30 to 60",
+  "dimensions_mm": "Ø111.5 x 102.2",
+  "weight_g": 719,
+  "environment": [
+    "outdoor"
+  ],
+  "ndaa_compliant": true,
+  "cloud_dependency": "local",
+  "markets": [
+    "us",
+    "latam",
+    "af"
+  ],
+  "sources": [
+    "https://info.invidtech.com/hubfs/Brochures/ParamontProductGuide2026_vs1.2.pdf",
+    "https://info.invidtech.com/hubfs/AAA_SpecSheets/Paramont/IP/P8/PAR-P8TXIR180NH-AIRBT.pdf"
+  ],
+  "last_verified": "2026-12-30",
   "configs": {
     "frigate": {
       "rtsp_url_template": "rtsp://{user}:{pass}@{ip}:554/ch01/0",
@@ -46,15 +123,5 @@
       "profile": "Generic/ONVIF",
       "notes": "InVid Tech Paramont RTSP/ONVIF."
     }
-  },
-  "cloud_dependency": "local",
-  "sources": [
-    "https://info.invidtech.com/hubfs/Brochures/ParamontProductGuide2026_vs1.2.pdf"
-  ],
-  "last_verified": "2026-09-25",
-  "markets": [
-    "us",
-    "latam",
-    "af"
-  ]
+  }
 }

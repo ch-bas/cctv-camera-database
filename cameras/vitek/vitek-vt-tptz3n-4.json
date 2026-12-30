@@ -30,7 +30,8 @@
   "night_vision": {
     "type": "ir",
     "range_m": 20,
-    "min_lux_color": 0.02
+    "min_lux_color": 0.02,
+    "min_lux": 0.004
   },
   "video": {
     "codecs": [
@@ -45,14 +46,22 @@
       {
         "name": "main",
         "resolution": "2688x1520",
-        "fps": 30,
-        "codec": "H.265"
+        "fps": 30
+      },
+      {
+        "name": "sub",
+        "resolution": "704x480",
+        "fps": 30
+      },
+      {
+        "name": "third",
+        "resolution": "1920x1080",
+        "fps": 30
       }
     ]
   },
   "audio": {
     "microphone": true,
-    "speaker": true,
     "two_way": true
   },
   "ptz": {
@@ -60,13 +69,13 @@
   },
   "storage": {
     "onboard": true,
-    "max_microsd_gb": 256,
-    "nvr_compatible": true,
-    "cloud": false
+    "max_microsd_gb": 256
   },
   "protocols": [
     "onvif",
-    "rtsp"
+    "rtsp",
+    "http",
+    "p2p"
   ],
   "ip_rating": "IP67",
   "ik_rating": "IK10",
@@ -74,8 +83,9 @@
   "dimensions_mm": "116 x 75",
   "weight_g": 463,
   "power": {
-    "method": "12VDC / PoE",
-    "consumption_w": 12
+    "method": "12VDC / PoE (802.3af)",
+    "consumption_w": 12,
+    "voltage": "12VDC"
   },
   "network": {
     "ethernet_speed_mbps": 100,
@@ -112,10 +122,11 @@
       "profile": "Generic/ONVIF"
     }
   },
-  "last_verified": "2026-09-24",
+  "last_verified": "2026-12-30",
   "markets": [
     "us",
     "global"
   ],
-  "cloud_dependency": "local"
+  "cloud_dependency": "local",
+  "field_of_view_deg": "113.6-44.3"
 }

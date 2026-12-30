@@ -6,13 +6,45 @@
   "type": "dome",
   "resolution": {
     "megapixels": 8,
+    "max_width": 3840,
+    "max_height": 2160,
     "label": "8MP"
   },
+  "video": {
+    "codecs": [
+      "H.265+",
+      "H.265",
+      "H.264+",
+      "H.264",
+      "MJPEG"
+    ],
+    "max_fps": 30,
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "3840x2160",
+        "fps": 30
+      },
+      {
+        "name": "sub",
+        "resolution": "1920x1080",
+        "fps": 30
+      },
+      {
+        "name": "third",
+        "resolution": "1280x720",
+        "fps": 30
+      }
+    ]
+  },
+  "sensor": "1/2.8\" CMOS",
   "lens": {
     "count": 1,
     "focal_length_mm": "2.8-12",
+    "aperture": "F1.4",
     "varifocal": true
   },
+  "field_of_view_deg": "96-32",
   "connectivity": [
     "ethernet"
   ],
@@ -21,22 +53,43 @@
     "dc"
   ],
   "protocols": [
+    "onvif",
     "rtsp",
-    "onvif"
+    "http"
   ],
   "night_vision": {
     "type": "ir",
     "range_m": 50
   },
   "power": {
-    "voltage": "12VDC"
+    "method": "DC12V/PoE (IEEE802.3af)",
+    "voltage": "12VDC",
+    "consumption_w": 10.5
+  },
+  "storage": {
+    "onboard": true,
+    "max_microsd_gb": 256
   },
   "ip_rating": "IP67",
+  "ik_rating": "IK10",
+  "audio": {
+    "microphone": true
+  },
   "environment": [
     "outdoor"
   ],
+  "operating_temp_c": "-30 to 60",
+  "dimensions_mm": "141 x 100.2",
+  "weight_g": 890,
   "features": [
-    "AI human & vehicle detection"
+    "AI human and vehicle classification (line crossing, intrusion)",
+    "Line-crossing target counting",
+    "Face detection and capture",
+    "Motorized auto-focus varifocal lens",
+    "120dB WDR",
+    "1080P/720P 60 fps HFR mode",
+    "CVBS video output",
+    "Alarm input/output"
   ],
   "configs": {
     "frigate": {
@@ -57,9 +110,10 @@
   },
   "cloud_dependency": "local",
   "sources": [
-    "https://info.invidtech.com/hubfs/Brochures/ParamontProductGuide2026_vs1.2.pdf"
+    "https://info.invidtech.com/hubfs/Brochures/ParamontProductGuide2026_vs1.2.pdf",
+    "https://info.invidtech.com/hubfs/AAA_SpecSheets/Paramont/IP/P8/NH/PAR-P8DRIRA2812NH-AI.pdf"
   ],
-  "last_verified": "2026-09-25",
+  "last_verified": "2026-12-30",
   "markets": [
     "us",
     "latam",

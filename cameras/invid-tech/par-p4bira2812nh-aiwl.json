@@ -6,11 +6,14 @@
   "type": "bullet",
   "resolution": {
     "megapixels": 4,
+    "max_width": 2560,
+    "max_height": 1440,
     "label": "4MP"
   },
   "lens": {
     "count": 1,
     "focal_length_mm": "2.8-12",
+    "aperture": "F1.4",
     "varifocal": true
   },
   "connectivity": [
@@ -20,24 +23,29 @@
     "poe",
     "dc"
   ],
-  "protocols": [
-    "rtsp",
-    "onvif"
-  ],
   "night_vision": {
-    "type": "ir",
+    "type": "hybrid",
     "range_m": 40
   },
   "power": {
+    "method": "DC12V/PoE (IEEE802.3af)",
+    "consumption_w": 11.5,
     "voltage": "12VDC"
   },
   "ip_rating": "IP67",
   "environment": [
     "outdoor"
   ],
+  "audio": {
+    "microphone": true
+  },
   "features": [
-    "AI human & vehicle detection",
-    "Active deterrent white light"
+    "AI human & vehicle classification (line crossing, intrusion)",
+    "AI-triggered white light supplement (white light up to 98 ft)",
+    "IR / white light / smart supplement light modes",
+    "Motorized auto-focus lens",
+    "120dB WDR",
+    "3D DNR"
   ],
   "configs": {
     "frigate": {
@@ -58,15 +66,48 @@
   },
   "cloud_dependency": "local",
   "sources": [
-    "https://info.invidtech.com/hubfs/Brochures/ParamontProductGuide2026_vs1.2.pdf"
+    "https://info.invidtech.com/hubfs/Brochures/ParamontProductGuide2026_vs1.2.pdf",
+    "https://info.invidtech.com/hubfs/AAA_SpecSheets/Paramont/IP/P4/PAR-P4BIRA2812NH-AIWL.pdf"
   ],
-  "last_verified": "2026-09-25",
+  "last_verified": "2026-12-30",
   "markets": [
     "us",
     "latam",
     "af"
   ],
-  "audio": {
-    "microphone": true
-  }
+  "video": {
+    "codecs": [
+      "H.265",
+      "H.264",
+      "MJPEG"
+    ],
+    "max_fps": 30,
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "2560x1440",
+        "fps": 30
+      },
+      {
+        "name": "sub",
+        "resolution": "1280x720",
+        "fps": 30
+      }
+    ]
+  },
+  "sensor": "1/3\" CMOS",
+  "field_of_view_deg": "97-33",
+  "protocols": [
+    "rtsp",
+    "onvif",
+    "http"
+  ],
+  "storage": {
+    "onboard": true,
+    "max_microsd_gb": 256
+  },
+  "operating_temp_c": "-30 to 60",
+  "dimensions_mm": "217.7 x 80.5 x 80.3",
+  "weight_g": 690,
+  "release_notes": "Spec sheet lists H.265+ in the feature bullets but only H.265/H.264/MJPEG in the Video Compression table; H.265+ omitted."
 }

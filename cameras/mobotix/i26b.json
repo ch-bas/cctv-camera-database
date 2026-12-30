@@ -9,20 +9,24 @@
   ],
   "resolution": {
     "megapixels": 6,
-    "label": "6MP (3072x2048)"
+    "label": "6MP",
+    "max_width": 3072,
+    "max_height": 2048
   },
-  "sensor": "1/1.8\" CMOS, 6MP",
+  "sensor": "1/1.8\" CMOS, 6MP (3072x2048), progressive scan (color day or B/W night variant)",
   "lens": {
     "count": 1,
-    "aperture": "f/2.0",
     "varifocal": false
   },
-  "field_of_view_deg": "180h",
+  "field_of_view_deg": "180-15",
   "night_vision": {
-    "type": "none"
+    "min_lux": 0.02,
+    "min_lux_color": 0.1
   },
   "power": {
-    "method": "PoE 802.3af Class 3"
+    "method": "PoE (IEEE 802.3af, Class 2 or 3, factory setting Class 3)",
+    "consumption_w": 5,
+    "poe_class": 3
   },
   "power_source": [
     "poe"
@@ -30,7 +34,7 @@
   "storage": {
     "onboard": true,
     "nvr_compatible": true,
-    "cloud": false
+    "notes": "Internal DVR on microSD (4 GB ex works); externally via USB device and NAS."
   },
   "protocols": [
     "onvif",
@@ -56,7 +60,7 @@
       {
         "name": "main",
         "resolution": "3072x2048",
-        "fps": 12,
+        "fps": 4,
         "codec": "MJPEG"
       },
       {
@@ -64,19 +68,28 @@
         "resolution": "2048x1536",
         "fps": 20,
         "codec": "H.264"
+      },
+      {
+        "name": "full-hd",
+        "resolution": "1920x1080",
+        "fps": 25,
+        "codec": "H.264"
       }
     ]
   },
   "features": [
     "MOBOTIX i26B Indoor 180 hemispheric wall camera",
     "MOBOTIX Mx6 2nd generation platform (MxBus)",
-    "interchangeable lenses (fisheye 180 to tele 15)",
+    "lenses MX-B016 fisheye (f/2.0, 180 deg) to MX-B237 distant tele (f/1.8, 15 deg)",
     "MxPEG codec",
     "MxAnalytics video analytics",
     "ONVIF Profile S",
     "edge microSD storage",
-    "audio package variant (microphone and speaker)",
-    "indoor wall mount"
+    "microphone and speaker on audio-package (-AU) variants only",
+    "indoor wall mount",
+    "fixed lens tilt -15 deg",
+    "integrated vibration (shock) and temperature sensor",
+    "IP30, IK06"
   ],
   "sources": [
     "https://www.mobotix.com/en/support/download-center/documentation/technical-data-sheets",
@@ -103,7 +116,7 @@
       "notes": "Select 'Mobotix' profile. Uses MxPEG codec by default; switch to H.264 in camera settings for Blue Iris."
     }
   },
-  "last_verified": "2026-10-01",
+  "last_verified": "2026-12-30",
   "environment": [
     "indoor"
   ],

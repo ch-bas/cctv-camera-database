@@ -6,11 +6,45 @@
   "type": "ptz",
   "resolution": {
     "megapixels": 8,
+    "max_width": 3840,
+    "max_height": 2160,
     "label": "8MP"
   },
-  "lens": {
-    "count": 1
+  "video": {
+    "codecs": [
+      "H.265+",
+      "H.265",
+      "H.264+",
+      "H.264",
+      "MJPEG"
+    ],
+    "max_fps": 30,
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "3840x2160",
+        "fps": 30
+      },
+      {
+        "name": "sub",
+        "resolution": "704x480",
+        "fps": 30
+      },
+      {
+        "name": "third",
+        "resolution": "1920x1080",
+        "fps": 30
+      }
+    ]
   },
+  "sensor": "1/2.8\" Sony CMOS",
+  "lens": {
+    "count": 1,
+    "focal_length_mm": "4.8-120",
+    "aperture": "F1.65-F3.8",
+    "varifocal": true
+  },
+  "field_of_view_deg": "57.6-2.4",
   "connectivity": [
     "ethernet"
   ],
@@ -19,22 +53,51 @@
     "dc"
   ],
   "protocols": [
+    "onvif",
     "rtsp",
-    "onvif"
+    "http"
   ],
   "night_vision": {
     "type": "ir",
-    "range_m": 150
+    "range_m": 150,
+    "min_lux": 0.002,
+    "min_lux_color": 0.01
+  },
+  "ptz": {
+    "autotracking": true
   },
   "power": {
-    "voltage": "12VDC"
+    "method": "DC12V / PoE+ (802.3at)",
+    "voltage": "12VDC",
+    "consumption_w": 24
+  },
+  "storage": {
+    "onboard": true,
+    "max_microsd_gb": 256
+  },
+  "network": {
+    "ethernet_speed_mbps": 100
   },
   "ip_rating": "IP66",
+  "ik_rating": "IK10",
+  "audio": {
+    "speaker": false
+  },
   "environment": [
     "outdoor"
   ],
+  "operating_temp_c": "-40 to 60",
+  "dimensions_mm": "Φ 173 × 268",
+  "weight_g": 2100,
   "features": [
-    "AI human & vehicle detection"
+    "25x optical zoom",
+    "AI human and vehicle classification (tripwire, intrusion, region entrance/exit)",
+    "Smart tracking of humans or vehicles",
+    "Face detection",
+    "360 presets, cruise, trace, auto scan",
+    "Heater and fan",
+    "6000V lightning protection",
+    "Alarm input/output"
   ],
   "configs": {
     "frigate": {
@@ -55,9 +118,10 @@
   },
   "cloud_dependency": "local",
   "sources": [
-    "https://info.invidtech.com/hubfs/Brochures/ParamontProductGuide2026_vs1.2.pdf"
+    "https://info.invidtech.com/hubfs/Brochures/ParamontProductGuide2026_vs1.2.pdf",
+    "https://info.invidtech.com/hubfs/AAA_SpecSheets/Paramont/IP/P8/NH/PAR-P8PTZXIR25NH-AI.pdf"
   ],
-  "last_verified": "2026-09-25",
+  "last_verified": "2026-12-30",
   "markets": [
     "us",
     "latam",

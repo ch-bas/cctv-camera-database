@@ -20,30 +20,43 @@
   "sensor": "1/1.8\" CMOS, 6MP, progressive scan (color or black & white)",
   "lens": {
     "count": 1,
-    "focal_length_mm": "Interchangeable MX-B036 to MX-B237 (viewing angles 15 to 103 deg)",
+    "aperture": "F1.8",
     "varifocal": false
   },
-  "field_of_view_deg": "15 to 103 (lens dependent)",
+  "field_of_view_deg": "103-15",
   "night_vision": {
-    "type": "color",
-    "min_lux_color": 0.1,
-    "min_lux": 0.02
+    "min_lux": 0.02,
+    "min_lux_color": 0.1
   },
   "power": {
-    "method": "PoE (IEEE 802.3af) Class 3",
+    "method": "PoE (IEEE 802.3af, Class 2 or 3, factory setting Class 3)",
     "consumption_w": 5,
     "poe_class": 3
   },
   "storage": {
     "onboard": true,
     "nvr_compatible": true,
-    "cloud": false,
     "notes": "Internal microSD, 4 GB as standard"
   },
   "video": {
     "codecs": [
       "H.264",
       "MJPEG"
+    ],
+    "max_fps": 12,
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "2048x1536",
+        "fps": 20,
+        "codec": "H.264"
+      },
+      {
+        "name": "full-hd",
+        "resolution": "1920x1080",
+        "fps": 25,
+        "codec": "H.264"
+      }
     ]
   },
   "protocols": [
@@ -55,9 +68,8 @@
   "ip_rating": "IP66",
   "ik_rating": "IK10",
   "audio": {
-    "microphone": true,
-    "speaker": true,
-    "two_way": true
+    "microphone": false,
+    "speaker": false
   },
   "features": [
     "MOBOTIX Mx6 platform, 2nd generation with MxBus",
@@ -66,9 +78,9 @@
     "MxAnalytics video analytics",
     "shock detector",
     "MxPEG codec",
-    "microphone + speaker",
     "edge microSD recording",
-    "weatherproof / vandal-resistant IP66 / IK10"
+    "weatherproof / vandal-resistant IP66 / IK10",
+    "optional audio via external MOBOTIX ExtIO module"
   ],
   "operating_temp_c": "-40 to 50",
   "dimensions_mm": "86 x 160 (height x diameter)",
@@ -101,7 +113,7 @@
       "notes": "Select 'Mobotix' profile. Uses MxPEG by default; switch to H.264 in camera settings."
     }
   },
-  "last_verified": "2026-09-08",
+  "last_verified": "2026-12-30",
   "environment": [
     "indoor",
     "outdoor"

@@ -6,36 +6,56 @@
   "type": "ptz",
   "resolution": {
     "megapixels": 4,
+    "max_width": 2560,
+    "max_height": 1440,
     "label": "4MP"
   },
   "lens": {
     "count": 1,
-    "focal_length_mm": "4.8-120"
+    "focal_length_mm": "4.8-120",
+    "aperture": "F1.65-F3.8",
+    "varifocal": true
   },
   "connectivity": [
     "ethernet"
   ],
   "power_source": [
     "poe",
-    "dc"
-  ],
-  "protocols": [
-    "rtsp",
-    "onvif"
+    "dc",
+    "ac-mains"
   ],
   "night_vision": {
     "type": "ir",
-    "range_m": 100
+    "range_m": 120,
+    "min_lux": 0.002,
+    "min_lux_color": 0.01
+  },
+  "ptz": {
+    "autotracking": true
   },
   "power": {
-    "voltage": "24VDC/24VAC"
+    "method": "DC24V, AC24V or PoE++ (802.3bt, class 6)",
+    "consumption_w": 34,
+    "voltage": "24VDC/24VAC",
+    "poe_class": 6
   },
   "ip_rating": "IP66",
+  "audio": {
+    "speaker": false
+  },
   "environment": [
     "outdoor"
   ],
   "features": [
-    "AI human & vehicle detection"
+    "AI human & vehicle classification (line crossing, intrusion)",
+    "Smart tracking of human or vehicle",
+    "25x optical zoom",
+    "Smart IR",
+    "Built-in heater and fan",
+    "Water-drop removal by quick spinning",
+    "360 presets",
+    "Audio input/output",
+    "Alarm input/output"
   ],
   "configs": {
     "frigate": {
@@ -55,13 +75,61 @@
     }
   },
   "cloud_dependency": "local",
-  "sources": [
-    "https://info.invidtech.com/hubfs/Brochures/ParamontProductGuide2026_vs1.2.pdf"
-  ],
-  "last_verified": "2026-09-25",
   "markets": [
     "us",
     "latam",
     "af"
-  ]
+  ],
+  "sources": [
+    "https://info.invidtech.com/hubfs/Brochures/ParamontProductGuide2026_vs1.2.pdf",
+    "https://info.invidtech.com/hubfs/AAA_SpecSheets/Paramont/IP/P4/PAR-P4PTZXIR25NH-AI2.pdf"
+  ],
+  "last_verified": "2026-12-30",
+  "video": {
+    "codecs": [
+      "H.265+",
+      "H.265",
+      "H.264+",
+      "H.264",
+      "MJPEG"
+    ],
+    "max_fps": 30,
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "2560x1440",
+        "fps": 30
+      },
+      {
+        "name": "sub",
+        "resolution": "704x480",
+        "fps": 30
+      },
+      {
+        "name": "third",
+        "resolution": "1920x1080",
+        "fps": 30
+      }
+    ]
+  },
+  "sensor": "1/2.7\" progressive scan CMOS",
+  "field_of_view_deg": "55-2.4",
+  "protocols": [
+    "rtsp",
+    "onvif",
+    "http",
+    "p2p"
+  ],
+  "storage": {
+    "onboard": true,
+    "max_microsd_gb": 256
+  },
+  "network": {
+    "ethernet_speed_mbps": 100,
+    "ethernet_ports": 1
+  },
+  "operating_temp_c": "-40 to 60",
+  "dimensions_mm": "Ø196 x 317",
+  "weight_g": 3700,
+  "release_notes": "IR range set to 120 m (393 ft) per the model spec sheet; the 2026 product guide gave 100 m."
 }

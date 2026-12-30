@@ -11,7 +11,8 @@
   ],
   "power_source": [
     "poe",
-    "dc"
+    "dc",
+    "ac-mains"
   ],
   "resolution": {
     "megapixels": 16,
@@ -23,13 +24,15 @@
   "lens": {
     "count": 8,
     "focal_length_mm": "3.3",
-    "aperture": "F2.0"
+    "aperture": "F2.0",
+    "varifocal": false
   },
-  "field_of_view_deg": "360 horizontal (2 x 180), 85 vertical",
+  "field_of_view_deg": "360",
   "night_vision": {
     "type": "ir",
     "range_m": 20,
-    "min_lux_color": 0.008
+    "min_lux_color": 0.008,
+    "min_lux": 0.008
   },
   "video": {
     "codecs": [
@@ -42,29 +45,39 @@
       {
         "name": "main",
         "resolution": "8192x1800",
-        "fps": 30,
-        "codec": "H.265"
+        "fps": 30
+      },
+      {
+        "name": "sub",
+        "resolution": "2048x896",
+        "fps": 30
+      },
+      {
+        "name": "third",
+        "resolution": "704x320",
+        "fps": 30
       }
     ]
   },
   "audio": {
-    "microphone": false,
-    "speaker": false,
     "two_way": true
   },
   "storage": {
     "onboard": true,
-    "nvr_compatible": true,
-    "cloud": false
+    "max_microsd_gb": 256,
+    "nvr_compatible": true
   },
   "protocols": [
     "onvif",
-    "rtsp"
+    "rtsp",
+    "http"
   ],
   "ip_rating": "IP66",
   "ik_rating": "IK10",
   "power": {
-    "method": "24VDC / PoE++ (IEEE 802.3bt)"
+    "method": "AC24V / DC24V / PoE++ (802.3bt, Class 6)",
+    "consumption_w": 45,
+    "poe_class": 6
   },
   "network": {
     "ethernet_speed_mbps": 1000,
@@ -74,13 +87,23 @@
     "outdoor"
   ],
   "features": [
-    "PeriCam multi-sensor 360 panoramic",
+    "PeriCam multi-sensor 360 panoramic (8 images stitched into one)",
     "8 x 2MP sensors, single IP address",
+    "8 IR LEDs (up to 65 ft, 360-degree array), Smart IR",
+    "true day/night (ICR)",
+    "XD-DNR (2D-DNR + 3D-DNR)",
+    "H.265/H.264/MJPEG triple streaming",
     "4 Deep Learning Engines with 8GB DDR",
+    "Intrusion Detection, Region Entrance/Exit, Line Crossing (human/vehicle classification)",
+    "Face comparison",
+    "Scene change detection",
+    "motion detection, video tampering alarm",
+    "8 privacy masks",
+    "digital zoom",
+    "two-way audio (line in/out)",
+    "1 alarm in / 1 alarm out",
     "built-in heater and fan",
-    "Intrusion Detection",
-    "Line Crossing",
-    "Face comparison"
+    "6000V lightning protection"
   ],
   "sources": [
     "https://vitekcctv.com/product/vtd-tnd16x8ms-16-megapixel-indoor-outdoor-multi-sensor-360-panoramic-ip-camera/",
@@ -101,10 +124,13 @@
       "profile": "Generic/ONVIF"
     }
   },
-  "last_verified": "2026-09-22",
+  "last_verified": "2026-12-30",
   "markets": [
     "us",
     "global"
   ],
-  "cloud_dependency": "local"
+  "cloud_dependency": "local",
+  "operating_temp_c": "-30 to 55",
+  "dimensions_mm": "275.7 (diameter) x 187.7",
+  "weight_g": 2100
 }

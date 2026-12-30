@@ -16,30 +16,25 @@
   ],
   "resolution": {
     "megapixels": 5,
-    "max_width": 2592,
-    "max_height": 1944,
-    "label": "5MP (2592 x 1944)"
+    "label": "5MP sensor"
   },
   "sensor": "1/2.5\" 5MP CMOS, progressive scan",
   "lens": {
     "count": 1,
-    "focal_length_mm": "freely configurable: telephoto / wide-angle / CSVario / hemispheric L12 (180 deg)",
     "varifocal": false
   },
-  "field_of_view_deg": "up to 180 x 160 (L12 hemispheric); varies by lens",
   "power": {
     "method": "PoE (IEEE 802.3af, class 2 or 3)",
-    "consumption_w": 4,
+    "consumption_w": 4.5,
     "poe_class": 3
   },
   "storage": {
     "onboard": true,
-    "nvr_compatible": true,
-    "cloud": false
+    "max_microsd_gb": 64,
+    "notes": "Internal microSD DVR (4 GB card preinstalled, up to 64 GB); external storage on NAS/computer"
   },
   "protocols": [
-    "onvif",
-    "rtsp",
+    "http",
     "mxpeg"
   ],
   "ip_rating": "IP66",
@@ -57,22 +52,8 @@
   ],
   "video": {
     "codecs": [
-      "MJPEG"
-    ],
-    "max_fps": 30,
-    "streams": [
-      {
-        "name": "main",
-        "resolution": "2592x1944",
-        "fps": 10,
-        "codec": "MJPEG"
-      },
-      {
-        "name": "sub",
-        "resolution": "1280x720",
-        "fps": 30,
-        "codec": "MJPEG"
-      }
+      "MJPEG",
+      "H.264"
     ]
   },
   "features": [
@@ -85,7 +66,10 @@
     "digital PTZ with panning",
     "MxActivitySensor video analytics",
     "internal DVR (microSD)",
-    "maintenance-free, no moving parts"
+    "maintenance-free, no moving parts",
+    "virtual PTZ with continuous 8x digital zoom",
+    "H.264 for SIP video only",
+    "temperature sensor and shock detector"
   ],
   "sources": [
     "https://www.mobotix.com/en/support/download-center/documentation/technical-data-sheets",
@@ -106,8 +90,7 @@
       "notes": "Add via ONVIF or generic camera (MJPEG). MxPEG requires MxManagementCenter for full features."
     }
   },
-  "release_year": 2015,
-  "last_verified": "2026-10-01",
+  "last_verified": "2026-12-30",
   "network": {
     "ethernet_speed_mbps": 100,
     "ethernet_ports": 1
@@ -115,5 +98,10 @@
   "markets": [
     "global"
   ],
-  "cloud_dependency": "local"
+  "cloud_dependency": "local",
+  "night_vision": {
+    "min_lux": 0.0025,
+    "min_lux_color": 0.013
+  },
+  "release_notes": "Spec sheet contradicts itself on maximum image size (Technical Data: QXGA 2048x1536 for colour and B/W; model table: 5MP 2592x1944 for M25M-Sec) and on frame rate (MxPEG QXGA 20 fps vs 10 fps at 5MP), and gives B/W sensitivity at 1/60 s as both 0.05 and 0.005 lux; max resolution pixels, max_fps and streams omitted."
 }

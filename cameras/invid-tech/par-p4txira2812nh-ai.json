@@ -2,17 +2,7 @@
   "id": "invid-tech-par-p4txira2812nh-ai",
   "brand": "InVid Tech",
   "model": "PAR-P4TXIRA2812NH-AI",
-  "ndaa_compliant": true,
   "type": "turret",
-  "resolution": {
-    "megapixels": 4,
-    "label": "4MP"
-  },
-  "lens": {
-    "count": 1,
-    "focal_length_mm": "2.8-12",
-    "varifocal": true
-  },
   "connectivity": [
     "ethernet"
   ],
@@ -20,24 +10,97 @@
     "poe",
     "dc"
   ],
-  "protocols": [
-    "rtsp",
-    "onvif"
-  ],
+  "resolution": {
+    "megapixels": 4,
+    "label": "4MP",
+    "max_width": 2592,
+    "max_height": 1520
+  },
+  "video": {
+    "codecs": [
+      "H.265+",
+      "H.265",
+      "H.264+",
+      "H.264",
+      "MJPEG"
+    ],
+    "max_fps": 30,
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "2592x1520",
+        "fps": 30
+      },
+      {
+        "name": "sub",
+        "resolution": "1280x720",
+        "fps": 30
+      }
+    ]
+  },
+  "sensor": "1/3\" CMOS",
+  "lens": {
+    "count": 1,
+    "focal_length_mm": "2.8-12",
+    "varifocal": true
+  },
+  "field_of_view_deg": "100-28.9",
   "night_vision": {
     "type": "ir",
     "range_m": 50
   },
   "power": {
-    "voltage": "12VDC"
+    "method": "PoE (802.3af) / DC 12V",
+    "voltage": "12VDC",
+    "consumption_w": 9.5
   },
+  "storage": {
+    "onboard": true,
+    "max_microsd_gb": 256
+  },
+  "network": {
+    "ethernet_speed_mbps": 100
+  },
+  "protocols": [
+    "onvif",
+    "rtsp",
+    "rtmp",
+    "http",
+    "p2p"
+  ],
   "ip_rating": "IP67",
+  "audio": {
+    "microphone": true
+  },
+  "features": [
+    "AI human & vehicle classification (line crossing, intrusion detection)",
+    "Motorized auto-focus varifocal lens",
+    "Face detection and capture",
+    "Video metadata (human/vehicle attribute extraction)",
+    "Target counting by line/area, heat map",
+    "Abandoned/missing object detection",
+    "True WDR 120dB",
+    "1 audio input"
+  ],
+  "operating_temp_c": "-30 to 60",
+  "dimensions_mm": "Ø111.5 x 99.6",
+  "weight_g": 670,
   "environment": [
     "outdoor"
   ],
-  "features": [
-    "AI human & vehicle detection"
+  "ndaa_compliant": true,
+  "cloud_dependency": "local",
+  "markets": [
+    "us",
+    "latam",
+    "af"
   ],
+  "release_notes": "Lens aperture omitted: the sheet's Lens row gives 2.8-12mm@F1.3 but its Min. Illumination row is quoted @F1.6.",
+  "sources": [
+    "https://info.invidtech.com/hubfs/Brochures/ParamontProductGuide2026_vs1.2.pdf",
+    "https://info.invidtech.com/hubfs/AAA_SpecSheets/Paramont/IP/P4/AI/PAR-P4TXIRA2812NH-AI.pdf"
+  ],
+  "last_verified": "2026-12-30",
   "configs": {
     "frigate": {
       "rtsp_url_template": "rtsp://{user}:{pass}@{ip}:554/ch01/0",
@@ -54,15 +117,5 @@
       "profile": "Generic/ONVIF",
       "notes": "InVid Tech Paramont RTSP/ONVIF."
     }
-  },
-  "cloud_dependency": "local",
-  "sources": [
-    "https://info.invidtech.com/hubfs/Brochures/ParamontProductGuide2026_vs1.2.pdf"
-  ],
-  "last_verified": "2026-09-25",
-  "markets": [
-    "us",
-    "latam",
-    "af"
-  ]
+  }
 }

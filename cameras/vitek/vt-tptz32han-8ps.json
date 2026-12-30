@@ -24,15 +24,16 @@
   "sensor": "1/2.8\" Sony STARVIS Progressive Scan CMOS (IMX715)",
   "lens": {
     "count": 1,
-    "focal_length_mm": "4.8-154 (32x optical zoom)",
+    "focal_length_mm": "4.8-154",
     "aperture": "F1.3-F4.8",
     "varifocal": true
   },
-  "field_of_view_deg": "61.3-2.18 horizontal, 36.9-1.22 vertical, 68.4-2.5 diagonal",
+  "field_of_view_deg": "61.3-2.18",
   "night_vision": {
     "type": "ir",
     "range_m": 200,
-    "min_lux_color": 0.01
+    "min_lux_color": 0.01,
+    "min_lux": 0.002
   },
   "video": {
     "codecs": [
@@ -47,24 +48,28 @@
       {
         "name": "main",
         "resolution": "3840x2160",
-        "fps": 30,
-        "codec": "H.265"
+        "fps": 30
+      },
+      {
+        "name": "sub",
+        "resolution": "704x480",
+        "fps": 30
+      },
+      {
+        "name": "third",
+        "resolution": "1920x1080",
+        "fps": 30
       }
     ]
   },
-  "audio": {
-    "microphone": true,
-    "speaker": false,
-    "two_way": false
-  },
   "storage": {
     "onboard": true,
-    "nvr_compatible": true,
-    "cloud": false
+    "max_microsd_gb": 256
   },
   "protocols": [
     "onvif",
-    "rtsp"
+    "rtsp",
+    "http"
   ],
   "ip_rating": "IP67",
   "ik_rating": "IK10",
@@ -72,7 +77,9 @@
   "dimensions_mm": "197 (diameter) x 302",
   "weight_g": 2820,
   "power": {
-    "method": "PoE++ (802.3bt) / AC 24V / DC 24V"
+    "method": "PoE++ (802.3bt, Class 6) / AC 24V / DC 24V",
+    "voltage": "AC 24V / DC 24V",
+    "poe_class": 6
   },
   "environment": [
     "outdoor"
@@ -87,7 +94,7 @@
     "auto-tracking",
     "AI analytics",
     "Smart IR",
-    "WDR"
+    "120dB WDR"
   ],
   "sources": [
     "https://vitekcctv.com/product/vt-tptz32han-8ps-high-speed-8-megapixel-4k-ptz-with-32x-optical-zoom/",
@@ -107,10 +114,14 @@
       "profile": "Generic/ONVIF"
     }
   },
-  "last_verified": "2026-09-10",
+  "last_verified": "2026-12-30",
   "markets": [
     "us",
     "global"
   ],
-  "cloud_dependency": "local"
+  "cloud_dependency": "local",
+  "network": {
+    "ethernet_speed_mbps": 100,
+    "ethernet_ports": 1
+  }
 }

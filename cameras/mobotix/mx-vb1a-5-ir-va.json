@@ -25,11 +25,12 @@
     "aperture": "F1.6-F2.9",
     "varifocal": true
   },
-  "field_of_view_deg": "96.76-34.13h",
+  "field_of_view_deg": "96.76-34.13",
   "night_vision": {
     "type": "ir",
     "range_m": 40,
-    "min_lux": 0.04
+    "min_lux": 0.002,
+    "min_lux_color": 0.04
   },
   "video": {
     "codecs": [
@@ -42,29 +43,28 @@
       {
         "name": "main",
         "resolution": "2688x1944",
-        "fps": 30,
-        "codec": "H.265"
+        "fps": 30
       },
       {
         "name": "sub",
         "resolution": "1024x768",
-        "fps": 30,
-        "codec": "H.264"
+        "fps": 30
       }
     ]
   },
   "power": {
-    "method": "Triple: PoE (IEEE802.3af) / DC 12V / AC 24V",
-    "consumption_w": 13
+    "method": "Triple: PoE (IEEE802.3af, class 0) / 12 V DC / 24 V AC, zero-down-time switching",
+    "consumption_w": 14,
+    "poe_class": 0
   },
   "storage": {
     "onboard": true,
-    "nvr_compatible": true,
-    "cloud": false
+    "notes": "microSD/microSDHC/microSDXC; recording to NAS or MOBOTIX MOVE NVR"
   },
   "protocols": [
     "onvif",
-    "rtsp"
+    "rtsp",
+    "http"
   ],
   "ip_rating": "IP66",
   "ik_rating": "IK10",
@@ -87,7 +87,10 @@
     "ONVIF Profile S/G/T",
     "line-level audio in/out (2-way, G.711/G.726/AAC/LPCM)",
     "microSD edge storage",
-    "vandal-resistant IP66/IK10"
+    "vandal-resistant IP66/IK10",
+    "embedded analytics: intrusion, loitering, object count, abandoned/removed object, wrong direction, stopped vehicle, sabotage",
+    "up to 4 configurable streams",
+    "CVBS analog output"
   ],
   "sources": [
     "https://www.mobotix.com/en/support/download-center/documentation/technical-data-sheets",
@@ -95,7 +98,8 @@
   ],
   "power_source": [
     "poe",
-    "dc"
+    "dc",
+    "ac-mains"
   ],
   "configs": {
     "frigate": {
@@ -112,7 +116,7 @@
       "notes": "MOBOTIX MOVE is an ONVIF Profile S/G/T OEM camera; add via ONVIF or generic RTSP. Exact RTSP path not published in the datasheet."
     }
   },
-  "last_verified": "2026-09-08",
+  "last_verified": "2026-12-30",
   "environment": [
     "outdoor"
   ],

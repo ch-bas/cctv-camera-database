@@ -24,25 +24,19 @@
   "sensor": "1/2.5\" 5MP CMOS, progressive scan",
   "lens": {
     "count": 1,
-    "focal_length_mm": "L12 hemispheric / L23 super wide-angle (exchangeable)",
     "aperture": "F2.0 (L12) / F1.8 (L23)",
     "varifocal": false
   },
-  "field_of_view_deg": "180 x 160 (L12 hemispheric) / 92 x 68 (L23 wide-angle)",
   "power": {
-    "method": "PoE (IEEE 802.3af, class 2)",
-    "consumption_w": 4,
-    "poe_class": 2
+    "method": "PoE (IEEE 802.3af)",
+    "consumption_w": 4
   },
   "storage": {
     "onboard": true,
-    "max_microsd_gb": 4,
-    "nvr_compatible": true,
-    "cloud": false
+    "notes": "4 GB microSD ex works; external recording on USB device or NAS (max. 4 TB)"
   },
   "protocols": [
-    "onvif",
-    "rtsp",
+    "http",
     "mxpeg"
   ],
   "ip_rating": "IP20",
@@ -58,35 +52,36 @@
   ],
   "video": {
     "codecs": [
-      "MJPEG"
+      "MJPEG",
+      "H.264"
     ],
-    "max_fps": 30,
+    "max_fps": 10,
     "streams": [
       {
         "name": "main",
         "resolution": "2592x1944",
-        "fps": 10,
-        "codec": "MJPEG"
+        "fps": 10
       },
       {
         "name": "sub",
         "resolution": "1280x720",
-        "fps": 30,
-        "codec": "MJPEG"
+        "fps": 30
       }
     ]
   },
   "features": [
     "MOBOTIX legacy platform",
-    "indoor ceiling / in-ceiling camera",
-    "hemispheric fisheye (L12) or 92deg wide-angle (L23) lens options",
-    "MxPEG codec",
+    "indoor ceiling camera for suspended ceilings",
+    "lens options L12 hemispheric fisheye (180 x 160 deg) or L23 super wide-angle (92 x 68 deg)",
+    "MxPEG codec; H.264 for SIP video only",
     "day/night color or B/W sensor variants",
     "digital PTZ (continuous 8x zoom)",
+    "multi-streaming",
     "MxAnalytics / MxActivitySensor video analytics",
+    "temperature, illumination and shock sensors",
     "internal DVR (microSD / USB / NAS)",
-    "VoIP/SIP with audio extension",
-    "maintenance-free, no moving parts"
+    "integrated microphone; speaker optional via ExtIO",
+    "VoIP/SIP with audio extension"
   ],
   "sources": [
     "https://www.mobotix.com/en/support/download-center/documentation/technical-data-sheets",
@@ -106,14 +101,14 @@
       "notes": "Add via ONVIF or generic camera (MJPEG). MxPEG requires MxManagementCenter for full features."
     }
   },
-  "release_year": 2015,
-  "last_verified": "2026-10-01",
-  "network": {
-    "ethernet_speed_mbps": 100,
-    "ethernet_ports": 1
-  },
+  "last_verified": "2026-12-30",
   "markets": [
     "global"
   ],
-  "cloud_dependency": "local"
+  "cloud_dependency": "local",
+  "night_vision": {
+    "min_lux": 0.0025,
+    "min_lux_color": 0.013
+  },
+  "release_notes": "Spec sheet gives the PoE class as 'class 2' in the power supply line but 'variable 2 or 3, factory default 3' in the model table; poe_class omitted."
 }
