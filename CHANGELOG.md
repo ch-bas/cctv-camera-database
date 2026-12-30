@@ -51,7 +51,7 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 - **README**: tested pandas, jq and DuckDB examples for querying the dataset (#538 by tapiwamakandigona).
 
 ### Contributors
-Thanks to **shihabulminhaz**, **Kartikey22196**, **ismaelmcosta**, **tapiwamakandigona**, **Dev-Linn** and **Renanuya** for their first contributions, and to **enezmeric** for another one.
+Thanks to **shihabulminhaz**, **Kartikey22196**, **ismaelmcosta**, **tapiwamakandigona**, **Dev-Linn**, **Renanuya**, **73anthonyL** and **hdphuc201** for their first contributions, and to **enezmeric** for another one.
 
 ---
 
