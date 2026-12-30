@@ -25,6 +25,7 @@ const path = require("path");
 // Anchor to the repo root, not the cwd, so it lints correctly when run from
 // anywhere (CI, a subdir, an editor task) — matches build.js/gen-docs.js.
 const CAM_DIR = path.join(__dirname, "..", "cameras");
+const NVR_DIR = path.join(__dirname, "..", "nvrs");
 const FIX = process.argv.includes("--fix");
 
 // Manufacturer / datasheet-mirror domains. Mirrors build.js's OFFICIAL_DOMAINS
@@ -93,15 +94,124 @@ function duplicateModelWarnings(records) {
 }
 
 // ── collect camera files ────────────────────────────────────────────────────
-function lintCameras({ camDir = CAM_DIR, fix = FIX, exitOnError = true, silent = false } = {}) {
+function collectJsonFiles(rootDir) {
   const files = [];
-  for (const brand of fs.readdirSync(camDir)) {
-    const dir = path.join(camDir, brand);
+  if (!fs.existsSync(rootDir)) return files;
+  for (const brand of fs.readdirSync(rootDir)) {
+    const dir = path.join(rootDir, brand);
     if (!fs.statSync(dir).isDirectory()) continue;
     for (const f of fs.readdirSync(dir).filter((x) => x.endsWith(".json"))) {
       files.push(path.join(dir, f));
     }
   }
+  return files;
+}
+
+const BENIGN_SHARE = /manualslib|manuals\.plus|\/dam\/|assets\.|\/support|\/brands?\/|\/category|\/collections?\/|\/products\/?(\?|#|$)|user-?manual|\.pdf(\?|$)|\/downloads?\/|\/faq|\/news|\/press|\/blog|\/article|difference|comparison|businesswire|notebookcheck|9to5|ces|\/(en|us|uk|in-en|kz\/en|mena-en)\/?$/i;
+const modelRoot = (id) => id.replace(/-(mena|india|in|eu|us|uk|ca)$|-\d+mm$|-(white|black|w|b|telephoto|kit)$|-\d(mp|k)$/gi, "");
+
+function checkCommonRecord(rec, raw, file, id, { fix, errors, warnings, bySource }) {
+  // E3 — weight_g sanity (schema only checks it's a number).
+  if (rec.weight_g != null && (typeof rec.weight_g !== "number" || rec.weight_g <= 0 || rec.weight_g > 100000)) {
+    errors.push(`${id}: weight_g ${JSON.stringify(rec.weight_g)} is out of range (expected 0 < g ≤ 100000).`);
+  }
+
+  // E4 — last_verified, when present, must be an ISO date (YYYY-MM-DD).
+  if (rec.last_verified != null && !/^\d{4}-\d{2}-\d{2}$/.test(String(rec.last_verified))) {
+    errors.push(`${id}: last_verified "${rec.last_verified}" is not an ISO date (YYYY-MM-DD).`);
+  }
+
+  // E7 — community_notes hygiene (observed behaviors, NOT specs — see CONTRIBUTING).
+  if (Object.prototype.hasOwnProperty.call(rec, "community_notes")) {
+    const cn = rec.community_notes;
+    if (Array.isArray(cn) && cn.length === 0) {
+      errors.push(`${id}: community_notes is an empty array — remove the key instead.`);
+    }
+    for (const n of Array.isArray(cn) ? cn : []) {
+      const src = typeof n.source === "string" ? n.source : "";
+      let host = "";
+      try { host = new URL(src).host.toLowerCase(); } catch { /* not a URL (e.g. "empirical") */ }
+      if (host && isDatasheetHost(host)) {
+        errors.push(`${id}: community_note source "${src}" is a manufacturer/datasheet domain — a datasheet fact is a spec, not a community note.`);
+      }
+      const text = String(n.note || "");
+      if (/\b\d+\s?(MP|mp|fps|lux|mm|W|watt)\b/.test(text) && /\b(actually|really|should be|not\s+\d)\b/i.test(text)) {
+        warnings.push(`${id}: community_note looks like a spec correction — should this go in the spec fields with a datasheet source? "${text.slice(0, 80)}${text.length > 80 ? "…" : ""}"`);
+      }
+      if (typeof n.date === "string" && /^\d{4}-\d{2}-\d{2}$/.test(n.date)) {
+        const t = new Date(n.date + "T00:00:00Z").getTime();
+        if (t - Date.now() > 30 * 24 * 3600 * 1000) warnings.push(`${id}: community_note date ${n.date} is >30 days in the future.`);
+        if (new Date(n.date + "T00:00:00Z").getUTCFullYear() < 2015) warnings.push(`${id}: community_note date ${n.date} is before 2015 — check it.`);
+      }
+    }
+  }
+
+  // E5 — canonical formatting (2-space indent + trailing newline). Keeps diffs
+  // clean. `--fix` rewrites; otherwise it's a hard error (the whole dataset was
+  // canonicalised in #230, so this now stays enforced).
+  let wasFixed = false;
+  const canonical = JSON.stringify(rec, null, 2) + "\n";
+  if (raw !== canonical) {
+    if (fix) {
+      fs.writeFileSync(file, canonical);
+      wasFixed = true;
+    } else {
+      errors.push(`${file}: not in canonical 2-space JSON form (run \`npm run lint -- --fix\`).`);
+    }
+  }
+
+  // Collect for W2 (shared source URLs).
+  for (const s of rec.sources || []) {
+    const url = typeof s === "string" ? s : s && s.url;
+    if (url) (bySource[url] = bySource[url] || []).push(id);
+  }
+
+  return wasFixed;
+}
+
+function collectSharedSourceWarnings(bySource) {
+  const warnings = [];
+  const shared = Object.entries(bySource).filter(([, ids]) => ids.length > 1);
+  for (const [url, ids] of shared) {
+    if (BENIGN_SHARE.test(url)) continue;
+    if (new Set(ids.map(modelRoot)).size <= 1) continue; // same model, different variant — fine
+    warnings.push(`source shared across ${ids.length} distinct models — verify it covers each: ${url}  → ${ids.slice(0, 4).join(", ")}${ids.length > 4 ? " …" : ""}`);
+  }
+  return warnings;
+}
+
+function reportLint({ label, fileCount, fix, fixed, errors, warnings, featureWarnings = [], featureCounts = {}, duplicateWarnings }) {
+  console.log(`Linted ${fileCount} ${label} files.`);
+  if (fix && fixed) console.log(`\n🔧 Reformatted ${fixed} file(s) to canonical JSON.`);
+
+  if (warnings.length) {
+    console.log(`\n⚠  ${warnings.length} warning(s):`);
+    for (const w of warnings.slice(0, 40)) console.log(`   • ${w}`);
+    if (warnings.length > 40) console.log(`   … and ${warnings.length - 40} more.`);
+  }
+
+  if (featureWarnings.length) {
+    console.log(`\n⚠  ${featureWarnings.length} spec(s) stated in text but missing from the structured field:`);
+    for (const w of featureWarnings) console.log(`   • ${w}`);
+    for (const [field, n] of Object.entries(featureCounts)) console.log(`   ${field}: ${n}`);
+  }
+
+  if (duplicateWarnings.length) {
+    console.log(`\n⚠  ${duplicateWarnings.length} likely duplicate record(s) (allow real variants in scripts/duplicate-model-allowlist.json):`);
+    for (const w of duplicateWarnings) console.log(`   • ${w}`);
+  }
+
+  if (errors.length) {
+    console.error(`\n✗ ${errors.length} error(s):`);
+    for (const e of errors) console.error(`   • ${e}`);
+    console.error(`\nData-consistency lint FAILED (${label}).`);
+  } else {
+    console.log(`\n✓ Data-consistency lint passed for ${label} (${warnings.length + featureWarnings.length + duplicateWarnings.length} advisory warning(s)).`);
+  }
+}
+
+function lintCameras({ camDir = CAM_DIR, fix = FIX, exitOnError = true, silent = false } = {}) {
+  const files = collectJsonFiles(camDir);
 
   const errors = [];
   const warnings = [];
@@ -125,75 +235,21 @@ function lintCameras({ camDir = CAM_DIR, fix = FIX, exitOnError = true, silent =
     const env = cam.environment || [];
 
     // E1 — indoor/outdoor vs weather rating (the #123 correctness class).
-    // A camera whose IP rating is weatherproof (water digit ≥ 5, e.g. IP65/66/67,
-    // incl. compound "IP66/IP67") must not be tagged indoor-ONLY.
     if (/IP\d[5-9]/.test(ip) && env.length === 1 && env[0] === "indoor") {
       errors.push(`${id}: ip_rating "${ip}" is weatherproof but environment is ["indoor"] only — should include "outdoor" (#123).`);
     }
 
-    // E2 — ip_rating must contain at least one IEC 60529 IPxx token. Allows
-    // compound ("IP66/IP67", "IP66/IP67/IP6K9K") and partial ratings where a
-    // digit is unspecified ("IPX5", "IP5X"). Catches typos / stray text.
+    // E2 — ip_rating must contain at least one IEC 60529 IPxx token.
     if (ip && !/IP[\dX][\dX]/i.test(ip)) {
       errors.push(`${id}: ip_rating "${ip}" contains no valid IPxx code.`);
     }
 
-    // E3 — weight_g sanity (schema only checks it's a number).
-    if (cam.weight_g != null && (typeof cam.weight_g !== "number" || cam.weight_g <= 0 || cam.weight_g > 100000)) {
-      errors.push(`${id}: weight_g ${JSON.stringify(cam.weight_g)} is out of range (expected 0 < g ≤ 100000).`);
-    }
-
-    // E6 — field_of_view_deg must be normalised without the "°" symbol (the whole
-    // dataset was normalised in #231, so this stays enforced).
+    // E6 — field_of_view_deg must be normalised without the "°" symbol.
     if (typeof cam.field_of_view_deg === "string" && cam.field_of_view_deg.includes("°")) {
       errors.push(`${id}: field_of_view_deg contains "°" — strip the degree symbol.`);
     }
 
-    // E4 — last_verified, when present, must be an ISO date (YYYY-MM-DD).
-    if (cam.last_verified != null && !/^\d{4}-\d{2}-\d{2}$/.test(String(cam.last_verified))) {
-      errors.push(`${id}: last_verified "${cam.last_verified}" is not an ISO date (YYYY-MM-DD).`);
-    }
-
-    // E7 — community_notes hygiene (observed behaviors, NOT specs — see CONTRIBUTING).
-    if (Object.prototype.hasOwnProperty.call(cam, "community_notes")) {
-      const cn = cam.community_notes;
-      if (Array.isArray(cn) && cn.length === 0) {
-        errors.push(`${id}: community_notes is an empty array — remove the key instead.`);
-      }
-      for (const n of Array.isArray(cn) ? cn : []) {
-        const src = typeof n.source === "string" ? n.source : "";
-        // Error — sourced from a manufacturer/datasheet domain → it's a spec, not a note.
-        let host = "";
-        try { host = new URL(src).host.toLowerCase(); } catch { /* not a URL (e.g. "empirical") */ }
-        if (host && isDatasheetHost(host)) {
-          errors.push(`${id}: community_note source "${src}" is a manufacturer/datasheet domain — a datasheet fact is a spec, not a community note.`);
-        }
-        // Warning — spec-like text suggesting this is really a correction.
-        const text = String(n.note || "");
-        if (/\b\d+\s?(MP|mp|fps|lux|mm|W|watt)\b/.test(text) && /\b(actually|really|should be|not\s+\d)\b/i.test(text)) {
-          warnings.push(`${id}: community_note looks like a spec correction — should this go in the spec fields with a datasheet source? "${text.slice(0, 80)}${text.length > 80 ? "…" : ""}"`);
-        }
-        // Warning — implausible date (>30 days future, or before 2015).
-        if (typeof n.date === "string" && /^\d{4}-\d{2}-\d{2}$/.test(n.date)) {
-          const t = new Date(n.date + "T00:00:00Z").getTime();
-          if (t - Date.now() > 30 * 24 * 3600 * 1000) warnings.push(`${id}: community_note date ${n.date} is >30 days in the future.`);
-          if (new Date(n.date + "T00:00:00Z").getUTCFullYear() < 2015) warnings.push(`${id}: community_note date ${n.date} is before 2015 — check it.`);
-        }
-      }
-    }
-
-    // E5 — canonical formatting (2-space indent + trailing newline). Keeps diffs
-    // clean. `--fix` rewrites; otherwise it's a hard error (the whole dataset was
-    // canonicalised in #230, so this now stays enforced).
-    const canonical = JSON.stringify(cam, null, 2) + "\n";
-    if (raw !== canonical) {
-      if (fix) {
-        fs.writeFileSync(file, canonical);
-        fixed++;
-      } else {
-        errors.push(`${file}: not in canonical 2-space JSON form (run \`npm run lint -- --fix\`).`);
-      }
-    }
+    if (checkCommonRecord(cam, raw, file, id, { fix, errors, warnings, bySource })) fixed++;
 
     records.push({ cam, file: path.relative(camDir, file), brand: path.basename(path.dirname(file)) });
 
@@ -205,61 +261,13 @@ function lintCameras({ camDir = CAM_DIR, fix = FIX, exitOnError = true, silent =
       featureCounts[field] = (featureCounts[field] || 0) + 1;
       featureWarnings.push(`${path.relative(camDir, file)}: ${field} is empty but the text says "${text}"`);
     }
-
-    // Collect for W2 (shared source URLs).
-    for (const s of cam.sources || []) {
-      const url = typeof s === "string" ? s : s && s.url;
-      if (url) (bySource[url] = bySource[url] || []).push(id);
-    }
   }
 
-  // W2 — the same source URL on >1 camera. Most sharing is legitimate — brand
-  // hubs, category/family pages, manuals & datasheet PDFs, comparison/news
-  // articles, and regional/lens/colour variants of one model — so those are
-  // suppressed (audited in #232). What's left is the actionable class: a
-  // *specific product page* cited by cameras that aren't variants of each other
-  // (the #226 "sourced from another model's page" mistake).
-  const BENIGN_SHARE = /manualslib|manuals\.plus|\/dam\/|assets\.|\/support|\/brands?\/|\/category|\/collections?\/|\/products\/?(\?|#|$)|user-?manual|\.pdf(\?|$)|\/downloads?\/|\/faq|\/news|\/press|\/blog|\/article|difference|comparison|businesswire|notebookcheck|9to5|ces|\/(en|us|uk|in-en|kz\/en|mena-en)\/?$/i;
-  // Strip trailing region / lens / colour / resolution suffixes to a "model root".
-  const modelRoot = (id) => id.replace(/-(mena|india|in|eu|us|uk|ca)$|-\d+mm$|-(white|black|w|b|telephoto|kit)$|-\d(mp|k)$/gi, "");
-  const shared = Object.entries(bySource).filter(([, ids]) => ids.length > 1);
-  for (const [url, ids] of shared) {
-    if (BENIGN_SHARE.test(url)) continue;
-    if (new Set(ids.map(modelRoot)).size <= 1) continue; // same model, different variant — fine
-    warnings.push(`source shared across ${ids.length} distinct models — verify it covers each: ${url}  → ${ids.slice(0, 4).join(", ")}${ids.length > 4 ? " …" : ""}`);
-  }
-
+  warnings.push(...collectSharedSourceWarnings(bySource));
   const duplicateWarnings = duplicateModelWarnings(records);
 
-  // ── report ──────────────────────────────────────────────────────────────────
   if (!silent) {
-    console.log(`Linted ${files.length} camera files.`);
-    if (fix && fixed) console.log(`\n🔧 Reformatted ${fixed} file(s) to canonical JSON.`);
-
-    if (warnings.length) {
-      console.log(`\n⚠  ${warnings.length} warning(s):`);
-      for (const w of warnings.slice(0, 40)) console.log(`   • ${w}`);
-      if (warnings.length > 40) console.log(`   … and ${warnings.length - 40} more.`);
-    }
-
-    if (featureWarnings.length) {
-      console.log(`\n⚠  ${featureWarnings.length} spec(s) stated in text but missing from the structured field:`);
-      for (const w of featureWarnings) console.log(`   • ${w}`);
-      for (const [field, n] of Object.entries(featureCounts)) console.log(`   ${field}: ${n}`);
-    }
-
-    if (duplicateWarnings.length) {
-      console.log(`\n⚠  ${duplicateWarnings.length} likely duplicate record(s) (allow real variants in scripts/duplicate-model-allowlist.json):`);
-      for (const w of duplicateWarnings) console.log(`   • ${w}`);
-    }
-
-    if (errors.length) {
-      console.error(`\n✗ ${errors.length} error(s):`);
-      for (const e of errors) console.error(`   • ${e}`);
-      console.error(`\nData-consistency lint FAILED.`);
-    } else {
-      console.log(`\n✓ Data-consistency lint passed (${warnings.length + featureWarnings.length + duplicateWarnings.length} advisory warning(s)).`);
-    }
+    reportLint({ label: "camera", fileCount: files.length, fix, fixed, errors, warnings, featureWarnings, featureCounts, duplicateWarnings });
   }
 
   if (errors.length && exitOnError) process.exit(1);
@@ -267,8 +275,48 @@ function lintCameras({ camDir = CAM_DIR, fix = FIX, exitOnError = true, silent =
   return { files, errors, warnings: [...warnings, ...featureWarnings, ...duplicateWarnings], fixed };
 }
 
-if (require.main === module) {
-  lintCameras();
+function lintRecorders({ nvrDir = NVR_DIR, fix = FIX, exitOnError = true, silent = false } = {}) {
+  const files = collectJsonFiles(nvrDir);
+
+  const errors = [];
+  const warnings = [];
+  const bySource = {};
+  const records = [];
+  let fixed = 0;
+
+  for (const file of files) {
+    const raw = fs.readFileSync(file, "utf8");
+    let rec;
+    try {
+      rec = JSON.parse(raw);
+    } catch (err) {
+      errors.push(`${file}: invalid JSON — ${err.message}`);
+      continue;
+    }
+    const id = rec.id || file;
+
+    if (checkCommonRecord(rec, raw, file, id, { fix, errors, warnings, bySource })) fixed++;
+
+    records.push({ cam: rec, file: path.relative(nvrDir, file), brand: path.basename(path.dirname(file)) });
+  }
+
+  warnings.push(...collectSharedSourceWarnings(bySource));
+  const duplicateWarnings = duplicateModelWarnings(records);
+
+  if (!silent) {
+    reportLint({ label: "recorder", fileCount: files.length, fix, fixed, errors, warnings, duplicateWarnings });
+  }
+
+  if (errors.length && exitOnError) process.exit(1);
+
+  return { files, errors, warnings: [...warnings, ...duplicateWarnings], fixed };
 }
 
-module.exports = { lintCameras };
+if (require.main === module) {
+  const camRes = lintCameras({ exitOnError: false });
+  console.log("");
+  const nvrRes = lintRecorders({ exitOnError: false });
+  if (camRes.errors.length || nvrRes.errors.length) process.exit(1);
+}
+
+module.exports = { lintCameras, lintRecorders };

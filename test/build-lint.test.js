@@ -7,7 +7,7 @@ const os = require("node:os");
 const path = require("node:path");
 
 const { loadCameras, validate } = require("../scripts/build");
-const { lintCameras } = require("../scripts/lint-data");
+const { lintCameras, lintRecorders } = require("../scripts/lint-data");
 
 const ROOT = path.resolve(__dirname, "..");
 const FIXTURES = path.join(__dirname, "fixtures");
@@ -161,6 +161,45 @@ describe("lint-data.js rules", () => {
       assert.deepEqual(res.errors, []);
       assert.equal(res.warnings.length, 5, res.warnings.join("\n"));
       assert.ok(res.warnings.every((w) => w.startsWith(path.join("acme", "gaps.json"))));
+    } finally {
+      fs.rmSync(tmp, { recursive: true, force: true });
+    }
+  });
+
+  it("lints recorders for weight, dates, notes, canonical JSON, shared sources, and skips camera-only checks (#556)", () => {
+    const tmp = fs.mkdtempSync(path.join(os.tmpdir(), "cctv-nvr-lint-"));
+    try {
+      const brandDir = path.join(tmp, "acme");
+      fs.mkdirSync(brandDir, { recursive: true });
+      const write = (name, rec, canonical = true) =>
+        fs.writeFileSync(
+          path.join(brandDir, `${name}.json`),
+          canonical ? JSON.stringify({ id: name, ...rec }, null, 2) + "\n" : JSON.stringify({ id: name, ...rec })
+        );
+
+      write("nvr-ok", {
+        model: "NVR-100",
+        weight_g: 4200,
+        last_verified: "2026-11-01",
+        features: ["ONVIF Profile S", "two-way audio", "H.265 compression"],
+        sources: ["https://example.com/products/nvr-series"],
+      });
+      write("nvr-bad-weight", { model: "NVR-200", weight_g: -5 });
+      write("nvr-bad-date", { model: "NVR-300", last_verified: "2026/11/01" });
+      write("nvr-bad-notes", {
+        model: "NVR-400",
+        community_notes: [{ note: "from datasheet", source: "https://hikvision.com/spec.pdf" }],
+      });
+      write("nvr-noncanonical", { model: "NVR-500", sources: ["https://example.com/products/nvr-series"] }, false);
+
+      const res = lintRecorders({ nvrDir: tmp, fix: false, exitOnError: false, silent: true });
+      assert.equal(res.files.length, 5);
+      assert.ok(res.errors.some((e) => e.includes("nvr-bad-weight") && e.includes("weight_g")));
+      assert.ok(res.errors.some((e) => e.includes("nvr-bad-date") && e.includes("last_verified")));
+      assert.ok(res.errors.some((e) => e.includes("nvr-bad-notes") && e.includes("manufacturer/datasheet")));
+      assert.ok(res.errors.some((e) => e.includes("not in canonical 2-space JSON form")));
+      assert.ok(res.warnings.some((w) => w.includes("source shared across 2 distinct models")));
+      assert.ok(!res.warnings.some((w) => w.includes("is empty but the text says")));
     } finally {
       fs.rmSync(tmp, { recursive: true, force: true });
     }
