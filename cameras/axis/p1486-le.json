@@ -11,7 +11,8 @@
     "ethernet"
   ],
   "power_source": [
-    "poe"
+    "poe",
+    "dc"
   ],
   "environment": [
     "indoor",
@@ -27,7 +28,8 @@
     "codecs": [
       "AV1",
       "H.265",
-      "H.264"
+      "H.264",
+      "MJPEG"
     ],
     "max_fps": 60,
     "streams": [
@@ -39,30 +41,30 @@
       }
     ]
   },
-  "sensor": "1/1.8\" CMOS global shutter",
+  "sensor": "1/1.8\" progressive scan RGB CMOS, global shutter",
   "soc": "ARTPEC-9",
   "lens": {
     "count": 1,
-    "focal_length_mm": "10-40 (4x optical zoom)",
+    "focal_length_mm": "10-40",
     "varifocal": true,
-    "aperture": "F1.3"
+    "aperture": "F1.3-1.4"
   },
-  "field_of_view_deg": "42-11 horizontal",
+  "field_of_view_deg": "42-11",
   "night_vision": {
     "type": "ir",
     "range_m": 80,
+    "min_lux": 0.02,
     "min_lux_color": 0.1
   },
   "power": {
     "method": "PoE IEEE 802.3af/802.3at Type 1",
     "poe_class": 3,
-    "consumption_w": 13,
+    "consumption_w": 12.95,
     "voltage": "10-28 VDC"
   },
   "storage": {
     "onboard": true,
-    "nvr_compatible": true,
-    "cloud": false
+    "nvr_compatible": true
   },
   "protocols": [
     "onvif",
@@ -70,32 +72,34 @@
     "http"
   ],
   "audio": {
-    "microphone": false,
-    "speaker": false,
-    "two_way": false
+    "two_way": true
   },
-  "ip_rating": "IP66/IP67",
+  "ip_rating": "IP67",
   "ik_rating": "IK10",
   "operating_temp_c": "-40 to 60",
   "features": [
-    "1/1.8\" 3MP global-shutter sensor (crisp capture of fast motion / LPR)",
+    "global shutter sensor",
     "ARTPEC-9 with deep learning processing unit (DLPU)",
-    "telephoto varifocal 10-40mm, 4x optical zoom",
-    "up to 60 fps at 3MP (up to 270 fps at lower resolution)",
-    "OptimizedIR up to 80m",
-    "Forensic WDR, AV1/H.265/H.264 with Zipstream",
-    "AXIS Object Analytics, Axis Edge Vault",
-    "NEMA 4X, IK10; audio + I/O via network/portcast accessories",
-    "-40 to 60 C"
+    "continuous and strobing IR illumination",
+    "sync output for third-party strobe lights",
+    "up to 60 fps at 3MP (up to 270 fps in binned mode)",
+    "OptimizedIR",
+    "Forensic WDR",
+    "Lightfinder 2.0",
+    "Axis Zipstream (AV1/H.265/H.264)",
+    "AXIS Object Analytics",
+    "Axis Edge Vault",
+    "NEMA 4X"
   ],
   "sources": [
     "https://www.axis.com/products/axis-p1486-le",
-    "https://www.axis.com/products/axis-p1486-le-kit"
+    "https://www.axis.com/products/axis-p1486-le-kit",
+    "https://www.axis.com/dam/public/permalink/257468/datasheet-axis-p1486-le-global-shutter-camera-en-US_257468.pdf"
   ],
   "markets": [
     "global"
   ],
-  "last_verified": "2026-08-11",
+  "last_verified": "2026-12-30",
   "configs": {
     "frigate": {
       "detect": {
@@ -117,7 +121,7 @@
     }
   },
   "network": {
-    "ethernet_speed_mbps": 100,
+    "ethernet_speed_mbps": 1000,
     "ethernet_ports": 1
   },
   "weight_g": 1420,
