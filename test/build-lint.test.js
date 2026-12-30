@@ -150,6 +150,7 @@ describe("lint-data.js rules", () => {
       write("filled", {
         features: ["IP66", "ONVIF", "two-way talk", "H.264"],
         ip_rating: "IP66",
+        environment: ["outdoor"],
         protocols: ["onvif"],
         audio: { two_way: false },
         video: { codecs: ["h264"] },
@@ -161,6 +162,29 @@ describe("lint-data.js rules", () => {
       assert.deepEqual(res.errors, []);
       assert.equal(res.warnings.length, 5, res.warnings.join("\n"));
       assert.ok(res.warnings.every((w) => w.startsWith(path.join("acme", "gaps.json"))));
+    } finally {
+      fs.rmSync(tmp, { recursive: true, force: true });
+    }
+  });
+
+  it("warns when ip_rating has water digit >= 5 without outdoor in environment (#562)", () => {
+    const tmp = fs.mkdtempSync(path.join(os.tmpdir(), "cctv-lint-"));
+    try {
+      const brandDir = path.join(tmp, "acme");
+      fs.mkdirSync(brandDir, { recursive: true });
+      const write = (name, cam) =>
+        fs.writeFileSync(path.join(brandDir, `${name}.json`), JSON.stringify({ id: name, ...cam }, null, 2) + "\n");
+
+      write("missing-env", { ip_rating: "IP66" });
+      write("indoor-outdoor", { ip_rating: "IP67", environment: ["indoor", "outdoor"] });
+      write("indoor-only-feature", { ip_rating: "IP65", features: ["Indoor-only mount"] });
+      write("indoor-only-notes", { ip_rating: "IP55", release_notes: "Rated for indoor use only" });
+      write("low-ip", { ip_rating: "IP20" });
+
+      const res = runLint(tmp);
+      assert.deepEqual(res.errors, []);
+      assert.equal(res.warnings.length, 1, res.warnings.join("\n"));
+      assert.ok(res.warnings[0].includes("missing-env.json") && res.warnings[0].includes("environment"));
     } finally {
       fs.rmSync(tmp, { recursive: true, force: true });
     }

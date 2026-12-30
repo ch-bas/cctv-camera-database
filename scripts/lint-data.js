@@ -131,6 +131,15 @@ function lintCameras({ camDir = CAM_DIR, fix = FIX, exitOnError = true, silent =
       errors.push(`${id}: ip_rating "${ip}" is weatherproof but environment is ["indoor"] only — should include "outdoor" (#123).`);
     }
 
+    // W4 — weatherproof IP rating (water digit ≥ 5) without "outdoor" in environment (#562).
+    // Skip when features or release_notes explicitly state indoor-only use.
+    if (/IP\d[5-9]/.test(ip) && !env.includes("outdoor")) {
+      const noteText = [cam.release_notes, ...(cam.features || [])].filter((s) => typeof s === "string").join(" ");
+      if (!/\bindoor(?:\s+use)?[- ]only\b/i.test(noteText)) {
+        warnings.push(`${path.relative(camDir, file)}: environment omits "outdoor" despite weatherproof ip_rating "${ip}"`);
+      }
+    }
+
     // E2 — ip_rating must contain at least one IEC 60529 IPxx token. Allows
     // compound ("IP66/IP67", "IP66/IP67/IP6K9K") and partial ratings where a
     // digit is unspecified ("IPX5", "IP5X"). Catches typos / stray text.
