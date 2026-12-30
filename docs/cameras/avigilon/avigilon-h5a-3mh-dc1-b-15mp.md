@@ -8,24 +8,29 @@
 | Model | H5A Multisensor 15MP In-Ceiling (15C-H5A-3MH-DC1-B) |
 | Type | panoramic |
 | Connectivity | ethernet |
-| Resolution | 15MP (3 x 5MP sensors) (15MP) |
+| Resolution | 15MP (3 x 5MP sensors) (15MP, 7776×1944) |
 | Sensor | 1/2.8" CMOS |
 | Lens | 3× 3.3-5.7mm F1.5-F1.9 |
-| Field of view | 53-97 horizontal, 29-50 vertical (16:9, per sensor)° |
-| Night vision | color, 0.018 lux, 0.02 lux color |
-| Power | PoE+ (IEEE 802.3at Type 2) |
+| Field of view | 99-53° |
+| Night vision | none, 0.018 lux, 0.02 lux color |
+| Power | PoE+ (IEEE 802.3at Type 2) / 24 VDC / 24 VAC |
 | Storage | NVR |
 | Protocols | onvif, rtsp |
 | IP rating | IP5X |
-| Two-way audio | No |
 | Operating temp | -10 to 50°C |
+
+## Streams
+
+| Stream | Resolution | FPS | Codec |
+|--------|-----------|-----|-------|
+| main | 7776x1944 | 40 | H.265 |
 
 ## Features
 
 - 270 degree max field of view (3-sensor stitched)
 - AI-Powered Video Analytics with expanded object classification
 - Varifocal lenses with remote focus and zoom, lens distortion correction
-- FIPS 140-3 compliant with integrated TPM and Secure Boot (CAM-FIPS license required)
+- FIPS 140-3 compliant with integrated TPM and Secure Boot
 - ONVIF Profile S, T, M, G compliant
 - WDR up to 120 dB (true WDR, dual exposure)
 - LightCatcher low-light sensor technology

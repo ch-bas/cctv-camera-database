@@ -11,7 +11,7 @@
 | Resolution | 720p (1.0MP) (1MP, 1280×720) |
 | Sensor | WDR 1/2.8" progressive scan CMOS |
 | Lens | 1× 4.7-94mm F1.6 |
-| Field of view | 2.9-55.2° |
+| Field of view | 55.2-2.9° |
 | Night vision | none, 0.04 lux, 0.4 lux color |
 | Power | PoE (IEEE 802.3at Class 4 PoE Plus, 25.5 W) or 24 VAC/24 VDC external power (35 W, 50 VA with AC) |
 | Protocols | onvif, rtsp |

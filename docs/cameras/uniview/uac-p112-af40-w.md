@@ -9,8 +9,8 @@
 | Resolution | 2MP (2MP, 1920×1080) |
 | Sensor | 1/2.9" CMOS |
 | Lens | 1× 4.0mm F1.6 |
-| Field of view | 83.8 horizontal, 42.7 vertical, 100.1 diagonal (4.0mm)° |
-| Night vision | color (30m), 0.005 lux color |
+| Field of view | 83.8° |
+| Night vision | color (30m) |
 | Power | DC 12V |
 | IP rating | IP66 |
 | Operating temp | -30 to 60°C |

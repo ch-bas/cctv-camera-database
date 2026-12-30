@@ -10,13 +10,13 @@
 | Connectivity | ethernet |
 | Resolution | 20MP multisensor (4 x 5MP) + 2MP PTZ (20MP) |
 | Sensor | 4 x 1/2.7" CMOS (5MP each, multisensor) + 1 x 1/2.8" CMOS (2MP PTZ) |
-| Lens | 5× 3.2 (multisensor) / 4.0-84.6 (PTZ 21x)mm F1.6-F4.5 |
-| Field of view | 3.7-77 horizontal (PTZ), 97 horizontal (multisensor)° |
-| Night vision | color, 0.006 lux, 0.011 lux color |
-| Power | PoE++ (IEEE 802.3bt, Class 5) / DC54V |
+| Lens | 5× 4-84.6mm F1.6-F4.5 |
+| Field of view | 77-3.7° |
+| Night vision | 0.006 lux, 0.011 lux color |
+| Power | PoE++ (IEEE 802.3bt), Class 5 |
 | Storage | microSD ≤ 512GB, NVR |
 | Protocols | onvif, rtsp |
-| IP rating | IP67 |
+| IP rating | IP66/IP67 |
 | IK rating | IK10 |
 | Two-way audio | Yes |
 | Operating temp | -40 to 55°C |
@@ -25,21 +25,22 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| multisensor | 2560x1920 | 15 | H.265 |
-| ptz | 1920x1080 | 60 | H.265 |
+| multisensor | 2560x1920 | 15 | — |
+| ptz | 1920x1080 | 60 | — |
 
 ## Features
 
 - MOBOTIX MOVE series
 - vandal multisensor + PTZ combo
 - 4 x 5MP fixed multisensor (up to 360 view)
+- multisensor lenses 3.2 mm F1.6, 97 deg HFOV each; min. illumination 0.12 lx colour / 0.10 lx B/W
 - 2MP 21x optical zoom PTZ
 - PTZ auto-track / auto-pan / patrol
-- 144 dB WDR (PTZ)
+- WDR 144 dB (PTZ) / 108 dB (multisensor)
 - AI analytics (people/vehicle/face detection, VMD)
 - AI sound classification (gunshot/yell/horn/glass break)
 - quad stream H.265/H.264/MJPEG
-- two-way audio
+- two-way audio (3.5 mm line in/out)
 - FIPS 140-2 Level 3 TPM
 - NDAA and NEMA 4x compliant
 - IP66/IP67 outdoor

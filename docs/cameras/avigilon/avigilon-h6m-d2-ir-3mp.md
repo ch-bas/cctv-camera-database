@@ -11,11 +11,10 @@
 | Resolution | 3MP (3MP, 2048×1536) |
 | Sensor | 1/2.8" progressive scan CMOS |
 | Lens | 1× 2.4mm F2.1 |
-| Field of view | 123 horizontal, 69 vertical (16:9)° |
+| Field of view | 123° |
 | Night vision | ir (10m), 0.01 lux, 0.02 lux color |
 | Power | PoE: IEEE 802.3af Class 2 |
 | Protocols | onvif, rtsp, http |
-| Two-way audio | No |
 | Operating temp | -10 to 50°C |
 
 ## Streams

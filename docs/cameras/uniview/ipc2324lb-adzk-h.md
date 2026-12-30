@@ -10,8 +10,8 @@
 | Connectivity | ethernet |
 | Resolution | 4MP (4MP, 2688×1520) |
 | Sensor | 1/3.0" CMOS |
-| Lens | 1× 2.8-12 (motorized varifocal)mm F1.6 |
-| Field of view | 91.5-34 horizontal / 51.0-18.9 vertical° |
+| Lens | 1× 2.8-12mm F1.6 |
+| Field of view | 91.5-34° |
 | Night vision | ir (50m), 0.003 lux color |
 | Power | PoE (IEEE 802.3af) / DC 12V |
 | Storage | microSD ≤ 512GB, NVR |
@@ -19,18 +19,17 @@
 | IP rating | IP67 |
 | Two-way audio | No |
 | Operating temp | -30 to 60°C |
-| Released | 2026 |
 
 ## Streams
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 2688x1520 | 25 | H.265 |
-| sub | 640x360 | 30 | H.265 |
+| main | 2688x1520 | 25 | — |
+| sub | 1280x720 | 30 | — |
 
 ## Features
 
-- 4MP 1/3" CMOS with 2.8-12mm motorized varifocal (remote zoom/focus)
+- 4MP 1/3" CMOS with 2.8-12mm varifocal lens
 - 120 dB true WDR
 - Smart IR up to 50m
 - built-in microphone

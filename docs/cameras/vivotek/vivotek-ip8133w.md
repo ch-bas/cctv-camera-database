@@ -5,15 +5,21 @@
 | Brand | Vivotek |
 | Model | IP8133W |
 | Type | box |
-| Connectivity | ethernet |
-| Resolution | 1MP (1MP) |
+| Connectivity | ethernet, wifi |
+| Resolution | 1MP (1MP, 1280×800) |
 | Sensor | 1/4" CMOS |
-| Lens | 3.45mm F2.4 |
+| Lens | 1× 3.45mm F2.4 |
 | Field of view | 47.4° |
-| Power | PoE |
+| Power | DC 5V |
 | Protocols | onvif, rtsp, http |
 | Two-way audio | Yes |
 | Operating temp | 0 to 40°C |
+
+## Streams
+
+| Stream | Resolution | FPS | Codec |
+|--------|-----------|-----|-------|
+| main | 1280x800 | 30 | — |
 
 ## Sources
 

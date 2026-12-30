@@ -9,9 +9,9 @@
 | Resolution | 4MP (4MP, 2688×1520) |
 | Sensor | 1/1.8" Progressive Scan CMOS |
 | Lens | 1× 8-32mm F1.6-F1.7 |
-| Field of view | H: 44-13° |
-| Night vision | ir (180m), 0.005 lux color |
-| Storage | microSD ≤ 1000GB |
+| Field of view | 44-13° |
+| Night vision | ir (180m) |
+| Storage | microSD ≤ 1024GB |
 | Protocols | rtsp, onvif |
 | IP rating | IP67 |
 | Two-way audio | Yes |

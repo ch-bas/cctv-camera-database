@@ -10,15 +10,14 @@
 | Connectivity | ethernet |
 | Resolution | 4K UHD (8MP, 3840×2160) |
 | Sensor | 1/1.8" 4K UHD (color or B&W) |
-| Lens | 1× 4.3-29mm f/1.3-f/1.8 |
-| Field of view | 15-120h° |
-| Night vision | ir (30m) |
-| Power | PoE 802.3af |
-| Storage | microSD ≤ 2048GB, NVR |
+| Lens | 1× |
+| Night vision | ir (30m), 0.001 lux, 0.005 lux color |
+| Power | PoE (802.3af) Class 3 / 12-24 VDC |
+| Storage | NVR |
 | Protocols | onvif, rtsp |
 | IP rating | IP66 |
 | IK rating | IK10 |
-| Two-way audio | Yes |
+| Two-way audio | No |
 | Operating temp | -40 to 65°C |
 | Released | 2026 |
 
@@ -26,21 +25,22 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 3840x2160 | 30 | H.265 |
+| main | 3840x2160 | 30 | — |
 
 ## Features
 
 - MOBOTIX ONE platform
 - 4K UHD weatherproof wall camera
-- fixed and varifocal lens options
+- lens options: varifocal Wide 4.3-9.3 mm f/1.3 (112-47 deg), varifocal Tele 11-29 mm f/1.7 (42-15 deg), fixed f/1.8 lenses 120-15 deg HFOV
 - optical zoom (varifocal variants)
 - 2x integrated IR LEDs (850nm, near + long distance)
 - MxPEG+ support
 - edge AI / MxActivitySensor
 - WDR up to 120 dB
 - IP66 / NEMA 4X / IK10
-- 2TB microSD edge storage
+- internal DVR with 64 GB microSD card included
 - salt water-resistant housing
+- FIPS 140-3 validated encryption
 
 ## Sources
 

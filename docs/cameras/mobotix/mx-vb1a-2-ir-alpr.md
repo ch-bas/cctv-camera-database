@@ -11,22 +11,22 @@
 | Resolution | Full HD/1080p (2MP, 1920×1080) |
 | Sensor | 1/2.8" Progressive CMOS (Sony STARVIS IMX462, 2MP) |
 | Lens | 1× 2.7-12mm F1.6-F2.9 |
-| Field of view | 102.1-31.5h° |
-| Night vision | ir (50m), 0.02 lux |
-| Power | Triple: PoE (IEEE802.3bt) / AC 24V / DC 24V, heater |
+| Field of view | 102.1-31.5° |
+| Night vision | ir (50m), 0.001 lux, 0.02 lux color |
+| Power | PoE (IEEE 802.3af, Class 0) / DC 12V / AC 24V, integrated heater |
 | Storage | microSD ≤ 1024GB, NVR |
 | Protocols | onvif, rtsp |
 | IP rating | IP66/IP67 |
 | IK rating | IK10 |
 | Two-way audio | Yes |
-| Operating temp | -55 to 60 (heater on)°C |
+| Operating temp | -55 to 60°C |
 
 ## Streams
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 1920x1080 | 30 | H.265 |
-| sub | 720x480 | 30 | H.264 |
+| main | 1920x1080 | 30 | — |
+| sub | 720x480 | 30 | — |
 
 ## Features
 
@@ -37,6 +37,7 @@
 - EverClear self-cleaning nano coating
 - WDR up to 130 dB
 - integrated IR up to 50 m visual / 20 m for ALPR (850 nm)
+- ALPR reading distance up to 18 m, recommended speed 0-60 km/h
 - ONVIF Profile S/G/T/M
 - line-level audio in/out (2-way)
 - 64 GB SD pre-installed, microSD up to 1 TB

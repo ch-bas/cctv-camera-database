@@ -11,7 +11,7 @@
 | Resolution | 5MP (2944x1656) (5MP, 2944×1656) |
 | Sensor | 1/2.5" CMOS |
 | Lens | 1× 2.8mm |
-| Night vision | ir (20m) |
+| Night vision | color (20m) |
 | Power | DC12V ( ± 15% ) |
 | Storage | NVR |
 | IP rating | IP67 |
@@ -20,9 +20,12 @@
 
 ## Features
 
-- 5MP HD Analog IR Bullet Camera
-- WDR 120dB
-- IR/supplement range up to 20m
+- 5MP HD analog bullet camera
+- digital WDR
+- 24/7 full color imaging
+- LED range up to 20m
+- up to 1500 TVL
+- coaxial audio (TVI only)
 
 ## Sources
 

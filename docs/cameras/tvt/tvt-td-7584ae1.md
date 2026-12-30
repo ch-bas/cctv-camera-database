@@ -1,5 +1,7 @@
 # TVT Digital TD-7584AE1
 
+*Also known as: TD-7584AE1(D/SW/AR2)*
+
 | Field | Spec |
 |-------|------|
 | Brand | TVT Digital |
@@ -8,19 +10,22 @@
 | Connectivity | coax |
 | Resolution | 8MP (3840x2160) (8MP, 3840×2160) |
 | Sensor | 1/2.5" CMOS |
-| Lens | 1× F1.2 |
+| Lens | 1× 3.6mm F1.2 |
 | Night vision | ir (30m), 0.01 lux color |
-| Power | DC12V |
+| Power | DC12V ( ± 10% ) |
 | Storage | NVR |
 | IP rating | IP67 |
-| Operating temp | -30 to 60°C |
+| Operating temp | -30 to 50°C |
 
 ## Features
 
-- AHD / TVI / CVI standard and CVBS output
-- up to 1700 TVL
-- smart IR supplement
-- OSD via coaxial control (UTC)
+- AHD / TVI / CVI / CVBS output
+- Up to 1700 TVL
+- 20 ~ 30m IR night view distance
+- ICR day/night
+- BLC
+- 2.8 mm lens optional
+- OSD (COC control)
 
 ## Sources
 

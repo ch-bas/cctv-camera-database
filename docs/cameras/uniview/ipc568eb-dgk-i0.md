@@ -8,8 +8,8 @@
 | Connectivity | ethernet |
 | Resolution | 4K (8MP, 3840×2160) |
 | Sensor | 1/1.8" CMOS |
-| Lens | 1× DC-iris/P-iris |
-| Night vision | ir, 0.0002 lux, 0.002 lux color |
+| Lens | 1× |
+| Night vision | none, 0.0002 lux, 0.002 lux color |
 | Power | PoE (IEEE 802.3af) / DC 12V / AC 24V |
 | Storage | microSD ≤ 512GB, NVR |
 | Protocols | onvif, rtsp |

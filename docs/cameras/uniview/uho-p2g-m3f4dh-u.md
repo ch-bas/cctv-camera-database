@@ -11,15 +11,14 @@
 | Resolution | 3MP (3MP, 2304×1296) |
 | Sensor | 1/2.7" CMOS |
 | Lens | 1× 4.0mm F1.0 |
-| Field of view | 84.3 horizontal / 46.1 vertical° |
+| Field of view | 84.3° |
 | Night vision | hybrid (30m), 0.0005 lux color |
 | Power | DC 5V/2A via USB Type-C, solar panel (5V/2A, 10W), 10 Ah battery |
-| Storage | microSD ≤ 512GB, NVR |
+| Storage | microSD ≤ 512GB |
 | Protocols | rtsp, http |
 | IP rating | IP66 |
 | Two-way audio | Yes |
 | Operating temp | -20 to 50°C |
-| Released | 2026 |
 
 ## Streams
 
@@ -39,6 +38,8 @@
 
 ## Sources
 
+- https://global.uniview.com/Products/Wireless_Camera/P_Series/Battery_4G_PT_Cam/Uho-P2G-M3F4DH-U-EU/
+- https://ubox-eu.oss-eu-central-1.aliyuncs.com/datacenter/doc/62ee8c9f-7fc5-4c52-a0cd-db6650c4b6bc/9357874b-92bf-432e-88e0-a116c3b9fc35.pdf
 - https://www.uniview.com/Products/Network_Cameras/
 
 ---

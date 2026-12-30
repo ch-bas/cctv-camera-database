@@ -10,8 +10,8 @@
 | Connectivity | ethernet |
 | Resolution | 1080p (2MP, 1920×1080) |
 | Sensor | 1/3" Progressive CMOS |
-| Lens | 1× 4.3-129 (30x optical zoom)mm F1.6-F4.7 |
-| Field of view | 2.3-64 horizontal° |
+| Lens | 1× 4.3-129mm F1.6-F4.7 |
+| Field of view | 59-2° |
 | Night vision | ir (150m), 0.01 lux, 0.42 lux color |
 | Power | PoH/PoE (95W) / AC/DC 24V |
 | Storage | NVR |

@@ -9,7 +9,7 @@
 | Resolution | 4MP (4MP, 2688×1520) |
 | Sensor | 1/1.8" progressive scan CMOS |
 | Lens | 1× 4.4-9.3mm F1.3 |
-| Field of view | 47-111 horizontal, 26-57 vertical (16:9)° |
+| Field of view | 111-47 horizontal° |
 | Night vision | ir (50m), 0.003 lux, 0.008 lux color |
 | Power | PoE (802.3af Class 3) / PoE+ (802.3at Class 4) |
 | Storage | microSD ≤ 1500GB, NVR |
@@ -29,7 +29,7 @@
 
 - Built-in mic with audio analytics (breaking glass, screaming) and physical disable switch
 - Dynamic Privacy Masking (separate license required)
-- FIPS 140-2 Level 3 onboard TPM, Secure Boot, CC EAL6+
+- FIPS 140-3 Level 3 onboard TPM, Secure Boot, CC EAL6+
 - ONVIF Profile S/T/M/G
 - Electronic Image Stabilization; adjustable Digital Defog
 - WDR up to 144 dB (triple exposure); IEC 62676: up to 136 dB
@@ -44,6 +44,7 @@
 ## Sources
 
 - https://docs.avigilon.com/bundle/h6-a-dome-camera-datasheet/resource/h6-a-dome-camera-datasheet.pdf
+- https://docs-be.avigilon.com/bundle/h6-a-dome-camera-datasheet/raw/resource/enus/h6-a-dome-camera-datasheet.pdf
 
 ---
 *Auto-generated from avigilon-h6a-dome-4mp.json — do not edit by hand.*

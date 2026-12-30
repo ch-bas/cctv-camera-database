@@ -16,13 +16,21 @@
 | Power | 12 V DC via multi-connector cable and AXIS T8605 Media Converter Switch (power supply min 75 W) |
 | Storage | NVR |
 | Protocols | onvif, rtsp, http |
-| IP rating | IP66/IP67/IP6K9K |
+| IP rating | IP67 |
 | IK rating | IK10 |
 | Operating temp | -30 to 50°C |
+
+## Streams
+
+| Stream | Resolution | FPS | Codec |
+|--------|-----------|-----|-------|
+| main | 1920x1080 | 30 | — |
+| 720p | 1280x720 | 60 | — |
 
 ## Features
 
 - Pressurized marine-grade stainless steel (316L) casing, nitrogen-fillable
+- IP6K9K and IP66 rated
 - NEMA 4X and 6P rated
 - 32x optical zoom, 12x digital zoom (384x total), autofocus
 - Pan 360 endless, tilt 220, up to 450 per second

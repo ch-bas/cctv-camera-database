@@ -9,9 +9,9 @@
 | Resolution | 4K (8MP, 3840×2160) |
 | Sensor | 1/1.8" progressive scan RGB CMOS |
 | Lens | 1× 4.3-8.6mm F1.5 |
-| Field of view | 100-53 horizontal / 54-30 vertical° |
+| Field of view | 100-53° |
 | Night vision | ir (40m), 0.14 lux color |
-| Power | PoE (IEEE 802.3af Type 1) |
+| Power | PoE (IEEE 802.3af/802.3at Type 1 Class 3) |
 | Storage | NVR |
 | Protocols | onvif, rtsp |
 | IP rating | IP67 |
@@ -23,7 +23,7 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 3840x2160 | 25 | H.265 |
+| main | 3840x2160 | 30 | — |
 
 ## Features
 
@@ -33,6 +33,10 @@
 - Axis Zipstream
 - ARTPEC-8 SoC
 - AXIS Object Analytics
+- Axis Edge Vault
+- NEMA 4X
+- IP68
+- IP6K9K
 
 ## Sources
 

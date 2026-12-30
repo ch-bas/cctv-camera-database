@@ -9,9 +9,9 @@
 | Type | dome |
 | Connectivity | ethernet |
 | Resolution | 5MP (5MP, 2688×1944) |
-| Sensor | 1/2.7" image sensor |
+| Sensor | 1/2.7" |
 | Lens | 1× 3.2mm F1.3 |
-| Field of view | 102 horizontal, 71 vertical° |
+| Field of view | 102° |
 | Night vision | ir (10m), 0.1 lux color |
 | Power | PoE 802.3af |
 | Protocols | onvif, rtsp |
@@ -22,7 +22,7 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 2688x1944 | 30 | H.264 |
+| main | 2688x1944 | 30 | — |
 
 ## Features
 

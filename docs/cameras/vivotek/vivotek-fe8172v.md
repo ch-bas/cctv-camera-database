@@ -16,7 +16,14 @@
 | Protocols | onvif, rtsp, http |
 | IP rating | IP66 |
 | IK rating | IK10 |
+| Two-way audio | Yes |
 | Operating temp | -40 to 50°C |
+
+## Streams
+
+| Stream | Resolution | FPS | Codec |
+|--------|-----------|-----|-------|
+| main | 1920x1920 | 15 | — |
 
 ## Sources
 

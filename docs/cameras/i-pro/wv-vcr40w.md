@@ -10,10 +10,10 @@
 | Sensor | Approx. 1/2.8 type CMOS image sensor |
 | Lens | 1.93mm F2.2 |
 | Field of view | 180° |
-| Night vision | hybrid, 0.06 lux, 0.14 lux color |
+| Night vision | ir, 0.06 lux, 0.14 lux color |
 | Power | PoE (IEEE 802.3af) |
 | Storage | NVR |
-| Protocols | onvif, rtsp, http |
+| Protocols | rtsp, http |
 | Two-way audio | No |
 | Operating temp | -10 to 50°C |
 

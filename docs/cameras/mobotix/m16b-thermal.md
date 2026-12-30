@@ -10,9 +10,9 @@
 | Connectivity | ethernet |
 | Resolution | 336x252 thermal (0.08MP, 336×252) |
 | Sensor | Uncooled microbolometer 336x252, 17 um pixel pitch, IR 7.5-13.5 um, NETD typ. 50 mK; optional second 1/1.8" 6MP CMOS optical module (3072x2048) |
-| Lens | 2× Germanium thermal lens (45/35/25/17 deg options) + optional interchangeable 6MP optical modulemm |
-| Field of view | thermal 45/35, 35/27, 25/19 or 17/13° |
-| Power | PoE (IEEE 802.3af) Class 3 |
+| Lens | 2× |
+| Field of view | 45-17° |
+| Power | PoE (IEEE 802.3af, Class 2 or 3, factory setting Class 3, required for thermal operation) |
 | Storage | NVR |
 | Protocols | onvif, rtsp, http, mxpeg |
 | IP rating | IP66 |
@@ -32,7 +32,9 @@
 - MxPEG codec
 - microphone + speaker
 - edge microSD recording
-- weatherproof IP66
+- weatherproof IP66, IK06
+- thermal lens options 42x32, 45x35, 35x27, 25x19 or 17x13 deg
+- PIR sensor, temperature sensor and shock detector
 
 ## Sources
 

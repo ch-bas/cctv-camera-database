@@ -11,7 +11,7 @@
 | Resolution | 4MP (4MP, 2688×1520) |
 | Sensor | 1/1.8" progressive scan CMOS |
 | Lens | 1× 4.4-9.3mm F1.3 |
-| Field of view | 47-111 horizontal (16:9), 26-57 vertical° |
+| Field of view | 111-47° |
 | Night vision | ir (70m), 0.003 lux, 0.008 lux color |
 | Power | PoE (802.3af Class 3) / PoE+ (802.3at Class 4) or 12-24 VDC external |
 | Storage | microSD ≤ 1500GB |

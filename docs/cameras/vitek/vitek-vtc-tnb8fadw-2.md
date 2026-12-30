@@ -12,7 +12,7 @@
 | Sensor | 1/1.8" 8.0 MegaPixel (4K) Progressive Scan CMOS |
 | Lens | 1× 2.8mm F1.6 |
 | Field of view | 109° |
-| Night vision | hybrid (40m), 0.008 lux color |
+| Night vision | hybrid (40m) |
 | Power | 12VDC / PoE (IEEE802.3af) |
 | Storage | microSD ≤ 256GB, NVR |
 | Protocols | onvif, rtsp |
@@ -24,7 +24,8 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 3840x2160 | 30 | H.265 |
+| main | 3840x2160 | 30 | — |
+| sub | 1920x1080 | 30 | — |
 
 ## Features
 
@@ -39,13 +40,15 @@
 - Gen IV Advanced Analytics
 - Face Detection
 - Line Crossing
-- Regional Entrance/Exit Detection
 - Target Counting
 - Heat Map
 - Human/Vehicle Classification
 - Built-in Speaker
 - Built-in Microphone
 - Alarm In/Out
+- Intrusion Detection
+- Scene Change / Video Blur / Abnormal Color Detection
+- HLC / BLC / Defog
 
 ## Sources
 

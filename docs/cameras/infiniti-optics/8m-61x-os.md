@@ -7,7 +7,7 @@
 | Type | bullet |
 | Connectivity | ethernet |
 | Resolution | 8MP/4K (8.4MP, 3840×2160) |
-| Sensor | 1/1.8" W CMOS (8.4MP) |
+| Sensor | 8.4MP 1/1.8" CMOS |
 | Lens | 1× 20-1225mm F2.1 |
 | Field of view | 21.7-0.36h° |
 | Night vision | none, 0.01 lux, 0.1 lux color |
@@ -23,12 +23,12 @@
 - heatwave mitigation
 - optical stabilization + EIS
 - AWB, 100dB WDR, 2D/3D DNR, BLC, HLC, digital defog
-- native MIPI interface for direct-to-GPU AI (IP + MIPI output)
+- IP and MIPI video output
 - NDAA compliant
 
 ## Sources
 
-- https://www.infinitioptics.com/
+- https://www.infinitioptics.com/components/visnir-camera-modules/8m-61x-os
 
 ---
 *Auto-generated from infiniti-optics-8m-61x-os.json — do not edit by hand.*

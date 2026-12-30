@@ -13,8 +13,7 @@
 | Lens | 1× 3.3-12mm |
 | Night vision | ir (30m) |
 | Power | 12VDC / PoE |
-| Storage | NVR |
-| Protocols | onvif, rtsp |
+| Protocols | onvif |
 | IP rating | IP66 |
 | Operating temp | -20 to 50°C |
 
@@ -22,7 +21,7 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 2048x1536 | 30 | H.264 |
+| main | 2048x1536 | 30 | — |
 
 ## Features
 

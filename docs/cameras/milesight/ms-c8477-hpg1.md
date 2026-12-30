@@ -9,7 +9,7 @@
 | Resolution | 8MP (8MP, 5120×1520) |
 | Sensor | Dual 1/1.8" Progressive Scan CMOS (Starvis Starlight) |
 | Lens | 2× 4mm F1.0 |
-| Field of view | H180/V58° |
+| Field of view | 180° |
 | Night vision | hybrid (30m), 0.0005 lux color |
 | Power | PoE+ (802.3at) / DC 12V |
 | Storage | microSD ≤ 1024GB |
@@ -18,6 +18,14 @@
 | IK rating | IK10 |
 | Two-way audio | No |
 | Operating temp | -40 to 60°C |
+
+## Streams
+
+| Stream | Resolution | FPS | Codec |
+|--------|-----------|-----|-------|
+| main | 5120x1520 | 30 | — |
+| sub | 1280x380 | 30 | — |
+| third | 1920x576 | 30 | — |
 
 ## Sources
 

@@ -9,9 +9,9 @@
 | Resolution | 4K UHD (8MP, 3840×2160) |
 | Sensor | 1/1.8" CMOS |
 | Lens | 1× 2.8mm F1.0 |
-| Field of view | 111.0 horizontal, 63.0 vertical, 131.0 diagonal° |
+| Field of view | 111° |
 | Night vision | color (30m), 0.0003 lux color |
-| Power | PoE (IEEE 802.3af) / DC 12V |
+| Power | DC 12 V±25%, PoE (IEEE 802.3af) |
 | Storage | microSD ≤ 512GB, NVR |
 | Protocols | onvif, rtsp |
 | IP rating | IP67 |
@@ -23,16 +23,15 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 3840x2160 | 20 | H.265 |
-| sub | 1920x1080 | 30 | H.265 |
+| main | 3840x2160 | 20 | — |
+| sub | 1920x1080 | 30 | — |
 
 ## Features
 
 - ColorHunter 24/7 full-color (warm light 30m)
 - Wise-ISP
-- 130 dB WDR
+- 120 dB WDR
 - Smart Intrusion Prevention (human/vehicle classification)
-- people flow counting
 - Ultra 265 (U-code) smart encoding
 - 9:16 corridor mode
 - IK10 vandal-resistant

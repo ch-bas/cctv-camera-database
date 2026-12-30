@@ -9,7 +9,7 @@
 | Resolution | 2MP / HDTV 1080p (2MP, 1920×1080) |
 | Sensor | 1/2.8" progressive scan RGB CMOS |
 | Lens | 1× 4.0-84.6mm F1.6-4.5 |
-| Field of view | 77.0-3.6 H° |
+| Field of view | 77.0-3.6° |
 | Night vision | none, 0.01 lux, 0.1 lux color |
 | Power | PoE IEEE 802.3at Type 2 Class 4 |
 | Storage | NVR |
@@ -41,6 +41,7 @@
 ## Sources
 
 - https://www.axis.com/products/axis-p5654-e-mk-ii
+- https://www.axis.com/dam/public/db/c4/d0/datasheet-axis-p5654-e-mk-ii-ptz-camera-en-US-555483.pdf
 
 ---
 *Auto-generated from axis-p5654-e-mk-ii.json — do not edit by hand.*

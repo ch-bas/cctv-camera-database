@@ -11,10 +11,9 @@
 | Resolution | 4MP (4MP, 2688×1512) |
 | Sensor | 1/3" Progressive CMOS (4MP, 2.0 um pixel) |
 | Lens | 1× 2.7-12mm F1.7 |
-| Field of view | 103-35h° |
+| Field of view | 103-35° |
 | Night vision | ir (30m), 0.01 lux, 0.1 lux color |
 | Power | Triple: PoE (IEEE802.3af) / DC 12V / AC 24V |
-| Storage | NVR |
 | Protocols | onvif, rtsp, http |
 | IP rating | IP66 |
 | IK rating | IK10 |
@@ -25,7 +24,7 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 2688x1512 | 30 | H.265 |
+| main | 2688x1512 | 30 | — |
 
 ## Features
 
@@ -40,6 +39,7 @@
 - microSD (SDHC/SDXC) edge storage
 - ONVIF Profile S/G/T
 - IP66 / IK10 (housing only)
+- optical zoom 4.4x, digital 10x
 
 ## Sources
 

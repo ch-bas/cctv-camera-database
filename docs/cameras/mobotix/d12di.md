@@ -10,11 +10,11 @@
 | Connectivity | ethernet |
 | Resolution | 3MP (2048x1536) (3MP, 2048×1536) |
 | Sensor | Dual sensor: color CMOS 2048x1536 + B/W (IR-sensitive) CMOS 1280x960 |
-| Lens | 2× 8 (L43); optional super wide-anglemm F2.0 |
-| Field of view | 55 diagonal per lens (L43); optional 100 super-wide° |
+| Lens | 2× 8mm F2.0 |
+| Field of view | 45° |
 | Night vision | hybrid, 0.005 lux |
 | Power | PoE (IEEE 802.3af); optional 24-32V DC, 6-12V backup |
-| Protocols | onvif, rtsp |
+| Protocols | http, mxpeg |
 | IP rating | IP54 |
 | Two-way audio | Yes |
 | Operating temp | -30 to 60°C |
@@ -23,8 +23,8 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 2048x1536 | 4 | MJPEG |
-| sub | 1280x960 | 10 | MJPEG |
+| main | 2048x1536 | 4 | — |
+| sub | 1280x960 | 10 | — |
 
 ## Features
 
@@ -36,9 +36,10 @@
 - combined 180 field of view with super-wide lenses
 - integrated microphone + speaker (two-way audio)
 - PIR motion sensor
-- internal image storage (microSD)
+- internal image storage
 - SIP/VoIP telephony
-- weatherproof housing (fiber-reinforced PBT)
+- fiber-reinforced housing (PBT-30GF)
+- ISDN interface
 
 ## Sources
 

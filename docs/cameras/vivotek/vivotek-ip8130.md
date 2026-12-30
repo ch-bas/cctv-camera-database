@@ -10,10 +10,10 @@
 | Sensor | 1/4" Progressive CMOS |
 | Lens | 1× 3.45mm F2.4 |
 | Field of view | 47° |
-| Night vision | ir (6m) |
-| Power | DC 12V / PoE |
+| Power | DC 12V |
 | Storage | NVR |
 | Protocols | onvif, rtsp, http |
+| Two-way audio | Yes |
 | Operating temp | 0 to 40°C |
 
 ## Streams

@@ -11,7 +11,7 @@
 | Resolution | 4K UHD (8MP, 3840×2160) |
 | Sensor | 1/2.7" Progressive Scan CMOS |
 | Lens | 1× 2.8mm F1.0 |
-| Field of view | H111° |
+| Field of view | 111° |
 | Night vision | hybrid (40m), 0.004 lux color |
 | Power | PoE (802.3af) / DC 12V |
 | Storage | microSD ≤ 1024GB |
@@ -20,6 +20,14 @@
 | IK rating | IK10 |
 | Two-way audio | No |
 | Operating temp | -40 to 60°C |
+
+## Streams
+
+| Stream | Resolution | FPS | Codec |
+|--------|-----------|-----|-------|
+| main | 3840x2160 | 30 | — |
+| sub | 704x576 | 30 | — |
+| third | 1920x1080 | 30 | — |
 
 ## Sources
 

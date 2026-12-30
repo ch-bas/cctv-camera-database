@@ -11,7 +11,7 @@
 | Resolution | 2MP (1920x1080) (2MP, 1920×1080) |
 | Sensor | 1/2.8" CMOS |
 | Lens | 1× 2.8mm |
-| Night vision | ir (20m), 0.005 lux, 0.005 lux color |
+| Night vision | ir (20m) |
 | Power | DC12V ( ± 15% ) |
 | Storage | NVR |
 | IP rating | IP67 |
@@ -20,7 +20,7 @@
 ## Features
 
 - 2MP HD Analog IR Bullet Camera
-- WDR 120dB
+- digital WDR
 - IR/supplement range up to 20m
 
 ## Sources

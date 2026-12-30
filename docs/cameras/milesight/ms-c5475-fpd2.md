@@ -9,7 +9,7 @@
 | Resolution | 5MP (5MP, 2960×1664) |
 | Sensor | 1/2.65" Progressive Scan CMOS |
 | Lens | 1× 2.7-13.5mm F1.4 |
-| Field of view | H111.7 to H37.8° |
+| Field of view | 111.7-37.8° |
 | Night vision | ir (50m), 0.008 lux color |
 | Power | PoE (802.3af) / DC 12V |
 | Storage | microSD ≤ 1024GB |
@@ -25,6 +25,7 @@
 |--------|-----------|-----|-------|
 | main | 2960x1664 | 30 | H.265 |
 | sub | 704x576 | 30 | H.265 |
+| third | 1280x720 | 30 | H.265 |
 
 ## Features
 

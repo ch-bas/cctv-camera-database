@@ -9,12 +9,12 @@
 | Type | bullet |
 | Connectivity | ethernet |
 | Resolution | 4K (8MP, 3840×2160) |
-| Sensor | 1/1.8" Progressive Scan CMOS |
-| Lens | 1× 2.8-12 (motorized autofocus varifocal)mm F1.6 |
-| Field of view | 113-46 horizontal, 59-26 vertical, 136-54 diagonal° |
-| Night vision | ir (50m), 0.008 lux color |
+| Sensor | 1/1.8" 8.0 MegaPixel (4K) Progressive Scan CMOS |
+| Lens | 1× 2.8-12mm |
+| Field of view | 113-46° |
+| Night vision | hybrid (50m) |
 | Power | DC12V / PoE (IEEE 802.3af) |
-| Storage | NVR |
+| Storage | microSD ≤ 256GB, NVR |
 | Protocols | onvif, rtsp |
 | IP rating | IP66 |
 | Two-way audio | Yes |
@@ -24,17 +24,27 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 3840x2160 | 30 | H.265 |
+| main | 3840x2160 | 30 | — |
+| sub | 1920x1080 | 30 | — |
 
 ## Features
 
 - Transcendent Series
-- Knight Guard active deterrence (flashing warning lights + audio alerts)
-- WDR
-- 3D DNR
-- Smart IR
-- motorized autofocus
-- two-way audio
+- Knight Guard full color at night
+- Active deterrence (flashing red/blue lights + user-defined warning voice)
+- White light or Matrix IR up to 165ft
+- 2.8-12mm motorized autofocus lens
+- 120dB Super WDR
+- XD-DNR
+- HLC / BLC / Defog
+- Face Detection
+- Intrusion Detection
+- Line Crossing
+- Target Counting (human/vehicle classification)
+- Heat Map
+- Scene Change / Video Blur / Abnormal Color Detection
+- CVBS output
+- Alarm In/Out
 
 ## Sources
 

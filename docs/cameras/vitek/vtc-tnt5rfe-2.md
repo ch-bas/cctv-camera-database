@@ -13,8 +13,8 @@
 | Lens | 1× 2.8mm |
 | Night vision | ir (30m) |
 | Power | 12VDC / PoE |
-| Storage | microSD ≤ 128GB, NVR |
-| Protocols | onvif, rtsp |
+| Storage | microSD ≤ 128GB |
+| Protocols | onvif |
 | IP rating | IP67 |
 | Two-way audio | No |
 | Operating temp | -30 to 60°C |
@@ -23,7 +23,7 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 2592x1944 | 20 | H.265 |
+| main | 2592x1944 | 20 | — |
 
 ## Features
 

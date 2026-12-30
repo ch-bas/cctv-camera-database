@@ -11,12 +11,12 @@
 | Resolution | 5MP (5MP, 2592×1944) |
 | Sensor | 1/2.7" progressive scan CMOS |
 | Lens | 2× 3.35-7.0mm F1.93 |
-| Field of view | 43-91 horizontal, 32-67 vertical° |
+| Field of view | 91-43° |
 | Night vision | ir (30m), 0.05 lux, 0.1 lux color |
 | Power | PoE (IEEE 802.3af Class 3) |
 | Storage | NVR |
-| Protocols | onvif, rtsp |
-| IP rating | IP66/IP67 |
+| Protocols | onvif, rtsp, http |
+| IP rating | IP67 |
 | IK rating | IK10 |
 | Two-way audio | No |
 | Operating temp | -30 to 65°C |
@@ -25,7 +25,7 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 2592x1944 | 24 | H.265 |
+| main | 2592x1944 | 24 | — |
 
 ## Features
 
@@ -45,6 +45,7 @@
 
 ## Sources
 
+- https://docs-be.avigilon.com/bundle/h5-a-dualhead-camera-datasheet/raw/resource/enus/h5-a-dualhead-camera-datasheet.pdf
 - https://docs.avigilon.com/bundle/h5-a-dualhead-camera-datasheet/resource/h5-a-dualhead-camera-datasheet.pdf
 
 ---

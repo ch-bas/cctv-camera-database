@@ -11,15 +11,22 @@
 | Resolution | 2MP (2MP, 1920×1080) |
 | Sensor | 1/2.8" Progressive Scan CMOS |
 | Lens | 1× 7-300mm F1.8-F6.5 |
-| Field of view | H45 to H1° |
+| Field of view | 45-1° |
 | Night vision | ir (300m), 0.005 lux color |
 | Power | PoE (802.3at) / AC 24V / DC 24V |
 | Storage | microSD ≤ 1024GB |
 | Protocols | onvif, rtsp |
 | IP rating | IP66 |
 | IK rating | IK10 |
-| Two-way audio | No |
 | Operating temp | -40 to 60°C |
+
+## Streams
+
+| Stream | Resolution | FPS | Codec |
+|--------|-----------|-----|-------|
+| main | 1920x1080 | 60 | — |
+| sub | 704x576 | 30 | — |
+| third | 1920x1080 | 30 | — |
 
 ## Features
 

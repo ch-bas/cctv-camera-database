@@ -9,11 +9,12 @@
 | Resolution | 1080p (2MP, 1920×1080) |
 | Sensor | 1/2.9" progressive scan RGB CMOS |
 | Lens | 1× 3.16mm F2.0 |
-| Field of view | 103 horizontal / 55 vertical° |
-| Night vision | ir (18m), 0.18 lux color |
-| Power | PoE (IEEE 802.3af Type 1) |
+| Field of view | 103° |
+| Night vision | ir (18m), 0.04 lux, 0.18 lux color |
+| Power | PoE (IEEE 802.3af/802.3at Type 1 Class 3) |
 | Storage | NVR |
 | Protocols | onvif, rtsp |
+| IP rating | IP40 |
 | Two-way audio | Yes |
 | Operating temp | 0 to 35°C |
 
@@ -21,7 +22,7 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 1920x1080 | 25 | H.265 |
+| main | 1920x1080 | 30 | H.265 |
 
 ## Features
 
@@ -31,6 +32,8 @@
 - Axis Edge Vault cybersecurity
 - deep learning processing unit (DLPU)
 - signed video
+- PIR motion sensor (range 7 m)
+- AXIS Audio Analytics
 
 ## Sources
 

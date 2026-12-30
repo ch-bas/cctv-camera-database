@@ -8,11 +8,11 @@
 | Connectivity | ethernet |
 | Resolution | (3.1MP, 2048×1536) |
 | Sensor | Approx. 1/2.8 type CMOS image sensor |
-| Lens | 1× 2.9-9mm |
-| Field of view | 115° |
-| Night vision | ir, 0.004 lux, 0.007 lux color |
+| Lens | 1× 2.9-9mm F1.3 |
+| Field of view | 115-36° |
+| Night vision | 0.004 lux, 0.007 lux color |
 | Power | PoE (IEEE 802.3af) / DC12V |
-| Storage | microSD ≤ 512GB, NVR |
+| Storage | microSD ≤ 512GB |
 | Protocols | onvif, rtsp |
 | Two-way audio | Yes |
 | Operating temp | -10 to 50°C |
@@ -21,12 +21,11 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 2048x1536 | 60 | H.265 |
+| main | 2048x1536 | 15 | H.265 |
 
 ## Features
 
 - varifocal
-- ir-illuminator
 
 ## Sources
 

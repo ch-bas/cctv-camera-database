@@ -24,7 +24,15 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 2688x1520 | 30 | H.265 |
+| main | 2688x1520 | 30 | — |
+| sub | 1280x720 | 30 | — |
+| third | 1280x720 | 30 | — |
+
+## Features
+
+- 120dB Super WDR
+- Region entrance/exit, line crossing, loitering, object left/removed
+- People counting
 
 ## Sources
 

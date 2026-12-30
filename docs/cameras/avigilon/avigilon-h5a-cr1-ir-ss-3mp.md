@@ -11,7 +11,7 @@
 | Resolution | 3MP (3MP, 2048×1536) |
 | Sensor | 1/2.8" progressive scan CMOS |
 | Lens | 1× 3-9mm F1.3 |
-| Field of view | 34-105 horizontal; 26-77 vertical (4:3), 19-57 vertical (16:9)° |
+| Field of view | 105-34° |
 | Night vision | ir (15m), 0.014 lux, 0.027 lux color |
 | Power | PoE (IEEE 802.3af Class 3), 12 VDC, or 24 VAC |
 | Protocols | onvif, rtsp, http |
@@ -24,7 +24,7 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 2048x1536 | 30 | H.265 |
+| main | 2048x1536 | 30 | — |
 
 ## Features
 

@@ -8,12 +8,12 @@
 | Connectivity | ethernet |
 | Resolution | 4MP (2560x1440) (4MP, 2560×1440) |
 | Sensor | 1/3" CMOS |
-| Lens | 1× 2.8mm F1.6 |
-| Field of view | 94° |
-| Night vision | hybrid (40m), 0.005 lux color |
+| Lens | 1× 2.8/3.6/2.8-12mm F1.6/F1.4 |
+| Field of view | 94 / 78 / 92-31° |
+| Night vision | hybrid (40m) |
 | Power | DC12V/PoE |
 | Storage | microSD ≤ 256GB, NVR |
-| Protocols | onvif, rtsp |
+| Protocols | onvif, rtsp, http, rtmp |
 | IP rating | IP66 |
 | Two-way audio | No |
 | Operating temp | -30 to 60°C |
@@ -29,14 +29,12 @@
 - 4MP Dual Illumination Water-proof Turret Network Camera
 - WDR 120dB
 - IR/supplement range up to 40m
-- Motorized varifocal lens
 - microSD up to 256GB
 
 ## Sources
 
 - https://en.tvt.net.cn/products/1607.html
 - https://en.tvt.net.cn/file/other/12b650db4ebc45aa8764c28c2a31e885.pdf
-- https://www.manualslib.com/manual/2558336/Tvt-Digital-Td-5422e1.html?page=58
 
 ---
 *Auto-generated from tvt-td-9545s4-pa.json — do not edit by hand.*

@@ -7,30 +7,31 @@
 | Type | ptz |
 | Connectivity | ethernet |
 | Resolution | up to 8MP/4K (8MP, 3840×2160) |
-| Sensor | 2MP, 4MP or 8MP CMOS (configurable) |
+| Sensor | 3MP, 4MP or 8MP CMOS (configurable) |
 | Lens | 1× up to 272mm |
-| Field of view | 70-1.2h° |
+| Field of view | 75-1.5h° |
+| Storage | microSD ≤ 256GB |
 | Protocols | rtsp, onvif, http |
 | IP rating | IP67 |
 | Operating temp | -30 to 60°C |
 
 ## Features
 
-- all-weather gyro-stabilized long-range day/night PTZ camera system
-- 2MP / 4MP / 8MP CMOS, HD lens with 22x/30x/36x/38x/49x optical zoom (visible lens up to 272mm)
-- optical field of view 70 to 1.2
-- optional ZLID laser IR illumination up to 2km night vision in complete darkness
-- optional thermal imaging for long-range detection up to 20km (up to 275mm thermal lens)
-- optional 2-axis gyro stabilization
-- integrated optical fog filter on select models
-- RS485/Pelco-D or Octagon Bridge/API control, slew-to-cue via NMEA 0183
-- optional GPS & 4G cellular, integrated internal storage, wide-angle 4K spotter camera
-- endless 360 pan, high-resolution pan/tilt
-- rugged IP67, -30 to +60C, strengthened aluminum housing
+- long-range day/night PTZ camera system with 2-axis gyro stabilization
+- 3MP / 4MP / 8MP CMOS, HD lens with 36x or 49x optical zoom (visible lens up to 272mm)
+- optical field of view 75 to 1.5
+- ZLID laser IR illumination up to 2km night vision in complete darkness
+- optional LWIR uncooled or MWIR cooled thermal, detection up to 35km
+- control via RS485/Pelco-D or Octagon Bridge/API commands
+- optional integrated optical fog filter
+- optional GPS & 4G cellular, slew-to-cue via NMEA 0183, laser rangefinder, military vibration/shock mount, marine joystick, wide-angle 4K spotter
+- endless 360 pan 0.1-97/s, tilt -30 to +90
+- IP67, -30 to +60C
 
 ## Sources
 
-- https://www.infinitioptics.com/
+- https://www.infinitioptics.com/cameras/neptune
+- https://www.infinitioptics.com/sites/default/files/2026-12/Neptune%20PTZ%20Series%20Brochure%204~08%20Dec2026.pdf
 
 ---
 *Auto-generated from infiniti-optics-neptune.json — do not edit by hand.*

@@ -11,14 +11,13 @@
 | Resolution | 1.3MP (1.3MP, 1280×1024) |
 | Sensor | 1/2.8" progressive scan CMOS |
 | Lens | 1× 3-9mm F1.4 |
-| Field of view | 26-60 horizontal (5:4 aspect)° |
-| Night vision | ir (15m), 0.01 lux |
+| Field of view | 60-26° |
+| Night vision | ir (15m), 0.01 lux color |
 | Power | PoE (IEEE 802.3af Class 3 compliant) |
 | Storage | NVR |
 | Protocols | onvif, rtsp |
 | IP rating | IP66 |
 | IK rating | IK10 |
-| Two-way audio | No |
 | Operating temp | -30 to 60°C |
 
 ## Streams
@@ -42,6 +41,7 @@
 ## Sources
 
 - https://docs.avigilon.com/bundle/H4-SL-bullet-datasheet/resource/H4-SL-bullet-datasheet.pdf
+- https://docs-be.avigilon.com/bundle/H4-SL-bullet-datasheet/raw/resource/enus/H4-SL-bullet-datasheet.pdf
 
 ---
 *Auto-generated from avigilon-h4sl-bo1-ir-1-3mp.json — do not edit by hand.*

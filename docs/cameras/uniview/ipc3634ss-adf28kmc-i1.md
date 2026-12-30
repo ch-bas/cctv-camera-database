@@ -11,7 +11,7 @@
 | Resolution | 4MP (4MP, 2688×1520) |
 | Sensor | 1/2.7" CMOS |
 | Lens | 1× 2.8mm F1.0 |
-| Field of view | 102.3 horizontal, 54.7 vertical, 106.8 diagonal° |
+| Field of view | 102.3° |
 | Night vision | hybrid (30m), 0.001 lux color |
 | Power | PoE (IEEE 802.3af) / DC 12V |
 | Storage | microSD ≤ 512GB, NVR |
@@ -24,8 +24,9 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 2688x1520 | 30 | H.265 |
-| sub | 1920x1080 | 30 | H.265 |
+| main | 2688x1520 | 30 | — |
+| sub | 1920x1080 | 30 | — |
+| third | 720x576 | 30 | — |
 
 ## Features
 

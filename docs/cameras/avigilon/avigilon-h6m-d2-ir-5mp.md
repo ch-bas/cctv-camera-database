@@ -10,13 +10,12 @@
 | Connectivity | ethernet |
 | Resolution | 5MP (5MP, 2592×1944) |
 | Sensor | 1/2.8" progressive scan CMOS |
-| Lens | 1× 2.4mm F/2.1 |
-| Field of view | 123 x 93 (D2, 4:3)° |
+| Lens | 1× 2.4mm F2.1 |
+| Field of view | 123° |
 | Night vision | ir (10m), 0.01 lux, 0.02 lux color |
 | Power | PoE (802.3af) |
 | Storage | NVR |
 | Protocols | onvif, rtsp, http |
-| IK rating | IK10 |
 | Operating temp | -10 to 50°C |
 
 ## Streams
@@ -24,6 +23,8 @@
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
 | main | 2592x1944 | 15 | H.264 |
+| sub | 960x720 | 15 | H.264 |
+| third | 640x480 | 10 | H.264 |
 
 ## Features
 

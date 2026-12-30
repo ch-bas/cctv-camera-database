@@ -9,11 +9,12 @@
 | Resolution | 1080p (2MP, 1920×1080) |
 | Sensor | 1/2.8" CMOS |
 | Lens | 1× 2.8-12mm F1.4 |
-| Field of view | 91.2-25.5 H / 59.4-22.4 V / 99-37.3 D° |
+| Field of view | 91.2-25.5° |
 | Night vision | ir (25m), 0.02 lux color |
 | Power | DC12V ±10%. PoE (IEEE 802.3af compliant) |
 | Protocols | rtsp, onvif, http |
 | IP rating | IP66 |
+| IK rating | IK07 |
 | Operating temp | -40 to 50°C |
 
 ## Features

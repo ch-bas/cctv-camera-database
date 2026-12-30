@@ -11,7 +11,7 @@
 | Resolution | 8MP (8MP, 3840×2160) |
 | Sensor | 1/1.8" progressive scan CMOS |
 | Lens | 1× 6.9-214.6mm F1.65 |
-| Field of view | 2.9-62.5 horizontal, 1.6-36 vertical° |
+| Field of view | 62.5-2.9° |
 | Night vision | ir (170m), 0.008 lux, 0.03 lux color |
 | Power | PoE (802.3af Class 3) / PoE+ (802.3at Class 4) or 12-24VDC ±10% |
 | Protocols | onvif, rtsp |
@@ -24,7 +24,10 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 3840x2160 | 30 | H.264 |
+| maximum | 3840x2160 | 15 | H.264 |
+| high | 2560x1440 | 15 | H.264 |
+| medium | 1920x1080 | 15 | H.264 |
+| low | 1280x720 | 5 | H.264 |
 
 ## Features
 
@@ -42,6 +45,7 @@
 ## Sources
 
 - https://docs.avigilon.com/bundle/alta-h6a-bullet-camera/resource/alta-h6a-bullet-camera.pdf
+- https://docs-be.avigilon.com/bundle/alta-h6a-bullet-camera/raw/resource/enus/alta-h6a-bullet-camera.pdf
 
 ---
 *Auto-generated from avigilon-h6a-bo2-ir-b-60-8mp.json — do not edit by hand.*

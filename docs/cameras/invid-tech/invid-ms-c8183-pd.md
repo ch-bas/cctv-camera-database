@@ -8,8 +8,8 @@
 | Connectivity | ethernet |
 | Resolution | 4K (8MP, 3840×2160) |
 | Sensor | 1/2.8" Progressive Scan CMOS |
-| Lens | 1× 2.8/4/6mm F1.6 |
-| Field of view | H110/D126/V60 (2.8mm), H91/D106/V50 (4mm), H55/D63/V32 (6mm)° |
+| Lens | 1× 2.8mm F1.6 |
+| Field of view | 110° |
 | Night vision | ir (20m), 0.012 lux color |
 | Storage | microSD ≤ 1024GB |
 | Protocols | rtsp, onvif |
@@ -20,13 +20,14 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 3840x2160 | 30 | H.265 |
+| main | 3840x2160 | 30 | — |
+| sub | 704x576 | 30 | — |
+| third | 1280x720 | 30 | — |
 
 ## Features
 
 - AI video analytics
 - 120dB WDR
-- starlight 0.012 lux color
 - 3-axis mechanical design
 - NDAA compliant
 

@@ -6,10 +6,10 @@
 | Model | IPC2314LE-ADF28K-WP-L |
 | Type | bullet |
 | Connectivity | ethernet |
-| Resolution | 4MP (4MP, 2688×1520) |
+| Resolution | 4MP (4MP, 2560×1440) |
 | Sensor | 1/1.8" CMOS |
 | Lens | 1× 2.8mm F1.0 |
-| Field of view | 107.6 horizontal, 58.4 vertical, 126.4 diagonal° |
+| Field of view | 107.6° |
 | Night vision | color (30m), 0.0003 lux color |
 | Power | PoE (IEEE 802.3af) / DC 12V |
 | Storage | microSD ≤ 512GB, NVR |
@@ -22,16 +22,14 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 2688x1520 | 25 | H.265 |
-| sub | 1920x1080 | 30 | H.265 |
+| main | 2560x1440 | 25 | — |
+| sub | 1280x720 | 30 | — |
 
 ## Features
 
-- ColorHunter 24/7 full-color (warm light 30m)
-- Wise-ISP
-- 130 dB WDR
-- Smart Intrusion Prevention (human/vehicle classification)
-- people flow counting
+- ColorHunter with Wise-ISP (warm light 30m)
+- 120 dB WDR
+- ultra motion detection (human/vehicle classification)
 - Ultra 265 (U-code) smart encoding
 - 9:16 corridor mode
 

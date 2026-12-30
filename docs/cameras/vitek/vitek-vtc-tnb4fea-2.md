@@ -12,10 +12,10 @@
 | Sensor | 1/3" CMOS |
 | Lens | 1× 2.8mm F1.6 |
 | Field of view | 94° |
-| Night vision | hybrid (30m), 0.005 lux color |
-| Power | DC12V / PoE |
-| Storage | microSD ≤ 256GB, NVR |
-| Protocols | onvif, rtsp |
+| Night vision | hybrid (30m) |
+| Power | DC12V / PoE (IEEE802.3af) |
+| Storage | microSD ≤ 256GB |
+| Protocols | onvif, rtsp, rtmp, http, p2p |
 | IP rating | IP67 |
 | Two-way audio | No |
 | Operating temp | -30 to 60°C |
@@ -24,7 +24,7 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 2560x1440 | 30 | H.265 |
+| main | 2560x1440 | 30 | — |
 
 ## Features
 

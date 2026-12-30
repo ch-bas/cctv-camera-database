@@ -8,8 +8,8 @@
 | Connectivity | ethernet |
 | Resolution | 1080p (2MP, 1920×1080) |
 | Sensor | 1/2" Progressive Scan CMOS |
-| Lens | 1× 6.4 to 128mm F1.6 to F4.0 |
-| Field of view | 60 to 3 horizontal° |
+| Lens | 1× 6.4-128mm F1.6-F4.0 |
+| Field of view | 60-3° |
 | Night vision | ir (180m), 0.002 lux color |
 | Power | PoE (802.3at) / DC 12V |
 | Storage | microSD ≤ 256GB |
@@ -17,6 +17,14 @@
 | IP rating | IP66 |
 | Two-way audio | Yes |
 | Operating temp | -40 to 60°C |
+
+## Streams
+
+| Stream | Resolution | FPS | Codec |
+|--------|-----------|-----|-------|
+| main | 1920x1080 | 100 | — |
+| sub | 704x576 | 60 | — |
+| third | 1920x1080 | 30 | — |
 
 ## Features
 

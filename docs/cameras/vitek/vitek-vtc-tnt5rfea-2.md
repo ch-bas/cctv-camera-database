@@ -10,12 +10,12 @@
 | Connectivity | ethernet |
 | Resolution | 5MP (5MP, 2880×1620) |
 | Sensor | 1/2.7" 5.0 Megapixel CMOS |
-| Lens | 1× 2.8mm F1.6 |
+| Lens | 1× 2.8mm |
 | Field of view | 110.5° |
-| Night vision | ir (30m), 0.007 lux color |
+| Night vision | ir (30m) |
 | Power | 12VDC / PoE |
 | Storage | microSD ≤ 256GB, NVR |
-| Protocols | onvif, rtsp |
+| Protocols | onvif |
 | IP rating | IP67 |
 | Two-way audio | No |
 | Operating temp | -30 to 60°C |
@@ -24,7 +24,7 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 2880x1620 | 20 | H.265 |
+| main | 2880x1620 | 20 | — |
 
 ## Features
 

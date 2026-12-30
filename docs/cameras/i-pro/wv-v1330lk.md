@@ -9,10 +9,10 @@
 | Resolution | (2.1MP, 1920×1080) |
 | Sensor | Approx. 1/2.8 type CMOS image sensor |
 | Lens | 1× 3.6mm |
-| Field of view | 87 H / 48 V° |
+| Field of view | 87° |
 | Night vision | ir (30m), 0.2 lux color |
 | Power | PoE (IEEE 802.3af) / DC12V |
-| Protocols | onvif, rtsp |
+| Protocols | rtsp |
 | IP rating | IP66 |
 | Operating temp | -30 to 60°C |
 

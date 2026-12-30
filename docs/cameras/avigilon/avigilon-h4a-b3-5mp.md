@@ -11,9 +11,9 @@
 | Resolution | 5MP (5MP, 2592×1944) |
 | Sensor | 1/1.8" progressive scan CMOS |
 | Lens | 1× 9-22mm F1.6 |
-| Field of view | 18-41 horizontal° |
+| Field of view | 41-18° |
 | Night vision | none, 0.005 lux, 0.026 lux color |
-| Power | PoE (IEEE 802.3af Class 3) |
+| Power | 12VDC / 24VAC / PoE (IEEE 802.3af Class 3) |
 | Storage | NVR |
 | Protocols | onvif, rtsp |
 | Two-way audio | No |

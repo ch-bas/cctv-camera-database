@@ -11,23 +11,26 @@
 | Resolution | 4MP (4MP, 2560×1440) |
 | Sensor | 1/3" CMOS |
 | Lens | 1× 2.8mm |
-| Field of view | 94 horizontal, 50 vertical, 115 diagonal° |
-| Night vision | ir (30m), 0.005 lux color |
-| Power | 12VDC / PoE |
-| Storage | NVR |
+| Field of view | 94° |
+| Night vision | hybrid (30m) |
+| Power | DC12V / PoE (IEEE802.3af) |
+| Storage | microSD ≤ 256GB, NVR |
 | Protocols | onvif, rtsp |
+| IP rating | IP67 |
+| IK rating | IK10 |
 | Two-way audio | No |
+| Operating temp | -30 to 60°C |
 
 ## Streams
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 2560x1440 | 30 | H.265 |
+| main | 2560x1440 | 30 | — |
 
 ## Features
 
 - Transcendent Series
-- Matrix IR / White Light
+- Matrix IR + Knight Guard White Light up to 100ft
 - 120dB WDR
 - Digital NR
 - built-in microphone

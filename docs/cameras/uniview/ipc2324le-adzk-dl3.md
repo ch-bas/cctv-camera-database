@@ -9,7 +9,7 @@
 | Resolution | 4MP (4MP, 2688×1520) |
 | Sensor | 1/3.0" CMOS |
 | Lens | 1× 2.8-12mm F1.6 |
-| Field of view | 95.6 to 30.9 horizontal, 52.0 to 17.6 vertical, 112.2 to 33.7 diagonal° |
+| Field of view | 95.6-30.9° |
 | Night vision | hybrid (50m), 0.002 lux color |
 | Power | DC 12 V±25%, PoE (IEEE 802.3af) |
 | Storage | microSD ≤ 512GB, NVR |
@@ -17,7 +17,6 @@
 | IP rating | IP67 |
 | Two-way audio | No |
 | Operating temp | -30 to 60°C |
-| Released | 2026 |
 
 ## Streams
 

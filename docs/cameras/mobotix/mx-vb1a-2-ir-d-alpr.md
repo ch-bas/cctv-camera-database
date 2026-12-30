@@ -11,7 +11,7 @@
 | Resolution | Full HD/1080p (2MP, 1920×1080) |
 | Sensor | 1/2.8" Progressive CMOS (Sony STARVIS IMX462, 2MP) |
 | Lens | 1× 9-22mm F1.6-F2.4 |
-| Field of view | 36.1-15.4h / 19.8-8.8v° |
+| Field of view | 36.1-15.4° |
 | Night vision | ir (50m), 0.001 lux, 0.02 lux color |
 | Power | Triple: PoE (IEEE 802.3af, Class 0) / DC 12V / AC 24V, integrated heater |
 | Storage | microSD ≤ 1024GB, NVR |
@@ -19,14 +19,14 @@
 | IP rating | IP66/IP67 |
 | IK rating | IK10 |
 | Two-way audio | Yes |
-| Operating temp | -55 to 60 (heater on); cold start -30°C |
+| Operating temp | -55 to 60°C |
 
 ## Streams
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 1920x1080 | 30 | H.265 |
-| sub | 720x480 | 30 | H.264 |
+| main | 1920x1080 | 30 | — |
+| sub | 720x480 | 30 | — |
 
 ## Features
 
@@ -38,7 +38,6 @@
 - EverClear self-cleaning superhydrophilic nano coating
 - WDR up to 130 dB multi-exposure
 - integrated 850 nm IR up to 50 m visual / 35 m for ALPR
-- Ambarella CV22 processor
 - ONVIF Profile S/G/T/M
 - line-level audio in/out (2-way), alarm in x2 / out x1
 - 64 GB SD pre-installed, microSD up to 1 TB

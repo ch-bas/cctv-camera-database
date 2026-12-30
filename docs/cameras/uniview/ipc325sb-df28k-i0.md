@@ -11,23 +11,23 @@
 | Resolution | 5MP (5MP, 2880×1620) |
 | Sensor | 1/2.7" CMOS |
 | Lens | 1× 2.8mm F1.6 |
-| Field of view | 110.0 horizontal, 58.7 vertical, 130 diagonal° |
+| Field of view | 110° |
 | Night vision | ir (30m), 0.002 lux color |
-| Power | PoE (IEEE 802.3af) / DC 12V |
+| Power | DC 12 V±25%, PoE (IEEE 802.3af) |
 | Storage | microSD ≤ 512GB, NVR |
 | Protocols | onvif, rtsp |
 | IP rating | IP67 |
 | IK rating | IK10 |
+| Two-way audio | Yes |
 | Operating temp | -30 to 60°C |
-| Released | 2023 |
 
 ## Streams
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 2880x1620 | 30 | H.265 |
-| sub | 1280x720 | 30 | H.265 |
-| third | 720x576 | 30 | H.265 |
+| main | 2880x1620 | 30 | — |
+| sub | 1280x720 | 30 | — |
+| third | 720x576 | 30 | — |
 
 ## Features
 
@@ -35,7 +35,6 @@
 - 5MP (2880x1620) resolution
 - Intelligent perimeter protection (cross-line, intrusion, enter/leave area)
 - human / vehicle / non-motor-vehicle classification
-- people flow counting and crowd density monitoring
 - 120 dB true WDR
 - 9:16 corridor mode
 - smart IR up to 30 m

@@ -11,11 +11,11 @@
 | Resolution | 5MP (5MP, 2880×1620) |
 | Sensor | 1/2.7" 5.0 Megapixel CMOS |
 | Lens | 1× 2.8-12mm F1.4 |
-| Field of view | 100-36.5 horizontal, 52-20.5 vertical, 116-41 diagonal° |
-| Night vision | ir (50m), 0.007 lux color |
+| Field of view | 100-36.5° |
+| Night vision | ir (50m) |
 | Power | 12VDC / PoE |
-| Storage | NVR |
-| Protocols | onvif, rtsp |
+| Storage | microSD ≤ 256GB, NVR |
+| Protocols | onvif |
 | IP rating | IP67 |
 | Two-way audio | No |
 | Operating temp | -30 to 60°C |
@@ -24,7 +24,8 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 2880x1620 | 20 | H.265 |
+| main | 2880x1620 | 20 | — |
+| sub | 1280x720 | 30 | — |
 
 ## Features
 
@@ -37,6 +38,9 @@
 - Region Intrusion
 - Line Crossing
 - Abandoned Object
+- Scene Change
+- Video Blur / Color Cast Detection
+- BLC / HLC
 
 ## Sources
 

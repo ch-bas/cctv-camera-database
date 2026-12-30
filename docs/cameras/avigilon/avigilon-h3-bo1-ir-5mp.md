@@ -11,9 +11,9 @@
 | Resolution | 5MP (5MP, 2592×1944) |
 | Sensor | 1/3.2" progressive scan CMOS |
 | Lens | 1× 3-9mm F1.2 |
-| Field of view | 28-84° |
-| Night vision | ir (30m), 0.3 lux |
-| Power | PoE (802.3af/at) |
+| Field of view | 84-28° |
+| Night vision | ir (30m), 0.3 lux color |
+| Power | PoE (IEEE 802.3af Class 3 / 802.3at Class 4 PoE Plus), 12VDC, or 24VAC |
 | Protocols | onvif, rtsp |
 | IP rating | IP66 |
 | IK rating | IK10 |

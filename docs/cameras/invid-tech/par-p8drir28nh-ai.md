@@ -9,12 +9,12 @@
 | Resolution | 8MP (8MP) |
 | Lens | 1× 2.8mm |
 | Night vision | ir (30m) |
-| Protocols | rtsp, onvif |
 | IP rating | IP67 |
+| Two-way audio | No |
 
 ## Features
 
-- AI human & vehicle detection
+- AI human & vehicle classification (line crossing, intrusion detection)
 
 ## Sources
 

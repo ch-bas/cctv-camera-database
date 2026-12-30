@@ -11,8 +11,8 @@
 | Resolution | 3MP (3MP, 2048×1536) |
 | Sensor | 1/2.8" progressive scan CMOS |
 | Lens | 1× 2.3mm F2.2 |
-| Field of view | 135 horizontal x 95 vertical (4:3); 133 horizontal x 74 vertical (16:9)° |
-| Night vision | ir (15m), 0.027 lux, 0.027 lux color |
+| Field of view | 135° |
+| Night vision | ir (15m), 0.014 lux, 0.027 lux color |
 | Power | PoE (IEEE 802.3af Class 3), 12 VDC, or 24 VAC |
 | Protocols | onvif, rtsp, http |
 | IP rating | IP66/IP67 |
@@ -24,7 +24,7 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 2048x1536 | 30 | H.265 |
+| main | 2048x1536 | 30 | — |
 
 ## Features
 
@@ -47,7 +47,7 @@
 
 ## Sources
 
-- https://docs.avigilon.com/bundle/h5-a-corner-camera-datasheet/resource/h5-a-corner-camera-datasheet.pdf
+- https://docs.avigilon.com/bundle/h5-a-corner-fixed-camera-datasheet/resource/h5-a-corner-fixed-camera-datasheet.pdf
 
 ---
 *Auto-generated from avigilon-h5a-cr2-ir-ss-3mp.json — do not edit by hand.*

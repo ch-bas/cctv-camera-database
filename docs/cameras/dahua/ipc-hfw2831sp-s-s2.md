@@ -8,37 +8,36 @@
 | Connectivity | ethernet |
 | Resolution | 4K (8MP, 3840×2160) |
 | Sensor | 1/2.7" CMOS |
-| Lens | 1× 2.8 (fixed)mm |
+| Lens | 1× 2.8mm F2.0 |
 | Field of view | 105° |
 | Night vision | ir (30m) |
-| Power | PoE (802.3af) / DC 12V |
-| Storage | microSD ≤ 256GB, NVR |
+| Power | DC 12 V/PoE (802.3af) |
+| Storage | microSD ≤ 256GB |
 | Protocols | onvif, rtsp |
 | IP rating | IP67 |
-| IK rating | IK10 |
-| Two-way audio | No |
 | Operating temp | -40 to 60°C |
 
 ## Streams
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 3840x2160 | 15 | H.265 |
-| sub | 704x576 | 25 | H.265 |
+| main | 3840x2160 | 15 | — |
+| sub | 704x576 | 25 | — |
 
 ## Features
 
-- 120dB WDR
-- 30m IR
-- SMD / intelligent detection (tripwire, intrusion)
-- 3D NR
-- IK10
-- built-in mic
+- 120 dB True WDR
+- 30 m IR
+- IVS: tripwire, intrusion
+- 3D DNR
+- Starlight
+- ROI, Smart H.264/H.265
 - 4K@15fps, 2688x1520@25/30fps
+- also available with 3.6 mm lens
 
 ## Sources
 
-- https://www.securitywholesalers.com.au/product/dahua-dh-ipc-hfw2831sp-s-0280b-s2-8mp-wdr-ir-mini-bullet-network-camera-with-2-8mm/
+- https://material.dahuasecurity.com/uploads/soft/20200113/DH-IPC-HFW2831S-S-S2.pdf
 
 ---
 *Auto-generated from dahua-ipc-hfw2831sp-s-s2.json — do not edit by hand.*

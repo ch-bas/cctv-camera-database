@@ -295,14 +295,14 @@ A device type is only emitted when the camera has a known RJ45 link speed (`netw
 | Total cameras | **31,181** |
 | Brands | **238** |
 | Form factors | 11 (bullet, dome, turret, PTZ, dual-lens, panoramic, covert, box, fisheye, floodlight, doorbell) |
-| PoE wired | 21,520 |
-| WiFi | 2,810 |
+| PoE wired | 21,547 |
+| WiFi | 2,817 |
 | Battery / wire-free | 814 |
-| 4K / 8MP+ | 5,922 |
-| 4–7MP | 12,108 |
-| Under 4MP | 13,151 |
+| 4K / 8MP+ | 5,924 |
+| 4–7MP | 12,107 |
+| Under 4MP | 13,150 |
 | With integration configs (Frigate / Home Assistant) | 24,335 |
-| With color-lux rating (`night_vision.min_lux_color`) | 20,973 |
+| With color-lux rating (`night_vision.min_lux_color`) | 20,941 |
 
 ### All 238 brands
 
@@ -615,7 +615,7 @@ Shipped: JSON Schema CI, the [web frontend](https://cctv-database.com) (search /
 Open — contributions very welcome:
 
 - [ ] **Re-source ~1,051 reseller-only cameras** to official OEM datasheets (#164 / #165)
-- [ ] **Backfill pixel resolution** for the ~2,754 entries that state megapixels but no width×height (#169)
+- [ ] **Backfill pixel resolution** for the ~2,605 entries that state megapixels but no width×height (#169)
 - [ ] **Frigate verification drive** — only 43 of 23,963 shipped configs are community-verified; [confirm one you run](../../issues/new?template=verify-frigate-config.yml)
 - [ ] **Grow `community_notes`** — the per-camera quirks/behaviors layer (#297)
 

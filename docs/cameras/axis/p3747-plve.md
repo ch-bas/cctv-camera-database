@@ -7,11 +7,11 @@
 | Type | panoramic |
 | Connectivity | ethernet |
 | Resolution | 5MP (5MP, 2592×1944) |
-| Sensor | 1/2.78" progressive scan RGB CMOS |
-| Lens | 1× 3.18-7.42mm F1.6-2.7 |
-| Field of view | 360 horizontal / 71.5-30 vertical° |
+| Sensor | 4x 1/2.78" progressive scan RGB CMOS |
+| Lens | 4× 3.18-7.42mm F1.6-2.7 |
+| Field of view | 90-40° |
 | Night vision | ir (20m), 0.1 lux color |
-| Power | PoE (IEEE 802.3af Type 1) |
+| Power | PoE (IEEE 802.3af/802.3at Type 2 Class 4) |
 | Storage | NVR |
 | Protocols | onvif, rtsp |
 | IP rating | IP66 |
@@ -23,7 +23,7 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 2592x1944 | 25 | H.265 |
+| main | 2592x1944 | 20 | — |
 
 ## Features
 

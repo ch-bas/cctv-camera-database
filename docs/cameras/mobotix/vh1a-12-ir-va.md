@@ -24,7 +24,7 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 4000x3000 | 20 | H.265 |
+| main | 4000x3000 | 20 | — |
 
 ## Features
 

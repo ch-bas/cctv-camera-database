@@ -9,8 +9,8 @@
 | Resolution | 5MP (5MP, 2592×1944) |
 | Sensor | Progressive scan RGB CMOS 1/2.7" |
 | Lens | 1× 2.8-13mm |
-| Field of view | 112-24 horizontal / 82-19 vertical° |
-| Night vision | 0.17 lux color |
+| Field of view | 112-24° |
+| Night vision | 0.03 lux, 0.17 lux color |
 | Power | PoE (IEEE 802.3af Type 1) |
 | Storage | NVR |
 | Protocols | onvif, rtsp |
@@ -21,7 +21,7 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 2592x1944 | 25 | H.265 |
+| main | 2592x1944 | 30 | H.265 |
 
 ## Features
 

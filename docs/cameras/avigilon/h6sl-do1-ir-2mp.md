@@ -9,26 +9,28 @@
 | Type | dome |
 | Connectivity | ethernet |
 | Resolution | 1080p (2MP, 1920×1080) |
-| Sensor | 1/2.8" CMOS |
+| Sensor | 1/2.8" progressive scan CMOS |
 | Lens | 1× 3.4-10.5 (motorized varifocal)mm F1.6 |
-| Field of view | 97-33 horizontal° |
-| Night vision | ir (30m), 0.01 lux color |
-| Power | PoE (802.3af) |
+| Field of view | 101-31° |
+| Night vision | ir (30m), 0.005 lux, 0.01 lux color |
+| Power | PoE (IEEE 802.3af Class 3) |
 | Storage | NVR |
 | Protocols | onvif, rtsp |
 | IP rating | IP66 |
 | IK rating | IK10 |
 | Two-way audio | No |
-| Operating temp | -40 to +60°C |
+| Operating temp | -40 to 60°C |
 
 ## Features
 
 - Avigilon Next-Gen Video Analytics
-- Appearance Search
+- Unusual Activity Detection
 - LightCatcher
+- Adaptive IR
 - HDSM SmartCodec
 - H.265
 - IK10
+- NEMA Type 4X
 - Slim Line H6SL series
 
 ## Sources

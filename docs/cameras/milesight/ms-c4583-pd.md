@@ -16,8 +16,6 @@
 | Power | PoE (802.3af) |
 | Storage | microSD ≤ 1024GB |
 | Protocols | onvif, rtsp |
-| IP rating | IP67 |
-| IK rating | IK10 |
 | Two-way audio | No |
 | Operating temp | -40 to 60°C |
 
@@ -25,7 +23,9 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 2688x1520 | 30 | H.265 |
+| main | 2688x1520 | 30 | — |
+| sub | 1280x720 | 30 | — |
+| third | 1280x720 | 30 | — |
 
 ## Sources
 

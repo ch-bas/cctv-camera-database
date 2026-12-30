@@ -9,7 +9,7 @@
 | Resolution | 5MP (5.1MP, 2592×1944) |
 | Sensor | 1/2.8" CMOS |
 | Lens | 1× 7-22mm F1.6 |
-| Field of view | 42.4 H / 31.3 V / 53.8 D° |
+| Field of view | 42.4-16.9° |
 | Night vision | ir (35m), 0.006 lux, 0.03 lux color |
 | Power | PoE |
 | Protocols | rtsp, onvif, http |

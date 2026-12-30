@@ -11,7 +11,7 @@
 | Resolution | 8MP (8MP, 3840×2160) |
 | Sensor | 1/2.5" Type "Exmor R" CMOS Sensor |
 | Lens | 1× 4.4-88mm F2.0-F3.8 |
-| Field of view | 69.7-2.2 horizontal, 42.8-1.3 vertical° |
+| Field of view | 69.7-2.2° |
 | Night vision | none, 0.09 lux, 0.3 lux color |
 | Power | PoE (802.3bt Class 6 PoE++ / 802.3at Class 4 PoE+) or 24VDC/24VAC |
 | Storage | NVR |
@@ -50,7 +50,7 @@
 - 2 Alarm In, 2 Alarm Out
 - Digital zoom up to 100x with ACC Client
 - Recessed in-ceiling mount, no IP ingress rating; weight 3.4 kg (7.5 lbs)
-- Requires PTZMH-DC-CPNL1 metal ceiling panel for in-ceiling installation
+- Optional PTZMH-DC-CPNL1 metal ceiling panel for in-ceiling installation
 
 ## Sources
 

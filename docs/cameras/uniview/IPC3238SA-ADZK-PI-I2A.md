@@ -9,7 +9,7 @@
 | Resolution | 4K (8MP, 3840×2160) |
 | Sensor | 1/1.8" CMOS |
 | Lens | 1× 2.7-13.5mm F1.2 |
-| Field of view | 107.4 to 49.1 horizontal, 56.4 to 27.9 vertical, 128.8 to 60.4 diagonal° |
+| Field of view | 107.4-49.1° |
 | Night vision | ir (40m), 0.001 lux color |
 | Power | PoE (IEEE 802.3af) / DC 12V |
 | Storage | microSD ≤ 512GB, NVR |
@@ -25,6 +25,9 @@
 |--------|-----------|-----|-------|
 | main | 3840x2160 | 30 | — |
 | sub | 1920x1080 | 30 | — |
+| third | 720x576 | 30 | — |
+| fourth | 720x576 | 30 | — |
+| fifth | 720x576 | 30 | — |
 
 ## Features
 
@@ -32,6 +35,7 @@
 - HLC
 - BLC
 - corridor mode
+- EIS
 
 ## Sources
 

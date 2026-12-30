@@ -8,13 +8,14 @@
 | Connectivity | ethernet |
 | Resolution | 1080p (2MP, 1920×1080) |
 | Sensor | 1/2.8" CMOS |
-| Lens | 1× 4.0mm F1.6 |
+| Lens | 2× 4.0mm F1.6 |
 | Field of view | 86.88 horizontal° |
 | Night vision | ir (30m), 0.003 lux color |
 | Power | PoE (IEEE 802.3af) / DC 12V |
 | Storage | microSD ≤ 512GB, NVR |
 | Protocols | onvif, rtsp, rtmp, http |
 | IP rating | IP67 |
+| IK rating | IK10 |
 | Two-way audio | Yes |
 | Operating temp | -30 to 60°C |
 
@@ -24,6 +25,7 @@
 |--------|-----------|-----|-------|
 | main | 1920x1080 | 30 | — |
 | sub | 1280x720 | 30 | — |
+| third | 720x576 | 30 | — |
 
 ## Features
 

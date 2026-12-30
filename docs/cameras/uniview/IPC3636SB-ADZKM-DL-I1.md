@@ -9,7 +9,7 @@
 | Resolution | 6MP (6MP, 3288×1860) |
 | Sensor | 1/2.5" CMOS |
 | Lens | 1× 2.7-13.5mm F1.2 |
-| Field of view | 34.6-110.0 horizontal° |
+| Field of view | 110.0-34.6° |
 | Night vision | hybrid (40m), 0.001 lux color |
 | Power | PoE (IEEE 802.3af) / DC 12V |
 | Storage | microSD ≤ 512GB, NVR |
@@ -25,6 +25,7 @@
 |--------|-----------|-----|-------|
 | main | 3288x1860 | 25 | — |
 | sub | 1280x720 | 30 | — |
+| third | 720x576 | 30 | — |
 
 ## Features
 

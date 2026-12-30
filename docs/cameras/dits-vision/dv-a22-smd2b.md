@@ -7,21 +7,25 @@
 | Type | bullet |
 | Connectivity | coax |
 | Resolution | 1080p (2MP, 1920×1080) |
-| Sensor | 1/2.7" Progressive Scan CMOS |
+| Sensor | 1/2.9" CMOS |
 | Lens | 1× 3.6mm |
-| Night vision | ir (20m) |
-| IP rating | IP66 |
+| Night vision | ir |
+| Power | DC 12 V (9-18 V) |
+| Operating temp | -20 to 50°C |
 
 ## Features
 
-- 18 Smart IR
-- Support 2DNR, ICR
-- AGC, AWB & BLC
-- Housing Material: plastic
+- 18 Smart IR LEDs
+- Built-in IR-cut filter
+- 4-in-1 output: AHD / CVI / TVI / CVBS
+- OSD control from DVR
+- PAL/NTSC switchable
+- Auto backlight compensation
 
 ## Sources
 
-- https://ditsvision.in/
+- https://ditsvision.in/wp-content/uploads/2022/06/Datasheet-Bullet-A2.pdf
+- https://ditsvision.in/product/bullet-a2-2mp-camera/
 
 ---
 *Auto-generated from dits-vision-dv-a22-smd2b.json — do not edit by hand.*

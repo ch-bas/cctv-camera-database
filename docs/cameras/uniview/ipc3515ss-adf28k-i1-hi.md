@@ -6,10 +6,10 @@
 | Model | IPC3515SS-ADF28K-I1-HI |
 | Type | dome |
 | Connectivity | ethernet |
-| Resolution | 5MP (5MP) |
+| Resolution | 5MP (5MP, 2880×1620) |
 | Sensor | 1/2.7" CMOS |
 | Lens | 1× 2.8mm F1.6 |
-| Field of view | 110.0 horizontal, 58.7 vertical, 130.0 diagonal° |
+| Field of view | 110° |
 | Night vision | ir (40m), 0.002 lux color |
 | Power | DC 12 V±25%, PoE (IEEE 802.3af) |
 | Storage | microSD ≤ 512GB, NVR |
@@ -18,6 +18,14 @@
 | IK rating | IK10 |
 | Two-way audio | Yes |
 | Operating temp | -30 to 60°C |
+
+## Streams
+
+| Stream | Resolution | FPS | Codec |
+|--------|-----------|-----|-------|
+| main | 2880x1620 | 30 | — |
+| sub | 1920x1080 | 30 | — |
+| third | 720x576 | 30 | — |
 
 ## Features
 

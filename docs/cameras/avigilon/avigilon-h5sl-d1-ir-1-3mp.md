@@ -11,7 +11,8 @@
 | Resolution | 1.3MP (1.3MP, 1280×1024) |
 | Sensor | 1/2.8" progressive scan CMOS |
 | Lens | 1× 3-9mm F1.4 |
-| Night vision | ir (30m) |
+| Field of view | 85-33° |
+| Night vision | ir (30m), 0.015 lux, 0.03 lux color |
 | Power | PoE (802.3af) |
 | Storage | NVR |
 | Protocols | onvif, rtsp |
@@ -34,6 +35,7 @@
 - Relay I/O (Alarm In/Out)
 - Privacy Zones (up to 64)
 - 5-Year Warranty
+- Tamper detection
 
 ## Sources
 

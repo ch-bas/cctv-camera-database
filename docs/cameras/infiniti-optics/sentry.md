@@ -8,27 +8,30 @@
 | Connectivity | ethernet |
 | Resolution | HD/UHD up to 8MP/4K (8MP, 3840×2160) |
 | Sensor | HD or UHD progressive-scan CMOS day/night IP (configurable) |
-| Lens | 1× up to 1000mm |
-| Field of view | 62-0.32h° |
+| Lens | 1× up to 1225mm |
+| Field of view | 75-0.36h° |
+| Storage | microSD ≤ 256GB |
 | Protocols | rtsp, onvif, http |
 | IP rating | IP66 |
+| Operating temp | -20 to 60°C |
 
 ## Features
 
-- rugged long-range multi-sensor (visible + thermal) integrated PTZ system
-- HD/UHD progressive-scan CMOS, long-range visible zoom 33x to 95x (lenses up to 1000mm 2MP)
-- visible/NIR field of view 62 to 0.32
-- 12μm 640x512 VOx uncooled thermal, or optional SD/HD cooled thermal (105/155/230mm Ge, or 435mm SD / 415mm HD cooled)
-- Dynamic Image Contrast Enhancement (DICE) for clear thermal
-- up to 16km human / 27km vehicle detection with thermal (Johnson DRI)
-- optional ZLID illumination up to 3km
-- endless 360 pan, +/-90 tilt, pan speeds up to 60/s, micro-step technology
-- IP66 military-grade housing with military cable connectors
+- multi-sensor visible and thermal integrated PTZ system
+- HD or UHD progressive-scan CMOS, long-range visible zoom options from 36x to 95x (lenses up to 1225mm)
+- visible/NIR field of view options from 75 to 0.36
+- 12μm 640x512 VOx uncooled thermal up to 230mm, or SD/HD cooled thermal up to 460mm
+- up to 21km human / 52km vehicle detection with thermal
+- optional ZLID illumination up to 4km
+- endless 360 pan up to 60/s, tilt -45 to +45 (+/-90 optional with pedestal)
+- IP66 military-grade design with military cable connectors
+- -20 to +60C (-40C optional)
 - for fixed, marine or mobile applications
 
 ## Sources
 
-- https://www.infinitioptics.com/
+- https://www.infinitioptics.com/cameras/sentry
+- https://www.infinitioptics.com/sites/default/files/2026-12/Sentry%20PTZ%20Series%20Brochure%204~06%20Dec2026.pdf
 
 ---
 *Auto-generated from infiniti-optics-sentry.json — do not edit by hand.*

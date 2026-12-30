@@ -9,7 +9,7 @@
 | Resolution | 6MP (6MP, 3328×1872) |
 | Sensor | 1/1.8" progressive scan CMOS |
 | Lens | 1× 4.4-9.3mm F1.3 |
-| Field of view | 47-109 horizontal, 26-57 vertical (16:9)° |
+| Field of view | 109-47 horizontal° |
 | Night vision | ir (50m), 0.006 lux, 0.02 lux color |
 | Power | PoE (802.3af Class 3) / PoE+ (802.3at Class 4) |
 | Storage | microSD ≤ 1500GB, NVR |
@@ -29,10 +29,10 @@
 
 - Built-in mic with audio analytics (breaking glass, screaming) and physical disable switch
 - Dynamic Privacy Masking (separate license required)
-- FIPS 140-2 Level 3 onboard TPM, Secure Boot, CC EAL6+
+- FIPS 140-3 Level 3 onboard TPM, Secure Boot, CC EAL6+
 - ONVIF Profile S/T/M/G
 - Electronic Image Stabilization; adjustable Digital Defog
-- WDR up to 144 dB (dual exposure, 30fps); IEC 62676: up to 130 dB
+- WDR up to 144 dB (dual exposure, 20 fps or less); IEC 62676: up to 130 dB
 - Optional 10.9-29mm telephoto lens: F1.7, IR up to 70m tele/40m wide, min illumination without IR 0.008 lux mono/0.03 lux color, FOV 15-42 horizontal
 - 18W power consumption with IR disabled
 - Extended operating temp -50C to 65C with PoE+ or external 12-24VDC power
@@ -44,6 +44,7 @@
 ## Sources
 
 - https://docs.avigilon.com/bundle/h6-a-dome-camera-datasheet/resource/h6-a-dome-camera-datasheet.pdf
+- https://docs-be.avigilon.com/bundle/h6-a-dome-camera-datasheet/raw/resource/enus/h6-a-dome-camera-datasheet.pdf
 
 ---
 *Auto-generated from avigilon-h6a-dome-6mp.json — do not edit by hand.*

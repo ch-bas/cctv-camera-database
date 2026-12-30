@@ -11,11 +11,11 @@
 | Resolution | 4MP (4MP, 2592×1520) |
 | Sensor | 1/3" 4.0 MegaPixel Progressive Scan CMOS |
 | Lens | 1× 2.8mm |
-| Field of view | 100.4 horizontal, 68 vertical, 108 diagonal° |
-| Night vision | ir (50m), 0.005 lux color |
+| Field of view | 100.4° |
+| Night vision | ir (50m) |
 | Power | 12VDC / PoE |
-| Storage | NVR |
-| Protocols | onvif, rtsp |
+| Storage | microSD ≤ 256GB, NVR |
+| Protocols | onvif |
 | IP rating | IP66 |
 | Two-way audio | No |
 | Operating temp | -30 to 60°C |
@@ -24,20 +24,23 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 2592x1520 | 30 | H.265 |
+| main | 2592x1520 | 30 | — |
 
 ## Features
 
-- Transcendent Knight Guard active deterrence (red/blue flashing lights + audio)
+- Transcendent active deterrence (red/blue flashing lights + user-defined warning voice)
 - 2 Matrix IR up to 165ft
 - 120dB Super WDR
 - XD-DNR
+- HLC / BLC / Defog
 - Face Detection
 - Target Counting
 - Motion Detection
 - Line Crossing
-- Region Intrusion Detection
+- Intrusion Detection
+- Scene Change / Video Blur / Color Cast Detection
 - Human/Vehicle Classification
+- Alarm In/Out
 
 ## Sources
 

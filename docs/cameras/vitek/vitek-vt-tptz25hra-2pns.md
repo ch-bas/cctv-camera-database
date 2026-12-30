@@ -11,9 +11,9 @@
 | Resolution | 1080p (2MP, 1920×1080) |
 | Sensor | 1/2.8" 2 MegaPixel Progressive Scan Starlight CMOS |
 | Lens | 1× 4.8-120mm |
-| Field of view | 57.6° |
-| Night vision | ir (150m), 0.005 lux color |
-| Power | 12VDC / PoE+ |
+| Field of view | 57.6-2.5° |
+| Night vision | ir (150m), 0.001 lux |
+| Power | 12VDC / PoE+ (802.3at, class 3) |
 | Storage | microSD ≤ 256GB, NVR |
 | Protocols | onvif, rtsp |
 | IP rating | IP66 |
@@ -23,7 +23,9 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 1920x1080 | 30 | H.265 |
+| main | 1920x1080 | 30 | — |
+| sub | 1280x720 | 30 | — |
+| third | 704x480 | 30 | — |
 
 ## Features
 
@@ -36,6 +38,14 @@
 - Line Crossing
 - Intrusion Detection
 - Human/Vehicle Classification
+- 16x digital zoom
+- Internal heater and fan
+- EIS
+- 3D-DNR
+- BLC / HLC / Electronic Defog
+- 4 privacy masks
+- Region Entrance/Exit
+- Scene Change Detection
 
 ## Sources
 

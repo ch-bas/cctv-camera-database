@@ -11,11 +11,10 @@
 | Resolution | 5MP (5MP, 2688×1944) |
 | Sensor | 1/2.7" Progressive CMOS (5MP, 2.0µm) |
 | Lens | 1× 2.7-12mm F1.6-F2.9 |
-| Field of view | 96.76-34.13h° |
-| Night vision | ir (40m), 0.04 lux |
-| Power | Triple: PoE (IEEE802.3af) / DC 12V / AC 24V |
-| Storage | NVR |
-| Protocols | onvif, rtsp |
+| Field of view | 96.76-34.13° |
+| Night vision | ir (40m), 0.002 lux, 0.04 lux color |
+| Power | Triple: PoE (IEEE802.3af, class 0) / 12 V DC / 24 V AC, zero-down-time switching |
+| Protocols | onvif, rtsp, http |
 | IP rating | IP66 |
 | IK rating | IK10 |
 | Two-way audio | Yes |
@@ -25,8 +24,8 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 2688x1944 | 30 | H.265 |
-| sub | 1024x768 | 30 | H.264 |
+| main | 2688x1944 | 30 | — |
+| sub | 1024x768 | 30 | — |
 
 ## Features
 
@@ -41,6 +40,9 @@
 - line-level audio in/out (2-way, G.711/G.726/AAC/LPCM)
 - microSD edge storage
 - vandal-resistant IP66/IK10
+- embedded analytics: intrusion, loitering, object count, abandoned/removed object, wrong direction, stopped vehicle, sabotage
+- up to 4 configurable streams
+- CVBS analog output
 
 ## Sources
 

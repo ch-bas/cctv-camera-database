@@ -10,7 +10,7 @@
 | Connectivity | ethernet |
 | Resolution | 61MP (61MP, 9568×6376) |
 | Sensor | 43.3 mm (Type 2.7) progressive scan CMOS |
-| Night vision | color, 0.004 lux |
+| Night vision | color |
 | Power | PoE (802.3at Class 4) or 12 VDC / 24 VAC |
 | Storage | NVR |
 | Protocols | onvif, rtsp |
@@ -25,7 +25,7 @@
 
 ## Features
 
-- Interchangeable C-mount lens (sold separately)
+- Interchangeable lens (sold separately)
 - True Wide Dynamic Range (120 dB)
 - Lightcatcher Technology for low-light image detail
 - H.264/H.265 with HDSM SmartCodec 2.0 bandwidth management

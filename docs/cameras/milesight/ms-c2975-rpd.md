@@ -15,7 +15,7 @@
 | Night vision | ir (25m), 0.005 lux color |
 | Power | PoE (802.3af) |
 | Storage | microSD ≤ 1024GB |
-| Protocols | onvif, rtsp |
+| Protocols | onvif, rtsp, rtmp, http |
 | IP rating | IP67 |
 | IK rating | IK10 |
 | Two-way audio | No |
@@ -25,7 +25,9 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 1920x1080 | 60 | H.265 |
+| main | 1920x1080 | 60 | — |
+| sub | 704x576 | 30 | — |
+| third | 1280x720 | 30 | — |
 
 ## Sources
 

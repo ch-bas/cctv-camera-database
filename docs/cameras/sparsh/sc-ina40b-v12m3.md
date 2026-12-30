@@ -12,7 +12,7 @@
 | Sensor | 1/2.8" progressive CMOS |
 | Lens | 1× 2.8-12mm F2.0 |
 | Field of view | 105.2-33.5° |
-| Night vision | ir (30m), 0.01 lux color |
+| Night vision | ir (30m), 0.001 lux, 0.01 lux color |
 | Power | 12VDC / PoE (IEEE 802.3af, Class 3) |
 | Storage | microSD ≤ 256GB |
 | Protocols | onvif, rtsp |
@@ -23,17 +23,17 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 2560x1440 | 25 | H.265 |
-| sub | 720x576 | 15 | H.265 |
+| main | 2560x1440 | 25 | — |
+| sub | 720x576 | 15 | — |
 
 ## Features
 
-- motorized varifocal 2.8-12mm (auto/manual focus)
+- varifocal 2.8-12mm lens, auto/manual focus (motorized-lens ordering variant available)
 - WDR up to 120dB
 - 3D DNR
 - BLC/HLC
 - Day & Night (ICR)
-- Smart IR (42 IR smart LEDs)
+- 42 IR smart LEDs
 - human detection
 - motion detection
 - tampering detection
@@ -44,11 +44,12 @@
 - microSD up to 256GB
 - SDK/API support
 - cyber security (secure boot, encrypted firmware, HTTPS/RTSPS)
-- Make in India, BIS registered
+- BIS registered
 
 ## Sources
 
-- https://www.sparshsecuritech.com/
+- https://sparshsecuritech.com/products/x-series/4mp-bullet-ip-camera-sc-ina40b-v12m3
+- https://b2b.sparshsecuritech.com/ajax/download?file=MGJlNTBmZWQyNjE3Mzc4MjM2MjEtM2NhMmY3
 
 ---
 *Auto-generated from sparsh-sc-ina40b-v12m3.json — do not edit by hand.*

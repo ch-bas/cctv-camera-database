@@ -6,11 +6,11 @@
 | Model | WV-SPW631LT |
 | Type | bullet |
 | Connectivity | ethernet |
-| Resolution | (2MP, 1920×1080) |
-| Sensor | Approx. 1/2.8 type MOS image sensor, Built-in primary color  |
-| Lens | 1× 9-22mm F1.6 |
-| Field of view | 33.5° |
-| Night vision | ir, 0.02 lux, 0.06 lux color |
+| Resolution | (3.1MP, 2048×1536) |
+| Sensor | Approx. 1/2.8 type MOS image sensor, Built-in primary color filter |
+| Lens | 1× 9-22mm F1.6-F3.0 |
+| Field of view | 33.5-13.8° |
+| Night vision | ir (30m), 0.02 lux, 0.06 lux color |
 | Power | PoE (IEEE 802.3af) / DC12V |
 | Storage | microSD ≤ 64GB, NVR |
 | Protocols | onvif, rtsp |
@@ -22,7 +22,7 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 1920x1080 | 60 | H.264 |
+| main | 2048x1536 | 30 | H.264 |
 
 ## Features
 

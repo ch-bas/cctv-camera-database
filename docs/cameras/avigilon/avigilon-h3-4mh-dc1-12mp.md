@@ -11,7 +11,7 @@
 | Resolution | 12MP (4x3MP) (12MP, 8192×1536) |
 | Sensor | 1/3" WDR progressive scan CMOS |
 | Lens | 4× 2.8-8mm F1.3 |
-| Field of view | 32.5-93 (per image sensor)° |
+| Field of view | 93-32.5° |
 | Night vision | none, 0.023 lux, 0.23 lux color |
 | Power | PoE (802.3af Class 3), 24VAC or 24VDC |
 | Storage | NVR |

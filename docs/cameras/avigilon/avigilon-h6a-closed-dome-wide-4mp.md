@@ -11,12 +11,11 @@
 | Resolution | 4MP (4MP, 2688×1520) |
 | Sensor | 1/1.8" progressive scan CMOS |
 | Lens | 1× 4.4-9.3mm F1.3 |
-| Field of view | 47-111 horizontal, 26-57 vertical (16:9)° |
-| Night vision | ir, 0.003 lux, 0.008 lux color |
+| Field of view | 111-47° |
+| Night vision | ir (50m), 0.003 lux, 0.008 lux color |
 | Power | PoE (802.3af Class 3) / PoE+ (802.3at Class 4) |
-| Storage | NVR |
 | Protocols | onvif, rtsp |
-| IP rating | IP66/67/68 |
+| IP rating | IP66/IP67/IP68/IPX9K |
 | IK rating | IK11 |
 | Two-way audio | No |
 | Operating temp | -30 to 65 (PoE); -50 to 65 (PoE+/external power)°C |

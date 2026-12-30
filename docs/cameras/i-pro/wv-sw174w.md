@@ -5,12 +5,13 @@
 | Brand | i-PRO |
 | Model | WV-SW174W |
 | Type | ptz |
-| Connectivity | ethernet |
+| Connectivity | ethernet, wifi |
 | Resolution | (1.2MP, 1280×960) |
 | Sensor | 1/4 type MOS Sensor |
 | Lens | 1× 1.95mm F2.2 |
 | Field of view | 85° |
 | Night vision | 0.5 lux, 0.6 lux color |
+| Power | 12V DC |
 | Protocols | onvif, rtsp |
 | IP rating | IP55 |
 | Two-way audio | Yes |

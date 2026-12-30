@@ -11,11 +11,11 @@
 | Resolution | 4K (8MP, 4640×1760) |
 | Sensor | 2 x 1/2.7" Progressive Scan CMOS |
 | Lens | 2× 2.8mm F1.6 |
-| Field of view | 180 horizontal, 66 vertical° |
-| Night vision | hybrid (30m), 0.0032 lux color |
+| Field of view | 180° |
+| Night vision | hybrid (30m) |
 | Power | 12VDC / PoE (IEEE 802.3af) |
-| Storage | NVR |
-| Protocols | onvif, rtsp |
+| Storage | microSD ≤ 256GB |
+| Protocols | onvif, rtsp, rtmp, http, p2p |
 | IP rating | IP66 |
 | Two-way audio | Yes |
 | Operating temp | -30 to 65°C |
@@ -24,7 +24,9 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 4640x1760 | 30 | H.265 |
+| main | 4640x1760 | 30 | — |
+| sub | 2048x768 | 30 | — |
+| third | 1200x448 | 30 | — |
 
 ## Features
 
@@ -34,9 +36,10 @@
 - Face Detection and Capture
 - video metadata
 - Loitering
-- Illegal Parking
+- Parking detection
 - Line Crossing
 - Region Intrusion
+- Active deterrence (flashing red/blue lights, custom voice alarm)
 
 ## Sources
 

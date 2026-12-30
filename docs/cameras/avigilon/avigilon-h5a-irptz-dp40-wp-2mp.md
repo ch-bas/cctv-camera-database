@@ -11,7 +11,7 @@
 | Resolution | 2.0MP (2MP, 1937×1097) |
 | Sensor | 1/2.8" progressive scan CMOS |
 | Lens | 1× 4.25-170mm F1.6-F4.95 |
-| Field of view | 66.35-1.9 horizontal° |
+| Field of view | 66.35-1.9° |
 | Night vision | ir (300m), 0.02 lux, 0.03 lux color |
 | Power | PoE (IEEE 802.3bt Class 8, 90W) or 24VDC/24VAC auxiliary power |
 | Storage | NVR |

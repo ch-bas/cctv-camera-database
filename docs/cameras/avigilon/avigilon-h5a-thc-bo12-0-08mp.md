@@ -11,11 +11,11 @@
 | Resolution | QVGA (0.08MP, 320×256) |
 | Sensor | 320x256 Uncooled VOx Microbolometer, 12um pixel pitch, 8-14um spectral range |
 | Lens | 1× 18mm F1.0 |
-| Field of view | 12.2 x 9.7° |
+| Field of view | 12.2° |
 | Power | PoE (IEEE 802.3af Class 3), 12VDC, or 24VAC |
 | Storage | NVR |
 | Protocols | onvif, rtsp, http |
-| IP rating | IP67 |
+| IP rating | IP66/IP67 |
 | IK rating | IK10 |
 | Operating temp | -40 to 65°C |
 

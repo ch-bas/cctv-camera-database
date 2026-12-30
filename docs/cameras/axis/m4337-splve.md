@@ -9,8 +9,8 @@
 | Resolution | (6MP, 2464×2464) |
 | Sensor | 1/1.6" progressive scan RGB CMOS |
 | Lens | 1× 1.7mm F2.0 |
-| Field of view | 185 horizontal / 185 vertical° |
-| Night vision | 0.08 lux color |
+| Field of view | 185° |
+| Night vision | ir (20m), 0.08 lux color |
 | Power | PoE (IEEE 802.3at Type 2 Class 4) |
 | Storage | NVR |
 | Protocols | onvif, rtsp |
@@ -40,6 +40,7 @@
 - Axis Edge Vault cybersecurity (FIPS 140-3 Level 3 secure keystore)
 - deep learning processing unit (DLPU)
 - ARTPEC-9 SoC
+- NEMA 4X
 
 ## Sources
 

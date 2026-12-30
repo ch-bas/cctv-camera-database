@@ -9,9 +9,9 @@
 | Resolution | 1080p (2MP, 1920×1080) |
 | Sensor | Progressive scan RGB CMOS 1/2.8" |
 | Lens | 1× 3-9mm F1.3 |
-| Field of view | 105-36 horizontal / 57-21 vertical° |
-| Night vision | 0.11 lux color |
-| Power | PoE (IEEE 802.3af Type 1) |
+| Field of view | 105-36° |
+| Night vision | 0.02 lux, 0.11 lux color |
+| Power | PoE (IEEE 802.3af/802.3at Type 1) |
 | Storage | NVR |
 | Protocols | onvif, rtsp |
 | IP rating | IP52 |
@@ -23,7 +23,7 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 1920x1080 | 100 | H.264 |
+| main | 1920x1080 | 60 | H.264 |
 
 ## Features
 

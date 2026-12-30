@@ -11,10 +11,11 @@
 | Resolution | 8MP (8MP, 3840×2160) |
 | Sensor | 1/2.7" CMOS |
 | Lens | 1× 2.8mm F1.6 |
-| Field of view | 109.1 horizontal, 61.0 vertical, 126.7 diagonal (2.8mm)° |
-| Night vision | ir (30m), 0.005 lux |
+| Field of view | 109.1° |
+| Night vision | ir (30m) |
 | Power | DC 12V |
 | IP rating | IP67 |
+| IK rating | IK10 |
 | Two-way audio | No |
 | Operating temp | -30 to 60°C |
 

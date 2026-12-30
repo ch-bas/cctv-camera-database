@@ -19,6 +19,13 @@
 | Two-way audio | Yes |
 | Operating temp | -40 to 60°C |
 
+## Streams
+
+| Stream | Resolution | FPS | Codec |
+|--------|-----------|-----|-------|
+| main | 2144x2144 | 30 | — |
+| sub | 1280x960 | 30 | — |
+
 ## Sources
 
 - https://resource.milesight.com/milesight/security/document/datasheet/ipc/series-a/milesight-ai-360-panoramic-fisheye-network-camera-ndaa-datasheet-en.pdf

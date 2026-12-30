@@ -9,11 +9,11 @@
 | Resolution | 8MP (3840x2160) (8MP, 3840×2160) |
 | Sensor | 1/2.8" CMOS |
 | Lens | 1× 2.8mm F1.6 |
-| Field of view | 101 H / 53 V / 120 D° |
-| Night vision | ir (30m), 0.02 lux color |
+| Field of view | 101° |
+| Night vision | ir (30m) |
 | Power | DC12V / PoE |
 | Storage | microSD ≤ 256GB, NVR |
-| Protocols | onvif, rtsp |
+| Protocols | onvif, rtsp, http |
 | IP rating | IP67 |
 | Two-way audio | No |
 | Operating temp | -30 to 60°C |
@@ -38,7 +38,6 @@
 
 - https://en.tvt.net.cn/products/1152.html
 - https://en.tvt.net.cn/file/other/8e27d2d935f9b01b5f6214886188c046.pdf
-- https://www.manualslib.com/manual/2558336/Tvt-Digital-Td-5422e1.html?page=58
 
 ---
 *Auto-generated from tvt-td-9584s3b.json — do not edit by hand.*

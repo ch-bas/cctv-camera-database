@@ -11,7 +11,7 @@
 | Resolution | 5MP (5MP, 2592×1944) |
 | Sensor | 1/2.8" progressive scan CMOS |
 | Lens | 1× 10.9-29mm F1.7 |
-| Field of view | 28-10 horizontal, 21-7 vertical° |
+| Field of view | 28-10° |
 | Night vision | ir (70m), 0.02 lux, 0.04 lux color |
 | Power | PoE (IEEE 802.3af, Class 3) or 12VDC Aux |
 | Storage | NVR |
@@ -25,7 +25,10 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 2592x1944 | 30 | H.264 |
+| maximum | 2592x1944 | 15 | — |
+| high | 1440x1080 | 15 | — |
+| medium | 960x720 | 15 | — |
+| low | 640x480 | 10 | — |
 
 ## Features
 
@@ -45,6 +48,7 @@
 ## Sources
 
 - https://docs.avigilon.com/bundle/alta-h6SL-camera/resource/alta-h6SL-camera.pdf
+- https://docs-be.avigilon.com/bundle/alta-h6SL-camera/raw/resource/enus/alta-h6SL-camera.pdf
 
 ---
 *Auto-generated from avigilon-h6sl-bo2-ir-5mp.json — do not edit by hand.*

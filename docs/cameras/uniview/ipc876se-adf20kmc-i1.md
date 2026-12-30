@@ -9,7 +9,7 @@
 | Resolution | 6MP (6MP, 2560×2560) |
 | Sensor | 1/2.5" CMOS |
 | Lens | 1× 2.0mm F2.0 |
-| Field of view | 114.2 horizontal, 114.2 vertical, 130.1 diagonal° |
+| Field of view | 114.2° |
 | Night vision | ir (15m), 0.005 lux color |
 | Power | DC 12 V±25%, PoE (IEEE 802.3af) |
 | Storage | microSD ≤ 512GB, NVR |
@@ -23,8 +23,9 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 2560x2560 | 25 | Ultra265 |
-| sub | 1024x1024 | 30 | Ultra265 |
+| main | 2560x2560 | 25 | — |
+| sub | 1024x1024 | 30 | — |
+| third | 720x576 | 30 | — |
 
 ## Features
 

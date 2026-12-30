@@ -12,7 +12,7 @@
 | Sensor | 1/1.8" CMOS |
 | Lens | 1× 2.8mm F1.0 |
 | Field of view | 110° |
-| Night vision | color (30m), 0.0005 lux color |
+| Night vision | color (30m) |
 | Power | DC12V/PoE |
 | Storage | NVR |
 | Protocols | onvif, rtsp |
@@ -25,6 +25,8 @@
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
 | main | 3840x2160 | 30 | H.265 |
+| sub | 1920x1080 | 15 | — |
+| third | 1280x720 | 30 | — |
 
 ## Features
 
@@ -35,7 +37,6 @@
 
 - https://en.tvt.net.cn/products/1743.html
 - https://en.tvt.net.cn/file/other/a04b1dfeb4f72c1fd2aa4160d3c09b0e.pdf
-- https://www.manualslib.com/manual/2558336/Tvt-Digital-Td-5422e1.html?page=58
 
 ---
 *Auto-generated from tvt-td-9585c4h.json — do not edit by hand.*

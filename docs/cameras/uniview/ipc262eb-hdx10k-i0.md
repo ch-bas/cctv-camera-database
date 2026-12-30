@@ -9,7 +9,7 @@
 | Resolution | 1080p (2MP, 1920×1080) |
 | Sensor | 1/2.8" CMOS |
 | Lens | 1× 5-50mm F1.6 |
-| Field of view | 4.71 to 55.87 horizontal, 2.65 to 33.21 vertical, 5.56 to 68.72 diagonal° |
+| Field of view | 55.87-4.71° |
 | Night vision | ir (100m), 0.002 lux color |
 | Power | PoE+ (IEEE 802.3at) / DC 12V |
 | Storage | microSD ≤ 512GB, NVR |

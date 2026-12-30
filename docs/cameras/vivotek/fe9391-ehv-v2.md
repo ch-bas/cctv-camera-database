@@ -6,13 +6,13 @@
 | Model | FE9391-EHV-V2 |
 | Type | fisheye |
 | Connectivity | ethernet |
-| Resolution | 12MP (12MP, 2816×2816) |
+| Resolution | 12MP (12MP, 2944×2944) |
 | Sensor | 1/2.3" progressive CMOS |
-| Lens | 1× 1.18mm F2.18 |
-| Field of view | 180.0° |
-| Night vision | ir (20m), 0.1 lux color |
+| Lens | 1× 1.22mm F2.0 |
+| Field of view | 180° |
+| Night vision | ir (20m), 0.005 lux, 0.1 lux color |
 | Power | PoE (802.3at Class 4), DC 12V |
-| Storage | microSD ≤ 1024GB, NVR |
+| Storage | NVR |
 | Protocols | onvif, rtsp |
 | IP rating | IP66 |
 | IK rating | IK10 |
@@ -31,6 +31,7 @@
 ## Sources
 
 - https://www.vivotek.com/resource/download-center/product/download/71352
+- https://download.vivotek.com/downloadfile/downloads/datasheets/fe9391-ehv-v2datasheet_en.pdf
 
 ---
 *Auto-generated from vivotek-fe9391-ehv-v2.json — do not edit by hand.*

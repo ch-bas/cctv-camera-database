@@ -11,7 +11,7 @@
 | Resolution | 20MP (4 x 5MP multisensor) (20MP) |
 | Sensor | 4 x 1/2.8" SONY STARVIS 2 IMX675 CMOS (5MP each) |
 | Lens | 4× 2.8-8mm F1.6 |
-| Field of view | 53.7-111.5 horizontal per sensor° |
+| Field of view | 111.5-53.7° |
 | Night vision | ir (30m), 0.001 lux, 0.02 lux color |
 | Power | PoE++ (IEEE 802.3bt Type 3) / AC24V / DC24V |
 | Storage | microSD ≤ 1024GB, NVR |
@@ -25,7 +25,7 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 2608x1964 | 30 | H.265 |
+| main | 2608x1964 | 30 | — |
 
 ## Features
 
@@ -41,7 +41,7 @@
 - day/night IR-cut filter
 - up to 9 streams H.265/H.264/MJPEG
 - integrated microphone and speaker, two-way audio
-- FIPS 140-2 Level 2 TPM
+- FIPS 140-2-compliant (certified TPM chipset)
 - NEMA 4x
 - MxMessageSystem
 - M.2 SSD up to 8 TB

@@ -10,7 +10,6 @@
 | Connectivity | ethernet |
 | Resolution | 26MP (26MP, 6240×4160) |
 | Sensor | 27.2 mm (Type 1.8) progressive scan CMOS |
-| Night vision | color, 0.004 lux |
 | Power | PoE (802.3at Class 4) or 12 VDC / 24 VAC |
 | Storage | NVR |
 | Protocols | onvif, rtsp |
@@ -21,11 +20,11 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 6240x4160 | 15 | H.265 |
+| main | 6240x4160 | 15 | — |
 
 ## Features
 
-- Interchangeable C-mount lens (sold separately)
+- Interchangeable lens (sold separately)
 - True Wide Dynamic Range (120 dB)
 - Lightcatcher Technology for low-light image detail
 - H.264/H.265 with HDSM SmartCodec 2.0 bandwidth management
@@ -38,10 +37,11 @@
 - ONVIF Profile S, T, G, M compliant
 - Motion JPEG streaming limited to 16MP resolution
 - Alternate 16:9 mode available at 6240x3512
-- Lens sold separately; compatible lenses include Sigma/Tamron/Canon (28mm-200mm range)
+- Lens sold separately; compatible lenses include Sigma/Tamron/Canon (16 mm to 600 mm)
 
 ## Sources
 
+- https://docs-be.avigilon.com/bundle/h5-pro-camera-datasheet/raw/resource/enus/h5-pro-camera-datasheet.pdf
 - https://docs.avigilon.com/bundle/h5-pro-camera-datasheet/resource/h5-pro-camera-datasheet.pdf
 
 ---

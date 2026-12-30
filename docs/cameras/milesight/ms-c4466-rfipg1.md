@@ -4,26 +4,41 @@
 |-------|------|
 | Brand | Milesight |
 | Model | MS-C4466-RFIPG1 |
-| Type | ptz |
+| Type | bullet |
 | Connectivity | ethernet |
 | Resolution | 4MP (4MP, 2688×1520) |
 | Sensor | 1/1.8" Progressive Scan CMOS |
 | Lens | 1× 2.8-12mm F1.2 |
-| Field of view | H114.5 to H45° |
+| Field of view | 111.6-47.5° |
 | Night vision | ir (80m), 0.001 lux color |
 | Power | PoE+ (802.3at) / DC 10V~DC 28V |
 | Storage | microSD ≤ 1024GB |
 | Protocols | onvif, rtsp |
 | IP rating | IP67 |
 | IK rating | IK10 |
-| Two-way audio | No |
 | Operating temp | -40 to 60°C |
 
 ## Streams
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 2688x1520 | 60 | H.265 |
+| main | 2688x1520 | 60 | — |
+| sub | 704x576 | 60 | — |
+| third | 1920x1080 | 30 | — |
+| fourth | 1280x720 | 10 | — |
+
+## Features
+
+- 140dB Super WDR
+- P-Iris
+- Hybrid zoom up to 32X
+- NEMA 4X anti-corrosion
+- Intrusion, line crossing, loitering, region entrance/exit
+- Human & vehicle attribute extraction
+- Face detection
+- PPE, fall and violence detection
+- Heat map
+- Object counting
 
 ## Sources
 

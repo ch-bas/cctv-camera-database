@@ -9,7 +9,7 @@
 | Resolution | 4K (8MP, 3840×2160) |
 | Sensor | 1/2.8" Progressive Scan CMOS |
 | Lens | 1× 1.68mm F2.0 |
-| Field of view | H180, V86° |
+| Field of view | 180° |
 | Night vision | ir (15m), 0.012 lux color |
 | Storage | microSD ≤ 1024GB |
 | Protocols | rtsp, onvif |
@@ -17,6 +17,14 @@
 | IK rating | IK10 |
 | Two-way audio | No |
 | Operating temp | -40 to 60°C |
+
+## Streams
+
+| Stream | Resolution | FPS | Codec |
+|--------|-----------|-----|-------|
+| main | 3840x2160 | 25 | — |
+| sub | 704x576 | 25 | — |
+| third | 1280x720 | 25 | — |
 
 ## Features
 

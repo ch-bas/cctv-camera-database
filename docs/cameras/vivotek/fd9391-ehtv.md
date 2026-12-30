@@ -10,8 +10,8 @@
 | Connectivity | ethernet |
 | Resolution | 4K (8MP, 3840×2160) |
 | Sensor | 1/2" Progressive CMOS |
-| Lens | 1× 3.9-10 (motorized varifocal, remote focus)mm F1.5-F2.7 |
-| Field of view | 119-45 horizontal° |
+| Lens | 1× 3.9-10mm F1.5-F2.7 |
+| Field of view | 119-45° |
 | Night vision | ir (50m), 0.01 lux, 0.02 lux color |
 | Power | IEEE 802.3at Class 4 PoE / DC 12V / AC 24V |
 | Storage | NVR |
@@ -25,8 +25,8 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 3840x2160 | 30 | H.265 |
-| high-fps | 1920x1080 | 120 | H.265 |
+| main | 3840x2160 | 30 | — |
+| high-fps | 1920x1080 | 120 | — |
 
 ## Features
 

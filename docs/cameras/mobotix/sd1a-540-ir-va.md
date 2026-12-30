@@ -11,7 +11,7 @@
 | Resolution | 5MP (5MP, 2688×1944) |
 | Sensor | 1/2.8" SONY STARVIS 2 IMX675 CMOS (5MP) |
 | Lens | 1× 4.3-170mm F1.6-F4.95 |
-| Field of view | 1.9-62.6 horizontal° |
+| Field of view | 62.6-1.9° |
 | Night vision | ir (300m), 0.001 lux, 0.02 lux color |
 | Power | PoE++ (IEEE 802.3bt Type 3) / AC24V |
 | Storage | microSD ≤ 1024GB, NVR |
@@ -25,7 +25,7 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 2688x1944 | 30 | H.265 |
+| main | 2688x1944 | 30 | — |
 
 ## Features
 

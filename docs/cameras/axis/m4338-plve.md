@@ -6,12 +6,12 @@
 | Model | M4338-PLVE |
 | Type | panoramic |
 | Connectivity | ethernet |
-| Resolution | (13MP, 3536×3536) |
+| Resolution | (12MP, 3536×3536) |
 | Sensor | 1/1.6" progressive scan RGB CMOS |
 | Lens | 1× 1.7mm F2.0 |
-| Field of view | 185 horizontal / 185 vertical° |
+| Field of view | 185° |
 | Night vision | ir (20m), 0.08 lux color |
-| Power | PoE (IEEE 802.3at Type 2) |
+| Power | PoE IEEE 802.3at Type 2 Class 4 |
 | Storage | NVR |
 | Protocols | onvif, rtsp |
 | IP rating | IP66 |
@@ -23,7 +23,7 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 3536x3536 | 50 | H.265 |
+| main | 3536x3536 | 30 | H.265 |
 
 ## Features
 
@@ -33,6 +33,7 @@
 - Axis Zipstream
 - ARTPEC-9 SoC
 - AXIS Object Analytics
+- NEMA 4X
 
 ## Sources
 

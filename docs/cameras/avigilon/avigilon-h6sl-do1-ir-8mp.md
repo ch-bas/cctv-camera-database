@@ -11,7 +11,7 @@
 | Resolution | 4K Ultra HD (8MP) (8MP, 3840×2160) |
 | Sensor | 1/1.8" progressive scan CMOS |
 | Lens | 1× 4.4-9.3mm F1.3 |
-| Field of view | 103-47 horizontal, 54-26 vertical° |
+| Field of view | 103-47° |
 | Night vision | ir (40m), 0.01 lux, 0.02 lux color |
 | Power | PoE (IEEE 802.3af, Class 3) |
 | Storage | NVR |
@@ -25,7 +25,7 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 3840x2160 | 30 | H.265 |
+| main | 3840x2160 | 30 | — |
 
 ## Features
 
@@ -47,6 +47,7 @@
 ## Sources
 
 - https://docs.avigilon.com/bundle/h6-sl-camera-datasheet/resource/h6-sl-camera-datasheet.pdf
+- https://docs-be.avigilon.com/bundle/h6-sl-camera-datasheet/raw/resource/enus/h6-sl-camera-datasheet.pdf
 
 ---
 *Auto-generated from avigilon-h6sl-do1-ir-8mp.json — do not edit by hand.*

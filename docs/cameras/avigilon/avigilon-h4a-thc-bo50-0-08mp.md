@@ -11,7 +11,7 @@
 | Resolution | QVGA (0.08MP, 320×256) |
 | Sensor | 320x256 Uncooled VOx Microbolometer, 12μm pixel pitch, 8-14μm spectral range |
 | Lens | 1× 4.3mm F1.0 |
-| Field of view | 45.9 x 36.5° |
+| Field of view | 45.9° |
 | Power | PoE (IEEE 802.3af Class 3), 12VDC, or 24VAC |
 | Storage | NVR |
 | Protocols | onvif, rtsp |

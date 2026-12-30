@@ -9,7 +9,7 @@
 | Resolution | 2MP (2MP, 1920×1080) |
 | Sensor | 1/2.8" CMOS |
 | Lens | 1× 2.8-12mm F1.6 |
-| Field of view | 104.5 to 34.9 horizontal, 56.0 to 20.0 vertical, 124.5 to 40.1 diagonal° |
+| Field of view | 104.5-34.9° |
 | Night vision | hybrid (40m), 0.001 lux color |
 | Power | DC 12 V±25%, PoE (IEEE 802.3af) |
 | Storage | microSD ≤ 512GB, NVR |
@@ -18,7 +18,13 @@
 | IK rating | IK10 |
 | Two-way audio | No |
 | Operating temp | -30 to 60°C |
-| Released | 2026 |
+
+## Streams
+
+| Stream | Resolution | FPS | Codec |
+|--------|-----------|-----|-------|
+| main | 1920x1080 | 30 | — |
+| sub | 1280x720 | 30 | — |
 
 ## Features
 

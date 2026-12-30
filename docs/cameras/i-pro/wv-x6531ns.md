@@ -8,11 +8,11 @@
 | Connectivity | ethernet |
 | Resolution | (2MP, 1920×1080) |
 | Sensor | Approx. 1/2.8 type MOS image sensor |
-| Lens | 1× 4.25-170mm F1.6 |
-| Field of view | 65° |
+| Lens | 1× 4.25-170mm F1.6-F4.95 |
+| Field of view | 65-2.1° |
 | Night vision | 0.006 lux, 0.015 lux color |
-| Power | PoE+ (IEEE 802.3at) / DC54V / AC24V |
-| Storage | microSD ≤ 256GB, NVR |
+| Power | AC24V / PoE+ (IEEE 802.3at) |
+| Storage | NVR |
 | Protocols | onvif, rtsp |
 | IP rating | IP66 |
 | IK rating | IK10 |

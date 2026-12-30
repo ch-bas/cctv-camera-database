@@ -9,14 +9,13 @@
 | Resolution | (2.1MP, 1920×1080) |
 | Sensor | Approx. 1/3 type CMOS image sensor |
 | Lens | 1× 2.9-7.3mm F2.0 |
-| Field of view | 100° |
-| Night vision | ir (30m), 0.07 lux color |
-| Power | PoE (IEEE 802.3af) / DC48V |
-| Storage | microSD ≤ 512GB, NVR |
+| Field of view | 100-43° |
+| Night vision | ir (30m), 0.04 lux, 0.07 lux color |
+| Power | PoE (IEEE 802.3af) |
+| Storage | microSD ≤ 512GB |
 | Protocols | onvif, rtsp |
 | IP rating | IP66 |
 | IK rating | IK10 |
-| Two-way audio | Yes |
 | Operating temp | -30 to 50°C |
 
 ## Streams
@@ -24,6 +23,7 @@
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
 | main | 1920x1080 | 30 | H.265 |
+| sub | 640x360 | 30 | — |
 
 ## Features
 

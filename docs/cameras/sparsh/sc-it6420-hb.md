@@ -27,7 +27,7 @@
 - dual-sensor thermal + visible-light fusion
 - uncooled microbolometer, spectral response 8-14 micron
 - thermal resolution options 256x192 / 384x288 / 640x512
-- NETD less than 0.04C at F1.0
+- NETD 0.05C or less (256) / 0.04C or less (384/640) at F1.0
 - body-surface temperature measurement / fever screening
 - temperature measurement range -20 to 650C, accuracy +/-2C
 - high/low temperature alarm with buzzer and light linkage
@@ -44,7 +44,8 @@
 
 ## Sources
 
-- https://www.sparshsecuritech.com/
+- https://sparshsecuritech.com/products/thermal-cameras/dual-sensor-ip-thermal-camera
+- https://b2b.sparshsecuritech.com/ajax/download?file=N2QyYmMxMjEzNjIyMDAxODg1NDUwLTNjYTJmNw%2C%2C
 
 ---
 *Auto-generated from sparsh-sc-it6420-hb.json — do not edit by hand.*

@@ -10,8 +10,8 @@
 | Connectivity | ethernet |
 | Resolution | 6MP (6MP, 2048×2048) |
 | Sensor | 1/1.8" Progressive CMOS |
-| Lens | 1× 1.245 (fixed fisheye)mm F1.6 |
-| Field of view | 180 horizontal, 180 vertical, 180 diagonal (360 fisheye)° |
+| Lens | 1× 1.245mm F1.6 |
+| Field of view | 180° |
 | Night vision | ir (20m), 0.001 lux, 0.065 lux color |
 | Power | PoE (IEEE 802.3af, Class 0) / DC 12V |
 | Storage | NVR |

@@ -11,11 +11,11 @@
 | Resolution | 5MP (5MP, 2592×1944) |
 | Sensor | 1/2.7" 5.0 Megapixel CMOS (visible) + 17um 384x288 Vanadium Oxide Uncooled Focal Plane Detector (thermal) |
 | Lens | 2× 8mm F2.0 |
-| Field of view | 38 horizontal, 27.5 vertical (visible); 29.7 horizontal, 22.5 vertical (thermal)° |
-| Night vision | color (30m), 0.0125 lux color |
+| Field of view | 38° |
+| Night vision | color (30m) |
 | Power | 12VDC / PoE |
 | Storage | microSD ≤ 256GB, NVR |
-| Protocols | onvif, rtsp |
+| Protocols | onvif |
 | IP rating | IP66 |
 | Two-way audio | No |
 | Operating temp | 10 to 35°C |
@@ -24,7 +24,8 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 2592x1944 | 30 | H.265 |
+| main | 2592x1944 | 30 | — |
+| sub | 1280x720 | 30 | — |
 
 ## Features
 
@@ -39,6 +40,10 @@
 - XD-DNR
 - Face Detection
 - Target Counting
+- BLC / HLC / Defog
+- Intrusion / Region Entrance-Exit / Line Crossing / Scene Change / Video Blur
+- Alarm In/Out
+- Audio In/Out
 
 ## Sources
 

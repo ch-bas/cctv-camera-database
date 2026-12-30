@@ -11,29 +11,29 @@
 | Resolution | 4K (8MP, 3840×2160) |
 | Sensor | 1/1.8" Progressive Scan CMOS |
 | Lens | 1× 2.8mm F1.6 |
-| Field of view | 109 horizontal, 57 vertical, 132 diagonal° |
-| Night vision | ir (40m), 0.008 lux color |
+| Field of view | 109° |
+| Night vision | hybrid (40m) |
 | Power | 12VDC / PoE (IEEE 802.3af) |
-| Storage | NVR |
+| Storage | microSD ≤ 256GB, NVR |
 | Protocols | onvif, rtsp |
 | IP rating | IP66 |
-| Two-way audio | Yes |
+| Two-way audio | No |
 | Operating temp | -30 to 60°C |
 
 ## Streams
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 3840x2160 | 30 | H.265 |
+| main | 3840x2160 | 30 | — |
 
 ## Features
 
 - Transcendent Series
 - Knight Guard active deterrence (red/blue flashing lights, white LED, user-defined audio alerts)
-- WDR
-- 3D DNR
-- Smart IR
-- two-way audio
+- 120dB WDR
+- XD-DNR
+- Matrix IR
+- Built-in microphone and speaker
 
 ## Sources
 

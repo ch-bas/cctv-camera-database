@@ -9,20 +9,19 @@
 | Resolution | 1080p (2MP, 1920×1080) |
 | Sensor | Progressive scan CMOS 1/2.8" |
 | Lens | 1× 3-10.5mm F1.4 |
-| Field of view | 93-33 horizontal / 50-18 vertical° |
-| Night vision | ir, 0.16 lux color |
-| Power | PoE (IEEE 802.3af Type 1) |
+| Field of view | 93-33° |
+| Night vision | ir (20m), 0.03 lux, 0.16 lux color |
+| Power | PoE IEEE 802.3af/802.3at Type 1 Class 3 |
 | Storage | NVR |
 | Protocols | onvif, rtsp |
 | IP rating | IP67 |
-| Two-way audio | No |
 | Operating temp | -30 to 50°C |
 
 ## Streams
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 1920x1080 | 50 | H.264 |
+| main | 1920x1080 | 60 | — |
 
 ## Features
 
@@ -30,6 +29,7 @@
 - OptimizedIR
 - Axis Zipstream
 - Autotracking
+- NEMA 4X
 
 ## Sources
 

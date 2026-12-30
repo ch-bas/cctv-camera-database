@@ -11,6 +11,7 @@
 | Resolution | 5MP (5MP, 2592×1944) |
 | Sensor | 1/2.8" progressive scan CMOS |
 | Lens | 1× 9.5-31mm F1.4 |
+| Field of view | 30-9.5° |
 | Night vision | ir (70m), 0.007 lux, 0.015 lux color |
 | Power | PoE (802.3af) |
 | Storage | NVR |
@@ -23,7 +24,7 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 2592x1944 | 24 | H.265 |
+| main | 2592x1944 | 25 | H.265 |
 
 ## Features
 
@@ -36,6 +37,7 @@
 - Relay I/O (Alarm In/Out)
 - Privacy Zones (up to 64)
 - 5-Year Warranty
+- Tamper detection
 
 ## Sources
 

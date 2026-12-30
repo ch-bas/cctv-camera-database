@@ -11,9 +11,10 @@
 | Resolution | Full HD/1080p (2MP, 1920×1080) |
 | Sensor | 1/2.7" Progressive CMOS OS05A20 (OmniVision); 5MP sensor, 2MP effective (1920x1080) |
 | Lens | 1× 2.7-12mm F1.6-F2.9 |
-| Field of view | 31.3-99.4 (H), 17.7-53.1 (V)° |
-| Night vision | ir (50m) |
+| Field of view | 99.4-31.3° |
+| Night vision | ir (50m), 0.008 lux, 0.08 lux color |
 | Power | PoE (IEEE 802.3af) / DC12V / AC24V, Zero-Down-Time switching |
+| Storage | microSD ≤ 1024GB, NVR |
 | Protocols | onvif, rtsp |
 | IP rating | IP66 |
 | IK rating | IK10 |
@@ -24,8 +25,8 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 1920x1080 | 30 | H.265 |
-| sub | 720x480 | 30 | H.265 |
+| main | 1920x1080 | 30 | — |
+| sub | 720x480 | 30 | — |
 
 ## Features
 
@@ -39,6 +40,9 @@
 - ONVIF Profile S/G/T/M
 - IR up to 50 m
 - IP66 / IK10
+- 3-axis gimbal
+- optical zoom 4.4x, digital zoom 10x
+- MOBOTIX CLOUD direct-to-cloud support
 
 ## Sources
 

@@ -9,14 +9,13 @@
 | Resolution | (4.1MP, 2688×1520) |
 | Sensor | Approx. 1/2.7 type CMOS image sensor |
 | Lens | 1× 2.9-7.3mm F2.0 |
-| Field of view | 103° |
-| Night vision | ir (20m), 0.21 lux color |
-| Power | PoE (IEEE 802.3af) / DC48V |
-| Storage | microSD ≤ 512GB, NVR |
+| Field of view | 103-44° |
+| Night vision | ir (20m), 0.12 lux, 0.21 lux color |
+| Power | PoE (IEEE 802.3af) |
+| Storage | microSD ≤ 512GB |
 | Protocols | onvif, rtsp |
 | IP rating | IP66 |
 | IK rating | IK10 |
-| Two-way audio | Yes |
 | Operating temp | -30 to 50°C |
 
 ## Streams

@@ -8,13 +8,14 @@
 | Connectivity | coax |
 | Resolution | 5MP (2944x1656) (5MP, 2944×1656) |
 | Sensor | 1/2.5" CMOS |
-| Lens | 1× F1.2 |
+| Lens | 1× 2.8mm F1.2 |
 | Night vision | ir (20m), 0.01 lux color |
 | Power | DC12V |
 | Storage | NVR |
 | IP rating | IP67 |
 | IK rating | IK10 |
-| Operating temp | -30 to 60°C |
+| Two-way audio | No |
+| Operating temp | -30 to 50°C |
 
 ## Features
 

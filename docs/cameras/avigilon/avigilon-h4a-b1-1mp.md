@@ -11,9 +11,9 @@
 | Resolution | 1MP (1MP, 1280×720) |
 | Sensor | 1/2.8" progressive scan CMOS |
 | Lens | 1× 4.7-84.6mm F1.6 |
-| Field of view | 3.3-55 horizontal° |
+| Field of view | 55-3.3° |
 | Night vision | none, 0.016 lux, 0.08 lux color |
-| Power | 12VDC / 24VAC |
+| Power | 12VDC / 24VAC / PoE (IEEE 802.3af Class 3) |
 | Storage | NVR |
 | Protocols | onvif, rtsp |
 | Two-way audio | No |

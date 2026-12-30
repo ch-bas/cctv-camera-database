@@ -8,10 +8,10 @@
 | Model | WV-S1536LTN |
 | Type | bullet |
 | Connectivity | ethernet |
-| Resolution | (3.1MP, 2048×1536) |
+| Resolution | (2MP, 1920×1080) |
 | Sensor | Approx. 1/2.8 type CMOS image sensor |
-| Lens | 1× 9-21mm F1.7 |
-| Field of view | 36° |
+| Lens | 1× 9-21mm F1.7-F3.0 |
+| Field of view | 36-15° |
 | Night vision | ir (70m), 0.008 lux, 0.011 lux color |
 | Power | PoE (IEEE 802.3af) / DC12V |
 | Storage | microSD ≤ 512GB, NVR |
@@ -25,7 +25,7 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 2048x1536 | 60 | H.265 |
+| main | 1920x1080 | 60 | H.265 |
 
 ## Features
 

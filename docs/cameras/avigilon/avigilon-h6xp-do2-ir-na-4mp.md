@@ -11,7 +11,7 @@
 | Resolution | 4MP (4MP, 2688×1520) |
 | Sensor | 1/1.8" progressive scan CMOS |
 | Lens | 1× 10.9-29mm F1.7 |
-| Field of view | 42-15 horizontal, 23-9 vertical (16:9)° |
+| Field of view | 42-15° |
 | Night vision | ir (70m), 0.004 lux, 0.01 lux color |
 | Power | PoE (802.3af Class 3) / PoE+ (802.3at Class 4); External Power 12-24VDC |
 | Storage | microSD ≤ 1500GB, NVR |
@@ -19,7 +19,6 @@
 | IP rating | IP66/IP67/IP68 |
 | IK rating | IK11 |
 | Two-way audio | No |
-| Operating temp | -30 to 65°C |
 
 ## Streams
 
@@ -35,7 +34,7 @@
 - Dynamic privacy masking
 - FIPS 140-2 Level 3 TPM, Secure Boot, signed and encrypted firmware
 - HDSM SmartCodec bandwidth management
-- WDR up to 144dB (dual exposure)
+- WDR up to 144dB (triple exposure)
 - Electronic Image Stabilization
 - Up to 64 privacy zones
 - Corridor mode (0/90/180/270 rotation)
@@ -44,6 +43,7 @@
 ## Sources
 
 - https://docs.avigilon.com/bundle/h6-xp-dome-camera-datasheet/resource/h6-xp-dome-camera-datasheet.pdf
+- https://docs-be.avigilon.com/bundle/h6-xp-dome-camera-datasheet/raw/resource/enus/h6-xp-dome-camera-datasheet.pdf
 
 ---
 *Auto-generated from avigilon-h6xp-do2-ir-na-4mp.json — do not edit by hand.*

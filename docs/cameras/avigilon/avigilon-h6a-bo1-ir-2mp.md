@@ -11,7 +11,7 @@
 | Resolution | 2MP (2MP, 1920×1080) |
 | Sensor | 1/2.8" progressive scan CMOS |
 | Lens | 1× 2.8-12mm F1.4 |
-| Field of view | 27-118 horizontal, 15-64 vertical (16:9)° |
+| Field of view | 118-27° |
 | Night vision | ir (50m), 0.003 lux, 0.01 lux color |
 | Power | PoE (IEEE 802.3af Class 3) / PoE+ (IEEE 802.3at Class 4) or 12-24VDC ±10% |
 | Protocols | onvif, rtsp, http |
@@ -41,10 +41,12 @@
 - Dual microSD card slots
 - ONVIF Profile S, T, M, G compliant
 - Limited 5-Year Warranty
+- NEMA 4X
 
 ## Sources
 
 - https://docs.avigilon.com/bundle/h6-a-bullet-camera-datasheet/resource/h6-a-bullet-camera-datasheet.pdf
+- https://docs-be.avigilon.com/bundle/h6-a-bullet-camera-datasheet/raw/resource/enus/h6-a-bullet-camera-datasheet.pdf
 
 ---
 *Auto-generated from avigilon-h6a-bo1-ir-2mp.json — do not edit by hand.*

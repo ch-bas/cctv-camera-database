@@ -10,22 +10,23 @@
 | Connectivity | ethernet |
 | Resolution | 4K (8MP, 3840×2160) |
 | Sensor | 1/2.8" Sony STARVIS Progressive Scan CMOS (IMX715) |
-| Lens | 1× 4.8-154 (32x optical zoom)mm F1.3-F4.8 |
-| Field of view | 61.3-2.18 horizontal, 36.9-1.22 vertical, 68.4-2.5 diagonal° |
-| Night vision | ir (200m), 0.01 lux color |
-| Power | PoE++ (802.3bt) / AC 24V / DC 24V |
-| Storage | NVR |
-| Protocols | onvif, rtsp |
+| Lens | 1× 4.8-154mm F1.3-F4.8 |
+| Field of view | 61.3-2.18° |
+| Night vision | ir (200m), 0.002 lux, 0.01 lux color |
+| Power | PoE++ (802.3bt, Class 6) / AC 24V / DC 24V |
+| Storage | microSD ≤ 256GB |
+| Protocols | onvif, rtsp, http |
 | IP rating | IP67 |
 | IK rating | IK10 |
-| Two-way audio | No |
 | Operating temp | -40 to 65°C |
 
 ## Streams
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 3840x2160 | 30 | H.265 |
+| main | 3840x2160 | 30 | — |
+| sub | 704x480 | 30 | — |
+| third | 1920x1080 | 30 | — |
 
 ## Features
 
@@ -35,7 +36,7 @@
 - auto-tracking
 - AI analytics
 - Smart IR
-- WDR
+- 120dB WDR
 
 ## Sources
 

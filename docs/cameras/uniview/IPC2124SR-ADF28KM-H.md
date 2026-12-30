@@ -6,7 +6,7 @@
 | Model | IPC2124SR-ADF28KM-H |
 | Type | bullet |
 | Connectivity | ethernet |
-| Resolution | 4MP (4MP, 2560×1440) |
+| Resolution | 4MP (4MP, 2688×1520) |
 | Sensor | 1/3.0" CMOS |
 | Lens | 1× 2.8mm F1.6 |
 | Field of view | 97 horizontal° |
@@ -22,7 +22,7 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 2560x1440 | 30 | — |
+| main | 2688x1520 | 30 | — |
 | sub | 1280x720 | 30 | — |
 
 ## Features

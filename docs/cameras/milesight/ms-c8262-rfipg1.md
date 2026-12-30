@@ -7,16 +7,23 @@
 | Type | bullet |
 | Connectivity | ethernet |
 | Resolution | 4K UHD (8MP, 3840×2160) |
-| Sensor | Sony STARVIS 2, 1/1.8" Progressive Scan CMOS |
+| Sensor | 1/1.8" Progressive Scan CMOS |
 | Lens | 1× 2.8-12mm F1.2 |
-| Field of view | H105.3 to H46.8° |
+| Field of view | 105.3-46.8° |
 | Night vision | ir (70m), 0.0008 lux color |
 | Power | PoE (802.3af) / DC 10V~DC 28V |
 | Storage | microSD ≤ 1024GB |
 | Protocols | onvif, rtsp |
 | IP rating | IP67 |
-| Two-way audio | No |
 | Operating temp | -40 to 60°C |
+
+## Streams
+
+| Stream | Resolution | FPS | Codec |
+|--------|-----------|-----|-------|
+| main | 3840x2160 | 60 | — |
+| sub | 704x576 | 60 | — |
+| third | 1920x1080 | 30 | — |
 
 ## Sources
 

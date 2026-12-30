@@ -10,12 +10,13 @@
 | Connectivity | ethernet |
 | Resolution | 5MP (5MP, 2688×1944) |
 | Sensor | 1/2.7" Progressive CMOS OS05A20 (OmniVision), 5MP (2688x1944) |
-| Lens | 1× 2.8mm |
-| Field of view | 108.3 (H), 76.5 (V)° |
-| Night vision | ir (15m) |
+| Lens | 1× 2.8mm F2.0 |
+| Field of view | 108.3° |
+| Night vision | ir (15m), 0.04 lux, 0.17 lux color |
 | Power | PoE (IEEE 802.3af) |
-| Storage | microSD ≤ 1000GB, NVR |
+| Storage | microSD ≤ 1024GB, NVR |
 | Protocols | onvif, rtsp |
+| IK rating | IK08 |
 | Two-way audio | Yes |
 | Operating temp | -30 to 55°C |
 
@@ -23,7 +24,7 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 2688x1944 | — | H.265 |
+| main | 2688x1944 | 30 | — |
 
 ## Features
 
@@ -31,12 +32,14 @@
 - indoor micro dome
 - 3-axis gimbal
 - fixed lens
-- WDR with IR
+- True WDR 120 dB
 - integrated microphone & speaker
 - quad-stream / low-latency streaming
 - edge storage (microSD up to 1 TB)
 - ONVIF Profile S/G/T
 - IR up to 15 m
+- EN50155 / EN45545 approvals
+- MOBOTIX CLOUD direct-to-cloud support
 
 ## Sources
 

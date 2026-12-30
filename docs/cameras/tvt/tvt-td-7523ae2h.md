@@ -6,7 +6,7 @@
 | Model | TD-7523AE2H |
 | Type | dome |
 | Connectivity | coax |
-| Resolution | (2MP) |
+| Resolution | 2MP (1920x1080) (2MP, 1920×1080) |
 | Sensor | 1/2.9" CMOS |
 | Lens | 1× 2.8-12mm |
 | Night vision | ir (30m), 0.001 lux color |

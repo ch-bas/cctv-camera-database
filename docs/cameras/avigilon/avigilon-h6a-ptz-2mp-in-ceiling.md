@@ -8,12 +8,12 @@
 | Connectivity | ethernet |
 | Resolution | 2MP (2MP, 1920×1080) |
 | Sensor | 1/1.8" progressive scan CMOS |
-| Lens | 1× 6.5-162.5mm F/1.6-F/4.8 |
-| Field of view | 58.1 x 34.8 (H x V)° |
+| Lens | 1× 6.5-162.5mm F1.6-F4.8 |
 | Power | PoE (IEEE 802.3at Type 2 Class 4 / 802.3bt Type 3 Class 6 / 802.3bt Type 4 Class 8) |
 | Storage | NVR |
 | Protocols | onvif, rtsp, http |
 | Two-way audio | No |
+| Operating temp | -10 to 50°C |
 
 ## Streams
 

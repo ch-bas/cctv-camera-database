@@ -8,8 +8,8 @@
 | Connectivity | ethernet |
 | Resolution | 6MP (6MP, 3200×1800) |
 | Sensor | 1/2.4" Progressive Scan CMOS |
-| Lens | 1× 2.7 to 13.5mm F1.6 |
-| Field of view | 112 to 38 horizontal° |
+| Lens | 1× 2.7-13.5mm F1.6 |
+| Field of view | 112-38° |
 | Night vision | ir (50m), 0.005 lux color |
 | Power | PoE (802.3af) / DC 12V |
 | Storage | microSD ≤ 1024GB |
@@ -23,7 +23,9 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 3200x1800 | 30 | H.265 |
+| main | 3200x1800 | 30 | — |
+| sub | 1280x720 | 30 | — |
+| third | 1280x720 | 30 | — |
 
 ## Sources
 

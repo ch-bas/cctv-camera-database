@@ -11,25 +11,27 @@
 | Resolution | 4K (8MP, 3840×2160) |
 | Sensor | 1/1.8" Progressive Scan CMOS |
 | Lens | 1× 8-32mm F1.6-F1.7 |
-| Field of view | H44-H13 / D51-D15 / V25-V7° |
-| Night vision | hybrid (60m), 0.009 lux color |
+| Field of view | 44-13° |
+| Night vision | ir (60m), 0.009 lux color |
 | Power | DC 12-28V |
 | Storage | microSD ≤ 1024GB |
 | Protocols | onvif, rtsp |
 | IP rating | IP67 |
+| Two-way audio | Yes |
 | Operating temp | -40 to 60°C |
 
 ## Streams
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 3840x2160 | 60 | H.265 |
+| main | 3840x2160 | 60 | — |
+| sub | 704x576 | 60 | — |
+| third | 1920x1080 | 30 | — |
 
 ## Features
 
-- Integrated LED supplement light
+- Integrated IR LED supplement light
 - 60fps
-- WDRX technology
 - LPR (0.98 accuracy)
 - Traffic violation detection
 - Evidence Camera Linkage

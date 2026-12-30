@@ -11,10 +11,10 @@
 | Resolution | 5MP (5MP, 2688×1944) |
 | Sensor | 1/2.7" Progressive CMOS, 5MP (2720x1976), 2.0 um pixel |
 | Lens | 1× 2.7-12mm F1.6-F2.9 |
-| Field of view | 34.13-96.76 (H), 19.24-52.21 (V)° |
-| Night vision | ir (40m) |
-| Power | PoE (IEEE 802.3af) / 12VDC / 24VAC, Zero-Down-Time switching |
-| Protocols | onvif, rtsp |
+| Field of view | 96.76-34.13° |
+| Night vision | ir (40m), 0.002 lux, 0.04 lux color |
+| Power | PoE (IEEE 802.3af, class 0) / 12 V DC / 24 V AC, zero-down-time switching |
+| Protocols | onvif, rtsp, http |
 | IP rating | IP66 |
 | IK rating | IK10 |
 | Two-way audio | Yes |
@@ -24,21 +24,24 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 2688x1944 | 30 | H.265 |
-| sub | 1024x768 | 30 | H.265 |
+| main | 2688x1944 | 30 | — |
+| sub | 1024x768 | 30 | — |
 
 ## Features
 
 - MOBOTIX MOVE series
-- video analytics
-- EverClear dome coating
-- motorized vari-focal lens with remote zoom/focus & one-push autofocus
+- embedded video analytics (intrusion, loitering, object count, abandoned/removed object, wrong direction, stopped vehicle, sabotage)
+- EverClear self-cleaning dome coating
+- motorized vari-focal lens with remote zoom/focus & one-push autofocus (4.4x optical, 10x digital)
+- 3-axis gimbal
 - WDR up to 130 dB
 - MxMessageSystem
-- extended temperature range
+- extended temperature range (-40 to 60 C, cold start -30 C)
 - triple power (PoE/12VDC/24VAC)
 - ONVIF Profile S/G/T
 - IR up to 40 m
+- line-level audio in/out (2-way)
+- microSD edge storage
 - IP66 / IK10
 
 ## Sources

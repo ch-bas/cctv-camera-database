@@ -11,7 +11,7 @@
 | Resolution | 4K (8MP, 3864×2180) |
 | Sensor | 1/2.8" SONY STARVIS 2 IMX678 CMOS (8MP) |
 | Lens | 1× 6.9-214.6mm F1.35-F4.6 |
-| Field of view | 2.2-61.8 horizontal° |
+| Field of view | 61.8-2.2° |
 | Night vision | ir (300m), 0.001 lux, 0.02 lux color |
 | Power | PoE++ (IEEE 802.3bt Type 3) / AC24V |
 | Storage | microSD ≤ 1024GB, NVR |
@@ -25,7 +25,7 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 3864x2180 | 30 | H.265 |
+| main | 3864x2180 | 30 | — |
 
 ## Features
 

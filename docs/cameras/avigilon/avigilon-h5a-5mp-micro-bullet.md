@@ -1,5 +1,7 @@
 # Avigilon H5A 5MP Micro Bullet
 
+*Also known as: 5C-H5MOD-MB2*
+
 | Field | Spec |
 |-------|------|
 | Brand | Avigilon |
@@ -9,8 +11,8 @@
 | Resolution | 5MP (5MP, 2688×1944) |
 | Sensor | 1/2.7" progressive scan CMOS |
 | Lens | 1× 2.8mm F2.0 |
-| Field of view | 110 horizontal, 80 vertical° |
-| Night vision | none, 0.1 lux |
+| Field of view | 110° |
+| Night vision | none |
 | Power | PoE (802.3af Class 3) or 12VDC |
 | Storage | NVR |
 | Protocols | onvif, rtsp |
@@ -22,7 +24,7 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 2688x1944 | 30 | H.265 |
+| main | 2688x1944 | 30 | — |
 
 ## Features
 
@@ -43,6 +45,7 @@
 
 ## Sources
 
+- https://docs.avigilon.com/bundle/h5-a-modular-camera-datasheet/resource/h5-a-modular-camera-datasheet.pdf
 - https://www.avigilon.com/fs/documents/avigilon-h5a-modular-datasheet-en-81326.pdf
 
 ---

@@ -11,7 +11,7 @@
 | Resolution | 2MP (1920x1080) (2MP, 1920×1080) |
 | Sensor | 1/2.8" CMOS |
 | Lens | 1× 2.8-12mm |
-| Night vision | ir (50m), 0.005 lux, 0.005 lux color |
+| Night vision | ir (50m) |
 | Power | DC12V ( ± 10% ) |
 | Storage | NVR |
 | IP rating | IP67 |
@@ -20,9 +20,7 @@
 ## Features
 
 - 2MP HD Analog IR Turret Camera
-- WDR 120dB
 - IR/supplement range up to 50m
-- Motorized varifocal lens
 
 ## Sources
 

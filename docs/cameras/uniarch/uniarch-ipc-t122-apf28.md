@@ -8,11 +8,11 @@
 | Connectivity | ethernet |
 | Resolution | 1080p/2MP (2MP, 1920×1080) |
 | Sensor | 1/2.8" CMOS |
-| Lens | 1× 2.8mm |
-| Night vision | ir (30m) |
-| Power | PoE or DC power adapter |
-| Storage | NVR |
-| Protocols | onvif, rtsp |
+| Lens | 1× 2.8mm F2.1 |
+| Field of view | 106.7° |
+| Night vision | ir (30m), 0.02 lux color |
+| Power | DC 12V ±25% or PoE |
+| Protocols | onvif, rtsp, rtmp, http |
 | IP rating | IP67 |
 | Two-way audio | No |
 | Operating temp | -30 to 60°C |
@@ -21,20 +21,27 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 1920x1080 | 25 | H.265 |
+| main | 1920x1080 | 25 | — |
+| sub | 720x576 | 25 | — |
 
 ## Features
 
-- ONVIF conformance explicitly confirmed by retailer documentation
-- 3-axis angle adjustment
+- Smart IR, up to 30 m
+- DWDR (digital wide dynamic range)
 - 2D/3D DNR (digital noise reduction)
-- ROI (Region of Interest) encoding
-- wide temperature range -22F to 140F (-30C to 60C)
-- wide voltage tolerance ±25%
+- Digital defog
+- HLC and BLC
+- ROI encoding (up to 8 areas)
+- Motion detection (up to 4 areas)
+- ONVIF Profile S and Profile T
+- 3-axis adjustment
+- Built-in microphone (G.711)
+- 4 kV surge protection
+- wide voltage range ±25%
 
 ## Sources
 
-- https://nellyssecurity.com/products/uniarch-by-uniview-fullhd-1080p-2mp-weatherproof-turret-ip-security-camera-with-a-2-8mm-fixed-lens-ipc-t122-apf28
+- https://uniarch.cn/res/202208/29/20220829_1852234_Uniarch%20IPC-T122-APF28(40)%202MP%20Fixed%20Dome%20Network%20Camera%20V1.1_949123_575359_0.pdf
 - https://www.uniarch.cn/Support/FAQ/202209/951565_575360_0.htm
 
 ---

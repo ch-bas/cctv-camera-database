@@ -11,14 +11,13 @@
 | Resolution | 3MP (3MP, 2304×1296) |
 | Sensor | 1/3.0" CMOS |
 | Lens | 1× 2.8mm F2.0 |
-| Field of view | 87.8 horizontal / 48.9 vertical° |
+| Field of view | 87.8° |
 | Night vision | ir (10m), 0.02 lux color |
 | Power | DC 5V/1.5A via USB Type-C |
-| Storage | microSD ≤ 512GB, NVR |
+| Storage | microSD ≤ 512GB |
 | Protocols | rtsp, http |
 | Two-way audio | Yes |
 | Operating temp | -10 to 50°C |
-| Released | 2026 |
 
 ## Streams
 
@@ -39,6 +38,8 @@
 
 ## Sources
 
+- https://global.uniview.com/Products/Wireless_Camera/S_Series/Indoor_Wired_Wi-Fi_PT_Cam/Uho-S3E-M3F3-U/
+- https://ubox-eu.oss-eu-central-1.aliyuncs.com/datacenter/doc/5ecc31b9-188b-436e-9e01-2746085ee18d/406fbe69-3179-4886-81b4-f20eb6814a61.pdf
 - https://www.uniview.com/Products/Network_Cameras/
 
 ---

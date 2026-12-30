@@ -8,10 +8,10 @@
 | Model | H5A Multisensor 12MP Surface (12C-H5A-4MH-DO1-B) |
 | Type | panoramic |
 | Connectivity | ethernet |
-| Resolution | 12MP (4 x 3MP sensors) (12MP) |
+| Resolution | 12MP (4 x 3MP sensors) (12MP, 8192×1536) |
 | Sensor | 1/2.8" CMOS |
 | Lens | 4× 3.3-5.7mm F1.5-F1.9 |
-| Field of view | 53-97 horizontal, 29-50 vertical (16:9, per sensor)° |
+| Field of view | 99-53° |
 | Night vision | color, 0.018 lux, 0.02 lux color |
 | Power | PoE+ (IEEE 802.3at Type 2) |
 | Storage | NVR |
@@ -21,12 +21,18 @@
 | Two-way audio | No |
 | Operating temp | -40 to 60°C |
 
+## Streams
+
+| Stream | Resolution | FPS | Codec |
+|--------|-----------|-----|-------|
+| main | 8192x1536 | 40 | — |
+
 ## Features
 
 - 360 degree max field of view (4-sensor stitched)
 - AI-Powered Video Analytics with expanded object classification
 - Varifocal lenses with remote focus and zoom, lens distortion correction
-- FIPS 140-3 compliant with integrated TPM and Secure Boot (CAM-FIPS license required)
+- FIPS 140-3 compliant with integrated TPM and Secure Boot
 - ONVIF Profile S, T, M, G compliant
 - WDR up to 120 dB (true WDR, dual exposure)
 - LightCatcher low-light sensor technology
@@ -35,6 +41,7 @@
 - Seamless PoE/Aux redundant power failover
 - Line-level audio input/output
 - Optional IR Illuminator accessory (H4AMH-AD-IRIL1) adds up to 30 m (98 ft) IR range
+- NEMA Type 4X and NEMA TS2 rated
 
 ## Sources
 

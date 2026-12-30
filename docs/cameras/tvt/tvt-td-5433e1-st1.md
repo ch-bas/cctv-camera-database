@@ -17,12 +17,6 @@
 | Two-way audio | No |
 | Operating temp | -30 to 60°C |
 
-## Streams
-
-| Stream | Resolution | FPS | Codec |
-|--------|-----------|-----|-------|
-| main | 384x288 | 25 | H.265 |
-
 ## Features
 
 - uncooled thermal imaging (NETD <=50mK)
@@ -36,7 +30,6 @@
 ## Sources
 
 - https://en.tvt.net.cn/products/1619.html
-- https://www.manualslib.com/manual/2558336/Tvt-Digital-Td-5422e1.html?page=58
 
 ---
 *Auto-generated from tvt-td-5433e1-st1.json — do not edit by hand.*

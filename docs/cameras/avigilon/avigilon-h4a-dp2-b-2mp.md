@@ -11,7 +11,7 @@
 | Resolution | 2MP (2MP, 1920×1080) |
 | Sensor | 1/2.8" progressive scan CMOS |
 | Lens | 1× 9-22mm F1.6 |
-| Field of view | 14 - 29 deg° |
+| Field of view | 29-14° |
 | Night vision | none, 0.016 lux, 0.08 lux color |
 | Power | 12 VDC +/-10% or 24 VAC +/-10% (2-pin terminal block) |
 | Storage | NVR |

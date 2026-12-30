@@ -37,7 +37,6 @@
 ## Sources
 
 - https://cn.tvt.net.cn/products/1531.html
-- https://www.manualslib.com/manual/2558336/Tvt-Digital-Td-5422e1.html?page=58
 
 ---
 *Auto-generated from tvt-td-9445s5l-d.json — do not edit by hand.*

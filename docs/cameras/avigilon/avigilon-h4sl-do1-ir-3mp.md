@@ -11,7 +11,7 @@
 | Resolution | 3MP (3MP, 2048×1536) |
 | Sensor | 1/2.8" progressive scan CMOS |
 | Lens | 1× 3-9mm F1.4 |
-| Field of view | (5:4) 36-84 horizontal; (16:9) 39-90 horizontal; (4:3) 39-90 horizontal° |
+| Field of view | 90-39° |
 | Night vision | ir (15m), 0.004 lux, 0.02 lux color |
 | Power | PoE (IEEE 802.3af Class 3 compliant) |
 | Storage | NVR |

@@ -9,7 +9,7 @@
 | Resolution | 3MP (3MP, 2048×1536) |
 | Sensor | 1/2.8" CMOS |
 | Lens | 1× 3.3-10.5mm F1.4 |
-| Field of view | 79.3-29.8 H / 72.9-26.9 V / 123.8-44.8 D° |
+| Field of view | 79.3-29.8° |
 | Night vision | 0.2 lux color |
 | Power | DC12V ±10%. PoE (IEEE 802.3af compliant) |
 | Protocols | rtsp, onvif, http |

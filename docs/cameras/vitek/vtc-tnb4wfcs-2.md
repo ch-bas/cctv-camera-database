@@ -11,11 +11,11 @@
 | Resolution | 4MP (4MP, 2688×1520) |
 | Sensor | 1/1.79" Progressive Scan CMOS |
 | Lens | 1× 2.8mm F1.0 |
-| Field of view | 112 horizontal, 61 vertical, 133 diagonal° |
-| Night vision | color (30m), 0.0003 lux color |
-| Power | 12VDC / PoE |
-| Storage | microSD ≤ 1024GB, NVR |
-| Protocols | onvif, rtsp |
+| Field of view | 112° |
+| Night vision | color (30m) |
+| Power | 12VDC / PoE (IEEE802.3af) |
+| Storage | microSD ≤ 1024GB |
+| Protocols | onvif, rtsp, rtmp, http |
 | IP rating | IP67 |
 | Two-way audio | No |
 | Operating temp | -30 to 60°C |
@@ -24,14 +24,14 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 2688x1520 | 30 | H.265 |
+| main | 2688x1520 | 30 | — |
 
 ## Features
 
 - Transcendent Series
 - Opti-Color full-color night vision
 - Knight Guard white light illumination (up to 100')
-- 120dB WDR
+- D-WDR
 - XD-DNR
 - Face Detection
 - Target Counting

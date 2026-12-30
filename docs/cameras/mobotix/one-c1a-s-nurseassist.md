@@ -10,9 +10,9 @@
 | Connectivity | ethernet |
 | Resolution | 4K (1:1) (4.7MP, 2160×2160) |
 | Sensor | 4K hemispheric (1:1) |
-| Field of view | 180h° |
-| Night vision | ir |
-| Power | PoE 802.3af |
+| Field of view | 360° |
+| Night vision | ir, 0.001 lux, 0.005 lux color |
+| Power | PoE (802.3af) Class 3 / 12-24 VDC |
 | Storage | microSD ≤ 2048GB, NVR |
 | Protocols | onvif, rtsp |
 | IP rating | IP40 |
@@ -24,7 +24,7 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 2160x2160 | 30 | H.265 |
+| main | 2160x2160 | 30 | — |
 
 ## Features
 
@@ -33,7 +33,7 @@
 - privacy-preserving GDPR-compliant analytics
 - 4K hemispheric indoor cube sensor
 - 360 degree room coverage
-- integrated IR (850nm) and emergency white light
+- integrated 850 nm IR (rooms up to 25 m2) and emergency white light
 - nurse call system integration
 - MxPEG+ support
 - edge AI / MxActivitySensorONE

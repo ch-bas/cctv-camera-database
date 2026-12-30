@@ -11,7 +11,7 @@
 | Resolution | 9MP (3x3MP) (9MP, 6144×1536) |
 | Sensor | 1/3" WDR progressive scan CMOS |
 | Lens | 3× 2.8-8mm F1.3 |
-| Field of view | 32.5-93 (per image sensor)° |
+| Field of view | 93-32.5° |
 | Night vision | none, 0.023 lux, 0.23 lux color |
 | Power | PoE (802.3af Class 3 or 802.3at Type 2 PoE+), 24VAC or 24VDC |
 | Storage | NVR |
@@ -19,7 +19,7 @@
 | IP rating | IP66 |
 | IK rating | IK10 |
 | Two-way audio | Yes |
-| Operating temp | -40 to 50 (ext. power or 802.3at Type 2 PoE+); -20 to 50 (802.3af Class 3 PoE)°C |
+| Operating temp | -40 to 50°C |
 
 ## Streams
 
@@ -38,6 +38,8 @@
 - Automatic removable IR-cut filter
 - 1 1/2" NPT thread mount, waterproof 2-pin connector
 - Replaces PTZ or multiple fixed cameras with single install
+- Operating temperature -40 to 50C with external power or 802.3at Type 2 PoE+; -20 to 50C with 802.3af Class 3 PoE
+- Power consumption 26W with external power or 802.3at Type 2 PoE+; 13W with 802.3af Class 3 PoE
 
 ## Sources
 

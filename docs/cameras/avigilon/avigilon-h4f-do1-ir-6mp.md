@@ -39,6 +39,7 @@
 - Tamper Detection
 - ONVIF Profile S and Profile T Compliant
 - 93 dB Dynamic Range
+- 3D Noise Reduction
 - Line level audio input/output
 
 ## Sources

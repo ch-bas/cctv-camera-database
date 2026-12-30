@@ -11,7 +11,7 @@
 | Resolution | 5MP (5MP, 2592×1944) |
 | Sensor | 1/3.0" CMOS |
 | Lens | 1× 2.8 / 4 (fixed options)mm F2.1 |
-| Field of view | 97 horizontal (2.8mm) / 79 horizontal (4mm)° |
+| Field of view | 97.0 (2.8mm) / 79.0 (4mm)° |
 | Night vision | ir (30m), 0.01 lux color |
 | Power | PoE (IEEE 802.3af) / DC 12V |
 | Storage | NVR |
@@ -25,8 +25,8 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 2592x1944 | 20 | H.265 |
-| sub | 640x360 | 30 | H.265 |
+| main | 2592x1944 | 20 | — |
+| sub | 720x576 | 30 | — |
 
 ## Features
 

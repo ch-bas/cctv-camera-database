@@ -9,20 +9,22 @@
 | Resolution | 4K UHD (8MP, 3840×2160) |
 | Sensor | 1/2.8" Progressive Scan CMOS |
 | Lens | 1× 2.7-13.5mm F1.4 |
-| Field of view | H100.2 to H30.7° |
+| Field of view | 100.2-30.7° |
 | Night vision | ir (60m), 0.009 lux color |
 | Power | PoE (802.3af) / DC 10V~DC 28V |
 | Storage | microSD ≤ 1024GB |
 | Protocols | onvif, rtsp |
 | IP rating | IP67 |
-| Two-way audio | No |
 | Operating temp | -40 to 60°C |
 
 ## Streams
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 3840x2160 | 60 | H.265 |
+| main | 3840x2160 | 60 | — |
+| sub | 704x576 | 60 | — |
+| third | 1920x1080 | 30 | — |
+| fourth | 1280x720 | 10 | — |
 
 ## Sources
 

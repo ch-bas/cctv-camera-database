@@ -11,8 +11,8 @@
 | Resolution | 4K (8MP, 3840×2160) |
 | Sensor | 1/2.8" 8.0 Megapixel CMOS |
 | Lens | 1× 2.8-12mm F1.6 |
-| Field of view | 97.3° |
-| Night vision | ir (50m), 0.02 lux color |
+| Field of view | 97.3-34° |
+| Night vision | ir (50m) |
 | Power | DC12V / PoE (IEEE802.3af) |
 | Storage | microSD ≤ 256GB, NVR |
 | Protocols | onvif, rtsp |
@@ -25,7 +25,7 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 3840x2160 | 20 | H.265 |
+| main | 3840x2160 | 20 | — |
 
 ## Features
 

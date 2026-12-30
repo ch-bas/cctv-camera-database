@@ -11,7 +11,7 @@
 | Resolution | 2MP (1920x1080) (2MP, 1920×1080) |
 | Sensor | 1/2.8" CMOS |
 | Lens | 1× 2.8/3.6/6mm F1.6 |
-| Night vision | ir (30m), 0.008 lux color |
+| Night vision | ir (30m) |
 | Power | DC12V(PoE power supply optional) |
 | Storage | microSD ≤ 256GB, NVR |
 | Protocols | onvif, rtsp |
@@ -40,7 +40,6 @@
 
 - https://en.tvt.net.cn/products/1261.html
 - https://en.tvt.net.cn/file/other/f2147ca87c358cb04e70bf5418b70692.pdf
-- https://www.manualslib.com/manual/2558336/Tvt-Digital-Td-5422e1.html?page=58
 
 ---
 *Auto-generated from tvt-td-9524s4.json — do not edit by hand.*

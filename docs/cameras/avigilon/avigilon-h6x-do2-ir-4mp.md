@@ -11,12 +11,12 @@
 | Resolution | 4MP (4MP, 2688×1520) |
 | Sensor | 1/1.8" progressive scan CMOS |
 | Lens | 1× 10.9-29mm F1.7 |
-| Field of view | 15-42 horizontal° |
+| Field of view | 42-15° |
 | Night vision | ir (70m), 0.004 lux, 0.01 lux color |
 | Power | PoE (802.3af/at) |
 | Storage | microSD ≤ 1500GB, NVR |
 | Protocols | onvif, rtsp |
-| IP rating | IP66/IP67/IP68 |
+| IP rating | IP66/IP67/IP68/IPX9K |
 | IK rating | IK11 |
 | Two-way audio | No |
 | Operating temp | -30 to 65°C |
@@ -25,7 +25,7 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 2688x1520 | 30 | H.265 |
+| main | 2688x1520 | 60 | H.265 |
 
 ## Features
 
@@ -34,7 +34,7 @@
 - LightCatcher Technology
 - HDSM SmartCodec (H.264/H.265)
 - Dynamic Privacy Masking
-- Onboard FIPS 140-2 Level 3 certified TPM, Secure Boot, signed/encrypted firmware
+- Onboard FIPS 140-3 Level 3 certified TPM, Secure Boot, signed/encrypted firmware
 - ONVIF Profile S/T/M/G compliant
 - Electronic Image Stabilization
 - Dual microSD/SDHC/SDXC slots (tested max 1.5TB)
@@ -47,6 +47,7 @@
 ## Sources
 
 - https://docs.avigilon.com/bundle/h6-a-dome-camera-datasheet/resource/h6-a-dome-camera-datasheet.pdf
+- https://docs-be.avigilon.com/bundle/h6-a-dome-camera-datasheet/raw/resource/enus/h6-a-dome-camera-datasheet.pdf
 
 ---
 *Auto-generated from avigilon-h6x-do2-ir-4mp.json — do not edit by hand.*

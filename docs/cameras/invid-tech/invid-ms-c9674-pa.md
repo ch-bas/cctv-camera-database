@@ -9,7 +9,6 @@
 | Resolution | 12MP (12MP, 4000×3000) |
 | Sensor | 1/1.7" Progressive Scan CMOS |
 | Lens | 1× 1.98mm F2.8 |
-| Field of view | Ceiling 360, Wall 180, Flat 360° |
 | Night vision | ir (15m), 0.05 lux color |
 | Storage | microSD ≤ 256GB |
 | Protocols | rtsp, onvif |
@@ -17,6 +16,13 @@
 | IK rating | IK10 |
 | Two-way audio | Yes |
 | Operating temp | -40 to 60°C |
+
+## Streams
+
+| Stream | Resolution | FPS | Codec |
+|--------|-----------|-----|-------|
+| main | 3000x3000 | 30 | — |
+| sub | 1280x960 | 30 | — |
 
 ## Features
 

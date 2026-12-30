@@ -33,7 +33,6 @@
 - Patented HDSM (High Definition Stream Management) Technology
 - Idle Scene Mode
 - Content Adaptive IR Technology
-- Avigilon LightCatcher Technology
 - Up to 64 Privacy Zones
 - Pixel Motion Detection
 - Tamper Detection

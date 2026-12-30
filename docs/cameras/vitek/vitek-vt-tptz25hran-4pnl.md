@@ -10,11 +10,12 @@
 | Connectivity | ethernet |
 | Resolution | 4MP (4MP, 2560×1440) |
 | Sensor | 1/2.7" BSI/NRI Progressive Scan Starlight CMOS |
-| Lens | 1× 4.8-120mm |
-| Night vision | ir (160m), 0.01 lux color |
-| Power | 12VDC / PoE+ |
-| Storage | microSD ≤ 256GB, NVR |
-| Protocols | onvif, rtsp |
+| Lens | 1× 4.8-120mm F1.65-F3.8 |
+| Field of view | 55-2.4° |
+| Night vision | ir (160m), 0.002 lux, 0.01 lux color |
+| Power | 12VDC / PoE+ (802.3at) |
+| Storage | microSD ≤ 256GB |
+| Protocols | onvif, rtsp, http |
 | IP rating | IP66 |
 | IK rating | IK10 |
 | Operating temp | -40 to 60°C |
@@ -23,7 +24,9 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 2560x1440 | 30 | H.265 |
+| main | 2560x1440 | 30 | — |
+| sub | 704x480 | 30 | — |
+| third | 1920x1080 | 30 | — |
 
 ## Features
 

@@ -8,15 +8,22 @@
 | Connectivity | ethernet |
 | Resolution | 4MP (4MP, 2688×1520) |
 | Sensor | 1/1.8" Progressive Scan CMOS |
-| Lens | 1× 6.4 to 128mm F1.6 to F4.0 |
-| Field of view | 60 to 3 horizontal° |
+| Lens | 1× 6.4-128mm F1.6-F4.0 |
+| Field of view | 60-3° |
 | Night vision | ir (180m), 0.002 lux color |
 | Power | PoE (802.3at) / DC 12V |
 | Storage | microSD ≤ 1024GB |
 | Protocols | onvif, rtsp |
 | IP rating | IP66 |
-| Two-way audio | Yes |
 | Operating temp | -40 to 60°C |
+
+## Streams
+
+| Stream | Resolution | FPS | Codec |
+|--------|-----------|-----|-------|
+| main | 2688x1520 | 60 | — |
+| sub | 704x576 | 30 | — |
+| third | 1920x1080 | 15 | — |
 
 ## Features
 
@@ -24,6 +31,11 @@
 - 360-degree endless pan
 - -45 to 30 tilt
 - auto-tracking
+- 120dB Super WDR
+- 16x digital zoom
+- 300 presets
+- VCA 2.0: intrusion, line crossing, loitering, region entrance/exit
+- Face detection
 
 ## Sources
 

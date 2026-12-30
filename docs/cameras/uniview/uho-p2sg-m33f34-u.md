@@ -14,12 +14,11 @@
 | Field of view | 85.9 horizontal (panorama) / 74.3 horizontal (detail)° |
 | Night vision | hybrid (30m), 0.003 lux color |
 | Power | DC 12V |
-| Storage | microSD ≤ 512GB, NVR |
+| Storage | microSD ≤ 512GB |
 | Protocols | rtsp, http |
 | IP rating | IP66 |
 | Two-way audio | Yes |
 | Operating temp | -30 to 60°C |
-| Released | 2026 |
 
 ## Streams
 
@@ -40,6 +39,8 @@
 
 ## Sources
 
+- https://global.uniview.com/Products/Wireless_Camera/P_Series/Wired_4G_PT_Cam/Uho-P2SG-M33F34-U-EU/
+- https://ubox-eu.oss-eu-central-1.aliyuncs.com/datacenter/doc/0b54158f-b5d3-448c-ad38-168dede0bdd2/014a90a9-3d5d-4374-8b74-aa98cc15cb58.pdf
 - https://www.uniview.com/Products/Network_Cameras/
 
 ---

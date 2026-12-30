@@ -8,14 +8,14 @@
 | Model | WV-X6533LNUX |
 | Type | ptz |
 | Connectivity | ethernet |
-| Resolution | (3.1MP, 2048×1536) |
+| Resolution | (2MP, 1920×1080) |
 | Sensor | Approx. 1/2.8 type CMOS image sensor |
-| Lens | 1× 4.25-170mm F1.6 |
-| Field of view | 66° |
+| Lens | 1× 4.25-170mm F1.6-F4.95 |
+| Field of view | 66-1.9° |
 | Night vision | ir (350m), 0.006 lux, 0.015 lux color |
-| Power | PoE+ (IEEE 802.3at) / DC54V / AC24V |
-| Storage | microSD ≤ 256GB, NVR |
-| Protocols | onvif, rtsp |
+| Power | AC24V / PoE+ (IEEE 802.3at) |
+| Storage | NVR |
+| Protocols | rtsp |
 | IP rating | IP66 |
 | IK rating | IK10 |
 | Two-way audio | Yes |
@@ -25,7 +25,7 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 2048x1536 | — | H.265 |
+| main | 1920x1080 | 60 | H.265 |
 
 ## Features
 

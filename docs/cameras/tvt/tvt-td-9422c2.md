@@ -1,5 +1,7 @@
 # TVT Digital TD-9422C2
 
+*Also known as: TD-9422C2(PE/WR3), TD-9422C2(D/AZ/PE/AW3)*
+
 | Field | Spec |
 |-------|------|
 | Brand | TVT Digital |
@@ -9,8 +11,8 @@
 | Resolution | 2MP (1920x1080) (2MP, 1920×1080) |
 | Sensor | 1/2.8" CMOS |
 | Lens | 1× 2.8-12mm F1.4 |
-| Field of view | 105.2 H / 55.5 V / 125.1 D° |
-| Night vision | hybrid (40m), 0.002 lux color |
+| Field of view | 105.4-34° |
+| Night vision | hybrid (40m) |
 | Power | DC12V / PoE |
 | Storage | microSD ≤ 256GB, NVR |
 | Protocols | onvif, rtsp |
@@ -22,7 +24,7 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 1920x1080 | 30 | H.265+ |
+| main | 1920x1080 | 30 | — |
 
 ## Features
 
@@ -39,7 +41,6 @@
 
 - https://en.tvt.net.cn/products/1233.html
 - https://en.tvt.net.cn/file/other/b0b16cb72088fecbdb46d623e0f01ad6.pdf
-- https://www.manualslib.com/manual/2558336/Tvt-Digital-Td-5422e1.html?page=58
 
 ---
 *Auto-generated from tvt-td-9422c2.json — do not edit by hand.*

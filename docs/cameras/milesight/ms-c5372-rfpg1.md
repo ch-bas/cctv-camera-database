@@ -8,8 +8,8 @@
 | Connectivity | ethernet |
 | Resolution | 5MP (5MP, 2592×1944) |
 | Sensor | 1/2.8" Progressive Scan CMOS |
-| Lens | 1× 2.7 to 13.5mm F1.4 |
-| Field of view | 99.8 to 32.1 horizontal° |
+| Lens | 1× 2.7-13.5mm F1.4 |
+| Field of view | 99.8-32.1° |
 | Night vision | ir (50m), 0.006 lux color |
 | Power | PoE (802.3af) / DC 10V-28V |
 | Storage | microSD ≤ 1024GB |
@@ -24,6 +24,9 @@
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
 | main | 2592x1944 | 60 | H.265 |
+| sub | 704x576 | 60 | — |
+| third | 2048x1536 | 30 | — |
+| fourth | 1280x720 | 10 | — |
 
 ## Sources
 

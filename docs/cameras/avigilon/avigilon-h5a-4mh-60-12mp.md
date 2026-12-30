@@ -11,7 +11,7 @@
 | Resolution | 12MP (4x3MP) (12MP, 8192×1536) |
 | Sensor | 1/2.8" CMOS (per sensor) |
 | Lens | 4× 3.3-5.7mm F1.5-F1.9 |
-| Field of view | 53-99 horizontal / 39-69 vertical (per sensor, 4:3)° |
+| Field of view | 99-53° |
 | Night vision | ir (30m), 0.018 lux, 0.02 lux color |
 | Power | PoE (802.3at Type 2 / 802.3bt Type 3 with optional IR) |
 | Storage | NVR |

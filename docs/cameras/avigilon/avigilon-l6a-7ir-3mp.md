@@ -11,13 +11,12 @@
 | Resolution | 3MP (3MP, 1440×1080) |
 | Sensor | 1/2.9" color global shutter CMOS (context) + 1/2.9" monochrome global shutter CMOS (LPR) |
 | Lens | 2× 5-125mm F1.6 |
-| Field of view | 52-3 horizontal x 40-2 vertical° |
+| Field of view | 52-3° |
 | Night vision | ir (100m) |
 | Power | PoE+ (IEEE 802.3at Class 4) or 24 VDC |
 | Protocols | onvif, rtsp, http |
 | IP rating | IP66/IP67 |
 | IK rating | IK10 |
-| Two-way audio | No |
 | Operating temp | -40 to 60°C |
 
 ## Streams
@@ -37,10 +36,12 @@
 - Watchlist notifications
 - 3D Noise Reduction Filter
 - ONVIF Profile S and Profile M
+- 730nm IR illumination
 
 ## Sources
 
 - https://docs.avigilon.com/bundle/l6a-datasheet/resource/l6a-datasheet.pdf
+- https://docs-be.avigilon.com/bundle/l6a-datasheet/raw/resource/enus/l6a-datasheet.pdf
 
 ---
 *Auto-generated from avigilon-l6a-7ir-3mp.json — do not edit by hand.*

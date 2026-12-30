@@ -24,24 +24,28 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 2592x1944 | 30 | H.265 |
+| main | 2592x1944 | 30 | — |
 
 ## Features
 
-- 3.3-12mm Motorized Varifocal Lens
-- 30 IR LEDs up to 100ft
+- 3.3-12mm motorized varifocal lens
+- 30 IR LEDs (up to 100 ft)
 - 120dB Super WDR
-- True Day/Night by ICR
-- XD-DNR
+- true day/night (ICR)
+- XD-DNR (2D-DNR + 3D-DNR)
+- H.265/H.264/MJPEG triple streaming
 - Face Detection
 - Object Removal/Museum Search
 - Line Crossing
-- Smart Intrusion
+- Smart Intrusion / People Intrusion
 - People Counting
 - Crowd Density
-- Secondary CVBS output
+- ROI (up to 8 areas)
+- secondary CVBS output
+- audio in/out (two-way)
 - RS485
-- Alarm In/Out
+- 1 alarm input / 1 alarm output
+- ONVIF compliant
 
 ## Sources
 

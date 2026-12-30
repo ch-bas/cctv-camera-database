@@ -11,15 +11,14 @@
 | Resolution | 1080p (2MP, 1920×1080) |
 | Sensor | WDR 1/2.8" progressive scan CMOS |
 | Lens | 1× 4.3-129mm F1.6-F4.7 |
-| Field of view | 2.3-63.7 horizontal° |
+| Field of view | 63.7-2.3° |
 | Night vision | color, 0.03 lux, 0.1 lux color |
 | Power | IEEE 802.3at Class 4 PoE+ (25.5 W max), or 24V DC / 24V AC or High Power 60W PoE++ (POE-INJ2-60W) (57 W max) |
 | Storage | NVR |
 | Protocols | onvif, rtsp |
-| IP rating | IP66/IP67 |
+| IP rating | IP67 |
 | IK rating | IK10 |
-| Two-way audio | No |
-| Operating temp | -40 to 50 (with external power or 60W PoE); -10 to 50 (with IEEE 802.3at Class 4 PoE+)°C |
+| Operating temp | -40 to 50°C |
 
 ## Streams
 
@@ -43,7 +42,8 @@
 - Pan 360° endless at up to 450°/second; Tilt -10° to 90° with e-Flip at up to 360°/second
 - Line-level audio input and output (G.711 PCM 8 kHz)
 - 30x optical zoom
-- IP67 certified for dust and water ingress protection
+- IEC 60529 IP66/IP67 rating
+- Operating temperature -10 to 50 °C with IEEE 802.3at Class 4 PoE+
 
 ## Sources
 

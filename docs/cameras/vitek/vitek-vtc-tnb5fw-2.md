@@ -7,15 +7,15 @@
 | Brand | Vitek |
 | Model | VTC-TNB5FW-2 |
 | Type | bullet |
-| Connectivity | wifi, ethernet |
+| Connectivity | wifi |
 | Resolution | 5MP (5MP, 2880×1620) |
 | Sensor | 1/2.7" Progressive Scan CMOS |
 | Lens | 1× 2.8mm F1.6 |
-| Field of view | 110 horizontal, 61 vertical, 131 diagonal° |
-| Night vision | ir (30m), 0.007 lux color |
+| Field of view | 110° |
+| Night vision | hybrid (30m) |
 | Power | 12VDC |
-| Storage | NVR |
-| Protocols | onvif, rtsp |
+| Storage | microSD ≤ 256GB |
+| Protocols | onvif, rtsp, rtmp, http, p2p |
 | IP rating | IP67 |
 | Two-way audio | No |
 | Operating temp | -30 to 60°C |
@@ -24,7 +24,7 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 2880x1620 | 20 | H.265 |
+| main | 2880x1620 | 20 | — |
 
 ## Features
 

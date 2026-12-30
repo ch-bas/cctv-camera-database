@@ -9,10 +9,10 @@
 | Resolution | 5MP (5MP, 2592×1944) |
 | Sensor | 1/3.0" CMOS |
 | Lens | 1× 2.8mm F2.1 |
-| Field of view | 97 horizontal, 52.2 vertical, 107.5 diagonal (2.8mm)° |
+| Field of view | 97° |
 | Night vision | ir (30m), 0.01 lux color |
 | Power | PoE (IEEE 802.3af) / DC 12V |
-| Storage | microSD ≤ 512GB, NVR |
+| Storage | NVR |
 | Protocols | onvif, rtsp |
 | IP rating | IP67 |
 | Two-way audio | No |
@@ -22,14 +22,13 @@
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 2592x1944 | 20 | H.265 |
-| sub | 640x360 | 30 | H.265 |
+| main | 2592x1944 | 20 | — |
+| sub | 640x360 | 30 | — |
 
 ## Features
 
 - Smart IR (up to 30m)
 - Ultra 265 (U-code) smart encoding
-- human body detection
 - DWDR / HLC / BLC / digital defog
 
 ## Sources

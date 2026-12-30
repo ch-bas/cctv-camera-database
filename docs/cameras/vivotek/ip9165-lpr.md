@@ -8,11 +8,11 @@
 | Connectivity | ethernet |
 | Resolution | 2MP (2MP, 1920×1080) |
 | Sensor | 1/2" progressive CMOS |
-| Lens | 1× 9~50mm F1.5 |
-| Field of view | 42.8° |
-| Night vision | none, 0.01 lux color |
+| Lens | 1× 9-50mm F1.5 |
+| Field of view | 42.8-8.3° |
+| Night vision | none |
 | Power | PoE (802.3af Class 0), DC 12V, AC 24V |
-| Storage | NVR |
+| Storage | microSD ≤ 128GB, NVR |
 | Protocols | onvif, rtsp |
 | Two-way audio | Yes |
 | Operating temp | -10 to 60°C |
@@ -29,6 +29,7 @@
 ## Sources
 
 - https://www.vivotek.com/resource/download-center/product/download/72690
+- https://download.vivotek.com/downloadfile/downloads/datasheets/ip9165-lprdatasheet_en.pdf
 
 ---
 *Auto-generated from vivotek-ip9165-lpr.json — do not edit by hand.*

@@ -12,7 +12,7 @@
 | Sensor | 1/3.6" progressive scan CMOS |
 | Lens | 1× 2.8mm F2.0 |
 | Field of view | 86 horizontal° |
-| Night vision | none, 0.6 lux |
+| Night vision | none, 0.6 lux color |
 | Power | PoE (802.3af Class 1) |
 | Protocols | onvif, rtsp |
 | IP rating | IP66 |

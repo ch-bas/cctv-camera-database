@@ -11,22 +11,21 @@
 | Resolution | Full HD/1080p (2MP, 1920×1080) |
 | Sensor | 1/2.7" Progressive CMOS (5MP, 2.0µm) |
 | Lens | 1× 2.7-12mm F1.6-F2.9 |
-| Field of view | 96.76-34.13h° |
-| Night vision | ir (40m), 0.04 lux |
-| Power | Triple: PoE (IEEE802.3af) / DC 12V / AC 24V, heater |
-| Storage | NVR |
-| Protocols | onvif, rtsp |
+| Field of view | 96.76-34.13° |
+| Night vision | ir (40m), 0.002 lux, 0.04 lux color |
+| Power | Triple: PoE (IEEE802.3af, class 0) / 12 V DC / 24 V AC, zero-down-time switching |
+| Protocols | onvif, rtsp, http |
 | IP rating | IP66 |
 | IK rating | IK10 |
 | Two-way audio | Yes |
-| Operating temp | -55 to 60 (heater on)°C |
+| Operating temp | -55 to 60°C |
 
 ## Streams
 
 | Stream | Resolution | FPS | Codec |
 |--------|-----------|-----|-------|
-| main | 1920x1080 | 30 | H.265 |
-| sub | 720x480 | 30 | H.264 |
+| main | 1920x1080 | 30 | — |
+| sub | 720x480 | 30 | — |
 
 ## Features
 
@@ -41,6 +40,10 @@
 - line-level audio in/out (2-way)
 - microSD edge storage
 - vandal-resistant IP66/IK10
+- embedded analytics: intrusion, loitering, object count, abandoned/removed object, wrong direction, stopped vehicle, sabotage
+- up to 4 configurable streams
+- heater (-55 to 60 C with heater on; cold start -30 C)
+- CVBS analog output
 
 ## Sources
 

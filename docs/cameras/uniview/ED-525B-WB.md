@@ -10,14 +10,14 @@
 | Connectivity | wifi |
 | Resolution | 3MP main + 2MP sub (dual-lens) (3MP) |
 | Lens | 2× |
-| Field of view | Main: 116 H / 82.5 V / 131 D; Sub: 96.8 H / 52.6 V / 109.9 D° |
-| Night vision | hybrid (5m), 0.02 lux |
+| Field of view | Main: 116; Sub: 96.8° |
+| Night vision | hybrid (5m) |
 | Power | AC transformer via chime (12/24 VAC) |
 | Storage | NVR |
 | Protocols | rtsp, http |
 | IP rating | IP65 |
 | Two-way audio | Yes |
-| Operating temp | -30 °C to 60 °C°C |
+| Operating temp | -30 to 60°C |
 
 ## Features
 
@@ -32,6 +32,7 @@
 ## Sources
 
 - https://www.uniview.com/Products/Video_Intercoms/Doorbell/Dual-lens-Doorbell/ED-525B-WB/
+- https://ubox-eu.oss-eu-central-1.aliyuncs.com/datacenter/doc/918b7aed-e898-4af0-be35-6a807b7d15d9/4dd06674-56a8-4b0c-abd2-7a8ad40c8624.pdf
 
 ---
 *Auto-generated from uniview-ed-525b-wb.json — do not edit by hand.*

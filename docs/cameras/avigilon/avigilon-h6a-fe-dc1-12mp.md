@@ -11,7 +11,7 @@
 | Resolution | 12MP (12MP, 3520×3520) |
 | Sensor | 1/1.6" progressive scan CMOS |
 | Lens | 1× 1.74mm F2.0 |
-| Field of view | 182 horizontal, 182 vertical° |
+| Field of view | 182 horizontal° |
 | Night vision | none, 0.19 lux, 0.38 lux color |
 | Power | PoE (802.3af) / 12VDC |
 | Storage | NVR |
@@ -41,6 +41,7 @@
 ## Sources
 
 - https://docs.avigilon.com/bundle/h6-fisheye-camera-datasheet/resource/h6-fisheye-camera-datasheet.pdf
+- https://docs-be.avigilon.com/bundle/h6-fisheye-camera-datasheet/raw/resource/enus/h6-fisheye-camera-datasheet.pdf
 
 ---
 *Auto-generated from avigilon-h6a-fe-dc1-12mp.json — do not edit by hand.*
