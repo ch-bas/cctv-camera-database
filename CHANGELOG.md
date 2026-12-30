@@ -14,6 +14,8 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 - **Intelbras recorders**: 6 hybrid DVRs and IP NVRs (MHDX 3108, MHDX 3116, iMHDX 3116, NVD 1316, NVD 3116 P and NVD 3308-P), each built from its official Intelbras datasheet. Intelbras is new to the recorder list (#542 by ismaelmcosta).
 
 ### Changed
+- **Varifocal lenses** marked on 250 cameras whose focal length is a range (#551 by 73anthonyL, closes #489).
+- **Outdoor** environment set on three Jovision cameras rated IP65/IP66 (#554 by hdphuc201, part of #545).
 - **Operating temperature** filled on 27 cameras from the range stated in their features (#536 by shihabulminhaz, closes #456).
 - **microSD capacity** filled on 30 BCS cameras from the size stated in their features (#540 by Kartikey22196, closes #458).
 - **Manufacturer sources** replace reseller links on three cameras (Hikvision DS-2CD2346G2P-ISU/SL, Swann SWWHD-INTCAM, Uniview IPC3618SB-ADF28KM-I0), with their specs updated to match (#541 by Renanuya, part of #450).
