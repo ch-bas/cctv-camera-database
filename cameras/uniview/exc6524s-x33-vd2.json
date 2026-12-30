@@ -7,14 +7,15 @@
     "ethernet"
   ],
   "power_source": [
-    "ac-mains"
+    "ac-mains",
+    "poe"
   ],
   "resolution": {
     "megapixels": 4,
     "label": "4MP"
   },
   "sensor": "1/2.7\" CMOS",
-  "field_of_view_deg": "53.6~ 2.68 horizontal, 31.7~1.51 vertical, 65.9~3.20 diagonal",
+  "field_of_view_deg": "53.6-2.68",
   "lens": {
     "focal_length_mm": "4.5-148.5",
     "aperture": "F1.5-F4.0",
@@ -27,6 +28,7 @@
     "min_lux": 0.001
   },
   "ptz": {
+    "autotracking": true,
     "onvif_ptz": "continuous"
   },
   "video": {
@@ -36,7 +38,34 @@
       "H.264",
       "MJPEG"
     ],
-    "max_fps": 30
+    "max_fps": 30,
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "2688x1520",
+        "fps": 30
+      },
+      {
+        "name": "sub",
+        "resolution": "1920x1080",
+        "fps": 30
+      },
+      {
+        "name": "third",
+        "resolution": "720x576",
+        "fps": 30
+      },
+      {
+        "name": "fourth",
+        "resolution": "720x576",
+        "fps": 30
+      },
+      {
+        "name": "fifth",
+        "resolution": "720x576",
+        "fps": 30
+      }
+    ]
   },
   "power": {
     "method": "AC220V(100~240V)",
@@ -50,7 +79,8 @@
   },
   "protocols": [
     "onvif",
-    "rtsp"
+    "rtsp",
+    "http"
   ],
   "ip_rating": "IP68",
   "audio": {
@@ -79,7 +109,7 @@
     "https://www.uniview.com/Products/Explosion_Proof_Cameras/PTZ_Series/PTZ_Series/EXC6524S-X33-VD2/",
     "https://ubox-eu.oss-eu-central-1.aliyuncs.com/datacenter/doc/084b92c4-2ba1-49e7-b0a0-c66782e7ee91/9cd39353-2107-48fe-93f3-00bc43c1a168.pdf"
   ],
-  "last_verified": "2026-09-22",
+  "last_verified": "2026-12-30",
   "configs": {
     "frigate": {
       "rtsp_url_template": "rtsp://{user}:{pass}@{ip}:554/unicast/c1/s0/live",

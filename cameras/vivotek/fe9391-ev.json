@@ -12,62 +12,66 @@
   ],
   "resolution": {
     "megapixels": 12,
-    "max_width": 4000,
-    "max_height": 3000,
+    "max_width": 2816,
+    "max_height": 2816,
     "label": "12MP"
   },
-  "sensor": "1/2.7\" Progressive Scan CMOS",
+  "sensor": "1/1.7\" Progressive CMOS",
   "lens": {
     "count": 1,
-    "focal_length_mm": "1.27 (fixed fisheye)",
-    "aperture": "F2.0",
+    "focal_length_mm": "1.29",
+    "aperture": "F2.2",
     "varifocal": false
   },
-  "field_of_view_deg": "360",
+  "field_of_view_deg": "180",
   "night_vision": {
     "type": "ir",
-    "range_m": 10,
-    "min_lux_color": 0.18
+    "range_m": 20,
+    "min_lux_color": 0.18,
+    "min_lux": 0.001
   },
   "video": {
     "codecs": [
-      "H.265"
-    ]
+      "H.265",
+      "H.264",
+      "MJPEG"
+    ],
+    "max_fps": 30
   },
   "power": {
-    "method": "PoE (802.3af)"
+    "method": "PoE (802.3at Class 4), DC 12V",
+    "consumption_w": 25,
+    "poe_class": 4
   },
   "storage": {
     "onboard": true,
-    "nvr_compatible": true,
-    "cloud": false
+    "nvr_compatible": true
   },
   "protocols": [
     "onvif",
     "rtsp"
   ],
-  "ip_rating": "IP67",
+  "ip_rating": "IP66",
   "ik_rating": "IK10",
   "audio": {
-    "microphone": false,
+    "microphone": true,
     "speaker": false,
-    "two_way": false
+    "two_way": true
   },
   "features": [
     "360deg fisheye dewarping",
     "multiple view modes (single/quad/panoramic)",
-    "SNV",
     "WDR Pro 120 dB",
     "Smart Stream III",
     "H.265",
     "IK10"
   ],
   "sources": [
-    "https://www.vivotek.com/products/onboard_security/saloon_camera/fe9391-ev-v2-m12_--m--",
-    "https://www.securityinformed.com/datasheets/vivotek-fe9391-ev-ip-dome-camera/co-1795-ga/VIVOTEK_12MP_Fisheye_FE9391-EV.PDF"
+    "https://download.vivotek.com/downloadfile/downloads/datasheets/fe9391-evdatasheet_en.pdf"
   ],
   "power_source": [
-    "poe"
+    "poe",
+    "dc"
   ],
   "configs": {
     "frigate": {
@@ -89,16 +93,19 @@
       "notes": "Select 'Vivotek' profile. ONVIF supported."
     }
   },
-  "last_verified": "2026-08-11",
+  "last_verified": "2026-12-30",
   "environment": [
     "outdoor"
   ],
   "network": {
-    "ethernet_speed_mbps": 100,
+    "ethernet_speed_mbps": 1000,
     "ethernet_ports": 1
   },
   "markets": [
     "global"
   ],
-  "cloud_dependency": "local"
+  "cloud_dependency": "local",
+  "dimensions_mm": "Ø160 x 61.7",
+  "weight_g": 846,
+  "operating_temp_c": "-40 to 55"
 }

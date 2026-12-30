@@ -8,7 +8,8 @@
   "ndaa_compliant": true,
   "type": "panoramic",
   "connectivity": [
-    "ethernet"
+    "ethernet",
+    "wifi"
   ],
   "resolution": {
     "megapixels": 20,
@@ -25,7 +26,24 @@
       "H.265+",
       "MJPEG"
     ],
-    "max_fps": 30
+    "max_fps": 30,
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "2592x1944",
+        "fps": 30
+      },
+      {
+        "name": "sub",
+        "resolution": "1280x720",
+        "fps": 30
+      },
+      {
+        "name": "bundle",
+        "resolution": "1920x1080",
+        "fps": 30
+      }
+    ]
   },
   "lens": {
     "count": 4,
@@ -33,7 +51,7 @@
     "aperture": "F1.6-F2.7",
     "varifocal": true
   },
-  "field_of_view_deg": "H92-H40/D116-D49/V67-V30",
+  "field_of_view_deg": "92-40",
   "night_vision": {
     "type": "ir",
     "range_m": 30,
@@ -46,8 +64,8 @@
   ],
   "power": {
     "method": "PoE (802.3at) / DC 12V",
-    "voltage": "PoE / DC 12V",
-    "consumption_w": 22.4
+    "voltage": "DC 12V±10%",
+    "consumption_w": 26.5
   },
   "power_source": [
     "poe",
@@ -56,9 +74,6 @@
   "storage": {
     "onboard": true,
     "max_microsd_gb": 1024
-  },
-  "audio": {
-    "microphone": true
   },
   "protocols": [
     "onvif",
@@ -70,7 +85,7 @@
   "sources": [
     "https://resource.milesight.com/milesight/security/document/datasheet/ipc/series-e/milesight-4x5mp-ai-multi-directional-network-camera-datasheet.pdf"
   ],
-  "last_verified": "2026-09-03",
+  "last_verified": "2026-12-30",
   "configs": {
     "frigate": {
       "rtsp_url_template": "rtsp://{user}:{pass}@{ip}:554/main",

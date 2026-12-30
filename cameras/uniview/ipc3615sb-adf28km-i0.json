@@ -16,34 +16,54 @@
     "max_height": 1620,
     "label": "5MP"
   },
-  "sensor": "1/2.7\" Progressive Scan CMOS",
+  "sensor": "1/2.7\" CMOS",
   "lens": {
     "count": 1,
-    "focal_length_mm": "2.8 (fixed)",
+    "focal_length_mm": "2.8",
     "aperture": "F1.6",
     "varifocal": false
   },
-  "field_of_view_deg": "96.1 horizontal",
+  "field_of_view_deg": "110 horizontal",
   "night_vision": {
     "type": "ir",
-    "range_m": 30
+    "range_m": 30,
+    "min_lux_color": 0.002
   },
   "video": {
     "codecs": [
       "Ultra265",
       "H.265",
-      "H.264"
+      "H.264",
+      "MJPEG"
+    ],
+    "max_fps": 30,
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "2880x1620",
+        "fps": 30
+      },
+      {
+        "name": "sub",
+        "resolution": "1280x720",
+        "fps": 30
+      },
+      {
+        "name": "third",
+        "resolution": "720x576",
+        "fps": 30
+      }
     ]
   },
   "power": {
-    "method": "PoE (802.3af) / DC 12V",
+    "method": "PoE (IEEE 802.3af) / DC 12V",
+    "voltage": "12 VDC",
     "consumption_w": 4
   },
   "storage": {
     "onboard": true,
-    "max_microsd_gb": 256,
-    "nvr_compatible": true,
-    "cloud": false
+    "max_microsd_gb": 1024,
+    "nvr_compatible": true
   },
   "protocols": [
     "onvif",
@@ -56,17 +76,18 @@
     "two_way": false
   },
   "features": [
-    "LightHunter ultra-low-light",
-    "120 dB WDR",
-    "Ultra 265 / H.265 / H.264",
-    "perimeter protection AI",
-    "deep learning",
+    "LightHunter low-light technology",
+    "120 dB true WDR",
+    "Ultra 265 / H.265 / H.264 / MJPEG",
+    "smart intrusion prevention (cross line, intrusion, enter/leave area) with human/vehicle/non-motor vehicle classification",
+    "people flow counting and crowd density detection",
     "built-in mic",
-    "corridor mode",
-    "NDAA compliant"
+    "9:16 corridor mode",
+    "smart IR up to 30 m"
   ],
   "sources": [
-    "https://networkcamerastore.com/products/uniview-ipc3615sb-adf28km-i0-5mp-lighthunter-wdr-network-ir-fixed-dome-2-8mm-premier-protection"
+    "https://ubox-eu.oss-eu-central-1.aliyuncs.com/datacenter/doc/82c09157-638e-4645-98dd-864e4ab6c83b/9a07186a-61a9-413f-8244-80b73f0a8d61.pdf",
+    "https://www.uniview.com/Products/Network_Cameras/Prime_Series/PRIMEI_Series/IPC3615SB-ADF28KM-I0/"
   ],
   "power_source": [
     "poe",
@@ -92,13 +113,17 @@
       "notes": "Use Generic/ONVIF profile. RTSP paths: /unicast/c1/s0/live (main), /unicast/c1/s1/live (sub)."
     }
   },
-  "last_verified": "2026-07-06",
+  "last_verified": "2026-12-30",
   "environment": [
     "outdoor"
   ],
   "dimensions_mm": "Ø110.5 x 94.1",
   "weight_g": 420,
   "operating_temp_c": "-30 to 60",
+  "network": {
+    "ethernet_speed_mbps": 100,
+    "ethernet_ports": 1
+  },
   "ndaa_compliant": true,
   "cloud_dependency": "local"
 }

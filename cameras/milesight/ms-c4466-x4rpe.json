@@ -4,10 +4,14 @@
   "model": "MS-C4466-X4RPE",
   "aliases": [],
   "ndaa_compliant": true,
-  "type": "ptz",
+  "type": "bullet",
   "connectivity": [
     "ethernet"
   ],
+  "network": {
+    "ethernet_speed_mbps": 100,
+    "ethernet_ports": 1
+  },
   "resolution": {
     "megapixels": 4,
     "max_width": 2688,
@@ -23,15 +27,32 @@
       "H.264",
       "MJPEG"
     ],
-    "max_fps": 60
+    "max_fps": 60,
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "2688x1520",
+        "fps": 60
+      },
+      {
+        "name": "sub",
+        "resolution": "704x576",
+        "fps": 60
+      },
+      {
+        "name": "third",
+        "resolution": "1280x720",
+        "fps": 30
+      }
+    ]
   },
   "lens": {
     "count": 1,
-    "focal_length_mm": "8 to 32",
-    "aperture": "F1.6 to F1.7",
+    "focal_length_mm": "8-32",
+    "aperture": "F1.6-F1.7",
     "varifocal": true
   },
-  "field_of_view_deg": "44 to 13 horizontal",
+  "field_of_view_deg": "44-13",
   "night_vision": {
     "type": "ir",
     "range_m": 180,
@@ -44,7 +65,6 @@
   ],
   "power": {
     "method": "PoE (802.3at) / DC 12V",
-    "voltage": "DC 12V",
     "consumption_w": 15.6
   },
   "power_source": [
@@ -55,13 +75,14 @@
     "onboard": true,
     "max_microsd_gb": 1024
   },
-  "audio": {
-    "two_way": true
-  },
   "features": [
     "4x optical zoom",
     "140dB Super WDR",
-    "Smart IR II"
+    "Smart IR II",
+    "Intrusion, line crossing, loitering, region entrance/exit",
+    "Face detection",
+    "Object counting",
+    "Heat map"
   ],
   "protocols": [
     "onvif",
@@ -69,11 +90,11 @@
   ],
   "operating_temp_c": "-40 to 60",
   "dimensions_mm": "320 x 134 x 126",
-  "weight_g": 1446,
+  "weight_g": 1445.8,
   "sources": [
     "https://resource.milesight.com/milesight/security/document/datasheet/ipc/series-e/milesight-ai-4xand12x-pro-bullet-plus-network-camera-ndaa-e-datasheet-project-based-en.pdf"
   ],
-  "last_verified": "2026-09-03",
+  "last_verified": "2026-12-30",
   "configs": {
     "frigate": {
       "rtsp_url_template": "rtsp://{user}:{pass}@{ip}:554/main",

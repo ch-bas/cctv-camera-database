@@ -4,13 +4,16 @@
   "model": "IP8133W",
   "type": "box",
   "connectivity": [
-    "ethernet"
+    "ethernet",
+    "wifi"
   ],
   "power_source": [
-    "poe"
+    "dc"
   ],
   "resolution": {
     "megapixels": 1,
+    "max_width": 1280,
+    "max_height": 800,
     "label": "1MP"
   },
   "sensor": "1/4\" CMOS",
@@ -20,11 +23,18 @@
       "H.264",
       "MJPEG",
       "MPEG-4"
+    ],
+    "max_fps": 30,
+    "streams": [
+      {
+        "name": "main",
+        "resolution": "1280x800",
+        "fps": 30
+      }
     ]
   },
   "power": {
-    "method": "PoE",
-    "poe_class": 3,
+    "method": "DC 5V",
     "consumption_w": 4.7,
     "voltage": "DC 5V"
   },
@@ -34,13 +44,19 @@
     "http"
   ],
   "audio": {
+    "microphone": true,
+    "speaker": true,
     "two_way": true
+  },
+  "network": {
+    "ethernet_speed_mbps": 100
   },
   "environment": [
     "indoor"
   ],
   "operating_temp_c": "0 to 40",
-  "weight_g": 200,
+  "weight_g": 195,
+  "dimensions_mm": "32 x 79 x 80",
   "configs": {
     "frigate": {
       "rtsp_url_template": "rtsp://{user}:{pass}@{ip}:554/live.sdp",
@@ -61,10 +77,12 @@
   "sources": [
     "https://web.archive.org/web/2id_/https://download.vivotek.com/downloadfile/downloads/datasheets/IP8133Wdatasheet_en.pdf"
   ],
-  "last_verified": "2026-09-22",
+  "last_verified": "2026-12-30",
   "cloud_dependency": "local",
   "lens": {
+    "count": 1,
     "focal_length_mm": "3.45",
-    "aperture": "F2.4"
+    "aperture": "F2.4",
+    "varifocal": false
   }
 }
