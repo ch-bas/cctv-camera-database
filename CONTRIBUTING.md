@@ -116,7 +116,7 @@ A fuller entry looks like this:
   "audio":         { "microphone": true, "speaker": true, "two_way": true },
   "environment":   ["outdoor"],
   "features":      ["no subscription", "person/vehicle/animal/package AI", "active deterrence"],
-  "markets":       ["US", "CA", "AU", "EU"],
+  "markets":       ["us", "ca", "au", "eu"],
   "sources":       ["https://reolink.com/product/rlc-823a/"],
   "last_verified": "2026-10-26"
 }
@@ -176,7 +176,7 @@ The authoritative definition is [`schema/camera.schema.json`](schema/camera.sche
 | `generation` | — | string | Product line, e.g. `Wisenet X` |
 | `soc` | — | string | System-on-chip, only if officially stated |
 | `features` | — | string[] | Short factual list of notable features |
-| `markets` | — | string[] | Country codes and region tags: `US` `UK` `EU` `DE` `FR` `IN` `AU` `AE` `SA` `MENA` `LATAM` `global` etc. |
+| `markets` | — | string[] | Lowercase country codes and region tags: `us` `gb` `eu` `de` `fr` `in` `au` `ae` `sa` `mea` `mena` `latam` `apac` `asia` `global` etc. |
 | `sources` | — | string[] | Official datasheet / product page URLs (at least one) |
 | `last_verified` | — | string | `YYYY-MM-DD` date the record was last checked against its sources |
 | `release_notes` | — | string | Short note on the source and any caveats |
