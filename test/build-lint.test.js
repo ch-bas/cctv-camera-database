@@ -165,4 +165,42 @@ describe("lint-data.js rules", () => {
       fs.rmSync(tmp, { recursive: true, force: true });
     }
   });
+
+  it("warns when audio fields are set but features only describe audio jacks (#561)", () => {
+    const tmp = fs.mkdtempSync(path.join(os.tmpdir(), "cctv-lint-"));
+    try {
+      const brandDir = path.join(tmp, "acme");
+      fs.mkdirSync(brandDir, { recursive: true });
+      const write = (name, cam) =>
+        fs.writeFileSync(path.join(brandDir, `${name}.json`), JSON.stringify({ id: name, ...cam }, null, 2) + "\n");
+
+      write("jacks-only", {
+        features: ["audio in/out", "line input/output"],
+        audio: { microphone: true, speaker: true },
+      });
+      write("built-in", {
+        features: ["audio in/out", "built-in microphone and speaker"],
+        audio: { microphone: true, speaker: true },
+      });
+      write("unrelated-built-in", {
+        features: ["audio in/out", "built-in IR LEDs"],
+        audio: { microphone: true, speaker: true },
+      });
+      write("microphone-only", {
+        features: ["line out", "built-in microphone"],
+        audio: { microphone: true, speaker: true },
+      });
+
+      const res = runLint(tmp);
+      assert.deepEqual(res.errors, []);
+      assert.equal(res.warnings.length, 5, res.warnings.join("\n"));
+      assert.ok(res.warnings.some((w) => w.includes("jacks-only.json") && w.includes("audio.microphone")));
+      assert.ok(res.warnings.some((w) => w.includes("jacks-only.json") && w.includes("audio.speaker")));
+      assert.ok(res.warnings.some((w) => w.includes("unrelated-built-in.json") && w.includes("audio.microphone")));
+      assert.ok(res.warnings.some((w) => w.includes("unrelated-built-in.json") && w.includes("audio.speaker")));
+      assert.ok(res.warnings.some((w) => w.includes("microphone-only.json") && w.includes("audio.speaker")));
+    } finally {
+      fs.rmSync(tmp, { recursive: true, force: true });
+    }
+  });
 });

@@ -65,6 +65,11 @@ const FEATURE_CHECKS = [
     texts: (c) => [c.power?.method],
     missing: (c) => !(c.power_source || []).includes("poe") },
 ];
+const AUDIO_JACK = /\b(?:audio|line)\s+(?:in|out|input|output)(?:\s*\/\s*(?:in|out|input|output))?\b/i;
+const BUILT_IN_AUDIO = {
+  microphone: /\b(?:built[- ]?in|integrated|internal)\s+(?:microphones?|mics?)\b|\b(?:microphones?|mics?)\s+(?:are\s+)?(?:built[- ]?in|integrated|internal)\b/i,
+  speaker: /\b(?:built[- ]?in|integrated|internal)\s+speakers?\b|\bspeakers?\s+(?:are\s+)?(?:built[- ]?in|integrated|internal)\b|\b(?:built[- ]?in|integrated|internal)\s+(?:microphones?|mics?)\s*(?:\+|and|&)\s*speakers?\b/i,
+};
 
 // W4 — two records in one brand folder whose model (or alias) is the same once
 // spelling is ignored (#496). `+` and `.` are meaningful and are kept.
@@ -196,6 +201,15 @@ function lintCameras({ camDir = CAM_DIR, fix = FIX, exitOnError = true, silent =
     }
 
     records.push({ cam, file: path.relative(camDir, file), brand: path.basename(path.dirname(file)) });
+
+    const features = Array.isArray(cam.features) ? cam.features.filter((text) => typeof text === "string") : [];
+    if (features.some((text) => AUDIO_JACK.test(text))) {
+      for (const field of ["microphone", "speaker"]) {
+        if (cam.audio?.[field] === true && !features.some((text) => BUILT_IN_AUDIO[field].test(text))) {
+          warnings.push(`${path.relative(camDir, file)}: audio.${field} is true but features mention audio/line jacks without a built-in component.`);
+        }
+      }
+    }
 
     // W3 — see FEATURE_CHECKS.
     for (const { field, claim, skip, missing, texts = (c) => c.features || [] } of FEATURE_CHECKS) {
