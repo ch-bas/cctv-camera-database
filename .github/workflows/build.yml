@@ -74,6 +74,28 @@ jobs:
               build' when the committed data/docs/COVERAGE.md matter."
           fi
 
+  # Checks only the `sources` URLs that this pull request adds or changes. The
+  # weekly check-sources.yml covers the rest.
+  sources:
+    runs-on: ubuntu-latest
+    # A release PR (a release/* branch of this repository) re-adds 1000+ sources
+    # that were checked when they came in, too many to check within the timeout.
+    if: >-
+      github.event_name == 'pull_request' &&
+      !(startsWith(github.head_ref, 'release/') && github.event.pull_request.head.repo.full_name == github.repository)
+    timeout-minutes: 30
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2 # the merge commit and its first parent, the base branch
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Check added or changed source URLs
+        run: node scripts/check-sources.js --changed HEAD^1
+
   pages:
     runs-on: ubuntu-latest
     needs: build
