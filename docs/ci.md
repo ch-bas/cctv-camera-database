@@ -89,7 +89,7 @@ Checks only the `sources` URLs that the PR adds or changes, two at a time. A dea
 URL (404/410, a redirect to the homepage, or a domain that doesn't resolve) fails
 the PR and is shown on the file. Bot blocks, timeouts, 5xx and pages that
 robots.txt disallows are warnings. A PR that changes no source finishes without a
-request.
+request. Release PRs (a `release/*` branch of this repository) skip this check.
 
 ---
 

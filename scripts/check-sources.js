@@ -99,7 +99,9 @@ async function checkUrl(url) {
       redirect: 'follow',
     });
 
-    if (!response.ok && response.status !== 404) {
+    // Some servers answer 404 to HEAD for a page that GET serves, so any
+    // failure is retried with GET before the URL counts as dead.
+    if (!response.ok) {
       const getController = new AbortController();
       const getTimer = setTimeout(() => getController.abort(), TIMEOUT_MS);
 

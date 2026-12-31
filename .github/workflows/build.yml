@@ -78,7 +78,11 @@ jobs:
   # weekly check-sources.yml covers the rest.
   sources:
     runs-on: ubuntu-latest
-    if: github.event_name == 'pull_request'
+    # A release PR (a release/* branch of this repository) re-adds 1000+ sources
+    # that were checked when they came in, too many to check within the timeout.
+    if: >-
+      github.event_name == 'pull_request' &&
+      !(startsWith(github.head_ref, 'release/') && github.event.pull_request.head.repo.full_name == github.repository)
     timeout-minutes: 30
     permissions:
       contents: read

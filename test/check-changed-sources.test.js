@@ -50,6 +50,7 @@ describe("check-sources --changed", () => {
       if (req.url === "/moved") return reply(301, { location: "/" });
       if (req.url === "/blocked") return reply(403);
       if (req.url.startsWith("/gone")) return reply(404);
+      if (req.url === "/no-head") return reply(req.method === "HEAD" ? 404 : 200);
       return reply(200);
     });
     await new Promise((resolve) => server.listen(0, "127.0.0.1", resolve));
@@ -93,6 +94,14 @@ describe("check-sources --changed", () => {
     assert.ok(stdout.includes(`✗ cameras/acme/c.json: ${site}/moved (redirects to the homepage ${site}/)`));
     assert.match(stdout, /2 dead source URL/);
     assert.ok(!stdout.includes("gone-before") && !requests.includes("/a"));
+  });
+
+  it("asks again with GET before calling a HEAD 404 dead", async () => {
+    pullRequest(() => write("c.json", `${site}/no-head`));
+    const { code, stdout } = await check();
+    assert.equal(code, 0);
+    assert.ok(stdout.includes(`✓ ${site}/no-head`));
+    assert.equal(requests.filter((url) => url === "/no-head").length, 2);
   });
 
   it("only warns about bot blocks, unreachable servers and pages robots.txt disallows", async () => {
