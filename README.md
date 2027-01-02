@@ -75,7 +75,7 @@ const colorNight = cameras.filter(c =>
 
 // All cameras for the UK market
 const uk = cameras.filter(c =>
-  c.markets?.includes('UK')
+  c.markets?.some(m => ['gb', 'uk'].includes(m.toLowerCase()))
 );
 
 // Cameras that can run without relying on the cloud
@@ -559,7 +559,7 @@ A device type is only emitted when the camera has a known RJ45 link speed (`netw
 Cameras carry a `markets[]` tag (ISO country codes + region tags like `EU`/`MENA`/`LATAM`) where a regional availability is known. Coverage is intentionally sparse — most entries are untagged or `global` — so rather than a hand-maintained table that drifts, filter by market on [cctv-database.com](https://cctv-database.com) or query the field directly:
 
 ```js
-const uk = require('./data/cameras.json').filter(c => c.markets?.includes('UK'));
+const uk = require('./data/cameras.json').filter(c => c.markets?.some(m => ['gb', 'uk'].includes(m.toLowerCase())));
 ```
 
 ---
